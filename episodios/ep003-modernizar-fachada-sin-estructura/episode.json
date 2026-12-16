@@ -17,7 +17,6 @@
   "volumen": 0.07
  },
  "proyecto_relacionado": null,
- "subs_top": 860,
  "portada": {
   "escena": 2,
   "lineas": [
@@ -61,7 +60,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F1.png",
@@ -92,7 +92,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F7.png",
@@ -119,7 +120,7 @@
     },
     {
      "en": "palabra:aquí",
-     "hacer": "pulgar_arriba"
+     "hacer": "confiado"
     }
    ]
   },
@@ -131,7 +132,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F1.png",
@@ -183,7 +185,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F2.png",
@@ -211,11 +214,6 @@
      "texto": "ANDAMIO FIRME",
      "zoom": 1.5,
      "dur": 1.4
-    },
-    {
-     "en": "palabra:resana",
-     "hacer": "senalar",
-     "dir": "arriba"
     }
    ]
   },
@@ -227,7 +225,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F3.png",
@@ -270,7 +269,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F4.png",
@@ -318,7 +318,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F5.png",
@@ -370,7 +371,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F6.png",
@@ -422,7 +424,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F7.png",
@@ -457,7 +460,8 @@
    "blocky": {
     "x": 300,
     "y": 1080,
-    "escala": 0.55
+    "escala": 0.55,
+    "oculto": true
    },
    "props": {
     "imagen": "fondos/SEQ-003_fachada/F7.png",
@@ -479,12 +483,11 @@
     },
     {
      "en": "palabra:Sígueme",
-     "hacer": "zoom_blocky",
-     "dur": 1.4
+     "hacer": "feliz"
     },
     {
      "en": "palabra:construcción",
-     "hacer": "pulgar_arriba"
+     "hacer": "confiado"
     }
    ]
   }

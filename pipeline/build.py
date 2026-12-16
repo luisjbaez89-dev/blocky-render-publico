@@ -481,7 +481,8 @@ def titere_html(P, cfg):
             org = f'transform-origin:{(p["pivote"][0] - p["x"]) / p["w"] * 100:.1f}% {(p["pivote"][1] - p["y"]) / p["h"] * 100:.1f}%;'
         capas.append(f'<img id="{P}{idn}" src="assets/blocky/{n}.png" style="position:absolute;left:{p["x"] * S:.1f}px;top:{p["y"] * S:.1f}px;'
                      f'width:{p["w"] * S:.1f}px;height:{p["h"] * S:.1f}px;z-index:{z};{org}"/>')
-    html = (f'<div id="{P}bk" style="position:absolute;left:{x}px;top:{y}px;width:{W0 * S:.0f}px;height:{H0 * S:.0f}px;z-index:7">'
+    vis = "opacity:0;" if cfg.get("oculto") else ""      # sin presentador en cuadro: solo tarjetas de reacción (ep sin cuerpo)
+    html = (f'<div id="{P}bk" style="position:absolute;left:{x}px;top:{y}px;width:{W0 * S:.0f}px;height:{H0 * S:.0f}px;z-index:7;{vis}">'
             f'<div id="{P}bkin" style="position:absolute;inset:0;transform-origin:50% 100%">{"".join(capas)}</div></div>')
     for e in EXPRESIONES:
         html += (f'<div id="{P}rx-{e}" style="position:absolute;left:50px;top:470px;width:380px;height:380px;border-radius:40px;overflow:hidden;'
