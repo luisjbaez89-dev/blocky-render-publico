@@ -1,0 +1,492 @@
+{
+ "id": "ep003",
+ "slug": "modernizar-fachada-sin-estructura",
+ "titulo": "¿Cómo modernizar una fachada sin modificar su estructura?",
+ "tema": "Qué se puede cambiar en una fachada sin tocar muros de carga, losa ni vanos, en el orden correcto",
+ "duracion_min": 90,
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 2,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "proyecto_relacionado": null,
+ "subs_top": 860,
+ "portada": {
+  "escena": 2,
+  "lineas": [
+   "MODERNIZA",
+   "SIN DEMOLER"
+  ],
+  "resalta": [
+   1
+  ],
+  "sello": "MISMA ESTRUCTURA"
+ },
+ "fuentes": [
+  "Muros de carga, losa y vanos forman la estructura: abrir, agrandar o recortar requiere revisión de un profesional (práctica general; reglamentos de construcción municipales en NL).",
+  "Preparación de superficie antes de pintar o recubrir: retirar pintura floja, resanar y dejar secar (fichas técnicas de fabricantes).",
+  "Canalizaciones eléctricas antes de acabados; la conexión la hace un electricista.",
+  "Un pergolado ligero se apoya en sus propias columnas; colgar peso de la losa o del pretil sin revisión no es recomendable.",
+  "Andamio estable, nivelado y con tablón completo para trabajar en altura."
+ ],
+ "palabras_clave": [
+  "Blocky",
+  "estructura",
+  "muros",
+  "losa",
+  "vanos",
+  "andamio",
+  "resane",
+  "jardinera",
+  "poliducto",
+  "bajante",
+  "pergolado",
+  "columnas",
+  "profesional",
+  "orden"
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "¿Quieres que tu casa se vea moderna, pero sin demoler nada? Se puede. El secreto está en saber qué sí tocar, y qué no.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F1.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:demoler",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:secreto",
+     "hacer": "pensar"
+    }
+   ],
+   "titulo": "Moderniza sin demoler"
+  },
+  {
+   "id": "s02",
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "¡Mira! Misma casa, mismos muros, misma losa. Hoy te explico paso a paso cómo llegar aquí.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mira",
+     "hacer": "sacudir"
+    },
+    {
+     "en": "palabra:muros",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.4,
+     "texto": "MISMOS MUROS",
+     "zoom": 1.5,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:aquí",
+     "hacer": "pulgar_arriba"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Primero, lo que NO se toca: muros de carga, losa, y el tamaño de los vanos de puertas y ventanas. Esa es tu estructura.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F1.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "etiqueta",
+     "texto": "LO QUE NO SE TOCA",
+     "x": 540,
+     "y": 380,
+     "color": "#dc2626"
+    },
+    {
+     "en": "palabra:losa",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.12,
+     "texto": "LOSA",
+     "zoom": 1.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:vanos",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.45,
+     "texto": "VANO",
+     "zoom": 1.7,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:estructura",
+     "hacer": "determinado"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso uno: prepara. Arma un andamio firme, raspa la pintura vieja, y resana grietas y manchas de humedad.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F2.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:uno",
+     "hacer": "etiqueta",
+     "texto": "1 · PREPARA",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:andamio",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.5,
+     "texto": "ANDAMIO FIRME",
+     "zoom": 1.5,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:resana",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso dos: elementos ligeros e independientes. Este pergolado se apoya en sus propias columnas, no se cuelga de la losa.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F3.png",
+    "foco_x": 0.6,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": -60
+   },
+   "acciones": [
+    {
+     "en": "palabra:dos",
+     "hacer": "etiqueta",
+     "texto": "2 · ELEMENTOS LIGEROS",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:columnas",
+     "hacer": "detalle",
+     "x": 0.72,
+     "y": 0.55,
+     "texto": "COLUMNA PROPIA",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:losa",
+     "hacer": "negar"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso tres: albañilería menor. Una jardinera de block y un escalón de acceso, desplantados sobre el piso, sin cargar el muro.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F4.png",
+    "foco_x": 0.35,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:tres",
+     "hacer": "etiqueta",
+     "texto": "3 · ALBAÑILERÍA MENOR",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:jardinera",
+     "hacer": "detalle",
+     "x": 0.23,
+     "y": 0.76,
+     "texto": "JARDINERA",
+     "zoom": 1.8,
+     "dur": 1.5
+    },
+    {
+     "en": "palabra:escalón",
+     "hacer": "detalle",
+     "x": 0.36,
+     "y": 0.76,
+     "texto": "ESCALÓN",
+     "zoom": 1.8,
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso cuatro: instalaciones antes de acabados. Poliducto para la luz, la caja eléctrica, y la bajante del agua de lluvia.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F5.png",
+    "foco_x": 0.55,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuatro",
+     "hacer": "etiqueta",
+     "texto": "4 · INSTALACIONES",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:Poliducto",
+     "hacer": "detalle",
+     "x": 0.41,
+     "y": 0.35,
+     "texto": "POLIDUCTO",
+     "zoom": 1.9,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:bajante",
+     "hacer": "detalle",
+     "x": 0.82,
+     "y": 0.6,
+     "texto": "BAJANTE",
+     "zoom": 1.9,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:lluvia",
+     "hacer": "asentir"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso cinco: acabados. Pintura clara, un recubrimiento de acento, puerta y ventana nuevas, pero en el mismo vano, sin agrandarlo.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F6.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cinco",
+     "hacer": "etiqueta",
+     "texto": "5 · ACABADOS",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:recubrimiento",
+     "hacer": "detalle",
+     "x": 0.22,
+     "y": 0.45,
+     "texto": "ACENTO",
+     "zoom": 1.7,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:vano",
+     "hacer": "detalle",
+     "x": 0.32,
+     "y": 0.6,
+     "texto": "MISMO VANO",
+     "zoom": 1.7,
+     "dur": 1.5
+    },
+    {
+     "en": "palabra:agrandarlo",
+     "hacer": "negar"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "beat": "resultado",
+   "mundo": "foto",
+   "texto": "Y al final, plantas y luz cálida. ¡Una fachada moderna, sin un solo golpe a la estructura!",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:luz",
+     "hacer": "detalle",
+     "x": 0.42,
+     "y": 0.11,
+     "texto": "SPOTS",
+     "zoom": 1.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:moderna",
+     "hacer": "celebrar"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Ojo: si quieres abrir una ventana, agrandar la cochera o subir otro piso, primero consulta a un profesional. ¡Sígueme para más tips de construcción!",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:profesional",
+     "hacer": "etiqueta",
+     "texto": "CONSULTA A UN PROFESIONAL",
+     "x": 540,
+     "y": 380,
+     "color": "#dc2626"
+    },
+    {
+     "en": "palabra:Sígueme",
+     "hacer": "zoom_blocky",
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:construcción",
+     "hacer": "pulgar_arriba"
+    }
+   ]
+  }
+ ]
+}
