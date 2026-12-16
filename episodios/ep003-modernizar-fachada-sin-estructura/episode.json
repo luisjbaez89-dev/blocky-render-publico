@@ -18,7 +18,6 @@
  },
  "proyecto_relacionado": null,
  "portada": {
-  "escena": 2,
   "lineas": [
    "MODERNIZA",
    "SIN DEMOLER"
@@ -26,7 +25,10 @@
   "resalta": [
    1
   ],
-  "sello": "MISMA ESTRUCTURA"
+  "sello": "MISMA ESTRUCTURA",
+  "antes": 1,
+  "despues": 2,
+  "reaccion": "confiado"
  },
  "fuentes": [
   "Muros de carga, losa y vanos forman la estructura: abrir, agrandar o recortar requiere revisión de un profesional (práctica general; reglamentos de construcción municipales en NL).",

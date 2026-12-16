@@ -85,6 +85,58 @@ def html_portada(ep, carpeta):
 </body></html>"""
 
 
+def html_portada_foto(ep, carpeta):
+    """Portada 9:16 para episodios de mundo «foto» (escenarios Blender + IA): ANTES arriba y DESPUÉS abajo
+    (o una sola foto), título grande en la franja central 3:4, sello y busto de reacción de Blocky Constructor.
+    portada: {"antes": 1, "despues": 2 | "escena": n, "lineas", "resalta", "sello", "reaccion": "sorprendido"}"""
+    cfg = ep["portada"]
+    adir = os.path.join(carpeta, "proyecto", "assets").replace("\\", "/")
+    def foto(n):
+        e = ep["escenas"][n - 1]; p = e["props"]
+        return f"file:///{adir}/fondos/{os.path.basename(p['imagen'])}", p.get("foco_x", 0.5)
+    partes = []
+    if cfg.get("antes") and cfg.get("despues"):
+        for i, (n, rot, col) in enumerate(((cfg["antes"], "ANTES", "#dc2626"), (cfg["despues"], "DESPUÉS", "#16a34a"))):
+            src, fx = foto(n)
+            partes.append(f'<div class="ph" style="top:{i * 960}px;height:960px;background-image:url({src});background-position:{fx * 100:.0f}% 50%">'
+                          f'<div class="chip" style="background:{col};{"top:210px" if i == 0 else "bottom:300px"}">{rot}</div></div>')
+        partes.append('<div id="corte"></div>')
+    else:
+        src, fx = foto(cfg.get("escena", 1))
+        partes.append(f'<div class="ph" style="top:0;height:1920px;background-image:url({src});background-position:{fx * 100:.0f}% 50%"></div>')
+    lineas = "".join(f'<div class="ln{" am" if i in cfg.get("resalta", []) else ""}">{build.esc(t)}</div>'
+                     for i, t in enumerate(cfg["lineas"]))
+    sello = cfg.get("sello", "")
+    rx = cfg.get("reaccion", "sorprendido")
+    busto = f"file:///{adir}/blocky/expr_{rx}.png"
+    marca = os.path.join(PIPE, "marca", "kuxmal-marca.png").replace("\\", "/")
+    mp = build.MARCA_POS
+    return f"""<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=block" rel="stylesheet">
+<style>
+*{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#111827}}
+.ph{{position:absolute;left:0;width:{W}px;background-size:cover;background-repeat:no-repeat}}
+.chip{{position:absolute;left:50px;color:#fff;font-family:Montserrat,sans-serif;font-weight:900;font-size:58px;padding:6px 30px;border-radius:16px;
+  border:6px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:rotate(-3deg)}}
+#corte{{position:absolute;left:0;top:948px;width:{W}px;height:24px;background:#facc15;box-shadow:0 0 30px rgba(0,0,0,.5);z-index:3}}
+#oscuro{{position:absolute;left:0;top:640px;width:{W}px;height:640px;background:linear-gradient(180deg,rgba(15,23,42,0),rgba(15,23,42,.72) 30%,rgba(15,23,42,.72) 70%,rgba(15,23,42,0));z-index:4}}
+#txt{{position:absolute;left:40px;width:1000px;top:{cfg.get("y", 760)}px;text-align:center;z-index:6;font-family:Montserrat,sans-serif;font-weight:900}}
+.ln{{font-size:{cfg.get("tam", 112)}px;line-height:1.05;color:#fff;-webkit-text-stroke:16px #111827;paint-order:stroke fill;letter-spacing:-1px}}
+.ln.am{{color:#facc15}}
+#sello{{position:absolute;left:50%;transform:translateX(-50%) rotate(-2deg);top:{cfg.get("y_sello", 1520)}px;z-index:6;background:#facc15;color:#111827;
+  font-family:Montserrat,sans-serif;font-weight:900;font-size:54px;padding:10px 36px;border-radius:18px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.45)}}
+#busto{{position:absolute;right:-10px;top:{cfg.get("y_busto", 1080)}px;width:400px;z-index:5;filter:drop-shadow(0 14px 24px rgba(0,0,0,.55))}}
+#marca{{position:absolute;left:{mp["x"]}px;top:{mp["y"]}px;width:{mp["ancho"]}px;opacity:{mp["opacidad"]};z-index:9}}
+</style></head><body>
+{"".join(partes)}
+<div id="oscuro"></div>
+<img id="busto" src="{busto}">
+<div id="txt">{lineas}</div>
+{f'<div id="sello">{build.esc(sello)}</div>' if sello else ''}
+<img id="marca" src="file:///{marca}">
+</body></html>"""
+
+
 def html_miniatura(ep):
     """Miniatura de YouTube 1280×720 (formato horizontal): escena a sangre con zoom, degradado oscuro a la
     izquierda con el texto grande, Blocky grande a la derecha, sello amarillo y logo KUXMAL."""
@@ -143,7 +195,9 @@ def main():
     os.makedirs(os.path.join(carpeta, "renders"), exist_ok=True)
     base = os.path.join(carpeta, "renders", f"{ep['id']}-{ep['slug']}-portada")
     hz = ep.get("formato") == "horizontal"
-    mini, vert = (lambda: html_miniatura(ep)), (lambda: html_portada(ep, carpeta))
+    foto = ep["escenas"][ep["portada"].get("despues", ep["portada"].get("escena", 1)) - 1].get("mundo") == "foto"
+    mini = lambda: html_miniatura(ep)
+    vert = (lambda: html_portada_foto(ep, carpeta)) if foto else (lambda: html_portada(ep, carpeta))
     capturar(nav, mini if hz else vert, (1280, 720) if hz else (1080, 1920), base + ".png")
     if ep["portada"].get("ambos"):                          # también la del otro formato (9:16 ↔ 16:9)
         capturar(nav, vert if hz else mini, (1080, 1920) if hz else (1280, 720), base + ("-9x16.png" if hz else "-16x9.png"))

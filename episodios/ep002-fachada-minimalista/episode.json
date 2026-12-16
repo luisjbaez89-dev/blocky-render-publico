@@ -18,7 +18,6 @@
  },
  "proyecto_relacionado": null,
  "portada": {
-  "escena": 2,
   "lineas": [
    "FACHADA",
    "MINIMALISTA"
@@ -26,7 +25,10 @@
   "resalta": [
    1
   ],
-  "sello": "SIN GASTAR DE MÁS"
+  "sello": "SIN GASTAR DE MÁS",
+  "antes": 1,
+  "despues": 2,
+  "reaccion": "feliz"
  },
  "fuentes": [
   "Preparación de superficie antes de pintar: retirar pintura floja, resanar y dejar secar (indicación general de fabricantes de pintura vinílica y elastomérica para exteriores).",

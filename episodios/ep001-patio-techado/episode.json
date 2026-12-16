@@ -19,7 +19,6 @@
  "proyecto_relacionado": null,
  "subs_top": 860,
  "portada": {
-  "escena": 1,
   "lineas": [
    "¿CÓMO TECHAR",
    "TU PATIO?"
@@ -27,7 +26,10 @@
   "resalta": [
    1
   ],
-  "sello": "7 PASOS EN ORDEN"
+  "sello": "7 PASOS EN ORDEN",
+  "antes": 3,
+  "despues": 9,
+  "reaccion": "sorprendido"
  },
  "fuentes": [
   "Curado húmedo del concreto: mantenerlo húmedo al menos 7 días (práctica general ACI 308 / IMCYC).",
