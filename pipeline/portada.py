@@ -99,7 +99,7 @@ def html_portada_foto(ep, carpeta):
         for i, (n, rot, col) in enumerate(((cfg["antes"], "ANTES", "#dc2626"), (cfg["despues"], "DESPUÉS", "#16a34a"))):
             src, fx = foto(n)
             partes.append(f'<div class="ph" style="top:{i * 960}px;height:960px;background-image:url({src});background-position:{fx * 100:.0f}% 50%">'
-                          f'<div class="chip" style="background:{col};{"top:210px" if i == 0 else "bottom:300px"}">{rot}</div></div>')
+                          f'<div class="chip" style="background:{col};{"top:330px" if i == 0 else "bottom:110px"}">{rot}</div></div>')
         partes.append('<div id="corte"></div>')
     else:
         src, fx = foto(cfg.get("escena", 1))
