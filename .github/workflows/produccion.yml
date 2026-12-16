@@ -1,0 +1,104 @@
+name: produccion (voz + build + render de episodios Blocky)
+
+# Producción completa en la nube (la laptop solo escribe guiones):
+# voz (edge-tts + Whisper) → build → portada → cuadros de revisión → render MP4.
+# Entrada: fuentes/<ep>/{episode.json, voz/, proyecto/} + pipeline/ + biblioteca/ (sfx y música).
+on:
+  workflow_dispatch:
+    inputs:
+      episodios:
+        description: "Carpetas de episodios/ separadas por espacio"
+        required: true
+      render:
+        description: "Renderizar MP4 (no = solo voz, build, portada y revisión)"
+        required: false
+        default: "si"
+
+permissions:
+  contents: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      eps: ${{ steps.l.outputs.eps }}
+    steps:
+      - id: l
+        env:
+          PEDIDOS: ${{ inputs.episodios }}
+        run: echo "eps=$(printf '%s\n' $PEDIDOS | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  produccion:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        ep: ${{ fromJson(needs.lista.outputs.eps) }}
+    env:
+      EP: episodios/${{ matrix.ep }}
+      BLOCKY_LIB: ${{ github.workspace }}/biblioteca
+      BLOCKY_RAIZ: ${{ github.workspace }}
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requisitos.txt
+      - name: ffmpeg + Montserrat
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-montserrat
+          fc-cache -f >/dev/null
+      - name: Python (torch CPU + Whisper + edge-tts)
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r pipeline/requisitos.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/whisper
+          key: whisper-small
+      - uses: actions/cache@v4
+        with:
+          path: biblioteca
+          key: biblioteca-${{ hashFiles('biblioteca/*/manifest.json') }}
+      - name: Audio de Mixkit (se descarga, no se redistribuye)
+        run: python tools/mixkit.py biblioteca
+      - name: Voz
+        run: python pipeline/voz.py "$EP"
+      - name: Build
+        run: python pipeline/build.py "$EP"
+      - name: Portada
+        continue-on-error: true
+        run: python pipeline/portada.py "$EP"
+      - name: Revisión (cuadro al 82 % de cada escena)
+        continue-on-error: true
+        run: |
+          T=$(python pipeline/tiempos_revision.py "$EP/proyecto/index.html")
+          cd "$EP/proyecto"
+          npx --yes hyperframes@0.10.36 snapshot --at "$T" --no-end -o "$GITHUB_WORKSPACE/$EP/renders/rev"
+      - name: Render
+        if: inputs.render != 'no'
+        working-directory: ${{ env.EP }}/proyecto
+        run: npx --yes hyperframes@0.10.29 render -o "$GITHUB_WORKSPACE/$EP/renders/${{ matrix.ep }}.mp4" -q delivery
+      - name: Verificar
+        if: inputs.render != 'no'
+        run: ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of csv=p=0 "$EP/renders/${{ matrix.ep }}.mp4"
+      - name: Empaquetar
+        if: always()
+        run: |
+          mkdir -p "out/${{ matrix.ep }}"
+          cp -r "$EP/voz" "out/${{ matrix.ep }}/" 2>/dev/null || true
+          cp "$EP/proyecto/build-info.json" "out/${{ matrix.ep }}/" 2>/dev/null || true
+          cp -r "$EP/renders" "out/${{ matrix.ep }}/" 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.ep }}
+          path: out/${{ matrix.ep }}
+          retention-days: 7
