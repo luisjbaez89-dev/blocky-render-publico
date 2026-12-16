@@ -86,6 +86,14 @@ jobs:
         if: inputs.render != 'no'
         working-directory: ${{ env.EP }}/proyecto
         run: npx --yes hyperframes@0.10.29 render -o "$GITHUB_WORKSPACE/$EP/renders/${{ matrix.ep }}.mp4" -q delivery
+      - name: Comprimir entrega (H.264 ~2 Mbps, apto para redes y celular)
+        if: inputs.render != 'no'
+        run: |
+          R="$EP/renders/${{ matrix.ep }}"
+          mv "$R.mp4" "$R-maestro.mp4"
+          ffmpeg -hide_banner -loglevel error -y -i "$R-maestro.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 2500k -bufsize 5000k \
+            -pix_fmt yuv420p -profile:v high -c:a aac -b:a 128k -movflags +faststart "$R.mp4"
+          ls -la "$EP/renders"
       - name: Verificar
         if: inputs.render != 'no'
         run: ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of csv=p=0 "$EP/renders/${{ matrix.ep }}.mp4"
