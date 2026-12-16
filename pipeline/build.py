@@ -516,7 +516,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         m = 60                                    # margen para que el zoom y el paneo nunca descubran el borde
         alto, ancho = alto + 2 * m, (alto + 2 * m) * iw / ih
         x0 = min(0.0, max(W - ancho, W / 2 - ancho * fx))
-        fondo = (f'<g id="{P}foto"><g id="{P}foco"><image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{x0:.1f}" y="{-m}" '
+        fondo = (f'<g id="{P}foto"><g id="{P}foco" transform="translate(0 0) scale(1)"><image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{x0:.1f}" y="{-m}" '
                  f'width="{ancho:.1f}" height="{alto:.1f}" preserveAspectRatio="none"/></g></g>')
         GEOM_FOTO[P] = (x0, -m, ancho, alto)
     else:

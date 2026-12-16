@@ -123,12 +123,14 @@ window.RB = (function () {
     // Lleva el punto (sx, sy) del cuadro al centro de interés y lo agranda; anillo pulsante encima
     detalle(tl, P, t, o) {
       const d = o.dur || 1.8, z = o.zoom || 1.8, cx = 540, cy = 640;
-      tl.to(q(P, "foco"), { scale: z, x: cx - z * o.sx, y: cy - z * o.sy, svgOrigin: "0 0", duration: 0.45, ease: "power3.inOut" }, t);
+      const tx = (cx - z * o.sx).toFixed(1), ty = (cy - z * o.sy).toFixed(1);
+      tl.set(q(P, "foco"), { attr: { transform: "translate(0 0) scale(1)" } }, 0);
+      tl.to(q(P, "foco"), { attr: { transform: `translate(${tx} ${ty}) scale(${z})` }, duration: 0.45, ease: "power3.inOut" }, t);
       tl.fromTo(q(P, "anillo-" + o._id), { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, t + 0.3);
       tl.to(q(P, "anillo-" + o._id), { scale: 1.12, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, t + 0.6);
       if (o.texto) tl.fromTo(q(P, "dtx-" + o._id), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(2)" }, t + 0.4);
       if (!o.mantener) {
-        tl.to(q(P, "foco"), { scale: 1, x: 0, y: 0, svgOrigin: "0 0", duration: 0.45, ease: "power3.inOut" }, t + d);
+        tl.to(q(P, "foco"), { attr: { transform: "translate(0 0) scale(1)" }, duration: 0.45, ease: "power3.inOut" }, t + d);
         tl.to([q(P, "anillo-" + o._id), q(P, "dtx-" + o._id)], { opacity: 0, duration: 0.2 }, t + d - 0.1);
       }
     },
