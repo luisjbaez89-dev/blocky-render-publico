@@ -1,0 +1,68 @@
+{
+ "escala_origen": 4,
+ "pesos_sha256": "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292",
+ "tam": [
+  1784,
+  2020
+ ],
+ "partes": {
+  "presentador": {
+   "x": 352,
+   "y": 8,
+   "w": 1137,
+   "h": 2012
+  },
+  "mano_martillo": {
+   "x": 29,
+   "y": 438,
+   "w": 540,
+   "h": 1035,
+   "pivote": [
+    472,
+    1104
+   ]
+  },
+  "mano_pulgar": {
+   "x": 1408,
+   "y": 826,
+   "w": 329,
+   "h": 615,
+   "pivote": [
+    1424,
+    1200
+   ]
+  },
+  "expr_alegre": {
+   "w": 708,
+   "h": 1096
+  },
+  "expr_confiado": {
+   "w": 748,
+   "h": 1093
+  },
+  "expr_sorprendido": {
+   "w": 679,
+   "h": 1107
+  },
+  "expr_pensativo": {
+   "w": 688,
+   "h": 1126
+  },
+  "expr_determinado": {
+   "w": 684,
+   "h": 1009
+  },
+  "expr_triste": {
+   "w": 710,
+   "h": 1093
+  },
+  "expr_enfadado": {
+   "w": 686,
+   "h": 1117
+  },
+  "expr_feliz": {
+   "w": 711,
+   "h": 1068
+  }
+ }
+}

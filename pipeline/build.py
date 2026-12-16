@@ -15,6 +15,10 @@ import mundos  # noqa: E402
 
 PIPE = os.path.dirname(os.path.abspath(__file__))
 LIB_JS = open(os.path.join(PIPE, "lib", "block.js"), encoding="utf-8").read()
+RB_JS = open(os.path.join(PIPE, "lib", "blocky_roblox.js"), encoding="utf-8").read()     # Blocky Constructor (D-0027)
+TITERE_DIR = "ASSETS/characters/CHR-001_blocky-constructor/titere/v1"
+EXPRESIONES = ("alegre", "confiado", "sorprendido", "pensativo", "determinado", "triste", "enfadado", "feliz")
+SUBS_TOP = None       # el episodio puede subir los subtítulos (el presentador Roblox ocupa la parte baja)
 GHOST = os.environ.get("BLOCKY_LIB") or os.path.join(os.path.expanduser("~"), ".claude", "skills", "ghost-editor", "library")
 W, H, FPS = 1080, 1920, 30
 SUELO = 1000          # línea de suelo de los mundos exteriores
@@ -27,6 +31,15 @@ HZ_W, HZ_H, HZ_Y0 = 1920, 1080, 150
 HZ = False
 
 SFX_AUTO = {
+    "detalle": [("whoosh-cine", 0.35, 0.0), ("pop-1", 0.35, 0.35)],
+    "pulgar_arriba": [("reaction-cartoon-pop", 0.35, 0.0)],
+    "senalar": [("click-1", 0.3, 0.15)],
+    "pensar": [("huh-voice", 0.25, 0.0)],
+    "asustado": [("reaction-gasp", 0.3, 0.0)],
+    "negar": [("error-beep", 0.3, 0.05)],
+    "zoom_blocky": [("whoosh-2", 0.3, 0.0)],
+    "sacudir": [("impact-1", 0.45, 0.0)],
+    "entrar": [("whoosh-3", 0.3, 0.0)],
     "saltar": [("reaction-boing", 0.3, 0.0)],
     "celebrar": [("tada", 0.35, 0.0)],
     "grieta": [("whip-crack", 0.55, 0.0)],
@@ -451,6 +464,32 @@ def gestos_habla(esc_cfg, pal, dur_voz, energia):
     return out
 
 
+GEOM_FOTO = {}
+TITERE = None
+
+
+def titere_html(P, cfg):
+    """Blocky Constructor en primer plano (recortes de la hoja aprobada) + tarjetas de reacción ocultas."""
+    meta = TITERE["partes"]; S = cfg.get("escala", 0.55)
+    W0, H0 = TITERE["tam"]
+    x, y = cfg.get("x", 300), cfg.get("y", 1080)
+    capas = []
+    for n, z in (("presentador", 1), ("mano_martillo", 2), ("mano_pulgar", 2)):
+        p = meta[n]; idn = {"presentador": "bk-cuerpo", "mano_martillo": "bk-mart", "mano_pulgar": "bk-pulg"}[n]
+        org = ""
+        if "pivote" in p:
+            org = f'transform-origin:{(p["pivote"][0] - p["x"]) / p["w"] * 100:.1f}% {(p["pivote"][1] - p["y"]) / p["h"] * 100:.1f}%;'
+        capas.append(f'<img id="{P}{idn}" src="assets/blocky/{n}.png" style="position:absolute;left:{p["x"] * S:.1f}px;top:{p["y"] * S:.1f}px;'
+                     f'width:{p["w"] * S:.1f}px;height:{p["h"] * S:.1f}px;z-index:{z};{org}"/>')
+    html = (f'<div id="{P}bk" style="position:absolute;left:{x}px;top:{y}px;width:{W0 * S:.0f}px;height:{H0 * S:.0f}px;z-index:7">'
+            f'<div id="{P}bkin" style="position:absolute;inset:0;transform-origin:50% 100%">{"".join(capas)}</div></div>')
+    for e in EXPRESIONES:
+        html += (f'<div id="{P}rx-{e}" style="position:absolute;left:50px;top:470px;width:380px;height:380px;border-radius:40px;overflow:hidden;'
+                 f'border:10px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.45);z-index:8;opacity:0">'
+                 f'<img src="assets/blocky/expr_{e}_tarjeta.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%"/></div>')
+    return html
+
+
 def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     mundo = esc_cfg.get("mundo", "obra")
     props = esc_cfg.get("props", {})
@@ -477,8 +516,9 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         m = 60                                    # margen para que el zoom y el paneo nunca descubran el borde
         alto, ancho = alto + 2 * m, (alto + 2 * m) * iw / ih
         x0 = min(0.0, max(W - ancho, W / 2 - ancho * fx))
-        fondo = (f'<g id="{P}foto"><image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{x0:.1f}" y="{-m}" '
-                 f'width="{ancho:.1f}" height="{alto:.1f}" preserveAspectRatio="none"/></g>')
+        fondo = (f'<g id="{P}foto"><g id="{P}foco"><image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{x0:.1f}" y="{-m}" '
+                 f'width="{ancho:.1f}" height="{alto:.1f}" preserveAspectRatio="none"/></g></g>')
+        GEOM_FOTO[P] = (x0, -m, ancho, alto)
     else:
         fondo = cielo_suelo(P)
     world = []
@@ -544,7 +584,20 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
             ok = a["hacer"] == "palomita"
             over.append(f'<div id="{P}ac{i}" class="bk-stamp" style="left:{a.get("x",540)-60}px;top:{a.get("y",600)-60}px;background:{"#16a34a" if ok else "#dc2626"};opacity:0">{"✓" if ok else "✗"}</div>')
 
-    rig = rig_svg(P, esc_cfg["block"]) if esc_cfg.get("block") else ""
+    roblox = bool(esc_cfg.get("blocky"))
+    rig = titere_html(P, esc_cfg["blocky"]) if roblox else (rig_svg(P, esc_cfg["block"]) if esc_cfg.get("block") else "")
+    CH = "RB" if roblox else "BL"
+    for i, a in enumerate(acciones):          # detalles de la foto: anillo + texto en el centro de interés
+        if a["hacer"] == "detalle":
+            a["_id"] = f"d{i}"
+            gx, gy, gw, gh = GEOM_FOTO.get(P, (0, 0, W, H))
+            a["sx"], a["sy"] = gx + a.get("x", 0.5) * gw, gy + a.get("y", 0.5) * gh
+            over.append(f'<div id="{P}anillo-d{i}" style="position:absolute;left:{540 - 130}px;top:{640 - 130}px;width:260px;height:260px;border-radius:50%;'
+                        f'border:12px solid #facc15;box-shadow:0 0 0 6px rgba(17,24,39,.55),0 0 40px rgba(250,204,21,.8);z-index:5;opacity:0"></div>')
+            if a.get("texto"):
+                wt = 30 + 24 * len(a["texto"])
+                over.append(f'<div id="{P}dtx-d{i}" class="bk-label" style="left:{540 - wt / 2:.0f}px;top:{640 + 150}px;width:{wt}px;opacity:0">'
+                            f'<span style="background:#111827;color:#facc15">{esc(a["texto"])}</span></div>')
 
     # ---- línea de tiempo ----
     js = [f'const P = "{P}"; const tl = gsap.timeline({{ paused: true }});']
@@ -553,17 +606,20 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         dx = props.get("paneo_px", 0)
         js.append(f'tl.fromTo("#{P}foto", {{ scale: {max(1.0, z0)}, x: 0 }}, {{ scale: {max(1.0, z1)}, x: {dx}, duration: {dur:.2f}, ease: "none", '
                   f'svgOrigin: "{W / 2} {H / 2}" }}, 0);')
+    if mundo == "foto" and roblox and not props.get("sin_golpe"):
+        js.append(f'tl.fromTo("#{P}cam", {{ scale: 1.14, rotation: {-1.5 if len(P) % 2 else 1.5} }}, {{ scale: 1, rotation: 0, duration: 0.42, ease: "power3.out", transformOrigin: "50% 45%" }}, 0);')
+        sfx.append(("whoosh-1", 0.25, 0.0))
     if esc_cfg.get("titulo"):
         js.append(f'tl.fromTo("#{P}titulo", {{ opacity: 0, y: -14 }}, {{ opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }}, 0.05);')
     if mundo == "estudio":
         for i, _ in enumerate(props.get("lineas", [])):
             js.append(f'tl.fromTo("#{P}ln{i}", {{ opacity: 0, scale: 1.4 }}, {{ opacity: 1, scale: 1, duration: 0.25, ease: "power4.in" }}, {0.15 + i*0.35:.2f});')
     if rig:
-        js.append(f"BL.idle(tl, P, 0, {dur:.2f}); BL.blinks(tl, P, {dur:.2f}, {len(P)+int(dur*10)});")
-        js.append(f'BL.mouth(tl, P, {json.dumps(voz["boca"])}, {LEAD});')
+        js.append(f"{CH}.idle(tl, P, 0, {dur:.2f}); {CH}.blinks(tl, P, {dur:.2f}, {len(P)+int(dur*10)});")
+        js.append(f'{CH}.mouth(tl, P, {json.dumps(voz["boca"])}, {LEAD});')
         gest = gestos_habla(esc_cfg, pal, voz["duracion"], esc_cfg.get("energia", energia))
         if gest:
-            js.append(f"BL.hablar(tl, P, {json.dumps(gest)}, {LEAD});")
+            js.append(f"{CH}.hablar(tl, P, {json.dumps(gest)}, {LEAD});")
     # partes ocultas al inicio
     ocultas = set(props.get("ocultos", []))
     for a in acciones:
@@ -596,9 +652,11 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         t = LEAD + resolver_t(a.get("en", "t:0"), pal, voz["duracion"])
         h = a["hacer"]
         o = {k: v for k, v in a.items() if k not in ("en", "hacer")}
-        if h == "caminar":
+        if h == "caminar" and roblox:
+            o["dx_u"] = a.get("dx", 200)
+        elif h == "caminar":
             o["dx_u"] = a.get("dx", 200) / esc_cfg["block"].get("escala", 0.8)
-        if h == "entrar":
+        if h == "entrar" and not roblox:
             e = esc_cfg["block"].get("escala", 0.8)
             desde = a.get("desde", "derecha")
             dx = (W - esc_cfg["block"]["x"] + 300 * e) if desde == "derecha" else -(esc_cfg["block"]["x"] + 300 * e)
@@ -606,7 +664,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
             h, o = "caminar", {"dx_u": -dx / e, "dur": a.get("dur", 0.9)}
         if not hasattr_action(h):
             raise SystemExit(f"acción desconocida: {h}")
-        js.append(f"BL.{h}(tl, P, {t:.3f}, {json.dumps(o, ensure_ascii=False)});")
+        lib = "RB" if roblox and h in _RB else "BL"
+        js.append(f"{lib}.{h}(tl, P, {t:.3f}, {json.dumps(o, ensure_ascii=False)});")
         for sid, vol, dt in SFX_AUTO.get(a["hacer"], []):
             n = len(a["que"]) if a["hacer"] == "construir" else 1
             sfx.append((sid, vol, t + dt))
@@ -647,6 +706,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
   </div>
   <script>
 {LIB_JS}
+{RB_JS if roblox else ""}
     {chr(10).join('    ' + j for j in js)}
     window.__timelines["{esc_cfg['id']}"] = tl;
   </script>
@@ -655,7 +715,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     return html, sfx
 
 
-_ACC = set(re.findall(r"^\s{4}(\w+)\(tl, P", LIB_JS, re.M)) | {"tache", "palomita"}
+_RB = set(re.findall(r"^\s{4}(\w+)\(tl, P", RB_JS, re.M))
+_ACC = set(re.findall(r"^\s{4}(\w+)\(tl, P", LIB_JS, re.M)) | {"tache", "palomita"} | _RB
 
 
 def hasattr_action(h):
@@ -671,7 +732,7 @@ KEY_DEFAULT = set()
 def subs_html(grupos_palabras, dur, clave):
     SW, SH = (HZ_W, HZ_H) if HZ else (W, H)
     SUB_POS = ("left: 1120px; width: 760px; top: 840px; height: 220px;" if HZ
-               else "left: 140px; width: 640px; top: 1066px; height: 170px;")
+               else f"left: 140px; width: 640px; top: {SUBS_TOP or 1066}px; height: 170px;")
     groups, cur = [], []
     for w in grupos_palabras:
         largo = len(" ".join(x["w"] for x in cur + [w]))
@@ -764,6 +825,15 @@ def main():
     for sub in ("voz", "sfx", "musica", "fondos"):
         os.makedirs(os.path.join(adir, sub), exist_ok=True)
     raiz = os.environ.get("BLOCKY_RAIZ") or os.getcwd()
+    global SUBS_TOP, TITERE
+    SUBS_TOP = ep.get("subs_top")
+    if any(e.get("blocky") for e in ep["escenas"]):
+        tdir = os.path.join(raiz, TITERE_DIR)
+        TITERE = json.load(open(os.path.join(tdir, "titere.json"), encoding="utf-8"))
+        os.makedirs(os.path.join(adir, "blocky"), exist_ok=True)
+        for f_ in os.listdir(tdir):
+            if f_.endswith((".png", "_tarjeta.jpg")) and not f_.startswith("hoja"):
+                shutil.copy(os.path.join(tdir, f_), os.path.join(adir, "blocky", f_))
     for e in ep["escenas"]:
         if e.get("mundo") == "foto":
             shutil.copy(os.path.join(raiz, e["props"]["imagen"]), os.path.join(adir, "fondos", os.path.basename(e["props"]["imagen"])))

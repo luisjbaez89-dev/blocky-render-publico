@@ -1,8 +1,8 @@
 {
  "id": "ep001",
  "slug": "patio-techado",
- "titulo": "De patio de tierra a terraza techada: el orden correcto",
- "tema": "Secuencia constructiva de un techado de patio con columnas y viga de concreto: limpieza y trazo, zapatas, cimbra, colado y curado, instalaciones, acabados y resultado",
+ "titulo": "¿Cómo techar tu patio paso a paso?",
+ "tema": "Secuencia constructiva de un techado de patio con columnas y viga de concreto",
  "duracion_min": 90,
  "voz": {
   "motor": "edge",
@@ -17,11 +17,12 @@
   "volumen": 0.07
  },
  "proyecto_relacionado": null,
+ "subs_top": 860,
  "portada": {
   "escena": 1,
   "lineas": [
-   "DE TIERRA",
-   "A TERRAZA"
+   "¿CÓMO TECHAR",
+   "TU PATIO?"
   ],
   "resalta": [
    1
@@ -29,10 +30,10 @@
   "sello": "7 PASOS EN ORDEN"
  },
  "fuentes": [
-  "Curado húmedo del concreto: mantenerlo húmedo al menos 7 días (práctica general ACI 308 / IMCYC) para alcanzar su resistencia.",
-  "Las instalaciones (eléctrica y coladera) se dejan antes de aplanados y piso para no romper acabados.",
-  "Piso exterior con pendiente hacia la coladera para desalojar el agua.",
-  "Dimensiones de zapatas, columnas y armados: las define un ingeniero según cargas y suelo; el modelo usa columnas de 20×20 cm como ejemplo."
+  "Curado húmedo del concreto: mantenerlo húmedo al menos 7 días (práctica general ACI 308 / IMCYC).",
+  "Instalaciones (eléctrica y coladera) antes de aplanados y piso para no romper acabados.",
+  "Piso exterior con pendiente hacia la coladera.",
+  "Zapatas, columnas y armados: los dimensiona un ingeniero según cargas y suelo."
  ],
  "palabras_clave": [
   "Blocky",
@@ -44,89 +45,143 @@
   "ingeniero",
   "orden",
   "poliducto",
-  "lámina"
+  "lámina",
+  "armado",
+  "puntal"
  ],
  "escenas": [
   {
    "id": "s01",
+   "beat": "gancho",
    "mundo": "foto",
-   "texto": "¿Tu patio es pura tierra y lo quieres techar? ¡Soy Blocky! Y te digo el orden correcto, paso a paso.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "¿Cómo techar tu patio, de pura tierra a terraza? ¡Ojo! Si lo haces en desorden, rompes el piso nuevo, y el techo se te puede bajar.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
-    "imagen": "fondos/SEQ-001_patio/F1.png",
-    "foco_x": 0.45,
+    "imagen": "fondos/SEQ-001_patio/F7.png",
+    "foco_x": 0.52,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
-    "paneo_px": -60
+    "paneo_px": 0
    },
    "acciones": [
     {
-     "en": "palabra:Blocky",
-     "hacer": "saludar",
-     "n": 2
+     "en": "palabra:Ojo",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:bajar",
+     "hacer": "sacudir"
     }
    ],
-   "titulo": "¡De tierra a terraza!",
-   "beat": "gancho"
+   "titulo": "¿Cómo techar tu patio?"
   },
   {
    "id": "s02",
+   "beat": "gancho",
    "mundo": "foto",
-   "texto": "Paso uno: limpia el terreno, retira el firme roto, y marca dónde van las columnas.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "¡Soy Blocky! Y hoy te enseño los siete pasos, en el orden correcto, para que lo hagas una sola vez.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F1.png",
-    "foco_x": 0.62,
+    "foco_x": 0.5,
     "zoom": [
-     1.08,
+     1.06,
      1.0
     ],
     "paneo_px": 0
    },
    "acciones": [
     {
-     "en": "palabra:marca",
-     "hacer": "senalar",
-     "dir": "izquierda"
+     "en": "palabra:Blocky",
+     "hacer": "saludar",
+     "n": 2
     },
+    {
+     "en": "palabra:siete",
+     "hacer": "etiqueta",
+     "texto": "7 PASOS",
+     "x": 540,
+     "y": 380,
+     "color": "#dc2626"
+    },
+    {
+     "en": "palabra:sola",
+     "hacer": "pulgar_arriba"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Paso uno: limpia el terreno. Retira el firme roto, nivela, y marca con hilo dónde irán las columnas.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-001_patio/F1.png",
+    "foco_x": 0.47,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
     {
      "en": "palabra:uno",
      "hacer": "etiqueta",
      "texto": "1 · LIMPIA Y TRAZA",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
+    },
+    {
+     "en": "palabra:firme",
+     "hacer": "detalle",
+     "x": 0.47,
+     "y": 0.8,
+     "texto": "FIRME ROTO",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:marca",
+     "hacer": "senalar",
+     "dir": "arriba"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s03",
+   "id": "s04",
+   "beat": "paso",
    "mundo": "foto",
-   "texto": "Paso dos: excava y cuela las zapatas, con su armado de varilla bien centrado. Ahí se apoya todo el techo.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Paso dos: las zapatas. Excava, coloca el armado de varilla bien centrado, y cuela. Ahí se apoya todo el techo.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F2.png",
-    "foco_x": 0.42,
+    "foco_x": 0.38,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
-    "paneo_px": 80
+    "paneo_px": 60
    },
    "acciones": [
     {
@@ -134,32 +189,45 @@
      "hacer": "etiqueta",
      "texto": "2 · ZAPATAS",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
+    },
+    {
+     "en": "palabra:armado",
+     "hacer": "detalle",
+     "x": 0.36,
+     "y": 0.55,
+     "texto": "ARMADO",
+     "zoom": 1.9,
+     "dur": 1.8
     },
     {
      "en": "palabra:varilla",
      "hacer": "senalar",
      "dir": "izquierda"
+    },
+    {
+     "en": "palabra:todo",
+     "hacer": "determinado"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s04",
+   "id": "s05",
+   "beat": "paso",
    "mundo": "foto",
-   "texto": "Paso tres: la cimbra. Las columnas y la viga se forman con madera bien apuntalada, a plomo y a nivel.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Paso tres: la cimbra. Columnas y viga se forman con madera, bien apuntalada, a plomo y a nivel. Si se mueve al colar, la pieza sale chueca.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F3.png",
-    "foco_x": 0.5,
+    "foco_x": 0.42,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
     "paneo_px": 0
    },
@@ -169,30 +237,39 @@
      "hacer": "etiqueta",
      "texto": "3 · CIMBRA",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
     },
     {
-     "en": "palabra:plomo",
-     "hacer": "pensar"
+     "en": "palabra:apuntalada",
+     "hacer": "detalle",
+     "x": 0.42,
+     "y": 0.72,
+     "texto": "PUNTAL",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:chueca",
+     "hacer": "negar"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s05",
+   "id": "s06",
+   "beat": "paso",
    "mundo": "foto",
-   "texto": "Paso cuatro: cuela columnas y viga, y mantén húmedo el concreto al menos siete días, para que alcance su resistencia.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Paso cuatro: cuela columnas y viga, y cura el concreto. Mantenlo húmedo al menos siete días, para que alcance su resistencia.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F4.png",
-    "foco_x": 0.55,
+    "foco_x": 0.52,
     "zoom": [
-     1.1,
+     1.08,
      1.0
     ],
     "paneo_px": 0
@@ -203,34 +280,47 @@
      "hacer": "etiqueta",
      "texto": "4 · COLADO Y CURADO",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
+    },
+    {
+     "en": "palabra:viga",
+     "hacer": "detalle",
+     "x": 0.55,
+     "y": 0.15,
+     "texto": "VIGA",
+     "zoom": 1.9,
+     "dur": 1.8
     },
     {
      "en": "palabra:húmedo",
      "hacer": "senalar",
-     "dir": "izquierda"
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:resistencia",
+     "hacer": "confiado"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s06",
+   "id": "s07",
+   "beat": "paso",
    "mundo": "foto",
-   "texto": "Paso cinco: las instalaciones van antes de los acabados. Poliducto, caja eléctrica y la coladera del piso. Así no rompes nada después.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Paso cinco: instalaciones, antes de cualquier acabado. El poliducto, la caja eléctrica, y la coladera del piso. Así no rompes nada después.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F5.png",
-    "foco_x": 0.68,
+    "foco_x": 0.64,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
-    "paneo_px": -90
+    "paneo_px": -70
    },
    "acciones": [
     {
@@ -238,31 +328,49 @@
      "hacer": "etiqueta",
      "texto": "5 · INSTALACIONES",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
+    },
+    {
+     "en": "palabra:poliducto",
+     "hacer": "detalle",
+     "x": 0.72,
+     "y": 0.55,
+     "texto": "POLIDUCTO",
+     "zoom": 1.9,
+     "dur": 1.5
+    },
+    {
+     "en": "palabra:coladera",
+     "hacer": "detalle",
+     "x": 0.56,
+     "y": 0.73,
+     "texto": "COLADERA",
+     "zoom": 1.9,
+     "dur": 1.5
     },
     {
      "en": "palabra:rompes",
      "hacer": "negar"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s07",
+   "id": "s08",
+   "beat": "paso",
    "mundo": "foto",
-   "texto": "Paso seis: acabados. Lámina en el techo, aplanado en la barda, y piso pulido con pendiente hacia la coladera.",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Paso seis: acabados. Lámina en el techo, aplanado en la barda, y piso pulido con pendiente hacia la coladera, para que el agua no se encharque.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F6.png",
     "foco_x": 0.55,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
     "paneo_px": 0
    },
@@ -272,31 +380,48 @@
      "hacer": "etiqueta",
      "texto": "6 · ACABADOS",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#2563eb"
     },
     {
+     "en": "palabra:Lámina",
+     "hacer": "detalle",
+     "x": 0.55,
+     "y": 0.08,
+     "texto": "LÁMINA",
+     "zoom": 1.9,
+     "dur": 1.4
+    },
+    {
      "en": "palabra:pendiente",
-     "hacer": "senalar",
-     "dir": "abajo"
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.72,
+     "texto": "PENDIENTE",
+     "zoom": 1.9,
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:encharque",
+     "hacer": "pensar"
     }
-   ],
-   "beat": "paso"
+   ]
   },
   {
-   "id": "s08",
+   "id": "s09",
+   "beat": "resultado",
    "mundo": "foto",
    "texto": "Paso siete: plantas, una lámpara, y tus sillas. ¡Un patio techado que sí aguanta!",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F7.png",
-    "foco_x": 0.55,
+    "foco_x": 0.52,
     "zoom": [
-     1.12,
+     1.1,
      1.0
     ],
     "paneo_px": 0
@@ -307,31 +432,40 @@
      "hacer": "etiqueta",
      "texto": "7 · ¡A DISFRUTAR!",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#16a34a"
+    },
+    {
+     "en": "palabra:lámpara",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.2,
+     "texto": "",
+     "zoom": 1.6,
+     "dur": 1.2
     },
     {
      "en": "palabra:aguanta",
      "hacer": "celebrar"
     }
-   ],
-   "beat": "resultado"
+   ]
   },
   {
-   "id": "s09",
+   "id": "s10",
+   "beat": "cierre",
    "mundo": "foto",
-   "texto": "Ojo: antes de colar, que un ingeniero revise el tamaño de zapatas y columnas. ¡Sígueme para más tips de construcción!",
-   "block": {
-    "x": 900,
-    "y": 1000,
-    "escala": 0.4
+   "texto": "Ojo: el tamaño de zapatas, columnas y varillas lo define un ingeniero, según tu terreno. ¡Sígueme para más tips de construcción!",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
    },
    "props": {
     "imagen": "fondos/SEQ-001_patio/F7.png",
     "foco_x": 0.5,
     "zoom": [
      1.0,
-     1.08
+     1.06
     ],
     "paneo_px": 0
    },
@@ -341,15 +475,19 @@
      "hacer": "etiqueta",
      "texto": "REVISIÓN DE INGENIERO",
      "x": 540,
-     "y": 420,
+     "y": 380,
      "color": "#dc2626"
     },
     {
      "en": "palabra:Sígueme",
+     "hacer": "zoom_blocky",
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:construcción",
      "hacer": "pulgar_arriba"
     }
-   ],
-   "beat": "cierre"
+   ]
   }
  ]
 }
