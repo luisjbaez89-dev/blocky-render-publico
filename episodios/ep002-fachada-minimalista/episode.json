@@ -1,0 +1,489 @@
+{
+ "id": "ep002",
+ "slug": "fachada-minimalista",
+ "titulo": "¿Cómo lograr una fachada minimalista sin gastar demasiado?",
+ "tema": "Remodelación de fachada de casa de interés social con acabados, sin modificar la estructura",
+ "duracion_min": 90,
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 2,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "proyecto_relacionado": null,
+ "subs_top": 860,
+ "portada": {
+  "escena": 2,
+  "lineas": [
+   "FACHADA",
+   "MINIMALISTA"
+  ],
+  "resalta": [
+   1
+  ],
+  "sello": "SIN GASTAR DE MÁS"
+ },
+ "fuentes": [
+  "Preparación de superficie antes de pintar: retirar pintura floja, resanar y dejar secar (indicación general de fabricantes de pintura vinílica y elastomérica para exteriores).",
+  "Canalizaciones eléctricas (poliducto, cajas) antes de aplanados y pintura para no romper acabados.",
+  "Mover o agrandar vanos de puertas y ventanas modifica muros de carga: requiere revisión de un profesional.",
+  "La instalación eléctrica de los spots la conecta un electricista."
+ ],
+ "palabras_clave": [
+  "Blocky",
+  "minimalista",
+  "estructura",
+  "acento",
+  "lambrín",
+  "pretil",
+  "poliducto",
+  "spots",
+  "resana",
+  "profesional",
+  "menos",
+  "orden"
+ ],
+ "escenas": [
+  {
+   "id": "s01",
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "¿Tu fachada se ve vieja y desordenada? Te enseño a dejarla minimalista, sin gastar de más, y sin tocar la estructura.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F1.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:vieja",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:desordenada",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.45,
+     "texto": "PROTECCIÓN VIEJA",
+     "zoom": 1.7,
+     "dur": 1.4
+    }
+   ],
+   "titulo": "Fachada minimalista"
+  },
+  {
+   "id": "s02",
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "¡Mira el cambio! Mismo muro, misma ventana, mismo tamaño de puerta. Lo único que cambió fueron los acabados.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cambio",
+     "hacer": "sacudir"
+    },
+    {
+     "en": "palabra:ventana",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.35,
+     "texto": "MISMO VANO",
+     "zoom": 1.6,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:acabados",
+     "hacer": "pulgar_arriba"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Regla uno: menos es más. Quita lo que estorba: la protección vieja, los cables sueltos, y los colores que no combinan.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F1.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:uno",
+     "hacer": "etiqueta",
+     "texto": "1 · MENOS ES MÁS",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:protección",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.45,
+     "texto": "RETIRAR",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:combinan",
+     "hacer": "negar"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Dos: prepara el muro. Raspa la pintura floja, resana las grietas, y deja secar. Pintar sobre lo dañado es tirar tu dinero.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F2.png",
+    "foco_x": 0.6,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": -40
+   },
+   "acciones": [
+    {
+     "en": "palabra:Dos",
+     "hacer": "etiqueta",
+     "texto": "2 · PREPARA EL MURO",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:resana",
+     "hacer": "detalle",
+     "x": 0.75,
+     "y": 0.5,
+     "texto": "RESANE",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:dinero",
+     "hacer": "pensar"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Tres: un color base claro, como blanco o arena. Y solo un material de acento, como lambrín tipo madera, en una sola zona.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F6.png",
+    "foco_x": 0.35,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Tres",
+     "hacer": "etiqueta",
+     "texto": "3 · BASE CLARA + 1 ACENTO",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:lambrín",
+     "hacer": "detalle",
+     "x": 0.22,
+     "y": 0.45,
+     "texto": "ACENTO",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:zona",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Cuatro: unifica. El pretil en un tono oscuro, y la puerta, la ventana y la herrería combinadas, para que todo se vea en orden.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F6.png",
+    "foco_x": 0.55,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cuatro",
+     "hacer": "etiqueta",
+     "texto": "4 · UNIFICA",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:pretil",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.07,
+     "texto": "PRETIL",
+     "zoom": 1.7,
+     "dur": 1.5
+    },
+    {
+     "en": "palabra:herrería",
+     "hacer": "detalle",
+     "x": 0.53,
+     "y": 0.35,
+     "texto": "MISMO COLOR",
+     "zoom": 1.7,
+     "dur": 1.5
+    },
+    {
+     "en": "palabra:orden",
+     "hacer": "confiado"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Cinco: piensa en la luz desde antes. Deja el poliducto de los spots antes de pintar, y no rompes nada después.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F5.png",
+    "foco_x": 0.45,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cinco",
+     "hacer": "etiqueta",
+     "texto": "5 · LUZ DESDE ANTES",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:poliducto",
+     "hacer": "detalle",
+     "x": 0.41,
+     "y": 0.35,
+     "texto": "POLIDUCTO",
+     "zoom": 1.9,
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:rompes",
+     "hacer": "negar"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "beat": "paso",
+   "mundo": "foto",
+   "texto": "Seis: detalles que no cuestan tanto. Un número bonito, una jardinera sencilla, y plantas que aguanten el sol de Monterrey.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.3,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Seis",
+     "hacer": "etiqueta",
+     "texto": "6 · DETALLES",
+     "x": 540,
+     "y": 380,
+     "color": "#2563eb"
+    },
+    {
+     "en": "palabra:número",
+     "hacer": "detalle",
+     "x": 0.42,
+     "y": 0.3,
+     "texto": "NÚMERO",
+     "zoom": 1.8,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:jardinera",
+     "hacer": "detalle",
+     "x": 0.18,
+     "y": 0.82,
+     "texto": "JARDINERA",
+     "zoom": 1.7,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:Monterrey",
+     "hacer": "feliz"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "beat": "resultado",
+   "mundo": "foto",
+   "texto": "Y en la tarde, los spots marcan la fachada y el pergolado le da profundidad. ¡Se ve de revista!",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.55,
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:spots",
+     "hacer": "detalle",
+     "x": 0.42,
+     "y": 0.11,
+     "texto": "SPOTS",
+     "zoom": 1.6,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:pergolado",
+     "hacer": "detalle",
+     "x": 0.78,
+     "y": 0.12,
+     "texto": "PERGOLADO",
+     "zoom": 1.6,
+     "dur": 1.3
+    },
+    {
+     "en": "palabra:revista",
+     "hacer": "celebrar"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Ojo: si quieres mover o agrandar puertas y ventanas, eso sí toca la estructura; consulta a un profesional. ¡Sígueme para más tips!",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55
+   },
+   "props": {
+    "imagen": "fondos/SEQ-003_fachada/F7.png",
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:estructura",
+     "hacer": "etiqueta",
+     "texto": "REVISIÓN PROFESIONAL",
+     "x": 540,
+     "y": 380,
+     "color": "#dc2626"
+    },
+    {
+     "en": "palabra:Sígueme",
+     "hacer": "zoom_blocky",
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:tips",
+     "hacer": "pulgar_arriba"
+    }
+   ]
+  }
+ ]
+}
