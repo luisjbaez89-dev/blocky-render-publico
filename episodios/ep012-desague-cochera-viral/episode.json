@@ -1,0 +1,364 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep012",
+ "slug": "desague-cochera-viral",
+ "titulo": "Si el agua se mete a tu casa, tu cochera tiene la pendiente al revés",
+ "tema": "¿Cómo resolver la pendiente y el desagüe pluvial de una cochera? Solución conceptual (Blocky Viral)",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "portada": {
+  "lineas": [
+   "¿SE TE METE",
+   "EL AGUA?"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PENDIENTE AL REVÉS",
+  "reaccion": "sorprendido",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "desague",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "plano",
+  "tinte": -40,
+  "mini": [
+   0.22,
+   0.92,
+   1.8
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Pisos exteriores con pendiente de 1–2 % hacia el punto de desagüe (práctica común de construcción); desnivel = pendiente × longitud.",
+  "Descargar a la calle bajo la banqueta requiere permiso municipal; no se descarga al predio vecino.",
+  "Solución conceptual con fines educativos: medidas, profundidades y armados definitivos los calcula y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "desagüe",
+  "pluvial",
+  "cochera",
+  "pendiente",
+  "rejilla",
+  "bajante",
+  "lluvia",
+  "banqueta"
+ ],
+ "publicacion": {
+  "titulo": "Desagüe pluvial de cochera: pendiente y rejilla",
+  "titulo_tt": "Si el agua se mete a tu casa, mira esto",
+  "titulo_fb": "¿Cómo resolver la pendiente y el desagüe pluvial de una cochera?",
+  "descripcion": "Solución conceptual: el piso baja 1–2 % lejos de la casa, rejilla al frente dentro del terreno, bajante de la losa conectada y salida bajo la banqueta solo con permiso del municipio. Ejemplo con un caso real de 4.725 m de fondo.",
+  "hashtags": [
+   "#cochera",
+   "#impermeabilizacion",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Dónde se te junta el agua? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "ganchos": [
+  {
+   "texto": "Llueve, y el agua se va directo a tu sala. Este error tiene solución, y es más barata de lo que crees.",
+   "gancho_texto": [
+    "¿EL AGUA",
+    "A TU SALA?"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:sala",
+     "hacer": "asustado"
+    }
+   ],
+   "props": {
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:solución",
+     "dur": 1.0
+    }
+   }
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "¿El agua se te mete a la casa cuando llueve? Tu cochera tiene la pendiente al revés. Así se resuelve, y al final, el error que casi nadie ve.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:resuelve",
+     "dur": 1.0
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:revés",
+     "hacer": "asustado"
+    }
+   ],
+   "gancho_texto": [
+    "¿SE TE METE",
+    "EL AGUA?"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "regla",
+   "mundo": "foto",
+   "texto": "La regla: el agua de tu terreno no se tira a los vecinos, y la banqueta no se rompe sin permiso.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen_respeta.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "LÍMITE DE PROPIEDAD",
+     "lineas": [
+      "Verde: banqueta y calle",
+      "Amarillo: vecinos · Azul: cielo"
+     ],
+     "hoja": "REGLAMENTO"
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:banqueta",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.95,
+     "texto": "VÍA PÚBLICA",
+     "zoom": 1.5,
+     "dur": 1.0
+    },
+    {
+     "en": "palabra:vecinos",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El error: un piso parejo, o inclinado hacia la casa. El piso siempre debe bajar lejos de la casa, del uno al dos por ciento. Y al frente, una rejilla dentro de tu terreno.",
+   "props": {
+    "dibujo": "desague",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "pendiente": "palabra:bajar",
+     "rejilla": "palabra:rejilla"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "¿Cuánto desnivel es eso? La misma fórmula, al revés: pendiente por longitud.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "formula": "palabra:fórmula"
+    },
+    "etapa": "formula",
+    "titulo": "DESNIVEL = PENDIENTE × LARGO",
+    "desnivel": 0.095,
+    "longitud": 4.725
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "En esta cochera: dos por ciento por cuatro metros setenta, da nueve centímetros y medio de caída, del fondo al frente.",
+   "props": {
+    "dibujo": "desague",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "calculo": "palabra:dos"
+    }
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Segundo error: la bajante de la losa suelta en el piso. Conéctala a la rejilla, o el agua cae justo donde caminas.",
+   "props": {
+    "dibujo": "desague",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "bajante": "palabra:bajante"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "¿Y a dónde sale? Bajo la banqueta, a la calle, solo con permiso del municipio. Esto es conceptual: tu caso lo revisa un profesional.",
+   "props": {
+    "dibujo": "desague",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "salida": "palabra:permiso",
+     "ficha": "palabra:conceptual"
+    }
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y antes de colar, haz la prueba: echa una cubeta de agua y mira hacia dónde corre. Si se queda junto a la puerta, corrige la pendiente.",
+   "props": {
+    "dibujo": "desague",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "pendiente": "palabra:corre"
+    }
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Así queda esta casa Infonavit: el agua corre al frente y la casa se mantiene seca. Guárdalo antes de colar tu piso.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien se le encharque la cochera. ¿A ti dónde se te junta el agua? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:dónde"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿DÓNDE SE JUNTA?",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  }
+ ]
+}

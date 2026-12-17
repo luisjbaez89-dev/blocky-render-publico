@@ -1,0 +1,319 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep013b",
+ "slug": "cuarto-arriba-viral-b",
+ "titulo": "¿Cuarto arriba de la cochera? Prepáralo desde hoy",
+ "tema": "¿Cómo preparar una cochera para construir un cuarto arriba en el futuro? Solución conceptual (Blocky Viral)",
+ "formato_viral": "mito_realidad",
+ "emocion": "ansiedad_solucion",
+ "portada": {
+  "lineas": [
+   "¿CUARTO",
+   "ARRIBA?"
+  ],
+  "resalta": [
+   1
+  ],
+  "sello": "PREPÁRALO HOY",
+  "reaccion": "pensativo",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "cuarto",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "plano",
+  "tinte": 45,
+  "mini": [
+   0.3,
+   0.4,
+   1.5
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Columna C-1 del proyecto: 15 × 20 cm, 4 varillas #3, estribos #2 @ 20 cm, para la losa de la cochera.",
+  "Crecer un nivel exige revisar cimentación, columnas y losa con cálculo estructural y licencia.",
+  "Solución conceptual con fines educativos: medidas, profundidades y armados definitivos los calcula y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "cuarto",
+  "segundo nivel",
+  "cochera",
+  "columnas",
+  "zapatas",
+  "varillas de espera",
+  "losa de entrepiso",
+  "escalera"
+ ],
+ "publicacion": {
+  "titulo": "¿Cuarto arriba de la cochera? Prepáralo desde hoy",
+  "titulo_tt": "Si no lo preparas hoy, vas a demoler",
+  "titulo_fb": "¿Cómo preparar una cochera para construir un cuarto arriba en el futuro?",
+  "descripcion": "Solución conceptual: columnas y zapatas pensadas para dos niveles, varillas de espera, losa de entrepiso y escalera prevista. La losa ligera de una cochera no carga un cuarto. El cálculo lo hace y firma un profesional, con licencia.",
+  "hashtags": [
+   "#cochera",
+   "#segundonivel",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Qué construirías arriba? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "El error más caro al techar tu cochera. No pensar en el cuarto de arriba. Te explico cómo se prepara, y al final, qué no debes hacer.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:techar",
+     "dur": 1.0
+    }
+   },
+   "acciones": [],
+   "gancho_texto": [
+    "EL ERROR",
+    "MÁS CARO"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Esta es la cochera del proyecto: una losa sobre columnas, pensada para un solo nivel.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "losa": "palabra:losa",
+     "columna": "palabra:columnas"
+    }
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El mito: que cualquier columna aguanta otro piso. Estas, de quince por veinte con cuatro varillas, se pensaron para la losa de la cochera, no para un cuarto.",
+   "props": {
+    "dibujo": "columna",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "seccion": "palabra:quince",
+     "estribos": "palabra:varillas"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Si piensas crecer, se diseña desde hoy. Uno: columnas y zapatas calculadas para dos niveles.",
+   "props": {
+    "dibujo": "cuarto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "columnas": "palabra:columnas"
+    }
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Dos: varillas de espera que salgan de las columnas, para amarrar el nivel de arriba. Tres: una losa de entrepiso, no una losa ligera.",
+   "props": {
+    "dibujo": "cuarto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "espera": "palabra:varillas",
+     "losa": "palabra:entrepiso"
+    }
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y cuatro: deja previsto dónde va la escalera, para no romper después.",
+   "props": {
+    "dibujo": "cuarto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "escalera": "palabra:escalera"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Las zapatas van bajo cada columna y castillo, y su tamaño depende del terreno y del peso que van a cargar.",
+   "props": {
+    "dibujo": "planta",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "zapatas": "palabra:zapatas"
+    }
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Ojo: esto es una solución conceptual. El cálculo lo hace y lo firma un profesional, y se tramita licencia.",
+   "props": {
+    "dibujo": "cuarto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ficha": "palabra:conceptual"
+    }
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El error más caro: techar hoy con lo mínimo, y mañana tener que reforzar o demoler columnas, zapatas y losa. Prever cuesta menos que corregir.",
+   "props": {
+    "dibujo": "cuarto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "columnas": "palabra:reforzar"
+    }
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Esta casa Infonavit eligió un solo nivel, y quedó así. Si tú quieres crecer, guárdalo para planearlo bien.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien quiera crecer su casa. ¿Qué construirías arriba? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ HARÍAS ARRIBA?",
+     "y": 1470
+    }
+   ],
+   "id": "s11"
+  }
+ ],
+ "ganchos_variantes": [
+  "A: ¿Vas a construir un cuarto arriba de la cochera algún día? Si no lo preparas hoy, vas a tener que demoler. Te explico el concepto, y al final, el error que sale más caro.",
+  "B: El error más caro al techar tu cochera. No pensar en el cuarto de arriba. Te explico cómo se prepara, y al final, qué no debes hacer."
+ ]
+}

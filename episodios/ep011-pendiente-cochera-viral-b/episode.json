@@ -1,0 +1,384 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep011b",
+ "slug": "pendiente-cochera-viral-b",
+ "titulo": "Cómo calcular la pendiente de la cochera para que el carro no raspe",
+ "tema": "¿Cómo resolver la pendiente de acceso de un automóvil? Método general de cálculo (Blocky Viral)",
+ "formato_viral": "paso_a_paso",
+ "emocion": "ansiedad_solucion",
+ "portada": {
+  "lineas": [
+   "¿TU CARRO",
+   "RASPA?"
+  ],
+  "resalta": [
+   1
+  ],
+  "sello": "1 FÓRMULA",
+  "reaccion": "sorprendido",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "pendiente",
+   "etapa": "ejemplo",
+   "desnivel": 0.15,
+   "longitud": 1.0,
+   "titulo": "¿Y EN UN METRO?",
+   "vista": [
+    0,
+    430,
+    1080,
+    760
+   ],
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "plano",
+  "tinte": 0,
+  "mini": [
+   0.3,
+   0.82,
+   1.6
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Pendiente (%) = desnivel ÷ longitud × 100 (geometría básica). El ejemplo de 15 cm de desnivel es ilustrativo.",
+  "La pendiente máxima de rampas la fija el reglamento de construcción local; cada caso lo revisa un profesional.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "pendiente",
+  "rampa",
+  "cochera",
+  "desnivel",
+  "longitud",
+  "fórmula",
+  "banqueta",
+  "quiebres",
+  "carro"
+ ],
+ "publicacion": {
+  "titulo": "Pendiente de cochera: la fórmula para que el carro no raspe",
+  "titulo_tt": "¿Tu carro raspa al entrar? Haz esta cuenta",
+  "titulo_fb": "¿Cómo calcular la pendiente de acceso de la cochera?",
+  "descripcion": "Método general: mide el desnivel y la longitud disponible; pendiente % = desnivel ÷ longitud × 100. Reparte el desnivel en todo el largo, suaviza los quiebres y no rompas la banqueta: es vía pública. Ejemplo ilustrativo con la cochera de un caso real. La pendiente máxima la marca tu reglamento.",
+  "hashtags": [
+   "#cochera",
+   "#pendiente",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Cuánto desnivel tiene tu cochera? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "Una fórmula de primaria evita que tu carro raspe. Te la enseño con un caso real.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:fórmula",
+     "dur": 1.0
+    }
+   },
+   "acciones": [],
+   "gancho_texto": [
+    "1 FÓRMULA",
+    "Y NO RASPA"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "regla",
+   "mundo": "foto",
+   "texto": "Primero: la rampa va dentro de tu terreno. La banqueta es vía pública: no se rompe ni se le hace rampa.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen_respeta.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "LÍMITE DE PROPIEDAD",
+     "lineas": [
+      "Verde: banqueta y calle",
+      "Amarillo: vecinos · Azul: cielo"
+     ],
+     "hoja": "REGLAMENTO"
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:banqueta",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.95,
+     "texto": "VÍA PÚBLICA",
+     "zoom": 1.5,
+     "dur": 1.0
+    },
+    {
+     "en": "palabra:rompe",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Mide dos cosas: el desnivel, de la banqueta al piso de tu cochera, y la longitud que tienes para la rampa.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "corte": "palabra:desnivel"
+    },
+    "etapa": "corte",
+    "desnivel": 0.15,
+    "longitud": 4.725
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "La fórmula: desnivel entre longitud, por cien. Te da la pendiente en porcentaje.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "formula": "palabra:fórmula"
+    },
+    "etapa": "formula",
+    "desnivel": 0.15,
+    "longitud": 4.725
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Ejemplo con esta cochera real: quince centímetros de desnivel en cuatro metros setenta. Tres punto dos por ciento: suave.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ejemplo": "palabra:Tres"
+    },
+    "etapa": "ejemplo",
+    "titulo": "EJEMPLO: TODO EL LARGO",
+    "desnivel": 0.15,
+    "longitud": 4.725
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Pero si concentras esos quince centímetros en un solo metro, da quince por ciento. Ahí empieza a raspar.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ejemplo": "palabra:da"
+    },
+    "etapa": "ejemplo",
+    "titulo": "¿Y EN UN METRO?",
+    "desnivel": 0.15,
+    "longitud": 1.0
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y suaviza los quiebres: arriba y abajo de la rampa es donde pega la defensa. Reparte el desnivel en todo el largo que puedas.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "quiebres": "palabra:quiebres"
+    },
+    "etapa": "quiebres",
+    "desnivel": 0.15,
+    "longitud": 4.725
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Este es el método general. La pendiente máxima la marca tu reglamento, y tu caso lo revisa un profesional.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ficha": "palabra:reglamento"
+    },
+    "etapa": "quiebres",
+    "titulo": "MÉTODO GENERAL",
+    "desnivel": 0.15,
+    "longitud": 4.725
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Otro ejemplo: si tu rampa solo puede ocupar dos metros, quince centímetros dan siete punto cinco por ciento. Por eso conviene empezarla desde el límite de propiedad, y no en la banqueta.",
+   "props": {
+    "dibujo": "pendiente",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ejemplo": "palabra:siete"
+    },
+    "etapa": "ejemplo",
+    "titulo": "¿Y EN DOS METROS?",
+    "desnivel": 0.15,
+    "longitud": 2.0
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Con la cuenta hecha antes de colar, la cochera de esta casa Infonavit queda así. Guárdalo para cuando hagas la tuya.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien le raspe el carro. ¿Cuánto desnivel tienes tú? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Cuánto"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTO DESNIVEL?",
+     "y": 1470
+    }
+   ],
+   "id": "s11"
+  }
+ ],
+ "ganchos_variantes": [
+  "A: ¿Tu carro raspa al entrar a la cochera? Te enseño a calcular la pendiente con una sola fórmula, y al final te digo dónde raspa de verdad.",
+  "B: Una fórmula de primaria evita que tu carro raspe. Te la enseño con un caso real."
+ ]
+}

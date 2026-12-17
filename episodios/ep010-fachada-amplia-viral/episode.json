@@ -1,0 +1,406 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep010",
+ "slug": "fachada-amplia-viral",
+ "titulo": "Fachada pequeña que se ve amplia: 4 trucos (caso real)",
+ "tema": "¿Cómo remodelar una fachada pequeña para que se vea más amplia? (Blocky Viral)",
+ "formato_viral": "caso_real",
+ "emocion": "asombro",
+ "portada": {
+  "lineas": [
+   "SOLO 6 m",
+   "Y SE VE ENORME"
+  ],
+  "resalta": [
+   1
+  ],
+  "tam": 92,
+  "sello": "4 TRUCOS",
+  "reaccion": "sorprendido",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "alzado",
+   "extra": "amplitud",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "antes_despues"
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Las líneas verticales alargan visualmente y un solo color unifica el volumen (principios de composición de fachadas).",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "fachada",
+  "seis metros",
+  "verticales",
+  "losa",
+  "color",
+  "columna",
+  "porcelanato",
+  "celosía",
+  "cochera"
+ ],
+ "publicacion": {
+  "titulo": "Fachada pequeña que se ve amplia: 4 trucos",
+  "titulo_tt": "6 metros de frente y se ve enorme",
+  "titulo_fb": "¿Cómo hacer que una fachada pequeña se vea más amplia? Caso real",
+  "descripcion": "Caso real KUXMAL en Nuevo León: casa Infonavit de 6 m de frente. Líneas verticales, un solo color en muros y losa, un acento oscuro y despejar la cochera. Solo del límite de propiedad hacia adentro.",
+  "hashtags": [
+   "#fachada",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Cuál truco usarías primero? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "ganchos": [
+  {
+   "texto": "¿Tu casa es chiquita? Con estos cuatro trucos se ve el doble, sin agrandarla.",
+   "gancho_texto": [
+    "¿CASA",
+    "CHIQUITA?"
+   ],
+   "acciones": [],
+   "props": {
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:doble",
+     "dur": 1.0
+    }
+   }
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "Esta casa Infonavit mide seis metros de frente, y ahora parece enorme. Te enseño cuatro trucos, y al final te digo el más barato.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:parece",
+     "dur": 1.0
+    }
+   },
+   "acciones": [],
+   "gancho_texto": [
+    "SOLO 6 m",
+    "SE VE ENORME"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "regla",
+   "mundo": "foto",
+   "texto": "Antes, la regla: solo del límite de propiedad hacia adentro. Banqueta y vecinos no se tocan.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen_respeta.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "LÍMITE DE PROPIEDAD",
+     "lineas": [
+      "Verde: banqueta y calle",
+      "Amarillo: vecinos · Azul: cielo"
+     ],
+     "hoja": "REGLAMENTO"
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Banqueta",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.95,
+     "texto": "VÍA PÚBLICA",
+     "zoom": 1.5,
+     "dur": 1.0
+    },
+    {
+     "en": "palabra:tocan",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Este es el plano real: seis metros de frente, como muchas casas de Nuevo León, con cochera, columna y celosía.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "losa": "palabra:cochera",
+     "columna": "palabra:columna",
+     "celosia": "palabra:celosía"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Truco uno: líneas verticales. La columna y las duelas llevan la vista hacia arriba. Y la losa de la cochera da sombra y profundidad.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "verticales": "palabra:verticales",
+     "horizontal": "palabra:losa"
+    },
+    "extra": "amplitud"
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Truco dos: un solo color en muros y losa. Menos cortes de color, y la fachada se lee como un solo volumen.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ficha": "palabra:color"
+    },
+    "titulo": "UN SOLO COLOR",
+    "lineas": [
+     "A-02 Lunar Surface en muros y losa",
+     "Sellador y dos capas de pintura",
+     "Menos cortes: se ve más grande"
+    ]
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Truco tres: un solo acento oscuro. La columna de porcelanato negro marca el centro, y todo lo demás descansa.",
+   "props": {
+    "dibujo": "porcelanato",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "piezas": "palabra:porcelanato"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "La celosía tapa lo que no quieres que se vea, y deja pasar la luz y el aire.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "duelas": "palabra:celosía",
+     "jardinera": "palabra:luz"
+    }
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y el más barato: despejar. Fuera rejas viejas, cables y tinacos a la vista. Una cochera libre de dos setenta se siente amplia.",
+   "props": {
+    "dibujo": "planta",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "cochera": "palabra:cochera",
+     "cotas": "palabra:setenta"
+    },
+    "zapatas": false,
+    "titulo": "DESPEJAR = AMPLITUD",
+    "ficha_titulo": "VISTA DE PLANTA",
+    "lineas": [
+     "Frente 6.00 m · cochera libre 2.70 m",
+     "Sin rejas ni tinacos a la vista",
+     "Lo libre se siente amplio"
+    ]
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "¿Y cuánto costó? Porcelanato, adhesivo, boquilla, sellador y pintura: dieciocho mil seiscientos pesos en materiales, sin mano de obra.",
+   "props": {
+    "dibujo": "presupuesto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "total": "palabra:dieciocho"
+    },
+    "titulo": "LISTADO DE MATERIALES",
+    "total": "$18,571",
+    "nota": "Precios estimados de julio 2026 · no incluye mano de obra",
+    "filas": [
+     [
+      "Porcelanato 60×120",
+      "9 cajas",
+      "$7,633"
+     ],
+     [
+      "Adhesivo",
+      "9 bultos",
+      "$3,132"
+     ],
+     [
+      "Boquilla sin arena",
+      "1 bulto",
+      "$219"
+     ],
+     [
+      "Sellador",
+      "1 cubeta",
+      "$2,189"
+     ],
+     [
+      "Pintura gris",
+      "2 cubetas",
+      "$5,398"
+     ]
+    ]
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma casa, los mismos seis metros, y se ve el doble. Guárdalo para tu remodelación.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien tenga una fachada chiquita. ¿Cuál truco usarías primero? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Cuál"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁL USARÍAS?",
+     "y": 1470
+    }
+   ],
+   "id": "s11"
+  }
+ ]
+}

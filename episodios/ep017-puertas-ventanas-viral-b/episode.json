@@ -1,0 +1,343 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep017b",
+ "slug": "puertas-ventanas-viral-b",
+ "titulo": "Moderniza tu fachada con puerta y ventana, sin agrandar huecos",
+ "tema": "¿Cómo renovar puertas y ventanas para modernizar la fachada? (Blocky Viral)",
+ "formato_viral": "mito_realidad",
+ "emocion": "asombro",
+ "portada": {
+  "lineas": [
+   "PUERTA",
+   "Y VENTANA"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "MISMO VANO",
+  "reaccion": "feliz",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "ventana",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "plano",
+  "tinte": 200,
+  "mini": [
+   0.37,
+   0.6,
+   2.4
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Ventana con marco geométrico y puerta de madera al fondo de la cochera (PF-02 y visualización del proyecto); especificación de cancelería no incluida en el listado.",
+  "Agrandar o mover vanos modifica muros de carga: requiere revisión de un profesional.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "puerta",
+  "ventana",
+  "vano",
+  "marco negro",
+  "madera",
+  "fachada",
+  "modernizar"
+ ],
+ "publicacion": {
+  "titulo": "Moderniza tu fachada con puerta y ventana",
+  "titulo_tt": "No agrandes el hueco: cambia esto",
+  "titulo_fb": "¿Cómo renovar puertas y ventanas para modernizar la fachada?",
+  "descripcion": "Caso real: ventana con marco negro geométrico y puerta de madera en los mismos vanos, protegidas por la losa de la cochera, repitiendo el negro de la columna. Agrandar un vano ya es estructura: lo revisa un profesional.",
+  "hashtags": [
+   "#fachada",
+   "#ventanas",
+   "#puertas",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion"
+  ],
+  "comentario_fijado": "¿Qué cambiarías primero, puerta o ventana? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "No rompas muros para modernizar tu casa. Solo cambia estas dos cosas.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:cambia",
+     "dur": 1.0
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:rompas",
+     "hacer": "negar"
+    }
+   ],
+   "gancho_texto": [
+    "NO ROMPAS",
+    "MUROS"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "regla",
+   "mundo": "foto",
+   "texto": "Primero, lo de siempre: solo del límite de propiedad hacia adentro. Banqueta y vecinos no se tocan.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen_respeta.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "LÍMITE DE PROPIEDAD",
+     "lineas": [
+      "Verde: banqueta y calle",
+      "Amarillo: vecinos · Azul: cielo"
+     ],
+     "hoja": "REGLAMENTO"
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Banqueta",
+     "hacer": "detalle",
+     "x": 0.5,
+     "y": 0.95,
+     "texto": "VÍA PÚBLICA",
+     "zoom": 1.5,
+     "dur": 1.0
+    },
+    {
+     "en": "palabra:tocan",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "En el plano, la ventana y la puerta quedan al fondo de la cochera, protegidas por la losa, en una casa Infonavit de seis metros de frente.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "losa": "palabra:losa"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El mito: que modernizar es agrandar la ventana. La realidad: basta un marco negro con diseño geométrico. Es el detalle que se ve desde la calle.",
+   "props": {
+    "dibujo": "ventana",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ventana": "palabra:marco"
+    }
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "La puerta: de madera. Da calidez contra el gris de los muros y el negro del porcelanato.",
+   "props": {
+    "dibujo": "ventana",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "puerta": "palabra:madera"
+    }
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El truco: el mismo vano. No se agranda el hueco, y así no se toca la estructura. Si quieres agrandarlo, eso ya lo revisa un profesional.",
+   "props": {
+    "dibujo": "ventana",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "vano": "palabra:vano"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y repite el color: marco negro, columna negra y luminarias negras. Tres puntos que se hablan entre sí.",
+   "props": {
+    "dibujo": "ventana",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ficha": "palabra:repite"
+    },
+    "ficha_titulo": "REPITE EL COLOR",
+    "lineas": [
+     "Marco negro = columna negra",
+     "Madera: un solo acento cálido",
+     "Mismo vano: sin tocar estructura"
+    ]
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Y si necesitas protección: herrería delgada, del mismo color del marco, siguiendo sus líneas. Así protege sin verse como cárcel.",
+   "props": {
+    "dibujo": "ventana",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ventana": "palabra:herrería"
+    }
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma casa, los mismos huecos, y otra cara. Guárdalo para tu remodelación.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien quiera modernizar su casa. ¿Qué cambiarías primero, puerta o ventana? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿PUERTA O VENTANA?",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  }
+ ],
+ "ganchos_variantes": [
+  "A: Para modernizar la fachada no necesitas agrandar huecos. Cambiando puerta y ventana, todo cambia. Mira este caso real, y al final, el truco que une todo.",
+  "B: No rompas muros para modernizar tu casa. Solo cambia estas dos cosas."
+ ]
+}

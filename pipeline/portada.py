@@ -22,6 +22,7 @@ import tempfile
 PIPE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, PIPE)
 import build  # noqa: E402
+import croquis  # noqa: E402
 import mundos  # noqa: E402
 
 W, H = build.W, build.H
@@ -85,6 +86,14 @@ def html_portada(ep, carpeta):
 </body></html>"""
 
 
+
+def recorte(w, h, iw, ih, fx, fy, z):
+    """background-size/position para mostrar la foto (iw×ih) en una caja w×h, acercada z veces al foco (fx, fy)."""
+    s = max(w / iw, h / ih) * z
+    bw, bh = iw * s, ih * s
+    left = min(0, max(w - bw, w / 2 - fx * bw)); top = min(0, max(h - bh, h / 2 - fy * bh))
+    return f"background-size:{bw:.0f}px {bh:.0f}px;background-position:{left:.0f}px {top:.0f}px"
+
 def html_portada_foto(ep, carpeta):
     """Portada 9:16 para episodios de mundo «foto» (escenarios Blender + IA): ANTES arriba y DESPUÉS abajo
     (o una sola foto), título grande en la franja central 3:4, sello y busto de reacción de Blocky Constructor.
@@ -92,10 +101,28 @@ def html_portada_foto(ep, carpeta):
     cfg = ep["portada"]
     adir = os.path.join(carpeta, "proyecto", "assets").replace("\\", "/")
     def foto(n):
+        if isinstance(n, str):                       # ruta de imagen (p. ej. el destello del después)
+            return f"file:///{adir}/fondos/{os.path.basename(n)}", 0.5
         e = ep["escenas"][n - 1]; p = e["props"]
         return f"file:///{adir}/fondos/{os.path.basename(p['imagen'])}", p.get("foco_x", 0.5)
     partes = []
-    if cfg.get("antes") and cfg.get("despues"):
+    modo = cfg.get("modo", "antes_despues")
+    iw, ih = cfg.get("img_wh", [1307, 1139])
+    if modo == "detalle":                            # acercamiento real del detalle del tema, a sangre
+        src, _ = foto(cfg["despues"]); fx, fy, z = cfg["foco"]
+        partes.append(f'<div class="ph" style="top:0;height:1920px;background-image:url({src});{recorte(W, H, iw, ih, fx, fy, z)}"></div>')
+    elif modo == "plano":                            # plano grande a sangre, con tinte propio, y un recorte real chico
+        c = dict(cfg["croquis"]); c["textura"] = os.path.basename(c.get("textura", "porcelanato.png"))
+        svg, grupos = croquis.croquis_svg("pl-", c)
+        svg = svg.replace('href="assets/', f'href="file:///{adir}/')
+        ocultar_titulo = "".join(f"#{i}{{display:none}}" for g, els in grupos if g == "titulo" for i, _ in els)  # ya lo dice la portada
+        vx, vy, vw, vh = c.get("vista", [40, 340, 1000, 800])
+        partes.append(f'<svg id="papel" viewBox="0 0 {W} {H}" style="filter:hue-rotate({cfg.get("tinte", 0)}deg)">{croquis.papel("pp-")}</svg>'
+                      f'<style>{ocultar_titulo}</style><svg id="plano" viewBox="{vx} {vy} {vw} {vh}" preserveAspectRatio="xMidYMid meet">{svg}</svg>')
+        if cfg.get("mini"):
+            src, _ = foto(cfg["despues"]); fx, fy, z = cfg["mini"]
+            partes.append(f'<div id="mini" style="background-image:url({src});{recorte(360, 300, iw, ih, fx, fy, z)}"><span>ASÍ QUEDÓ</span></div>')
+    elif cfg.get("antes") and cfg.get("despues"):
         for i, (n, rot, col) in enumerate(((cfg["antes"], "ANTES", "#dc2626"), (cfg["despues"], "DESPUÉS", "#16a34a"))):
             src, fx = foto(n)
             partes.append(f'<div class="ph" style="top:{i * 960}px;height:960px;background-image:url({src});background-position:{fx * 100:.0f}% 50%">'
@@ -108,13 +135,34 @@ def html_portada_foto(ep, carpeta):
                      for i, t in enumerate(cfg["lineas"]))
     sello = cfg.get("sello", "")
     rx = cfg.get("reaccion", "sorprendido")
+    if not os.path.exists(os.path.join(carpeta, "proyecto", "assets", "blocky", f"expr_{rx}.png")):
+        rx = {"pensando": "pensativo", "asustado": "sorprendido"}.get(rx, "sorprendido")
     busto = f"file:///{adir}/blocky/expr_{rx}.png"
     marca = os.path.join(PIPE, "marca", "kuxmal-marca.png").replace("\\", "/")
     mp = build.MARCA_POS
+    cq = ""
+    if cfg.get("croquis"):                           # recuadro con el croquis del tema: cada portada distinta
+        c = dict(cfg["croquis"]); c["textura"] = os.path.basename(c.get("textura", "porcelanato.png"))
+        vx, vy, vw, vh = c.get("vista", [40, 340, 1000, 800])
+        svg, _ = croquis.croquis_svg("cq-", c)
+        svg = (croquis.papel("cq-") + svg).replace('href="assets/', f'href="file:///{adir}/')
+        cq = (f'<div id="cq" style="top:{c.get("y", 1010)}px"><svg viewBox="{vx} {vy} {vw} {vh}" width="100%" height="100%" '
+              f'preserveAspectRatio="xMidYMid slice">{svg}</svg></div>')
+    if modo == "plano":                              # el plano ya es lo dominante: título arriba, sin recuadro
+        cq = ""
+        cfg = dict(cfg, y=cfg.get("y_plano", 210), y_sello=cfg.get("y_sello_plano", 455), y_busto=cfg.get("y_busto_plano", 1430))
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=block" rel="stylesheet">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#111827}}
+#cq{{position:absolute;left:34px;width:560px;height:448px;z-index:5;border:7px solid #fff;border-radius:20px;overflow:hidden;
+  background:#0b2a5b;box-shadow:0 14px 34px rgba(0,0,0,.6);transform:rotate(-2deg)}}
+#cq path{{stroke-dashoffset:0 !important}} #cq g{{opacity:1 !important}}
+#papel{{position:absolute;left:0;top:0;width:{W}px;height:{H}px}}
+#plano{{position:absolute;left:0;top:560px;width:{W}px;height:880px}} #plano path{{stroke-dashoffset:0 !important}} #plano g{{opacity:1 !important}}
+#mini{{position:absolute;left:40px;top:1460px;width:360px;height:300px;border:7px solid #fff;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.6);
+  transform:rotate(-3deg);background-repeat:no-repeat;z-index:5}}
+#mini span{{position:absolute;left:12px;bottom:12px;background:#16a34a;color:#fff;font-family:Montserrat,sans-serif;font-weight:900;font-size:30px;padding:4px 14px;border-radius:10px}}
 .ph{{position:absolute;left:0;width:{W}px;background-size:cover;background-repeat:no-repeat}}
 .chip{{position:absolute;left:50px;color:#fff;font-family:Montserrat,sans-serif;font-weight:900;font-size:58px;padding:6px 30px;border-radius:16px;
   border:6px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:rotate(-3deg)}}
@@ -129,8 +177,9 @@ def html_portada_foto(ep, carpeta):
 #marca{{position:absolute;left:{mp["x"]}px;top:{mp["y"]}px;width:{mp["ancho"]}px;opacity:{mp["opacidad"]};z-index:9}}
 </style></head><body>
 {"".join(partes)}
-<div id="oscuro"></div>
+{'' if modo == "plano" else '<div id="oscuro"></div>'}
 <img id="busto" src="{busto}">
+{cq}
 <div id="txt">{lineas}</div>
 {f'<div id="sello">{build.esc(sello)}</div>' if sello else ''}
 <img id="marca" src="file:///{marca}">
@@ -195,7 +244,8 @@ def main():
     os.makedirs(os.path.join(carpeta, "renders"), exist_ok=True)
     base = os.path.join(carpeta, "renders", f"{ep['id']}-{ep['slug']}-portada")
     hz = ep.get("formato") == "horizontal"
-    foto = ep["escenas"][ep["portada"].get("despues", ep["portada"].get("escena", 1)) - 1].get("mundo") == "foto"
+    ref = ep["portada"].get("despues", ep["portada"].get("escena", 1))
+    foto = isinstance(ref, str) or ep["escenas"][ref - 1].get("mundo") == "foto"
     mini = lambda: html_miniatura(ep)
     vert = (lambda: html_portada_foto(ep, carpeta)) if foto else (lambda: html_portada(ep, carpeta))
     capturar(nav, mini if hz else vert, (1280, 720) if hz else (1080, 1920), base + ".png")

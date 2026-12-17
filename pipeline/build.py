@@ -12,6 +12,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mundos  # noqa: E402
+import croquis  # noqa: E402
 
 PIPE = os.path.dirname(os.path.abspath(__file__))
 LIB_JS = open(os.path.join(PIPE, "lib", "block.js"), encoding="utf-8").read()
@@ -29,6 +30,9 @@ MARCA_POS = {"x": 48, "y": 178, "ancho": 250, "opacidad": 0.8}
 # a la izquierda, y a la derecha un panel de 840 px con serie, capítulo, lista de capítulos y subtítulos.
 HZ_W, HZ_H, HZ_Y0 = 1920, 1080, 150
 HZ = False
+VIRAL = None          # formato Blocky Viral (D-0029): ritmo automático, barra de progreso, publicación por plataforma
+CTA_ESTILO = {"guardar": ("#facc15", "#111827", "GUÁRDALO"), "compartir": ("#22c55e", "#ffffff", "MÁNDASELO"),
+              "comentar": ("#3b82f6", "#ffffff", "COMENTA")}
 
 SFX_AUTO = {
     "detalle": [("whoosh-cine", 0.35, 0.0), ("pop-1", 0.35, 0.35)],
@@ -494,6 +498,7 @@ def titere_html(P, cfg):
 def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     mundo = esc_cfg.get("mundo", "obra")
     props = esc_cfg.get("props", {})
+    foto_ficha = None
     pal = voz["palabras"]
     acciones = esc_cfg.get("acciones", [])
     sfx = []
@@ -501,6 +506,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     # ---- fondo ----
     if mundo == "plano":
         fondo = plano_fondo(P)
+    elif mundo == "croquis":
+        fondo = croquis.papel(P)
     elif mundo == "estudio":
         fondo = f'<rect width="{W}" height="{H}" fill="{props.get("color", "#f97316")}"/>'
     elif mundo == "cuarto" or (mundo == "acabados" and not props.get("exterior")):
@@ -520,8 +527,25 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         fondo = (f'<g id="{P}foto"><g id="{P}foco" transform="translate(0 0) scale(1)"><image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{x0:.1f}" y="{-m}" '
                  f'width="{ancho:.1f}" height="{alto:.1f}" preserveAspectRatio="none"/></g></g>')
         GEOM_FOTO[P] = (x0, -m, ancho, alto)
+        if props.get("ajuste") == "ancho":          # foto casi cuadrada (caso real): completa a lo ancho, sobre papel de plano
+            m = 40
+            ancho = W + 2 * m; alto = ancho * ih / iw
+            yc = props.get("y_centro", 555)
+            fondo = (croquis.papel(P) + f'<g id="{P}foto"><g id="{P}foco" transform="translate(0 0) scale(1)">'
+                     f'<rect x="{-m}" y="{yc - alto / 2 - 8:.1f}" width="{ancho}" height="{alto + 16:.1f}" fill="#071d40"/>'
+                     f'<image href="assets/fondos/{os.path.basename(props["imagen"])}" x="{-m}" y="{yc - alto / 2:.1f}" '
+                     f'width="{ancho:.1f}" height="{alto:.1f}" preserveAspectRatio="none"/></g></g>')
+            GEOM_FOTO[P] = (-m, yc - alto / 2, ancho, alto)
+            if props.get("ficha"):                  # ficha técnica bajo los subtítulos, como en los croquis
+                d_ = croquis.Dibujo(P)
+                foto_ficha = (croquis.ficha(d_, props["ficha"]["titulo"], props["ficha"]["lineas"], props["ficha"].get("hoja", "PROYECTO · PF-00")), d_.grupos)
     else:
         fondo = cielo_suelo(P)
+    dest = props.get("destello") if mundo == "foto" else None
+    if dest:                                         # destello del después (V-02): misma geometría que la foto
+        gx, gy, gw, gh = GEOM_FOTO[P]
+        fondo = fondo[:-len("</g></g>")] + (f'<image id="{P}dest" opacity="0" href="assets/fondos/{os.path.basename(dest["imagen"])}" '
+                                             f'x="{gx:.1f}" y="{gy:.1f}" width="{gw:.1f}" height="{gh:.1f}" preserveAspectRatio="none"/></g></g>')
     world = []
     if mundo == "casa":
         world.append(casa_svg(P, props))
@@ -547,6 +571,12 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         world.append(mundos.acabados_svg(P, props))
     if mundo == "frente":
         world.append(mundos.frente_svg(P, props))
+    cq_grupos = None
+    if foto_ficha:
+        world.append(foto_ficha[0]); cq_grupos = foto_ficha[1]
+    if mundo == "croquis":
+        svg_cq, cq_grupos = croquis.croquis_svg(P, dict(props, textura=os.path.basename(props.get("textura", "porcelanato.png"))))
+        world.append(svg_cq)
     if mundo in ("muro", "obra", "plano"):
         cfg = dict(props.get("muro", {}))
         cfg.setdefault("id", "m")
@@ -573,6 +603,20 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         y = props.get("y", 470)
         for i, ln in enumerate(lineas):
             over.append(f'<div id="{P}ln{i}" class="bk-big" style="top:{y + i*96}px;opacity:0">{esc(ln)}</div>')
+    for i, ln in enumerate(esc_cfg.get("gancho_texto", [])):     # V-04: el texto dice lo mismo que la voz desde el cuadro 1
+        y_g = esc_cfg.get("gancho_y", 300) + i * 104
+        over.append(f'<div id="{P}gt{i}" class="bk-big" style="top:{y_g}px;font-size:92px;opacity:0">{esc(ln)}</div>')
+    if dest:
+        over.append(f'<div id="{P}flash" style="position:absolute;inset:0;background:#fff;z-index:7;opacity:0"></div>')
+    for i, a in enumerate(acciones):
+        if a["hacer"] == "cta":
+            a["_id"] = f"cta{i}"
+            fondo_c, tinta, base = CTA_ESTILO[a.get("tipo", "guardar")]
+            txt = a.get("texto", base)
+            wc = 70 + 30 * len(txt)
+            over.append(f'<div id="{P}cta{i}" style="position:absolute;left:{540 - wc / 2:.0f}px;top:{a.get("y", 1040)}px;width:{wc}px;z-index:8;'
+                        f'text-align:center;opacity:0"><span style="display:inline-block;background:{fondo_c};color:{tinta};font-family:Montserrat,sans-serif;'
+                        f'font-weight:900;font-size:54px;padding:14px 30px;border-radius:22px;border:6px solid #111827;box-shadow:0 10px 0 #111827">{esc(txt)}</span></div>')
     for i, a in enumerate(acciones):
         if a["hacer"] == "etiqueta":
             a["_id"] = f"ac{i}"
@@ -610,6 +654,30 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     if mundo == "foto" and roblox and not props.get("sin_golpe"):
         js.append(f'tl.fromTo("#{P}cam", {{ scale: 1.14, rotation: {-1.5 if len(P) % 2 else 1.5} }}, {{ scale: 1, rotation: 0, duration: 0.42, ease: "power3.out", transformOrigin: "50% 45%" }}, 0);')
         sfx.append(("whoosh-1", 0.25, 0.0))
+    for i, _ in enumerate(esc_cfg.get("gancho_texto", [])):
+        js.append(f'tl.fromTo("#{P}gt{i}", {{ opacity: 0, scale: 1.6 }}, {{ opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }}, {0.02 + i * 0.16:.2f});')
+        sfx.append(("impact-2" if i == 0 else "pop-1", 0.35, 0.02 + i * 0.16))
+    if dest:
+        td = LEAD + resolver_t(dest.get("en", "t:0.7"), pal, voz["duracion"]); dd = dest.get("dur", 0.7)
+        js.append(f'tl.set("#{P}dest", {{ opacity: 1 }}, {td:.3f}); tl.set("#{P}dest", {{ opacity: 0 }}, {td + dd:.3f});')
+        for tf in (td, td + dd):
+            js.append(f'tl.fromTo("#{P}flash", {{ opacity: 0.85 }}, {{ opacity: 0, duration: 0.22, ease: "power2.out", immediateRender: false }}, {tf:.3f});')
+        sfx += [("tech-camera-flash", 0.4, td), ("whoosh-reverse", 0.3, td + dd)]
+    if VIRAL and esc_cfg.get("ritmo", True):        # V-06: pulso de cámara cada ~2.1 s donde no hay otra acción
+        ocupados = [LEAD + resolver_t(a.get("en", "t:0"), pal, voz["duracion"]) for a in acciones]
+        if dest:
+            ocupados += [td, td + dd]
+        tp, k = LEAD + 1.7, 0
+        while tp < dur - 0.7:
+            if all(abs(tp - o) > 0.7 for o in ocupados):
+                z = 1.04 if mundo == "croquis" else 1.07
+                js.append(f'tl.fromTo("#{P}cam", {{ scale: {z} }}, {{ scale: 1, duration: 0.35, ease: "power3.out", transformOrigin: "50% {40 if k % 2 else 60}%", immediateRender: false }}, {tp:.3f});')
+                sfx.append(("whoosh-1", 0.1, tp)); k += 1
+            tp += 2.1
+    if cq_grupos:
+        citas = {g: LEAD + resolver_t(m, pal, voz["duracion"]) for g, m in props.get("en", {}).items()}
+        cj, cs = croquis.croquis_js(P, cq_grupos, LEAD + 0.1, LEAD + max(1.0, voz["duracion"] * 0.72), citas)
+        js += cj; sfx += cs
     if esc_cfg.get("titulo"):
         js.append(f'tl.fromTo("#{P}titulo", {{ opacity: 0, y: -14 }}, {{ opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }}, 0.05);')
     if mundo == "estudio":
@@ -663,6 +731,13 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
             dx = (W - esc_cfg["block"]["x"] + 300 * e) if desde == "derecha" else -(esc_cfg["block"]["x"] + 300 * e)
             js.append(f'tl.set("#{P}pos", {{ x: {dx / e:.1f} }}, 0);')
             h, o = "caminar", {"dx_u": -dx / e, "dur": a.get("dur", 0.9)}
+        if h == "cta":
+            hasta = (LEAD + resolver_t(a["hasta"], pal, voz["duracion"])) if a.get("hasta") else dur - 0.1
+            js.append(f'tl.fromTo("#{P}{a["_id"]}", {{ opacity: 0, scale: 0.4, rotation: -8 }}, {{ opacity: 1, scale: 1, rotation: -3, duration: 0.35, ease: "back.out(2.5)", transformOrigin: "50% 50%", immediateRender: false }}, {t:.3f});')
+            js.append(f'tl.to("#{P}{a["_id"]}", {{ rotation: 3, duration: 0.18, yoyo: true, repeat: 3, ease: "sine.inOut" }}, {t + 0.45:.3f});')
+            js.append(f'tl.to("#{P}{a["_id"]}", {{ opacity: 0, duration: 0.15 }}, {max(t + 0.8, hasta - 0.15):.3f});')
+            sfx += [("reaction-cartoon-pop", 0.4, t), ("ding-1", 0.25, t + 0.3)]
+            continue
         if not hasattr_action(h):
             raise SystemExit(f"acción desconocida: {h}")
         lib = "RB" if roblox and h in _RB else "BL"
@@ -813,6 +888,8 @@ def main():
     ep = json.load(open(os.path.join(epdir, "episode.json"), encoding="utf-8"))
     global HZ
     HZ = ep.get("formato") == "horizontal"
+    global VIRAL
+    VIRAL = ep.get("formato_viral")
     SW, SH = (HZ_W, HZ_H) if HZ else (W, H)
     CLAVE.update(norm(k) for k in ep.get("palabras_clave", []))
     prj = os.path.join(epdir, "proyecto")
@@ -838,6 +915,11 @@ def main():
     for e in ep["escenas"]:
         if e.get("mundo") == "foto":
             shutil.copy(os.path.join(raiz, e["props"]["imagen"]), os.path.join(adir, "fondos", os.path.basename(e["props"]["imagen"])))
+        if e.get("mundo") == "foto" and e["props"].get("destello"):
+            im_ = e["props"]["destello"]["imagen"]
+            shutil.copy(os.path.join(raiz, im_), os.path.join(adir, "fondos", os.path.basename(im_)))
+        if e.get("mundo") == "croquis" and e["props"].get("textura"):
+            shutil.copy(os.path.join(raiz, e["props"]["textura"]), os.path.join(adir, "fondos", os.path.basename(e["props"]["textura"])))
 
     sfx_man = json.load(open(os.path.join(GHOST, "sfx", "manifest.json"), encoding="utf-8"))
     mus_man = json.load(open(os.path.join(GHOST, "music", "manifest.json"), encoding="utf-8"))
@@ -912,6 +994,12 @@ def main():
         mp = dict(MARCA_POS, **({"x": 1130, "y": 40, "ancho": 230, "opacidad": 0.95} if HZ else {}), **ep.get("marca_pos", {}))
         marca_tag = (f'<img id="marca" class="clip" src="assets/marca.png" data-start="0" data-duration="{total}" data-track-index="9" '
                      f'data-layout-allow-overflow style="position:absolute;left:{mp["x"]}px;top:{mp["y"]}px;width:{mp["ancho"]}px;opacity:{mp["opacidad"]};z-index:9" />')
+    barra, tl_main = "", ""
+    if VIRAL:                                         # V-10: barra de progreso fina arriba
+        barra = (f'<div id="progreso" class="clip" data-start="0" data-duration="{total}" data-track-index="10" '
+                 f'style="position:absolute;left:0;top:0;width:{SW}px;height:12px;background:rgba(17,24,39,.55);z-index:10">'
+                 f'<div id="progreso-barra" style="width:{SW}px;height:12px;background:#facc15"></div></div>')
+        tl_main = f'window.__timelines["main"].fromTo("#progreso-barra", {{ scaleX: 0 }}, {{ scaleX: 1, duration: {total}, ease: "none", transformOrigin: "0% 50%" }}, 0);'
     index = f"""<!doctype html>
 <html lang="es">
   <head>
@@ -928,6 +1016,7 @@ def main():
       {chr(10).join('      ' + h for h in hosts)}
       {panel}
       {marca_tag}
+      {barra}
       <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="{total}"
            data-track-index="2" data-track-kind="captions" data-width="{SW}" data-height="{SH}" style="z-index:2"></div>
       {chr(10).join('      ' + a for a in audios)}
@@ -935,6 +1024,7 @@ def main():
     </div>
     <script>
       window.__timelines["main"] = gsap.timeline({{ paused: true }});
+      {tl_main}
     </script>
   </body>
 </html>
@@ -942,6 +1032,9 @@ def main():
     open(os.path.join(prj, "index.html"), "w", encoding="utf-8", newline="\n").write(index)
     json.dump({"duracion": total, "escenas": [{"id": e["id"], "beat": e["beat"]} for e in escenas], "capitulos": caps},
               open(os.path.join(prj, "build-info.json"), "w", encoding="utf-8"))
+    if ep.get("publicacion"):
+        import publicacion
+        publicacion.escribir(ep, epdir, total)
     print(f"OK  {len(escenas)} escenas  {total:.1f}s  {ngr} grupos de subtítulos  {len(sfx_tags)} efectos")
 
 

@@ -1,0 +1,318 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep018",
+ "slug": "celosias-viral",
+ "titulo": "Celosía de duelas en fachada: cómo se coloca (caso real)",
+ "tema": "¿Cómo colocar celosías decorativas? (Blocky Viral)",
+ "formato_viral": "paso_a_paso",
+ "emocion": "asombro",
+ "portada": {
+  "lineas": [
+   "CELOSÍA",
+   "DE DUELAS"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PASO A PASO",
+  "reaccion": "feliz",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "celosia",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "detalle",
+  "foco": [
+   0.79,
+   0.66,
+   1.6
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "Celosía del proyecto: 1.825 m de ancho, duelas verticales a 0.10 m, alturas de 2.30 y 3.40 m, con jardinera al pie (PF-01/PF-02). El material de las duelas no está especificado en el proyecto.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "celosía",
+  "duelas",
+  "fachada",
+  "marco",
+  "escantillón",
+  "jardinera",
+  "privacidad"
+ ],
+ "publicacion": {
+  "titulo": "Celosía de duelas en fachada: cómo se coloca",
+  "titulo_tt": "Tapa lo feo y deja pasar el aire",
+  "titulo_fb": "¿Cómo colocar celosías decorativas en la fachada? Caso real",
+  "descripcion": "Caso real: celosía de 1.825 m con duelas verticales a 10 cm. Marco fijo a la estructura (nunca a la banqueta), separación pareja con escantillón, alturas del plano y jardinera al pie. El material se elige según sol y mantenimiento.",
+  "hashtags": [
+   "#celosia",
+   "#fachada",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Dónde pondrías una celosía? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "ganchos": [
+  {
+   "texto": "Esa pared fea de tu fachada tiene arreglo, y deja pasar el aire. Te enseño cómo se coloca una celosía.",
+   "gancho_texto": [
+    "¿PARED",
+    "FEA?"
+   ],
+   "acciones": [],
+   "props": {
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:arreglo",
+     "dur": 1.0
+    }
+   }
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "Una celosía tapa lo feo, da privacidad y deja pasar el aire. Te enseño cómo se resolvió en esta casa real, paso a paso, y al final, qué material conviene.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:resolvió",
+     "dur": 1.0
+    }
+   },
+   "acciones": [],
+   "gancho_texto": [
+    "TAPA LO FEO",
+    "PASA EL AIRE"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "En este proyecto, la celosía ocupa uno ochenta y dos de ancho, junto a la columna negra, y esconde el muro del vecino sin cerrar el frente.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "celosia": "palabra:celosía",
+     "cotas": "palabra:ochenta"
+    }
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso uno: el marco. Se fija arriba y abajo a la estructura: losa, muro o piso firme. Nunca a la banqueta.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "marco": "palabra:marco"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso dos: las duelas verticales, con separación pareja de diez centímetros. Usa un escantillón para que todas queden iguales.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "duelas": "palabra:duelas"
+    }
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso tres: revisa las alturas. Aquí van de dos treinta a tres cuarenta, según el plano. Las duelas más altas acompañan a la columna.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "cotas": "palabra:alturas"
+    }
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso cuatro: una jardinera al pie, con plantas que aguanten el sol. Ocultan la base y suavizan.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "jardinera": "palabra:jardinera"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "¿De qué material? Madera tratada, aluminio o acero con acabado madera. Elige según el sol y el mantenimiento que le quieras dar.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "ficha": "palabra:material"
+    },
+    "ficha_titulo": "¿QUÉ MATERIAL?",
+    "lineas": [
+     "Madera tratada: sella cada año",
+     "Aluminio o acero: menos mantenimiento",
+     "Separación pareja: 10 cm"
+    ]
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Un tip: deja un pequeño espacio entre la celosía y el muro, para que circule el aire y no se junte humedad atrás.",
+   "props": {
+    "dibujo": "celosia",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "marco": "palabra:espacio"
+    }
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Así quedó esta casa Infonavit: privacidad sin cerrar la casa, con luz y aire. Guárdalo para tu fachada.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien quiera tapar algo feo. ¿Dónde pondrías tú una celosía? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Dónde"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿DÓNDE LA PONDRÍAS?",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1240,
+ "duracion_min": 80,
+ "id": "ep016b",
+ "slug": "porcelanato-exterior-viral-b",
+ "titulo": "Porcelanato en muro exterior: así no se cae (caso real)",
+ "tema": "¿Cómo colocar porcelanato en muros exteriores? (Blocky Viral)",
+ "formato_viral": "paso_a_paso",
+ "emocion": "ansiedad_solucion",
+ "portada": {
+  "lineas": [
+   "¿SE CAE",
+   "EL PORCELANATO?"
+  ],
+  "resalta": [
+   1
+  ],
+  "tam": 88,
+  "sello": "60 × 120 EN EXTERIOR",
+  "reaccion": "sorprendido",
+  "antes": 1,
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "croquis": {
+   "dibujo": "encolado",
+   "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+   "anonimo": true
+  },
+  "modo": "detalle",
+  "foco": [
+   0.555,
+   0.5,
+   1.8
+  ]
+ },
+ "fuentes": [
+  "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
+  "A-01: porcelanato Tendezza Scarlino 60 × 120 negro, adhesivo Crest Total o equivalente, junta de 3 mm con boquilla sin arena (PF-02).",
+  "Piezas de gran formato: doble encolado (adhesivo en muro y pieza) según fichas técnicas de adhesivos para porcelanato.",
+  "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
+ ],
+ "palabras_clave": [
+  "porcelanato",
+  "exterior",
+  "columna",
+  "adhesivo",
+  "doble encolado",
+  "junta",
+  "boquilla",
+  "60 × 120"
+ ],
+ "publicacion": {
+  "titulo": "Porcelanato en exterior: así no se cae",
+  "titulo_tt": "Si lo pegas como azulejo, se cae",
+  "titulo_fb": "¿Cómo colocar porcelanato en muros exteriores? Caso real",
+  "descripcion": "Caso real: columna de fachada forrada con porcelanato 60 × 120 negro. Muro firme y a plomo, adhesivo para porcelanato con llana dentada, doble encolado, junta de 3 mm con boquilla sin arena. Material: 9 cajas, 9 bultos de adhesivo y 1 de boquilla, $10,984 (julio 2026, sin mano de obra).",
+  "hashtags": [
+   "#porcelanato",
+   "#fachada",
+   "#casainfonavit",
+   "#construccion",
+   "#remodelacion",
+   "#monterrey",
+   "#nuevoleon"
+  ],
+  "comentario_fijado": "¿Lo pondrías en tu fachada? 👇",
+  "ia": "Antes: foto real. Después: visualización digital del diseño (si se generó con IA, activar la etiqueta). Planos ilustrativos con medidas del proyecto. Blocky es un personaje animado."
+ },
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "foto",
+   "texto": "Once mil pesos de porcelanato pueden terminar en el piso si lo pegas mal. Así se hace bien.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0,
+    "ficha": {
+     "titulo": "ANTES · CASA INFONAVIT",
+     "lineas": [
+      "Frente de 6.00 m · foto real",
+      "Banqueta y vecinos: no se tocan"
+     ],
+     "hoja": "PF-01"
+    },
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+     "en": "palabra:bien",
+     "dur": 1.0
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:piso",
+     "hacer": "asustado"
+    }
+   ],
+   "gancho_texto": [
+    "$11 MIL",
+    "AL PISO"
+   ],
+   "gancho_y": 250,
+   "id": "s01"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "La columna mide un metro veinte de ancho y tres sesenta de alto: con sus caras, once metros cuadrados para forrar.",
+   "props": {
+    "dibujo": "alzado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "columna": "palabra:columna",
+     "cotas": "palabra:once"
+    }
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "La pieza: porcelanato negro de sesenta por ciento veinte. Grande, pesada, y en exterior, con sol y lluvia todo el año.",
+   "props": {
+    "dibujo": "porcelanato",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "piezas": "palabra:porcelanato"
+    }
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso uno: el muro firme, limpio y a plomo. Si está flojo, el porcelanato se cae con todo y aplanado.",
+   "props": {
+    "dibujo": "encolado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "muro": "palabra:muro"
+    }
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso dos: adhesivo para porcelanato, no pegazulejo común, extendido con llana dentada.",
+   "props": {
+    "dibujo": "encolado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "adhesivo": "palabra:adhesivo"
+    }
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso tres: en piezas grandes, adhesivo también en la pieza. Se llama doble encolado, y se asienta con mazo de goma.",
+   "props": {
+    "dibujo": "encolado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "pieza": "palabra:también"
+    }
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Paso cuatro: junta de tres milímetros, con boquilla sin arena color negro.",
+   "props": {
+    "dibujo": "encolado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "junta": "palabra:junta"
+    }
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "El material de la columna: nueve cajas, nueve bultos de adhesivo y uno de boquilla. Casi once mil pesos.",
+   "props": {
+    "dibujo": "presupuesto",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "total": "palabra:Casi"
+    },
+    "titulo": "MATERIAL DE LA COLUMNA",
+    "total": "$10,984",
+    "nota": "Precios estimados de julio 2026 · no incluye mano de obra",
+    "filas": [
+     [
+      "Porcelanato 60×120",
+      "9 cajas",
+      "$7,633"
+     ],
+     [
+      "Adhesivo",
+      "9 bultos",
+      "$3,132"
+     ],
+     [
+      "Boquilla sin arena",
+      "1 bulto",
+      "$219"
+     ]
+    ]
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "plano",
+   "mundo": "croquis",
+   "texto": "Un tip: despega una pieza recién puesta y mira atrás. Si el adhesivo no cubre toda la pieza, ahí entra el agua y se suelta.",
+   "props": {
+    "dibujo": "encolado",
+    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
+    "anonimo": true,
+    "en": {
+     "pieza": "palabra:despega",
+     "adhesivo": "palabra:adhesivo"
+    }
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "revelacion",
+   "mundo": "foto",
+   "texto": "Así quedó en esta casa Infonavit de Nuevo León: la columna negra que manda en toda la fachada. Guárdalo para cuando forres la tuya.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1470
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "foto",
+   "texto": "Mándaselo a quien vaya a poner porcelanato. ¿Lo pondrías en tu fachada? Comenta.",
+   "blocky": {
+    "x": 300,
+    "y": 1080,
+    "escala": 0.55,
+    "oculto": true
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "ajuste": "ancho",
+    "y_centro": 700,
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1470,
+     "hasta": "palabra:Lo"
+    },
+    {
+     "en": "palabra:Comenta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿LO PONDRÍAS?",
+     "y": 1470
+    }
+   ],
+   "id": "s11"
+  }
+ ],
+ "ganchos_variantes": [
+  "A: El porcelanato en exterior se cae si lo pegas como azulejo. Te enseño cómo se hizo en esta columna real, y al final, cuánto costó.",
+  "B: Once mil pesos de porcelanato pueden terminar en el piso si lo pegas mal. Así se hace bien."
+ ]
+}
