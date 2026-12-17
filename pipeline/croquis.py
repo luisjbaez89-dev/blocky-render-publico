@@ -849,10 +849,10 @@ def pluvial(d, cfg):
     s += d.grupo("registro").relleno(f'<rect x="{xb - 26}" y="{Y(0.08)}" width="52" height="34" fill="none" stroke="{AMAR}" stroke-width="5"/>')
     s += d.llamada(xb - 26, Y(0.0), xi, Y(0.75), "REGISTRO PARA LIMPIAR", color=AMAR, tam=24, ancla="end")
     s += d.grupo("descarga").relleno(f'<path d="M{xb},{Y(-0.15)}V{Y(-0.25)}H{X(5.675)}" fill="none" stroke="{CYAN}" stroke-width="9"/>')
-    s += d.texto(1055, Y(-0.25) + 44, "TUBERÍA BAJO LA BANQUETA", tam=20, color=CYAN, ancla="end")
+    s += d.texto(1055, Y(-0.25) + 80, "TUBERÍA BAJO LA BANQUETA", tam=20, color=CYAN, ancla="end")
     s += d.grupo("salida").relleno(f'<path d="M{X(5.675)},{Y(-0.22)}q24,6 30,40" stroke="{CYAN}" stroke-width="6" fill="none"/>'
                                    f'<circle cx="{X(5.675) + 32}" cy="{Y(-0.22) + 52}" r="7" fill="{CYAN}"/>')
-    s += d.texto(1055, Y(-0.25) + 78, "DESCARGA A LA CALLE", tam=24, color=VERDE, ancla="end", peso=900)
+    s += d.texto(1055, Y(-0.25) + 114, "DESCARGA A LA CALLE", tam=24, color=VERDE, ancla="end", peso=900)
     s += d.grupo("piso").trazo(_flecha(X(0.3), Y(0.12), X(3.3), Y(0.08)), color=AMAR, ancho=5)
     s += d.texto(X(0.3), Y(0.12) - 20, "PISO: 1–2 % HACIA LA CALLE", tam=22, color=AMAR, ancla="start", peso=900)
     s += d.grupo("calculo").texto(X(0.3), Y(0.95), cfg.get("calculo", "2 % × 4.725 m = 9.5 cm"), tam=34, color=VERDE, ancla="start", peso=900, fondo="#071d40")
