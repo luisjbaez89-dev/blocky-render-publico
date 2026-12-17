@@ -33,6 +33,12 @@
   "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
   "croquis": {
    "dibujo": "pluvial",
+   "vista": [
+    0,
+    440,
+    1100,
+    700
+   ],
    "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
    "anonimo": true
   },
