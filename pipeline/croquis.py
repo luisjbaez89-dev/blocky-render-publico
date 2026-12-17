@@ -817,46 +817,46 @@ DIBUJOS.update({"pendiente": pendiente, "desague": desague, "cuarto": cuarto, "e
 
 def pluvial(d, cfg):
     """Corte lateral de la cochera (caso real): losa con pendiente a la coladera junto a la columna del frente, bajante oculta
-    dentro de la columna forrada de porcelanato, tubería bajo la banqueta y descarga a la calle por la guarnición. Sin rejilla."""
-    k, x0, y0 = 150.0, 70.0, 1000.0                  # 150 px por metro; y0 = nivel de piso de cochera
+    dentro de la columna forrada de porcelanato, registro, tubería bajo la banqueta y descarga a la calle. Sin rejilla."""
+    k, x0, y0 = 160.0, 50.0, 1000.0                  # 160 px por metro; y0 = nivel de piso de cochera
     X = lambda m: x0 + m * k
     Y = lambda m: y0 - m * k
     xc0, xc1 = 4.45, 4.725                           # columna del frente (forrada), junto al límite de propiedad
+    xb = (X(xc0) + X(xc1)) / 2
+    xi = X(xc0) - 34                                 # borde derecho de las etiquetas de la izquierda
     s = d.grupo("titulo").texto(540, 410, cfg.get("titulo", "EL AGUA DE LA LOSA"), tam=48, color=AMAR, peso=900)
-    # base: muro de la casa, piso de cochera, banqueta (no se toca) y calle
-    s += d.grupo("corte").trazo(f"M{X(0)},{Y(2.7)}V{Y(0)}H{X(4.725)}", ancho=5)
-    s += d.relleno(f'<rect x="{X(-0.25)}" y="{Y(2.7)}" width="{0.25 * k}" height="{2.7 * k}" fill="#071d40" stroke="{LINEA}" stroke-width="3"/>')
-    s += d.texto(X(0.9), Y(1.4), "CASA", tam=24, color=CYAN, ancla="start")
-    s += d.relleno(f'<rect x="{X(4.725)}" y="{Y(0.02)}" width="{1.25 * k}" height="{0.17 * k}" fill="#64748b" stroke="{LINEA}" stroke-width="2"/>'
-                   f'<path d="M{X(5.975)},{Y(-0.15)}H1060" stroke="{LINEA}" stroke-width="5"/>')
-    s += d.trazo(f"M{X(4.725)},{Y(3.2)}V{Y(-0.5)}", color=ROJO, ancho=3, guion="10 8")
-    s += d.texto(X(4.725) - 8, Y(3.3), "LÍMITE", tam=20, color=ROJO, ancla="end")
-    s += d.texto(X(5.35), Y(0.02) - 14, "BANQUETA", tam=18, color=VERDE)
-    s += d.texto(X(6.3), Y(-0.15) + 30, "CALLE", tam=20, color=CYAN)
-    s += d.relleno(f'<path d="M{X(0)},{Y(0)}H{X(4.725)}V{Y(-0.35)}H{X(0)}Z" fill="#3b2a1a" opacity="0.5"/>')
+    # base: muro de la casa, piso, banqueta (no se toca) y calle
+    s += d.grupo("corte").trazo(f"M{X(0)},{Y(2.6)}V{Y(0)}H{X(4.725)}", ancho=5)
+    s += d.relleno(f'<path d="M{X(0)},{Y(0)}H{X(4.725)}V{Y(-0.30)}H{X(0)}Z" fill="#3b2a1a" opacity="0.5"/>')
+    s += d.relleno(f'<rect x="{X(4.725)}" y="{Y(0.02)}" width="{0.95 * k}" height="{0.17 * k}" fill="#64748b" stroke="{LINEA}" stroke-width="2"/>'
+                   f'<path d="M{X(5.675)},{Y(-0.15)}H1075" stroke="{LINEA}" stroke-width="5"/>')
+    s += d.texto(X(0.25), Y(1.3), "CASA", tam=26, color=CYAN, ancla="start")
+    s += d.texto(X(5.2), Y(0.02) - 14, "BANQUETA", tam=20, color=VERDE)
+    s += d.texto(1050, Y(-0.15) - 12, "CALLE", tam=20, color=CYAN, ancla="end")
+    s += d.trazo(f"M{X(4.725)},{Y(3.0)}V{Y(-0.45)}", color=ROJO, ancho=3, guion="10 8")
+    s += d.texto(X(4.725) + 10, Y(2.9), "LÍMITE", tam=20, color=ROJO, ancla="start")
     # columna forrada de porcelanato y losa
-    s += d.relleno(f'<rect x="{X(xc0)}" y="{Y(3.6)}" width="{(xc1 - xc0) * k}" height="{3.6 * k}" fill="url(#{d.P}pz)" stroke="{LINEA}" stroke-width="3"/>')
-    s += d.relleno(f'<path d="M{X(-0.25)},{Y(2.72)}L{X(xc0)},{Y(2.62)}V{Y(2.47)}L{X(-0.25)},{Y(2.57)}Z" fill="#9ca3af" stroke="{LINEA}" stroke-width="3"/>')
-    s += d.texto(X(1.6), Y(2.8) - 6, "LOSA DE LA COCHERA", tam=20, color=LINEA)
-    s += d.grupo("pendiente").trazo(_flecha(X(1.0), Y(2.86), X(3.9), Y(2.80)), color=AMAR, ancho=6)
-    s += d.texto(X(2.4), Y(3.05), "PENDIENTE HACIA LA COLUMNA", tam=22, color=AMAR, peso=900)
+    s += d.relleno(f'<rect x="{X(xc0)}" y="{Y(2.8)}" width="{(xc1 - xc0) * k}" height="{2.8 * k}" fill="url(#{d.P}pz)" stroke="{CYAN}" stroke-width="3"/>')
+    s += d.relleno(f'<path d="M{X(0)},{Y(2.72)}L{X(xc0)},{Y(2.62)}V{Y(2.47)}L{X(0)},{Y(2.57)}Z" fill="#9ca3af" stroke="{LINEA}" stroke-width="3"/>')
+    s += d.texto(X(0.25), Y(2.57) + 34, "LOSA DE LA COCHERA", tam=22, color=LINEA, ancla="start")
+    s += d.grupo("pendiente").trazo(_flecha(X(0.3), Y(2.9), X(3.4), Y(2.84)), color=AMAR, ancho=6)
+    s += d.texto(X(0.3), Y(2.9) - 22, "PENDIENTE HACIA LA COLUMNA", tam=24, color=AMAR, ancla="start", peso=900)
     s += d.grupo("coladera").relleno(f'<rect x="{X(xc0) - 30}" y="{Y(2.62) - 8}" width="30" height="10" fill="{CYAN}"/>')
-    s += d.llamada(X(xc0) - 16, Y(2.62) - 4, X(2.6), Y(3.35), "COLADERA EN LA LOSA", color=CYAN, tam=22)
-    xb = X((xc0 + xc1) / 2)
+    s += d.llamada(X(xc0) - 16, Y(2.62) - 2, xi, Y(2.15), "COLADERA EN LA LOSA", color=CYAN, tam=24, ancla="end")
     s += d.grupo("bajante").relleno(f'<path d="M{X(xc0) - 15},{Y(2.6)}Q{xb},{Y(2.6)} {xb},{Y(2.3)}V{Y(-0.15)}" fill="none" stroke="{CYAN}" stroke-width="9" stroke-dasharray="16 9"/>')
-    s += d.llamada(xb, Y(1.4), X(1.4), Y(1.9), "BAJANTE OCULTA EN LA COLUMNA", color=CYAN, tam=22, ancla="start")
-    s += d.texto(X(1.4), Y(1.9) + 30, "antes de forrar con porcelanato", tam=19, color=LINEA, ancla="start", peso=600)
-    s += d.grupo("registro").relleno(f'<rect x="{xb - 26}" y="{Y(0.05)}" width="52" height="34" fill="none" stroke="{AMAR}" stroke-width="5"/>')
-    s += d.llamada(xb - 26, Y(-0.05), X(1.4), Y(0.55), "REGISTRO PARA LIMPIAR", color=AMAR, tam=22, ancla="start")
-    s += d.grupo("descarga").relleno(f'<path d="M{xb},{Y(-0.15)}V{Y(-0.25)}H{X(5.975)}" fill="none" stroke="{CYAN}" stroke-width="9"/>')
-    s += d.texto(X(5.35), Y(-0.25) + 34, "TUBERÍA BAJO LA BANQUETA", tam=18, color=CYAN)
-    s += d.grupo("salida").relleno(f'<path d="M{X(5.975)},{Y(-0.22)}q24,6 30,40" stroke="{CYAN}" stroke-width="6" fill="none"/>'
-                                   f'<circle cx="{X(5.975) + 32}" cy="{Y(-0.22) + 52}" r="7" fill="{CYAN}"/>')
-    s += d.texto(X(5.2), Y(-0.15) + 92, "DESCARGA A LA CALLE", tam=22, color=VERDE, peso=900)
-    s += d.grupo("piso").trazo(_flecha(X(0.6), Y(0.18), X(4.1), Y(0.12)), color=AMAR, ancho=5)
-    s += d.texto(X(2.35), Y(0.3), "PISO: 1–2 % HACIA LA CALLE", tam=22, color=AMAR, peso=900)
-    s += d.grupo("calculo").texto(330, 820, cfg.get("calculo", "2 % × 4.725 m = 9.5 cm"), tam=36, color=VERDE, peso=900, fondo="#071d40")
-    s += ficha(d, cfg.get("ficha_titulo", "DESAGÜE PLUVIAL · CASO REAL"), cfg.get("lineas", [
+    s += d.llamada(xb, Y(1.5), xi, Y(1.6), "BAJANTE OCULTA EN LA COLUMNA", color=CYAN, tam=24, ancla="end")
+    s += d.texto(xi - 40, Y(1.6) + 34, "antes de forrar con porcelanato", tam=20, color=LINEA, ancla="end", peso=600)
+    s += d.grupo("registro").relleno(f'<rect x="{xb - 26}" y="{Y(0.08)}" width="52" height="34" fill="none" stroke="{AMAR}" stroke-width="5"/>')
+    s += d.llamada(xb - 26, Y(0.0), xi, Y(0.75), "REGISTRO PARA LIMPIAR", color=AMAR, tam=24, ancla="end")
+    s += d.grupo("descarga").relleno(f'<path d="M{xb},{Y(-0.15)}V{Y(-0.25)}H{X(5.675)}" fill="none" stroke="{CYAN}" stroke-width="9"/>')
+    s += d.texto(1055, Y(-0.25) + 44, "TUBERÍA BAJO LA BANQUETA", tam=20, color=CYAN, ancla="end")
+    s += d.grupo("salida").relleno(f'<path d="M{X(5.675)},{Y(-0.22)}q24,6 30,40" stroke="{CYAN}" stroke-width="6" fill="none"/>'
+                                   f'<circle cx="{X(5.675) + 32}" cy="{Y(-0.22) + 52}" r="7" fill="{CYAN}"/>')
+    s += d.texto(1055, Y(-0.25) + 78, "DESCARGA A LA CALLE", tam=24, color=VERDE, ancla="end", peso=900)
+    s += d.grupo("piso").trazo(_flecha(X(0.3), Y(0.12), X(3.3), Y(0.08)), color=AMAR, ancho=5)
+    s += d.texto(X(0.3), Y(0.12) - 20, "PISO: 1–2 % HACIA LA CALLE", tam=22, color=AMAR, ancla="start", peso=900)
+    s += d.grupo("calculo").texto(X(0.3), Y(0.95), cfg.get("calculo", "2 % × 4.725 m = 9.5 cm"), tam=34, color=VERDE, ancla="start", peso=900, fondo="#071d40")
+    s += ficha(d, cfg.get("ficha_titulo", "DESAGÜE PLUVIAL"), cfg.get("lineas", [
         "Losa con pendiente a una coladera", "Bajante oculta dentro de la columna", "Descarga a la calle, sin rejilla en cochera"]), hoja="PROYECTO · PF-01")
     return s
 
