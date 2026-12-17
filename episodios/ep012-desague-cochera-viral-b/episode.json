@@ -52,9 +52,9 @@
  },
  "fuentes": [
   "Planos del proyecto PF-01 y PF-02 (13/07/2026) y listado de materiales (precios estimados, sin mano de obra).",
-  "Solución del caso: la losa de la cochera desagua a una coladera junto a la columna del frente; la bajante va oculta dentro de la columna forrada de porcelanato y descarga a la calle bajo la banqueta. Sin rejilla en la cochera.",
+  "Solución del caso: la losa de la cochera desagua a una coladera junto a la columna del frente; la bajante va oculta dentro de la columna forrada de porcelanato y descarga a la calle con tubería dentro de la banqueta, saliendo por la guarnición. Sin rejilla en la cochera.",
   "Pisos exteriores con pendiente de 1–2 % hacia la calle (práctica común de construcción); desnivel = pendiente × longitud.",
-  "Descargar a la calle bajo la banqueta requiere permiso municipal; no se descarga al predio vecino.",
+  "Descargar a la calle a través de la banqueta requiere permiso municipal; no se descarga al predio vecino.",
   "Solución conceptual con fines educativos: medidas, profundidades y armados definitivos los calcula y firma un profesional, con licencia de construcción.",
   "Solo se interviene del límite de propiedad hacia adentro: banqueta, calle y vecinos sin cambios (reglamento; RW-09, D-0028)."
  ],
@@ -73,7 +73,7 @@
   "titulo": "Desagüe pluvial de cochera: bajante oculta en la columna",
   "titulo_tt": "Si el agua se mete a tu casa, mira esto",
   "titulo_fb": "¿Cómo resolver la pendiente y el desagüe pluvial de una cochera?",
-  "descripcion": "Solución conceptual de un caso real: la losa desagua a una coladera junto a la columna, la bajante baja oculta dentro de la columna forrada de porcelanato, con registro para limpiar, y la tubería sale a la calle bajo la banqueta con permiso del municipio. Sin rejilla en la cochera; el piso solo lleva 1–2 % hacia la calle.",
+  "descripcion": "Solución conceptual de un caso real: la losa desagua a una coladera junto a la columna, la bajante baja oculta dentro de la columna forrada de porcelanato, con registro para limpiar, y la tubería va dentro de la banqueta y sale por la guarnición a la calle, con permiso del municipio. Sin rejilla en la cochera; el piso solo lleva 1–2 % hacia la calle.",
   "hashtags": [
    "#cochera",
    "#impermeabilizacion",
@@ -214,7 +214,7 @@
   {
    "beat": "plano",
    "mundo": "croquis",
-   "texto": "Abajo, un registro para limpiarla. Y la tubería pasa bajo la banqueta y descarga a la calle, con permiso del municipio.",
+   "texto": "Abajo, un registro para limpiarla. Y la tubería va dentro de la banqueta y sale por la guarnición a la calle, con permiso del municipio.",
    "props": {
     "dibujo": "pluvial",
     "textura": "ASSETS/escenarios/SEQ-004/porcelanato_pieza.jpg",
