@@ -49,7 +49,9 @@
    "desnivel": 0.15,
    "col_x": 4.1,
    "zap_b": 1.2,
-   "zap_df": 1.0
+   "zap_df": 1.0,
+   "rotulo": false,
+   "lp_txt_h": 6.3
   },
   "block": {
    "x": 300,
@@ -151,7 +153,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -240,7 +244,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -302,7 +308,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -366,7 +374,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -422,7 +432,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -485,7 +497,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -540,7 +554,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -558,7 +574,7 @@
   {
    "beat": "paso",
    "mundo": "acceso2d",
-   "texto": "Tres: losa de concreto, no lámina.",
+   "texto": "Tres: losa de concreto, no lámina ni madera.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -596,7 +612,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -653,7 +671,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -706,7 +726,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -796,7 +818,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -847,7 +871,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -905,7 +931,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -957,7 +985,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -1015,7 +1045,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -1070,7 +1102,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -1088,7 +1122,7 @@
   {
    "beat": "error",
    "mundo": "acceso2d",
-   "texto": "Refuerzas todo o lo demueles.",
+   "texto": "Refuerzas columna y zapata, o lo demueles.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -1127,7 +1161,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -1194,7 +1230,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {
@@ -1266,7 +1304,9 @@
     "desnivel": 0.15,
     "col_x": 4.1,
     "zap_b": 1.2,
-    "zap_df": 1.0
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
    },
    "acciones": [
     {

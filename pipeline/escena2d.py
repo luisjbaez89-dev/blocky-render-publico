@@ -536,7 +536,7 @@ def acceso2d_svg(P, props):
              + _rect(AX(-3), AY(H + 3.15), (MURO + 3.3) * AK, 0.3 * AK, "#cbd5e1")                         # pretil
              + f'<text x="{AX(-2.0):.0f}" y="{AY(H + 0.6):.0f}" fill="#64748b" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">CASA</text>')
     s.append(f'<path d="M{AX(LP):.0f},{AY(-0.35):.0f} V{AY(H + 3.3):.0f}" stroke="{ROJO}" stroke-width="7" stroke-dasharray="20 12"/>'
-             f'<text x="{AX(LP) - 10:.0f}" y="{AY(H + 3.4):.0f}" fill="{ROJO}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
+             f'<text x="{AX(LP) - 10:.0f}" y="{AY(props.get("lp_txt_h", H + 3.4)):.0f}" fill="{ROJO}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
              f'font-weight="900" font-size="28" text-anchor="end">LÍMITE DE PROPIEDAD</text>')
     # escalones (capas: esc_0 la más baja … la última es el descanso) y escalones mal hechos
     capas = _capas(props)
@@ -611,11 +611,11 @@ def _acc_jardin(P, props, H):
     x1, ht = 1.2, BH + 0.6                                   # ancho interior y borde superior de la jardinera
     s = []
     s.append(f'<g id="{q("humedad")}" opacity="0">' + "".join(
-        f'<ellipse cx="{AX(m):.0f}" cy="{AY(h):.0f}" rx="{rx}" ry="{ry}" fill="#57534e" opacity=".55"/>'
-        for m, h, rx, ry in ((-0.3, 0.9, 70, 110), (-0.75, 0.75, 60, 80), (-0.2, 1.35, 50, 60), (-1.2, 0.6, 50, 50))) + '</g>')
+        f'<ellipse cx="{AX(m):.0f}" cy="{AY(h):.0f}" rx="{rx}" ry="{ry}" fill="#78716c" opacity=".5"/>'
+        for m, h, rx, ry in ((-0.22, 0.62, 22, 34), (-0.5, 0.55, 18, 24), (-0.15, 0.95, 14, 18), (-0.8, 0.5, 16, 14))) + '</g>')
     s.append(f'<g id="{q("salitre")}" opacity="0">' + "".join(
         f'<circle cx="{AX(m):.0f}" cy="{AY(h):.0f}" r="{r}" fill="#fff"/>'
-        for m, h, r in ((-0.25, 1.1, 7), (-0.5, 0.95, 5), (-0.15, 0.7, 6), (-0.8, 0.85, 5), (-0.35, 1.4, 4), (-1.1, 0.65, 6), (-0.6, 1.2, 4))) + '</g>')
+        for m, h, r in ((-0.25, 0.8, 4), (-0.5, 0.7, 3), (-0.15, 0.55, 3), (-0.8, 0.62, 3), (-0.3, 1.0, 2), (-1.0, 0.5, 3), (-0.6, 0.85, 2))) + '</g>')
     s.append(f'<g id="{q("impermeable")}" opacity="0"><rect x="{AX(-0.05):.0f}" y="{AY(ht + 0.05):.0f}" width="{0.06 * AK:.0f}" '
              f'height="{(ht + 0.05 - BH) * AK:.0f}" fill="#111827"/></g>')
     s.append(f'<g id="{q("jardinera_j")}" opacity="0">{_rect(AX(x1), AY(ht), 0.14 * AK, (ht - BH) * AK, "#9ca3af")}'
