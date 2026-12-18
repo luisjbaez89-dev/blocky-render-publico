@@ -40,11 +40,14 @@
     "entra"
    ],
    "vista": [
-    600,
-    760,
-    1.15
-   ]
-  }
+    560,
+    700,
+    1.35
+   ],
+   "agua_frente": 430
+  },
+  "busto_w": 620,
+  "y_busto_plano": 1240
  },
  "fuentes": [
   "Solución del caso real: losa con pendiente a coladera junto a la columna del frente; bajante oculta dentro de la columna forrada de porcelanato; registro al pie; tubería dentro de la banqueta con salida por la guarnición. Sin rejilla en la cochera.",
@@ -102,7 +105,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -126,8 +133,8 @@
       "que": "agua_frente",
       "en": "palabra:mete",
       "como": "sube",
-      "px": 260,
-      "dur": 1.2
+      "px": 520,
+      "dur": 1.4
      }
     ],
     "vista": [
@@ -165,11 +172,15 @@
   {
    "beat": "culpable",
    "mundo": "cochera2d",
-   "texto": "No es tu piso, es tu losa. Así se resuelve, y al final, el error que rompe tu porcelanato.",
+   "texto": "No es tu piso: es tu losa. Al final, el error que rompe tu porcelanato.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -206,22 +217,22 @@
     "etiquetas": [
      {
       "texto": "NO ES EL PISO",
-      "x": 520,
-      "y": 1080,
+      "x": 540,
+      "y": 900,
       "en": "palabra:piso",
       "color": "#ef4444",
       "tam": 44
      },
      {
       "texto": "ES LA LOSA",
-      "x": 560,
-      "y": 300,
+      "x": 540,
+      "y": 330,
       "en": "palabra:losa",
       "color": "#facc15",
       "tam": 44
      }
     ],
-    "agua_frente_px": 260
+    "agua_frente_px": 520
    },
    "acciones": [
     {
@@ -243,51 +254,15 @@
   {
    "beat": "causa",
    "mundo": "cochera2d",
-   "texto": "Mira: llueve sobre la losa de la cochera.",
+   "texto": "Llueve en la losa, el agua corre a la orilla y cae en chorro.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
-   },
-   "props": {
-    "estado": [
-     "lluvia"
-    ],
-    "anim": [],
-    "vista": [
-     540,
-     420,
-     1.55
-    ],
-    "camara": [
-     {
-      "en": "palabra:cochera",
-      "vista": [
-       600,
-       520,
-       1.3
-      ]
-     }
-    ],
-    "etiquetas": []
-   },
-   "acciones": [
-    {
-     "en": "palabra:Mira",
-     "hacer": "mirar",
-     "dir": "derecha"
-    }
-   ],
-   "id": "s03"
-  },
-  {
-   "beat": "causa",
-   "mundo": "cochera2d",
-   "texto": "Corre a la orilla y cae en chorro sobre la cochera.",
-   "blocky": {
-    "x": -120,
-    "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -301,14 +276,14 @@
      },
      {
       "que": "salpica",
-      "en": "palabra:cochera",
+      "en": "palabra:chorro+0.4",
       "como": "aparece"
      }
     ],
     "vista": [
-     500,
+     540,
      420,
-     1.5
+     1.55
     ],
     "camara": [
      {
@@ -324,20 +299,29 @@
    },
    "acciones": [
     {
+     "en": "palabra:Llueve",
+     "hacer": "mirar",
+     "dir": "derecha"
+    },
+    {
      "en": "palabra:chorro",
      "hacer": "asustado"
     }
    ],
-   "id": "s04"
+   "id": "s03"
   },
   {
    "beat": "causa",
    "mundo": "cochera2d",
-   "texto": "El piso parejo no la saca, y se va hacia tu puerta.",
+   "texto": "El piso parejo no la saca: se va a tu puerta.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -376,8 +360,8 @@
     "etiquetas": [
      {
       "texto": "PISO PAREJO",
-      "x": 520,
-      "y": 1080,
+      "x": 540,
+      "y": 900,
       "en": "palabra:parejo",
       "color": "#ef4444",
       "tam": 44
@@ -390,16 +374,20 @@
      "hacer": "negar"
     }
    ],
-   "id": "s05"
+   "id": "s04"
   },
   {
    "beat": "regancho",
    "mundo": "cochera2d",
-   "texto": "¿Le pones rejilla? No. El truco: que nunca toque el piso.",
+   "texto": "¿Rejilla? No. El truco: que nunca toque el piso.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -435,25 +423,25 @@
     "etiquetas": [
      {
       "texto": "¿REJILLA?",
-      "x": 640,
-      "y": 540,
-      "en": "palabra:rejilla",
+      "x": 540,
+      "y": 400,
+      "en": "palabra:Rejilla",
       "color": "#ffffff",
-      "tam": 56
+      "tam": 60
      },
      {
       "texto": "EL TRUCO",
-      "x": 640,
-      "y": 860,
+      "x": 540,
+      "y": 900,
       "en": "palabra:truco",
       "color": "#facc15",
-      "tam": 56
+      "tam": 60
      }
     ]
    },
    "acciones": [
     {
-     "en": "palabra:rejilla",
+     "en": "palabra:Rejilla",
      "hacer": "pensar"
     },
     {
@@ -462,7 +450,7 @@
      "dir": "arriba"
     }
    ],
-   "id": "s06"
+   "id": "s05"
   },
   {
    "beat": "paso",
@@ -471,7 +459,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -507,8 +499,8 @@
     "etiquetas": [
      {
       "texto": "1 · PENDIENTE",
-      "x": 470,
-      "y": 300,
+      "x": 540,
+      "y": 330,
       "en": "palabra:uno",
       "color": "#facc15",
       "tam": 44
@@ -522,7 +514,7 @@
      "dir": "arriba"
     }
    ],
-   "id": "s07"
+   "id": "s06"
   },
   {
    "beat": "paso",
@@ -531,7 +523,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -575,7 +571,7 @@
     "etiquetas": [
      {
       "texto": "2 · BAJANTE OCULTA",
-      "x": 600,
+      "x": 540,
       "y": 330,
       "en": "palabra:dos",
       "color": "#facc15",
@@ -590,7 +586,7 @@
      "dir": "derecha"
     }
    ],
-   "id": "s08"
+   "id": "s07"
   },
   {
    "beat": "minipayoff",
@@ -599,7 +595,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -652,16 +652,20 @@
      "hacer": "pensar"
     }
    ],
-   "id": "s09"
+   "id": "s08"
   },
   {
    "beat": "paso",
    "mundo": "cochera2d",
-   "texto": "Paso tres: el tubo va dentro de la banqueta y sale por la guarnición.",
+   "texto": "Paso tres: va dentro de la banqueta y sale por la guarnición.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -703,11 +707,11 @@
     "etiquetas": [
      {
       "texto": "3 · DENTRO DE LA BANQUETA",
-      "x": 800,
-      "y": 880,
-      "en": "palabra:dentro",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tres",
       "color": "#facc15",
-      "tam": 34
+      "tam": 40
      }
     ]
    },
@@ -718,7 +722,7 @@
      "dir": "derecha"
     }
    ],
-   "id": "s10"
+   "id": "s09"
   },
   {
    "beat": "paso",
@@ -727,7 +731,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -752,11 +760,11 @@
     "etiquetas": [
      {
       "texto": "CON PERMISO",
-      "x": 930,
-      "y": 1180,
+      "x": 540,
+      "y": 900,
       "en": "palabra:permiso",
       "color": "#ffffff",
-      "tam": 40
+      "tam": 50
      }
     ]
    },
@@ -766,7 +774,7 @@
      "hacer": "asentir"
     }
    ],
-   "id": "s11"
+   "id": "s10"
   },
   {
    "beat": "prueba",
@@ -775,7 +783,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
@@ -794,16 +806,20 @@
      "hacer": "pulgar_arriba"
     }
    ],
-   "id": "s12"
+   "id": "s11"
   },
   {
    "beat": "regancho",
    "mundo": "cochera2d",
-   "texto": "¿Y la lluvia que cae al piso? Aquí va el número.",
+   "texto": "¿Y la lluvia del piso? Aquí va el número.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -827,11 +843,11 @@
     "etiquetas": [
      {
       "texto": "EL NÚMERO",
-      "x": 520,
-      "y": 800,
+      "x": 540,
+      "y": 330,
       "en": "palabra:número",
       "color": "#facc15",
-      "tam": 60
+      "tam": 64
      }
     ]
    },
@@ -845,16 +861,20 @@
      "hacer": "saltar"
     }
    ],
-   "id": "s13"
+   "id": "s12"
   },
   {
    "beat": "numero",
    "mundo": "cochera2d",
-   "texto": "Dos por ciento: dos centímetros por metro, hacia la calle.",
+   "texto": "Dos por ciento: dos centímetros por metro.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -882,10 +902,10 @@
     ],
     "camara": [
      {
-      "en": "palabra:calle",
+      "en": "palabra:metro",
       "vista": [
-       800,
-       990,
+       700,
+       980,
        1.6
       ]
      }
@@ -893,11 +913,11 @@
     "etiquetas": [
      {
       "texto": "2 %",
-      "x": 470,
-      "y": 880,
+      "x": 540,
+      "y": 400,
       "en": "palabra:Dos",
       "color": "#facc15",
-      "tam": 96
+      "tam": 120
      }
     ]
    },
@@ -908,7 +928,7 @@
      "dir": "abajo"
     }
    ],
-   "id": "s14"
+   "id": "s13"
   },
   {
    "beat": "numero",
@@ -917,7 +937,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -948,19 +972,19 @@
     "etiquetas": [
      {
       "texto": "4.725 m",
-      "x": 520,
-      "y": 1100,
+      "x": 540,
+      "y": 330,
       "en": "palabra:cuatro",
       "color": "#ffffff",
-      "tam": 50
+      "tam": 54
      },
      {
-      "texto": "9.5 cm",
-      "x": 330,
-      "y": 860,
+      "texto": "= 9.5 cm",
+      "x": 540,
+      "y": 480,
       "en": "palabra:nueve",
       "color": "#22c55e",
-      "tam": 84
+      "tam": 96
      }
     ]
    },
@@ -970,16 +994,20 @@
      "hacer": "feliz"
     }
    ],
-   "id": "s15"
+   "id": "s14"
   },
   {
    "beat": "numero",
    "mundo": "cochera2d",
-   "texto": "El agua se va sola a la calle, no a tu sala.",
+   "texto": "Se va sola a la calle, no a tu sala.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1030,16 +1058,20 @@
      "hacer": "negar"
     }
    ],
-   "id": "s16"
+   "id": "s15"
   },
   {
    "beat": "regancho",
    "mundo": "cochera2d",
-   "texto": "Pero si cierras mal esta columna, se arruina todo.",
+   "texto": "Pero si cierras mal esta columna...",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1061,7 +1093,7 @@
     ],
     "camara": [
      {
-      "en": "palabra:arruina",
+      "en": "palabra:columna",
       "vista": [
        830,
        700,
@@ -1072,17 +1104,17 @@
     "etiquetas": [
      {
       "texto": "EL ERROR CARO",
-      "x": 640,
+      "x": 540,
       "y": 330,
       "en": "palabra:Pero",
       "color": "#ef4444",
-      "tam": 52
+      "tam": 60
      }
     ]
    },
    "acciones": [
     {
-     "en": "palabra:arruina",
+     "en": "palabra:columna",
      "hacer": "asustado"
     }
    ],
@@ -1093,7 +1125,7 @@
      "vol": 0.35
     }
    ],
-   "id": "s17"
+   "id": "s16"
   },
   {
    "beat": "error",
@@ -1102,7 +1134,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1151,11 +1187,11 @@
     "etiquetas": [
      {
       "texto": "SIN REGISTRO",
-      "x": 600,
-      "y": 300,
+      "x": 540,
+      "y": 330,
       "en": "palabra:registro",
       "color": "#ef4444",
-      "tam": 50
+      "tam": 56
      }
     ]
    },
@@ -1165,16 +1201,20 @@
      "hacer": "asustado"
     }
    ],
-   "id": "s18"
+   "id": "s17"
   },
   {
    "beat": "error",
    "mundo": "cochera2d",
-   "texto": "Vuelve el chorro. Y para destaparla, rompes el porcelanato nuevo.",
+   "texto": "Vuelve el chorro. Para destaparla, rompes el porcelanato.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1212,7 +1252,7 @@
      },
      {
       "que": "dinero",
-      "en": "palabra:nuevo",
+      "en": "palabra:porcelanato",
       "como": "aparece",
       "sonido": "kaching-1",
       "vol": 0.3
@@ -1246,7 +1286,7 @@
      "hacer": "sacudir"
     },
     {
-     "en": "palabra:nuevo",
+     "en": "palabra:porcelanato",
      "hacer": "triste"
     }
    ],
@@ -1257,16 +1297,20 @@
      "vol": 0.4
     }
    ],
-   "id": "s19"
+   "id": "s18"
   },
   {
    "beat": "error",
    "mundo": "cochera2d",
-   "texto": "Deja un registro abajo, para limpiar sin romper. Lo revisa un profesional.",
+   "texto": "Deja un registro para limpiar sin romper. Lo define un profesional.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1307,11 +1351,11 @@
     "etiquetas": [
      {
       "texto": "REGISTRO",
-      "x": 830,
-      "y": 1090,
+      "x": 540,
+      "y": 900,
       "en": "palabra:registro",
       "color": "#facc15",
-      "tam": 40
+      "tam": 56
      }
     ]
    },
@@ -1325,16 +1369,20 @@
      "hacer": "asentir"
     }
    ],
-   "id": "s20"
+   "id": "s19"
   },
   {
    "beat": "payoff",
    "mundo": "foto",
-   "texto": "Así quedó esta casa Infonavit: cero tubos a la vista, y seca.",
+   "texto": "Así quedó esta casa Infonavit: cero tubos y seca.",
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
@@ -1358,7 +1406,7 @@
      "hacer": "celebrar"
     }
    ],
-   "id": "s21"
+   "id": "s20"
   },
   {
    "beat": "cierre",
@@ -1367,7 +1415,11 @@
    "blocky": {
     "x": -120,
     "y": 1260,
-    "escala": 0.55
+    "escala": 0.55,
+    "rx": [
+     600,
+     1290
+    ]
    },
    "props": {
     "estado": [
@@ -1384,12 +1436,12 @@
     "anim": [
      {
       "que": "chorro",
-      "en": "palabra:rejilla",
+      "en": "palabra:Rejilla",
       "como": "aparece"
      },
      {
       "que": "agua_piso",
-      "en": "palabra:rejilla",
+      "en": "palabra:Rejilla",
       "como": "sube",
       "dur": 1.0
      }
@@ -1427,11 +1479,11 @@
      "y": 1180
     },
     {
-     "en": "palabra:rejilla",
+     "en": "palabra:Rejilla",
      "hacer": "pensar"
     }
    ],
-   "id": "s22"
+   "id": "s21"
   }
  ]
 }

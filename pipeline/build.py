@@ -490,7 +490,8 @@ def titere_html(P, cfg):
     html = (f'<div id="{P}bk" style="position:absolute;left:{x}px;top:{y}px;width:{W0 * S:.0f}px;height:{H0 * S:.0f}px;z-index:7;{vis}">'
             f'<div id="{P}bkin" style="position:absolute;inset:0;transform-origin:50% 100%">{"".join(capas)}</div></div>')
     for e in EXPRESIONES:
-        html += (f'<div id="{P}rx-{e}" style="position:absolute;left:50px;top:470px;width:380px;height:380px;border-radius:40px;overflow:hidden;'
+        rx_x, rx_y = cfg.get("rx", [50, 470])
+        html += (f'<div id="{P}rx-{e}" style="position:absolute;left:{rx_x}px;top:{rx_y}px;width:380px;height:380px;border-radius:40px;overflow:hidden;'
                  f'border:10px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.45);z-index:8;opacity:0">'
                  f'<img src="assets/blocky/expr_{e}_tarjeta.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%"/></div>')
     return html

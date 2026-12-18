@@ -106,7 +106,7 @@ def html_portada_foto(ep, carpeta):
             return f"file:///{adir}/fondos/{os.path.basename(n)}", 0.5
         e = ep["escenas"][n - 1]; p = e["props"]
         return f"file:///{adir}/fondos/{os.path.basename(p['imagen'])}", p.get("foco_x", 0.5)
-    partes = []
+    partes, agua = [], ""
     modo = cfg.get("modo", "antes_despues")
     iw, ih = cfg.get("img_wh", [1307, 1139])
     if modo == "detalle":                            # acercamiento real del detalle del tema, a sangre
@@ -130,6 +130,9 @@ def html_portada_foto(ep, carpeta):
         if "xray" in e2.get("estado", []):
             vis += "#pt-forro{opacity:.22 !important}"
         partes.append(f'<style>{vis}</style><svg id="papel" viewBox="0 0 {W} {H}">{svg2}</svg>')
+        if e2.get("agua_frente"):
+            agua = (f'<div style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:{e2["agua_frente"] + 40}px;z-index:5;'
+                    f'background:linear-gradient(#60b8f7ee,#1d6fb8f2);border-top:12px solid #bfdbfe;border-radius:40px 40px 0 0"></div>')
     elif cfg.get("antes") and cfg.get("despues"):
         for i, (n, rot, col) in enumerate(((cfg["antes"], "ANTES", "#dc2626"), (cfg["despues"], "DESPUÉS", "#16a34a"))):
             src, fx = foto(n)
@@ -181,12 +184,13 @@ def html_portada_foto(ep, carpeta):
 .ln.am{{color:#facc15}}
 #sello{{position:absolute;left:50%;transform:translateX(-50%) rotate(-2deg);top:{cfg.get("y_sello", 1520)}px;z-index:6;background:#facc15;color:#111827;
   font-family:Montserrat,sans-serif;font-weight:900;font-size:54px;padding:10px 36px;border-radius:18px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.45)}}
-#busto{{position:absolute;right:-10px;top:{cfg.get("y_busto", 1080)}px;width:400px;z-index:5;filter:drop-shadow(0 14px 24px rgba(0,0,0,.55))}}
+#busto{{position:absolute;right:-10px;top:{cfg.get("y_busto", 1080)}px;width:{cfg.get("busto_w", 400)}px;z-index:5;filter:drop-shadow(0 14px 24px rgba(0,0,0,.55))}}
 #marca{{position:absolute;left:{mp["x"]}px;top:{mp["y"]}px;width:{mp["ancho"]}px;opacity:{mp["opacidad"]};z-index:9}}
 </style></head><body>
 {"".join(partes)}
 {'' if modo in ("plano", "escena2d") else '<div id="oscuro"></div>'}
 <img id="busto" src="{busto}">
+{agua}
 {cq}
 <div id="txt">{lineas}</div>
 {f'<div id="sello">{build.esc(sello)}</div>' if sello else ''}

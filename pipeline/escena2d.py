@@ -127,14 +127,18 @@ def cochera2d_svg(P, props):
              f'font-family="{FUENTE}" font-weight="900" font-size="120" text-anchor="middle">$$$</text></g>')
     s.append(f'<g id="{q("tache")}" opacity="0"><path d="M560,560 L700,700 M700,560 L560,700" stroke="{ROJO}" stroke-width="26" stroke-linecap="round"/></g>')
     s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M560,640 L620,700 L730,560" stroke="{VERDE}" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
-    for i, e in enumerate(props.get("etiquetas", [])):
-        s.append(_etiqueta(P, i, e))
     return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]))}">' + "".join(s) + "</g>"
 
 
 def cochera2d_over(P, props):
-    """Agua frente a Blocky (primer plano): sube desde abajo cuando la escena lo pide."""
-    return (f'<div id="{P}agua_frente" style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:0;z-index:8;opacity:0;'
+    """Agua frente a Blocky (primer plano) y etiquetas grandes en coordenadas de pantalla (no las corta el zoom)."""
+    et = ""
+    for i, e in enumerate(props.get("etiquetas", [])):
+        col = e.get("color", AMAR); txt = TINTA if col in (AMAR, VERDE, CYAN, BLANCO) else BLANCO; tam = e.get("tam", 48)
+        et += (f'<div id="{P}et{i}" style="position:absolute;left:{e.get("x", 540) - 540}px;width:1080px;top:{e["y"] - tam}px;text-align:center;'
+               f'z-index:6;opacity:0"><span style="display:inline-block;background:{col};color:{txt};font-family:{FUENTE};font-weight:900;'
+               f'font-size:{tam}px;padding:6px 26px;border-radius:16px;border:6px solid {TINTA};box-shadow:0 10px 26px rgba(0,0,0,.45)">{escape(e["texto"])}</span></div>')
+    return et + (f'<div id="{P}agua_frente" style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:0;z-index:8;opacity:0;'
             f'background:linear-gradient(#60b8f7ee,#1d6fb8f2);border-top:10px solid #bfdbfe;border-radius:40px 40px 0 0"></div>')
 
 
