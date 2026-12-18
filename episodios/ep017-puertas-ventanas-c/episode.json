@@ -1,0 +1,1214 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep017c",
+ "slug": "puertas-ventanas-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Agrandaste la ventana y el muro se rajó",
+ "tema": "¿Cómo agrandar o instalar puertas y ventanas sin dañar el muro? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡GRIETA EN",
+   "DIAGONAL!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PUERTAS Y VENTANAS",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E17_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "v_marco",
+    "grieta_v",
+    "v_manchas"
+   ],
+   "centro_y": 980,
+   "vista": [
+    407,
+    700,
+    1.6
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Solución conceptual: en muros de carga, el cerramiento (dala/dintel) y los castillos de un vano nuevo los define el cálculo; NTC Mampostería pide refuerzo en los bordes de aberturas [VERIFICAR dimensiones].",
+  "Apoyo del cerramiento de 15–20 cm por lado: práctica común [VERIFICAR según claro y cálculo].",
+  "Apuntalar antes de abrir un vano en muro de carga (práctica de seguridad).",
+  "Repisón con pendiente hacia afuera y gotero, y sello perimetral entre marco y muro (práctica común). Cambiar vanos de fachada puede requerir permiso [VERIFICAR municipio].",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "ventanas",
+  "puertas",
+  "vano",
+  "cerramiento",
+  "dintel",
+  "castillos",
+  "gotero",
+  "remodelación"
+ ],
+ "publicacion": {
+  "titulo": "Agrandaste la ventana y el muro se rajó",
+  "titulo_tt": "Ventana más grande sin grietas: cerramiento + 20 cm",
+  "titulo_fb": "Antes de agrandar una ventana, ponle cerramiento",
+  "descripcion": "Marcas y apuntalas, cerramiento que apoye unos 20 cm de cada lado, castillos si el vano es grande, marco a plomo con sello y repisón con gotero.\n¿Qué vano vas a abrir?",
+  "comentario_fijado": "Si vas a agrandar una ventana o puerta: apuntala, pon cerramiento con apoyo de cada lado, castillos si el vano es grande, y un repisón con pendiente y gotero. En muro de carga, que lo revise un profesional. ¿Qué vano vas a abrir? 👇",
+  "hashtags": [
+   "#ventanas",
+   "#puertas",
+   "#remodelacion",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu ventana nueva le va a rajar el muro.",
+   "gancho_texto": [
+    "¡TE RAJA",
+    "EL MURO!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡Error! Agrandaste la ventana y el muro se rajó en diagonal.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_marco"
+    ],
+    "anim": [
+     {
+      "que": "grieta_v",
+      "en": "palabra:rajó",
+      "como": "dibuja"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:diagonal",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "gancho_texto": [
+    "¡GRIETA EN",
+    "DIAGONAL!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No es la ventana: es lo que falta arriba de ella. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_marco",
+     "grieta_v"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:arriba",
+      "vista": [
+       407,
+       600,
+       2.2
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       700,
+       1.0
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA VENTANA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:ventana",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "FALTA LO DE ARRIBA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:arriba",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:ventana",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:arriba",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "El muro de arriba pesa y busca dónde apoyarse.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_hueco"
+    ],
+    "anim": [
+     {
+      "que": "v_cargas",
+      "en": "palabra:pesa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL PESO BAJA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pesa",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:pesa",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:apoyarse",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Sin apoyo, se abre en diagonal desde las esquinas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_hueco",
+     "v_cargas"
+    ],
+    "anim": [
+     {
+      "que": "grieta_v",
+      "en": "palabra:diagonal",
+      "como": "dibuja"
+     }
+    ],
+    "vista": [
+     540,
+     620,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DESDE LAS ESQUINAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:esquinas",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:diagonal",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:esquinas",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cómo se abre bien un vano? En cuatro pasos.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuatro",
+      "vista": [
+       407,
+       700,
+       1.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 PASOS",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuatro",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:vano",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:pasos",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Uno: marcas el vano nuevo y apuntalas antes de cortar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "v_vano",
+      "en": "palabra:marcas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · MARCA Y APUNTALA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:marcas",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:cortar",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Dos: un cerramiento de concreto arriba del vano.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_hueco"
+    ],
+    "anim": [
+     {
+      "que": "v_cerramiento",
+      "en": "palabra:cerramiento",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     640,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · CERRAMIENTO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:cerramiento",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:vano",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Tres: castillos a los lados si el vano es grande.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_hueco",
+     "v_cerramiento"
+    ],
+    "anim": [
+     {
+      "que": "v_castillos",
+      "en": "palabra:castillos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · CASTILLOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:castillos",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:grande",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Cuatro: el marco a plomo y nivel, con sello alrededor.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos"
+    ],
+    "anim": [
+     {
+      "que": "v_marco",
+      "en": "palabra:marco",
+      "como": "aparece"
+     },
+     {
+      "que": "v_plomo",
+      "en": "palabra:plomo",
+      "como": "aparece"
+     },
+     {
+      "que": "v_sello",
+      "en": "palabra:sello",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "4 · PLOMO + SELLO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:marco",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Abajo, un repisón con pendiente y gotero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello"
+    ],
+    "anim": [
+     {
+      "que": "v_detalle",
+      "en": "palabra:repisón",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     360,
+     2.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:pendiente",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:gotero",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un repisón con su gotero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E17_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:gotero",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cuánto debe apoyar el cerramiento? Un número: veinte.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:veinte",
+      "vista": [
+       407,
+       600,
+       2.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "20 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:veinte",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:apoyar",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:veinte",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Veinte centímetros de apoyo de cada lado del vano.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello"
+    ],
+    "anim": [
+     {
+      "que": "v_cota_apoyo",
+      "en": "palabra:apoyo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     600,
+     2.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:cada",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:vano",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Así el peso se va a los lados y no a tu ventana.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello",
+     "v_cota_apoyo"
+    ],
+    "anim": [
+     {
+      "que": "v_cargas",
+      "en": "palabra:peso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL PESO SE VA A LOS LADOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:lados",
+      "color": "#22c55e",
+      "tam": 44
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:lados",
+     "hacer": "abrir_brazos"
+    },
+    {
+     "en": "palabra:ventana",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Y en la puerta, lo mismo: cerramiento arriba.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello"
+    ],
+    "anim": [
+     {
+      "que": "v_cerr_puerta",
+      "en": "palabra:cerramiento",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     170,
+     700,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "PUERTA = LO MISMO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:mismo",
+      "color": "#ffffff",
+      "tam": 52
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:puerta",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:arriba",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si cortas el muro sin cerramiento...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_hueco"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:cerramiento",
+      "vista": [
+       407,
+       620,
+       2.0
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:cerramiento",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: grietas en diagonal y la ventana ya no cierra.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_marco"
+    ],
+    "anim": [
+     {
+      "que": "grieta_v",
+      "en": "palabra:grietas",
+      "como": "dibuja"
+     },
+     {
+      "que": "v_agua",
+      "en": "palabra:cierra",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     760,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "GRIETAS + FILTRACIÓN",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cierra",
+      "color": "#ef4444",
+      "tam": 48
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:grietas",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:cierra",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Quitas la ventana, demueles y vuelves a hacer el vano.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_marco",
+     "grieta_v",
+     "v_agua",
+     "v_manchas"
+    ],
+    "anim": [
+     {
+      "que": "v_marco",
+      "en": "palabra:Quitas",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:vano",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Quitas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:vano",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Quitas",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Primero el cerramiento, luego la ventana.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_cerramiento",
+     "v_castillos",
+     "v_marco",
+     "v_sello"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:ventana",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "CERRAMIENTO PRIMERO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Primero",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: ventana grande y el muro sin grietas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E17_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E17_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de cortar, mándaselo a quien va a cambiar ventanas. ¿Qué vano vas a abrir?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "v_marco",
+     "grieta_v",
+     "v_manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ VANO VAS A ABRIR?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "abrir o agrandar el vano de una ventana o puerta",
+  "problema": "el muro se raja en diagonal desde las esquinas de la ventana",
+  "culpable": "no es la ventana: falta el cerramiento que cargue el muro de arriba",
+  "regla": "marcar y apuntalar, cerramiento, castillos si el vano es grande, marco a plomo con sello, repisón con pendiente y gotero",
+  "numero": "el cerramiento apoya 20 cm de cada lado del vano",
+  "error": "cortar sin cerramiento: grietas, filtración; quitar la ventana, demoler y rehacer el vano",
+  "identidad": "quien va a cambiar o agrandar ventanas y puertas",
+  "cta": "guárdalo antes de cortar · mándaselo a quien va a cambiar ventanas · ¿qué vano vas a abrir?",
+  "primer_frame": "Blocky asustado; fachada con una ventana grande nueva y grietas diagonales desde sus esquinas; texto «¡GRIETA EN DIAGONAL!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se abre bien un vano?» (~16 s)",
+  "«Cuatro: plomo y sello» mini-payoff (~33 s)",
+  "«¿Cuánto debe apoyar?» (~45 s)",
+  "«Pero si cortas sin cerramiento…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Qué ventana conviene en Monterrey (aluminio, PVC, doble vidrio) → video aparte.",
+  "Cómo se apuntala un muro → parte 2.",
+  "Muro de carga vs muro divisorio → otro video."
+ ]
+}

@@ -1,0 +1,1330 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep022c",
+ "slug": "techumbre-pesada-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu techumbre está colgada de un taquete",
+ "tema": "¿Cómo soportar una techumbre pesada en la cochera? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡COLGADA DE",
+   "UN TAQUETE!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "TECHUMBRE PESADA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E22b_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "auto",
+    "techo_caido",
+    "poste_firme",
+    "block_hueco",
+    "anclas_mal",
+    "golpe_auto"
+   ],
+   "centro_y": 980,
+   "vista": [
+    420,
+    640,
+    1.65
+   ],
+   "desnivel": 0.15,
+   "rotulo": false,
+   "auto_x": 0.45
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Solución conceptual: perfiles, anclas y zapatas los define el cálculo estructural de un profesional.",
+  "Peso de losacero con capa de concreto de ~6 cm: del orden de 200–250 kg/m² de peso propio [VERIFICAR con el fabricante]; 15 m² ≈ 3–3.75 t.",
+  "Los taquetes de expansión en block hueco no son para cargas estructurales; las anclas van a elementos de concreto (dala, castillo) o con anclaje químico según cálculo [VERIFICAR ficha técnica].",
+  "Postes y techo dentro del predio; la bajada de agua pluvial no descarga sobre la banqueta (reglamentos municipales) [VERIFICAR municipio] (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "techumbre",
+  "cochera",
+  "losacero",
+  "poste",
+  "anclas",
+  "dala",
+  "castillo",
+  "construcción"
+ ],
+ "publicacion": {
+  "titulo": "Tu techumbre está colgada de un taquete",
+  "titulo_tt": "Techumbre pesada en la cochera: 4 reglas",
+  "titulo_fb": "Una techumbre de losacero pesa unas 3 toneladas: así se apoya",
+  "descripcion": "Poste con dado y zapata, anclas a la dala o al castillo (no al block hueco), vigas calculadas y todo dentro de tu terreno, también el agua.\n¿De qué es la tuya?",
+  "comentario_fijado": "Una techumbre pesada no se cuelga de taquetes en block hueco: anclas a la dala o castillo, postes con su dado y zapata, y perfiles calculados por un profesional. El techo y su agua, dentro de tu terreno. ¿De qué es la tuya? 👇",
+  "hashtags": [
+   "#techumbre",
+   "#cochera",
+   "#losacero",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu techumbre se va a caer sobre tu carro.",
+   "gancho_texto": [
+    "¡SOBRE",
+    "TU CARRO!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:carro",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Tu techumbre está colgada de un taquete.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "techo",
+     "poste_firme",
+     "anclas_mal",
+     "block_hueco"
+    ],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:taquete",
+      "vista": [
+       170,
+       640,
+       3.2
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:taquete",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "gancho_texto": [
+    "¡COLGADA DE",
+    "UN TAQUETE!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el techo: es dónde lo apoyaste. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "techo",
+     "poste_firme",
+     "anclas_mal",
+     "block_hueco"
+    ],
+    "anim": [],
+    "vista": [
+     170,
+     600,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       480,
+       640,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL TECHO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:techo",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES DÓNDE LO APOYASTE",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:apoyaste",
+      "color": "#facc15",
+      "tam": 46
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:techo",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:apoyaste",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "El block es hueco: el taquete muerde casi nada.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "techo",
+     "anclas_mal"
+    ],
+    "anim": [
+     {
+      "que": "block_hueco",
+      "en": "palabra:hueco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     150,
+     700,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "BLOCK HUECO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:hueco",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:hueco",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:nada",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Y el poste está parado sobre el firme, sin zapata.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "techo",
+     "auto",
+     "anclas_mal"
+    ],
+    "anim": [
+     {
+      "que": "poste_firme",
+      "en": "palabra:poste",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     780,
+     930,
+     2.88
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIN ZAPATA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:zapata",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:poste",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:zapata",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cómo se apoya bien? Con cuatro reglas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuatro",
+      "vista": [
+       480,
+       700,
+       2.08
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 REGLAS",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuatro",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:apoya",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:reglas",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: el poste lleva su dado y su zapata.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "dado_t",
+      "en": "palabra:dado",
+      "como": "aparece"
+     },
+     {
+      "que": "poste",
+      "en": "palabra:poste",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     780,
+     930,
+     2.88
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · DADO + ZAPATA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:poste",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:zapata",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: del lado de la casa, anclas a la dala o al castillo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste"
+    ],
+    "anim": [
+     {
+      "que": "anclas_ok",
+      "en": "palabra:anclas",
+      "como": "aparece"
+     },
+     {
+      "que": "dala_casa",
+      "en": "palabra:dala",
+      "como": "aparece"
+     },
+     {
+      "que": "castillo_casa",
+      "en": "palabra:castillo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     170,
+     600,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · ANCLAS EN LA DALA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:anclas",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:castillo",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Tres: vigas de acero calculadas, de poste a muro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok"
+    ],
+    "anim": [
+     {
+      "que": "techo",
+      "en": "palabra:vigas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · VIGAS CALCULADAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:vigas",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Cuatro: el techo y su agua terminan dentro de tu terreno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo"
+    ],
+    "anim": [
+     {
+      "que": "agua_techo",
+      "en": "palabra:agua",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     850,
+     640,
+     2.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "4 · DENTRO DE TU TERRENO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#22c55e",
+      "tam": 46
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:terreno",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Si se sale, el agua le cae al que pasa por la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo"
+    ],
+    "anim": [
+     {
+      "que": "techo_fuera",
+      "en": "palabra:sale",
+      "como": "aparece"
+     },
+     {
+      "que": "agua_banq",
+      "en": "palabra:cae",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     850,
+     640,
+     2.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:sale",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un poste bien anclado a su dado.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E22_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:dado",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto pesa una techumbre así? Un número: tres.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo",
+     "auto"
+    ],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:tres",
+      "vista": [
+       480,
+       600,
+       2.08
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 160
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:pesa",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:tres",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Quince metros de losacero pesan unas tres toneladas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo",
+     "auto"
+    ],
+    "anim": [
+     {
+      "que": "cargas_t",
+      "en": "palabra:pesan",
+      "como": "aparece"
+     },
+     {
+      "que": "cota_peso",
+      "en": "palabra:toneladas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "15 m² × 200 kg",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Quince",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:metros",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:toneladas",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Tres toneladas encima de tu carro, todos los días.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo",
+     "auto",
+     "cota_peso"
+    ],
+    "anim": [],
+    "vista": [
+     400,
+     700,
+     2.08
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ENCIMA DE TU CARRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:carro",
+      "color": "#ef4444",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:carro",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:días",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Por eso el poste y las anclas los define un cálculo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo",
+     "cargas_t"
+    ],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "POSTE + ANCLAS = CÁLCULO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cálculo",
+      "color": "#ffffff",
+      "tam": 46
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:anclas",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:cálculo",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si la cuelgas de taquetes...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "techo",
+     "poste_firme",
+     "anclas_mal",
+     "block_hueco"
+    ],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:taquetes",
+      "vista": [
+       170,
+       640,
+       3.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:taquetes",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: se botan las anclas y la techumbre cae.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "techo",
+     "poste_firme",
+     "anclas_mal",
+     "block_hueco"
+    ],
+    "anim": [
+     {
+      "que": "techo",
+      "en": "palabra:anclas",
+      "como": "oculta"
+     },
+     {
+      "que": "anclas_mal",
+      "en": "palabra:anclas",
+      "como": "oculta"
+     },
+     {
+      "que": "techo_caido",
+      "en": "palabra:anclas",
+      "como": "aparece"
+     },
+     {
+      "que": "golpe_auto",
+      "en": "palabra:cae",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SE BOTAN LAS ANCLAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:botan",
+      "color": "#ef4444",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:botan",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:cae",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Pagas el carro, la techumbre y hacerla otra vez.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "poste_firme",
+     "block_hueco",
+     "techo_caido",
+     "golpe_auto"
+    ],
+    "anim": [
+     {
+      "que": "dinero",
+      "en": "palabra:otra",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:carro",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:vez",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Pagas",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Dado, zapata y anclas en la dala.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "dado_t",
+     "poste",
+     "dala_casa",
+     "castillo_casa",
+     "anclas_ok",
+     "techo"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:dala",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DADO + ANCLAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dado",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:dala",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: techumbre firme y el carro a salvo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E22b_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E22b_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de techar, mándaselo a quien tiene techumbre. ¿De qué es la tuya?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "auto",
+     "techo",
+     "poste_firme",
+     "anclas_mal",
+     "block_hueco"
+    ],
+    "anim": [],
+    "vista": [
+     480,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "auto_x": 0.45
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:De"
+    },
+    {
+     "en": "palabra:De",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿DE QUÉ ES LA TUYA?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:De",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "techumbre pesada (losacero) sobre la cochera: dónde se apoya",
+  "problema": "la techumbre se viene abajo sobre el carro",
+  "culpable": "no es el techo: es dónde lo apoyaste (taquetes en block hueco, poste sin zapata)",
+  "regla": "poste con dado y zapata, anclas en dala o castillo, vigas calculadas, techo y agua dentro del terreno",
+  "numero": "15 m² de losacero ≈ 3 toneladas",
+  "error": "colgarla de taquetes: se botan las anclas y cae sobre el carro",
+  "identidad": "quien quiere techar su cochera",
+  "cta": "guárdalo antes de techar · mándaselo a quien tiene techumbre · ¿de qué es la tuya?",
+  "primer_frame": "Blocky asustado; techumbre de losacero colgada del muro con taquetes en block hueco y un poste sobre el firme, carro debajo"
+ },
+ "reganchos_c": [
+  "«¿Cómo se apoya bien?» (~16 s)",
+  "«Cuatro: dentro de tu terreno» mini-payoff (~34 s)",
+  "«¿Cuánto pesa?» (~45 s)",
+  "«Pero si lo cuelgas de taquetes…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Anclas químicas vs de expansión → video aparte.",
+  "Pendiente y bajada de agua de una techumbre → parte 2.",
+  "Techumbre ligera vs pesada: cuál te conviene → otro video."
+ ]
+}

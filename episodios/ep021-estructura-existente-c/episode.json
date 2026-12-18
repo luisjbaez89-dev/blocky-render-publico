@@ -1,0 +1,1283 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep021c",
+ "slug": "estructura-existente-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu casa no sabe que le vas a subir otro piso",
+ "tema": "¿Cómo saber si la estructura de tu casa aguanta una ampliación hacia arriba? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE RAJÓ",
+   "LA CASA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "AMPLIAR HACIA ARRIBA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E21_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "piso_arriba_hecho",
+    "grietas_casa",
+    "flecha_losa"
+   ],
+   "centro_y": 980,
+   "vista": [
+    -30,
+    620,
+    1.5
+   ],
+   "desnivel": 0.15,
+   "rotulo": false,
+   "lp_txt_h": 7.0
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Solución conceptual: si la estructura existente aguanta y cómo reforzarla lo decide un dictamen estructural de un profesional, con licencia.",
+  "Peso de un piso nuevo: losa maciza de 10 cm ≈ 240 kg/m², más muros, acabados y carga viva (NTC Criterios y Acciones: 170 kg/m² en vivienda) → del orden de 700–900 kg/m²; 12 m² ≈ 8–11 t [VERIFICAR con el cálculo].",
+  "Cala: excavación de exploración junto al cimiento para ver su tipo, ancho y profundidad (práctica común).",
+  "Ampliar un nivel requiere licencia de construcción y, según el municipio, responsiva de un DRO o corresponsable estructural [VERIFICAR municipio].",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "ampliación",
+  "segundo piso",
+  "estructura",
+  "cimiento",
+  "castillos",
+  "dala",
+  "dictamen",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu casa no sabe que le vas a subir otro piso",
+  "titulo_tt": "Antes de subir otro piso: 4 revisiones",
+  "titulo_fb": "Antes de construir arriba, revisa lo que ya tienes abajo",
+  "descripcion": "Planos y castillos, una cala junto al cimiento, la losa (espesor y si ya cuelga) y el dictamen de un ingeniero. Un cuarto de 3 × 4 pesa unas 10 toneladas.\n¿Cuántos pisos tiene la tuya?",
+  "comentario_fijado": "Antes de subir otro piso: revisa planos, castillos y dalas; haz una cala junto al cimiento; mide la losa; y pide un dictamen estructural. Con eso decides si subes así o refuerzas primero. Y con licencia. ¿Cuántos pisos tiene la tuya? 👇",
+  "hashtags": [
+   "#segundopiso",
+   "#ampliacion",
+   "#estructura",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Le subiste un piso a tu casa sin revisarla.",
+   "gancho_texto": [
+    "¡SIN",
+    "REVISAR!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:revisarla",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Subiste otro piso y tu casa se rajó.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho"
+    ],
+    "anim": [
+     {
+      "que": "grietas_casa",
+      "en": "palabra:rajó",
+      "como": "dibuja"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:casa",
+      "vista": [
+       -80,
+       600,
+       2.24
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:rajó",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡SE RAJÓ",
+    "LA CASA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el piso nuevo: es que nadie revisó lo de abajo. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho",
+     "grietas_casa"
+    ],
+    "anim": [],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:abajo",
+      "vista": [
+       30,
+       960,
+       2.56
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       -30,
+       640,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL PISO NUEVO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:nuevo",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "NADIE REVISÓ LO DE ABAJO",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:abajo",
+      "color": "#facc15",
+      "tam": 44
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:nuevo",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:abajo",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Tu casa se hizo para cargar un solo techo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "dala_casa",
+      "en": "palabra:cargar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 SOLO TECHO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:techo",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:casa",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:techo",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Y el piso nuevo pesa sobre muros y cimiento.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho",
+     "cimiento_casa"
+    ],
+    "anim": [
+     {
+      "que": "cargas_casa",
+      "en": "palabra:pesa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TODO BAJA AL CIMIENTO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cimiento",
+      "color": "#ef4444",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:pesa",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:cimiento",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Qué revisas antes de subir? Cuatro cosas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:Cuatro",
+      "vista": [
+       -30,
+       700,
+       1.92
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 REVISIONES",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:revisas",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:Cuatro",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: los planos, o qué castillos y dalas tiene.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "castillo_casa",
+      "en": "palabra:castillos",
+      "como": "aparece"
+     },
+     {
+      "que": "dala_casa",
+      "en": "palabra:dalas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · PLANOS Y CASTILLOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:planos",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:castillos",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: una cala junto al cimiento, para ver cómo es.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa"
+    ],
+    "anim": [
+     {
+      "que": "cala",
+      "en": "palabra:cala",
+      "como": "aparece"
+     },
+     {
+      "que": "cimiento_casa",
+      "en": "palabra:ver",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     30,
+     1000,
+     3.04
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · CALA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cala",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:ver",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Tres: mides la losa, su espesor y si ya cuelga.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa"
+    ],
+    "anim": [
+     {
+      "que": "losa_perfora",
+      "en": "palabra:espesor",
+      "como": "aparece"
+     },
+     {
+      "que": "flecha_losa",
+      "en": "palabra:cuelga",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -150,
+     540,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · LOSA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:espesor",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:cuelga",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Cuatro: un ingeniero junta todo y firma un dictamen.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa",
+     "cimiento_casa",
+     "cala"
+    ],
+    "anim": [
+     {
+      "que": "dictamen",
+      "en": "palabra:dictamen",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "4 · DICTAMEN",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:ingeniero",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:dictamen",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Y el dictamen te dice si subes así o refuerzas primero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa",
+     "cimiento_casa"
+    ],
+    "anim": [
+     {
+      "que": "refuerzo",
+      "en": "palabra:refuerzas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:subes",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:primero",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una cala junto al cimiento.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E21_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cimiento",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto pesa un piso nuevo? Un número: diez.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba"
+    ],
+    "anim": [],
+    "vista": [
+     -30,
+     500,
+     1.44
+    ],
+    "camara": [
+     {
+      "en": "palabra:diez",
+      "vista": [
+       -30,
+       520,
+       2.08
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "10",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:diez",
+      "color": "#facc15",
+      "tam": 160
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:pesa",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:diez",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Un cuarto de tres por cuatro pesa unas diez toneladas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho"
+    ],
+    "anim": [
+     {
+      "que": "cargas_casa",
+      "en": "palabra:pesa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     500,
+     1.44
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "≈ 10 TONELADAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:toneladas",
+      "color": "#ffffff",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuarto",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:toneladas",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Muros, losa, muebles y gente: todo baja a tu cimiento.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho",
+     "cargas_casa",
+     "cimiento_casa"
+    ],
+    "anim": [],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TODO BAJA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:baja",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:gente",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:cimiento",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Por eso el cimiento se revisa antes, no después.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa",
+     "cimiento_casa",
+     "cala"
+    ],
+    "anim": [
+     {
+      "que": "cota_cim",
+      "en": "palabra:revisa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     30,
+     1000,
+     3.04
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ANTES, NO DESPUÉS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:antes",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:antes",
+     "hacer": "pulgar_arriba"
+    },
+    {
+     "en": "palabra:después",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si subes sin revisar...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba"
+    ],
+    "anim": [],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:revisar",
+      "vista": [
+       -30,
+       560,
+       1.92
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:revisar",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: grietas en los muros y puertas que ya no cierran.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho"
+    ],
+    "anim": [
+     {
+      "que": "grietas_casa",
+      "en": "palabra:grietas",
+      "como": "dibuja"
+     },
+     {
+      "que": "flecha_losa",
+      "en": "palabra:puertas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "GRIETAS EN DIAGONAL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:grietas",
+      "color": "#ef4444",
+      "tam": 48
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:grietas",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:cierran",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Refuerzas con la casa habitada, o demueles lo nuevo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho",
+     "grietas_casa",
+     "flecha_losa"
+    ],
+    "anim": [
+     {
+      "que": "piso_arriba_hecho",
+      "en": "palabra:Refuerzas",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:demueles",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Refuerzas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:demueles",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Refuerzas",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Primero el dictamen, después el piso.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "castillo_casa",
+     "dala_casa",
+     "cimiento_casa",
+     "refuerzo"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:piso",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DICTAMEN + PERMISO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dictamen",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: dos pisos y la casa sin grietas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E21_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E21_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de subir, mándaselo a quien quiere crecer su casa. ¿Cuántos pisos tiene la tuya?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "piso_arriba_hecho",
+     "grietas_casa"
+    ],
+    "anim": [],
+    "vista": [
+     -30,
+     640,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "rotulo": false,
+    "lp_txt_h": 7.0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Cuántos"
+    },
+    {
+     "en": "palabra:Cuántos",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTOS PISOS?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Cuántos",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "revisar la estructura existente antes de construir un piso arriba",
+  "problema": "subes otro piso y la casa de abajo se raja",
+  "culpable": "no es el piso nuevo: nadie revisó lo de abajo",
+  "regla": "planos, cala junto al cimiento, losa revisada y dictamen de un ingeniero",
+  "numero": "un cuarto de 3 × 4 m pesa ≈ 10 toneladas",
+  "error": "subir sin revisar: grietas, puertas que no cierran; reforzar con la casa habitada o demoler lo nuevo",
+  "identidad": "quien quiere crecer su casa hacia arriba",
+  "cta": "guárdalo antes de subir · mándaselo a quien quiere crecer su casa · ¿cuántos pisos tiene la tuya?",
+  "primer_frame": "Blocky asustado; casa de un piso con un piso nuevo encima y grietas diagonales en los muros; texto «¡SE RAJÓ LA CASA!»"
+ },
+ "reganchos_c": [
+  "«¿Qué revisas antes de subir?» (~17 s)",
+  "«Cuatro: el dictamen» mini-payoff (~34 s)",
+  "«¿Cuánto pesa un piso nuevo?» (~46 s)",
+  "«Pero si subes sin revisar…» (~67 s)"
+ ],
+ "fuera_c": [
+  "Cómo se refuerza un castillo (encamisado) → video aparte.",
+  "Qué dice el dictamen y quién lo firma → parte 2.",
+  "Losa de vigueta y bovedilla vs maciza → otro video."
+ ]
+}
