@@ -1,0 +1,38 @@
+name: ejemplos-ia (casas de ejemplo con FLUX.2 klein en Cloudflare Workers AI)
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: "Archivo ejemplos/<lote>.json"
+        required: true
+      forzar:
+        type: boolean
+        description: "Regenerar aunque ya existan"
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: ejemplos-ia
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      LOTE: ${{ inputs.lote }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Generar
+        run: |
+          if [ "${{ inputs.forzar }}" = "true" ]; then python tools/ejemplos_ia.py "$LOTE" --forzar; else python tools/ejemplos_ia.py "$LOTE"; fi
+      - name: Guardar en el repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ASSETS/escenarios/EJEMPLOS
+          git diff --cached --quiet || { git commit -m "ejemplos-ia: $LOTE"; git pull --rebase -q; git push; }
