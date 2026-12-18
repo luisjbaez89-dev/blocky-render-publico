@@ -1,0 +1,23 @@
+{
+ "comun": "Photorealistic architectural photograph, eye level, three-quarter view from the public sidewalk of the front of a small Mexican social-housing house in Monterrey, Nuevo León, flat roof with a short parapet, the public concrete sidewalk and curb in the foreground stay flat, level and untouched, neighboring houses at the sides, clear blue sky, soft afternoon light, sharp, realistic materials. No people, no text, no letters, no logos, no watermark.",
+ "imagenes": [
+  {"id": "E20_despues", "semilla": 2001,
+   "prompt": "One-story house with a small front garden: a low raised concrete planter running along the front wall, filled with ornamental grasses, agaves and small shrubs, decorative gravel border, clean white wall without stains, warm wall lights, a narrow paved path to the door."},
+  {"id": "E20_antes", "editar": "E20_despues", "semilla": 2002,
+   "prompt": "replace the planter with a bare strip of wet muddy soil piled directly against the wall, dark damp stains and white salt efflorescence rising on the lower part of the wall, peeling paint, a few dry weeds, no lights."},
+  {"id": "E20_detalle", "solo": true, "semilla": 2003,
+   "prompt": "Close-up of a small raised concrete garden planter against a white house wall, ornamental grasses and succulents over dark soil, a layer of gravel visible at the cut-away side, a small orange drain pipe outlet at the bottom, dry clean wall, soft daylight, photorealistic."},
+  {"id": "E13_despues", "semilla": 1301,
+   "prompt": "Two-story house where a bedroom was built on top of the garage: concrete columns at the garage corners, a concrete slab over the garage, the upper room with a large window and white walls, a car parked in the garage, clean modern finish."},
+  {"id": "E13_antes", "editar": "E13_despues", "semilla": 1302,
+   "prompt": "remove the upper room: the garage has only a flat concrete slab roof with short vertical steel rebars sticking up from the top of each corner column, wrapped with plastic at the tips, no upper floor, the rest of the house one story."},
+  {"id": "E13_detalle", "solo": true, "semilla": 1303,
+   "prompt": "Close-up of the top of a reinforced concrete column at roof level of a house, four vertical steel rebars about half a meter long sticking out above the slab, their tips covered with plastic caps, blue sky, construction site in Mexico, photorealistic."},
+  {"id": "E15_despues", "solo": true, "semilla": 1501,
+   "prompt": "Photorealistic photograph of a small residential construction site in Mexico: a freshly cast square concrete isolated footing at the bottom of a shallow excavation, a reinforced concrete column stub rising from its center with vertical rebars, the concrete wet and dark from water curing, clean edges, daylight. No people, no text, no logos."},
+  {"id": "E15_antes", "solo": true, "semilla": 1502,
+   "prompt": "Photorealistic photograph of a shallow square excavation for a house footing in Mexico, a flat lean-concrete base layer at the bottom, a square steel rebar grid mat resting on small concrete spacer blocks above it, vertical column rebars tied with stirrups rising from the center, daylight. No people, no text, no logos."},
+  {"id": "E15_detalle", "solo": true, "semilla": 1503,
+   "prompt": "Close-up photorealistic photograph of a steel rebar grid mat for a concrete footing, resting on small square concrete spacer blocks over a smooth lean-concrete base, a few centimeters gap visible under the bars, daylight, construction site. No people, no text, no logos."}
+ ]
+}
