@@ -142,9 +142,9 @@ def cochera2d_over(P, props):
             f'background:linear-gradient(#60b8f7ee,#1d6fb8f2);border-top:10px solid #bfdbfe;border-radius:40px 40px 0 0"></div>')
 
 
-def _tr(v):
+def _tr(v, cy0=640):
     cx, cy, z = v
-    return f"translate({540 - z * cx:.1f} {640 - z * cy:.1f}) scale({z})"
+    return f"translate({540 - z * cx:.1f} {cy0 - z * cy:.1f}) scale({z})"
 
 
 def cochera2d_js(P, props, t_de, dur):
@@ -153,19 +153,20 @@ def cochera2d_js(P, props, t_de, dur):
     q = lambda i: f'"#{P}{i}"'
     estado = set(props.get("estado", []))
     v0 = props.get("vista", [540, 640, 1.0])
+    cy0 = props.get("centro_y", 640)                       # dónde cae en pantalla el centro de la vista
     empuje = props.get("empuje", 1.06)
     # cámara: parte de la vista de la escena y empuja despacio; movimientos extra en sus palabras
-    js.append(f'tl.set({q("w2")}, {{ attr: {{ transform: "{_tr(v0)}" }} }}, 0);')
+    js.append(f'tl.set({q("w2")}, {{ attr: {{ transform: "{_tr(v0, cy0)}" }} }}, 0);')
     marcas = [(0.0, v0)] + [(t_de(c["en"]), c["vista"]) for c in props.get("camara", [])]
     for k, (t, v) in enumerate(marcas):
         fin = marcas[k + 1][0] if k + 1 < len(marcas) else dur
         if k > 0:
-            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(v)}" }}, duration: 0.5, ease: "power3.inOut" }}, {t:.3f});')
+            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(v, cy0)}" }}, duration: 0.5, ease: "power3.inOut" }}, {t:.3f});')
             sfx.append(("whoosh-1", 0.15, t))
         vz = [v[0], v[1], v[2] * empuje]
         t1 = t + (0.5 if k > 0 else 0)
         if fin - t1 > 0.4:
-            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(vz)}" }}, duration: {fin - t1:.2f}, ease: "none" }}, {t1:.3f});')
+            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(vz, cy0)}" }}, duration: {fin - t1:.2f}, ease: "none" }}, {t1:.3f});')
     # estado inicial
     for e in OPCIONALES:
         if e in estado:
@@ -418,7 +419,7 @@ def fachada2d_svg(P, props):
              f'font-family="{FUENTE}" font-weight="900" font-size="150" text-anchor="middle">$$$</text></g>')
     s.append(f'<g id="{q("tache")}" opacity="0"><path d="M440,560 L640,760 M640,560 L440,760" stroke="{ROJO}" stroke-width="30" stroke-linecap="round"/></g>')
     s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M430,660 L510,740 L660,560" stroke="{VERDE}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
-    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]))}">' + "".join(s) + "</g>"
+    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
 
 
 MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg}

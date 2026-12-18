@@ -11,7 +11,7 @@
   "pista": "comical",
   "volumen": 0.07
  },
- "subs_top": 1090,
+ "subs_top": 1262,
  "duracion_min": 85,
  "id": "ep008c",
  "slug": "minimalista-c",
@@ -42,7 +42,8 @@
     540,
     720,
     1.25
-   ]
+   ],
+   "centro_y": 980
   },
   "block": {
    "x": 300,
@@ -105,7 +106,7 @@
    "texto": "¡No puede ser! Pintaste hace un año y ya se cae.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -135,7 +136,8 @@
      1.2
     ],
     "camara": [],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -164,10 +166,10 @@
   {
    "beat": "culpable",
    "mundo": "fachada2d",
-   "texto": "No fue la pintura barata: fue pintar encima. Al final, el error que te hace pagar dos veces.",
+   "texto": "No fue la pintura barata: fue pintar encima. Al final, el error que pagas dos veces.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -217,7 +219,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -239,10 +242,10 @@
   {
    "beat": "causa",
    "mundo": "fachada2d",
-   "texto": "Debajo había pintura floja, grietas finas y humedad del suelo.",
+   "texto": "Debajo había pintura floja, grietas y humedad.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -287,7 +290,8 @@
       "color": "#ffffff",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -308,7 +312,7 @@
    "texto": "Lo nuevo se pega a lo flojo, y se cae junto.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -342,7 +346,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -362,7 +367,7 @@
    "texto": "¿Minimalista es caro? No. Minimalista es quitar.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -414,7 +419,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -435,7 +441,7 @@
    "texto": "Paso uno: fuera protección vieja, cables y colores.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -487,7 +493,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -505,10 +512,10 @@
   {
    "beat": "minipayoff",
    "mundo": "fachada2d",
-   "texto": "Lo que no aporta, estorba. Y quitarlo no cuesta nada.",
+   "texto": "Lo que no aporta, estorba. Y quitarlo cuesta cero.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -541,7 +548,8 @@
       "color": "#22c55e",
       "tam": 64
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -549,7 +557,7 @@
      "hacer": "negar"
     },
     {
-     "en": "palabra:nada",
+     "en": "palabra:cero",
      "hacer": "pulgar_arriba"
     }
    ],
@@ -561,7 +569,7 @@
    "texto": "Paso dos: raspa lo flojo, resana y deja secar.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -610,7 +618,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -631,7 +640,7 @@
    "texto": "Ya está firme. Ahora sí: sellador.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -667,7 +676,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -683,7 +693,7 @@
    "texto": "Paso tres: blanco liso, pretil oscuro y madera en una franja.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -722,7 +732,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -738,7 +749,7 @@
    "texto": "Puerta y herrería, del mismo oscuro.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -767,7 +778,7 @@
    "texto": "¿Y cuánta pintura compras? Aquí va el número.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -799,7 +810,8 @@
       "color": "#facc15",
       "tam": 64
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -819,7 +831,7 @@
    "texto": "Dos manos de pintura, siempre sobre el sellador seco.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -842,7 +854,8 @@
       "color": "#facc15",
       "tam": 110
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -859,7 +872,7 @@
    "texto": "Un frente de seis por tres: dieciocho metros cuadrados.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -891,7 +904,8 @@
       "color": "#22c55e",
       "tam": 100
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -912,7 +926,7 @@
    "texto": "Por dos manos, entre lo que rinde la lata, y compras lo justo.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -935,7 +949,8 @@
       "color": "#ffffff",
       "tam": 46
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -955,7 +970,7 @@
    "texto": "Pero si te saltas el paso dos...",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -987,7 +1002,8 @@
       "color": "#ef4444",
       "tam": 60
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1010,7 +1026,7 @@
    "texto": "Error caro: pintar sobre lo flojo. Se ve bien un mes.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1040,7 +1056,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1060,7 +1077,7 @@
    "texto": "Luego se ampolla, se cae, y pagas pintura y mano de obra otra vez.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1106,7 +1123,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1137,7 +1155,7 @@
    "texto": "Así quedó: limpio, claro y sin gastar de más.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1170,7 +1188,7 @@
    "texto": "Guárdalo antes de pintar, mándaselo a quien va a remodelar. ¿Qué le quitarías primero?",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1186,7 +1204,8 @@
      1.2
     ],
     "camara": [],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1194,7 +1213,7 @@
      "hacer": "cta",
      "tipo": "guardar",
      "texto": "GUÁRDALO",
-     "y": 1180,
+     "y": 1120,
      "hasta": "palabra:mándaselo"
     },
     {
@@ -1202,7 +1221,7 @@
      "hacer": "cta",
      "tipo": "compartir",
      "texto": "MÁNDASELO",
-     "y": 1180,
+     "y": 1120,
      "hasta": "palabra:Qué"
     },
     {
@@ -1210,7 +1229,7 @@
      "hacer": "cta",
      "tipo": "comentar",
      "texto": "¿QUÉ QUITARÍAS?",
-     "y": 1180
+     "y": 1120
     },
     {
      "en": "palabra:Qué",

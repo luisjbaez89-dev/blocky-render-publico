@@ -11,7 +11,7 @@
   "pista": "comical",
   "volumen": 0.07
  },
- "subs_top": 1090,
+ "subs_top": 1262,
  "duracion_min": 85,
  "id": "ep009c",
  "slug": "modernizar-c",
@@ -42,7 +42,8 @@
     540,
     720,
     1.25
-   ]
+   ],
+   "centro_y": 980
   },
   "block": {
    "x": 300,
@@ -107,7 +108,7 @@
    "texto": "¡Cuidado! Agrandaste la ventana y se rajó el muro.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -138,7 +139,8 @@
      1.25
     ],
     "camara": [],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -167,10 +169,10 @@
   {
    "beat": "culpable",
    "mundo": "fachada2d",
-   "texto": "No fue el albañil: fue cortar estructura. Al final, cómo modernizar sin tocarla.",
+   "texto": "No fue el albañil: fue cortar estructura. Hoy, modernizar sin tocarla.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -220,7 +222,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -242,10 +245,10 @@
   {
    "beat": "causa",
    "mundo": "fachada2d",
-   "texto": "El muro carga la losa, y el hueco de la ventana ya está calculado.",
+   "texto": "El muro carga la losa; el hueco ya está calculado.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -285,7 +288,8 @@
       "color": "#ef4444",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -306,7 +310,7 @@
    "texto": "Si lo agrandas, la carga busca salida: grietas.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -341,7 +345,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -358,10 +363,10 @@
   {
    "beat": "regancho",
    "mundo": "fachada2d",
-   "texto": "¿Entonces no se puede modernizar? Sí, y sin tocarla.",
+   "texto": "¿No se puede modernizar? Sí, sin tocarla.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -402,7 +407,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -422,7 +428,7 @@
    "texto": "Paso uno: prepara. Andamio firme, raspa y resana.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -476,7 +482,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -490,10 +497,10 @@
   {
    "beat": "paso",
    "mundo": "fachada2d",
-   "texto": "Paso dos: instalaciones antes de acabados. Poliducto para la luz.",
+   "texto": "Paso dos: poliducto para la luz, antes de acabar.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -504,7 +511,7 @@
     "anim": [
      {
       "que": "poliducto",
-      "en": "palabra:Poliducto",
+      "en": "palabra:poliducto",
       "como": "aparece"
      }
     ],
@@ -532,11 +539,12 @@
       "color": "#facc15",
       "tam": 48
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
-     "en": "palabra:Poliducto",
+     "en": "palabra:poliducto",
      "hacer": "senalar",
      "dir": "arriba"
     }
@@ -549,7 +557,7 @@
    "texto": "Así no rompes el acabado nuevo.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -573,7 +581,8 @@
      1.1
     ],
     "camara": [],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -589,7 +598,7 @@
    "texto": "Paso tres: pintura clara y un acento, en el mismo hueco.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -639,7 +648,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -652,10 +662,10 @@
   {
    "beat": "paso",
    "mundo": "fachada2d",
-   "texto": "Y la pérgola, con sus propias columnas, no colgada de la losa.",
+   "texto": "La pérgola, con columnas propias, no colgada de la losa.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -694,7 +704,8 @@
       "color": "#facc15",
       "tam": 50
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -715,7 +726,7 @@
    "texto": "Plantas y luz cálida, y se ve otra casa.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -743,7 +754,7 @@
    "texto": "¿Qué tan grande queda la ventana? Igual.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -776,7 +787,8 @@
       "color": "#22c55e",
       "tam": 80
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -794,10 +806,10 @@
   {
    "beat": "numero",
    "mundo": "fachada2d",
-   "texto": "Por ejemplo, uno cincuenta por uno diez. No se mueve ni un centímetro.",
+   "texto": "Por ejemplo, uno cincuenta por uno diez. Ni un centímetro más.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -830,7 +842,8 @@
       "color": "#22c55e",
       "tam": 64
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -851,7 +864,7 @@
    "texto": "Cambias el marco y el vidrio, no el hueco.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -876,7 +889,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -896,7 +910,7 @@
    "texto": "Pero si quieres más luz y cortas el muro...",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -930,7 +944,8 @@
       "color": "#ef4444",
       "tam": 60
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -953,7 +968,7 @@
    "texto": "Error caro: agrandar el hueco sin un profesional.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -988,7 +1003,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1005,10 +1021,10 @@
   {
    "beat": "error",
    "mundo": "fachada2d",
-   "texto": "Se raja el muro, y pagas refuerzo, demolición y acabado otra vez. Todo, por unos centímetros.",
+   "texto": "Se raja el muro, y pagas refuerzo, demolición y acabado otra vez.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1051,7 +1067,8 @@
       ]
      }
     ],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1082,7 +1099,7 @@
    "texto": "Si necesitas más hueco, primero lo calcula un profesional, con permiso.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1114,7 +1131,8 @@
       "color": "#facc15",
       "tam": 56
      }
-    ]
+    ],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1130,7 +1148,7 @@
    "texto": "Así quedó: moderna, y con la misma estructura.",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1163,7 +1181,7 @@
    "texto": "Guárdalo antes de remodelar, mándaselo a quien quiere agrandar su ventana. ¿Qué paso te falta?",
    "block": {
     "x": 290,
-    "y": 1880,
+    "y": 1910,
     "escala": 1.15
    },
    "props": {
@@ -1179,7 +1197,8 @@
      1.25
     ],
     "camara": [],
-    "etiquetas": []
+    "etiquetas": [],
+    "centro_y": 900
    },
    "acciones": [
     {
@@ -1187,7 +1206,7 @@
      "hacer": "cta",
      "tipo": "guardar",
      "texto": "GUÁRDALO",
-     "y": 1180,
+     "y": 1120,
      "hasta": "palabra:mándaselo"
     },
     {
@@ -1195,7 +1214,7 @@
      "hacer": "cta",
      "tipo": "compartir",
      "texto": "MÁNDASELO",
-     "y": 1180,
+     "y": 1120,
      "hasta": "palabra:Qué"
     },
     {
@@ -1203,7 +1222,7 @@
      "hacer": "cta",
      "tipo": "comentar",
      "texto": "¿QUÉ TE FALTA?",
-     "y": 1180
+     "y": 1120
     },
     {
      "en": "palabra:Qué",
