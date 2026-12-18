@@ -13,7 +13,7 @@ Lee episode.json["portada"]:
 Salida: <ep>/renders/<id>-<slug>-portada.png
 """
 import json
-import os
+import os, re
 import shutil
 import subprocess
 import sys
@@ -149,6 +149,14 @@ def html_portada_foto(ep, carpeta):
     if not os.path.exists(os.path.join(carpeta, "proyecto", "assets", "blocky", f"expr_{rx}.png")):
         rx = {"pensando": "pensativo", "asustado": "sorprendido"}.get(rx, "sorprendido")
     busto = f"file:///{adir}/blocky/expr_{rx}.png"
+    rig_viejo = ""
+    if cfg.get("block"):                             # Blocky clásico (bloque gris, casco naranja) en lugar del busto
+        rig_viejo = build.rig_svg("pb-", cfg["block"]).replace("z-index:3", "z-index:4")
+        if cfg["block"].get("cara") == "asustado":
+            rig_viejo = re.sub(r'(id="pb-mouth" d=")[^"]*', r'\1M266 318 Q300 300 334 318 Q340 372 300 378 Q260 372 266 318Z', rig_viejo)
+            rig_viejo = rig_viejo.replace('id="pb-browL" x="210" y="222"', 'id="pb-browL" x="210" y="200" transform="rotate(-12 238 205)"')
+            rig_viejo = rig_viejo.replace('id="pb-browR" x="334" y="222"', 'id="pb-browR" x="334" y="200" transform="rotate(12 362 205)"')
+            rig_viejo = rig_viejo.replace('<g id="pb-pupils">', '<g id="pb-pupils" transform="translate(0 -6)">')
     marca = os.path.join(PIPE, "marca", "kuxmal-marca.png").replace("\\", "/")
     mp = build.MARCA_POS
     cq = ""
@@ -189,7 +197,7 @@ def html_portada_foto(ep, carpeta):
 </style></head><body>
 {"".join(partes)}
 {'' if modo in ("plano", "escena2d") else '<div id="oscuro"></div>'}
-<img id="busto" src="{busto}">
+{rig_viejo or f'<img id="busto" src="{busto}">'}
 {agua}
 {cq}
 <div id="txt">{lineas}</div>
