@@ -728,7 +728,8 @@ def _flecha_h(y, x0, x1, col=ROJO, w=10):
 
 
 def _rotulo(x, y, txt, col="#475569", tam=30):
-    return (f'<text x="{x:.0f}" y="{y:.0f}" fill="{col}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
+    borde = TINTA if col.lower() in ("#fff", "#ffffff") else "#fff"
+    return (f'<text x="{x:.0f}" y="{y:.0f}" fill="{col}" stroke="{borde}" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
             f'font-weight="900" font-size="{tam}" text-anchor="middle">{escape(txt)}</text>')
 
 
