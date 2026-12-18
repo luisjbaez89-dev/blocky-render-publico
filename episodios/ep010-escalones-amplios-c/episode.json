@@ -1,0 +1,1444 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep010c",
+ "slug": "escalones-amplios-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "El último escalón te va a tumbar",
+ "tema": "¿Cómo diseñar una entrada principal con escalones amplios? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡AHÍ TE",
+   "CAES!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "ESCALONES AMPLIOS",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E10_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "esc_malos",
+    "golpe"
+   ],
+   "vista": [
+    380,
+    860,
+    1.7
+   ],
+   "centro_y": 980,
+   "desnivel": 0.56,
+   "n_esc": 4,
+   "huella": 0.35,
+   "descanso": 1.0,
+   "malos": [
+    0.12,
+    0.12,
+    0.12,
+    0.2
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Regla de Blondel: 2 peraltes + 1 huella ≈ 61–65 cm; guía clásica de diseño de escaleras, no norma local.",
+  "Escalones exteriores cómodos: peralte bajo (12–15 cm) y huella larga (30–40 cm); revisar el reglamento municipal [VERIFICAR].",
+  "Ejemplo ilustrativo: desnivel de 56 cm entre el piso de la casa y el patio.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "escalones",
+  "entrada",
+  "escalera exterior",
+  "peralte",
+  "huella",
+  "desnivel",
+  "Infonavit",
+  "remodelación"
+ ],
+ "publicacion": {
+  "titulo": "El último escalón te va a tumbar",
+  "titulo_tt": "Escalones amplios: el número que evita caídas",
+  "titulo_fb": "Repartir los escalones a ojo sale caro",
+  "descripcion": "Mides, divides y repartes: cuatro escalones de 14 cm con huella de 35. Dos peraltes más una huella ≈ 63 cm.\n¿De cuánto es tu desnivel?",
+  "comentario_fijado": "Mide el desnivel con hilo de nivel, divídelo entre 14 a 15 cm y reparte igual. Huella de 30 a 40 cm. Si cambia el último, alguien se cae. Lo estructural lo revisa un profesional. ¿De cuánto es tu desnivel? 👇",
+  "hashtags": [
+   "#escalones",
+   "#entrada",
+   "#remodelacion",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Cuatro escalones, y uno es distinto.",
+   "gancho_texto": [
+    "¡UNO ES",
+    "DISTINTO!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:distinto",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! El último escalón es más alto, y ahí te caes.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos"
+    ],
+    "anim": [
+     {
+      "que": "golpe",
+      "en": "palabra:caes",
+      "como": "aparece",
+      "sonido": "impact-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     330,
+     860,
+     1.9
+    ],
+    "camara": [
+     {
+      "en": "palabra:alto",
+      "vista": [
+       420,
+       900,
+       2.3
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:caes",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡AHÍ TE",
+    "CAES!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el albañil: es repartir a ojo. Al final, el número que lo evita.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos",
+     "golpe"
+    ],
+    "anim": [],
+    "vista": [
+     400,
+     860,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:ojo",
+      "vista": [
+       300,
+       860,
+       2.0
+      ]
+     },
+     {
+      "en": "palabra:número",
+      "vista": [
+       540,
+       760,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL ALBAÑIL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:albañil",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES REPARTIR A OJO",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:ojo",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:albañil",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:ojo",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:número",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Tu pie memoriza la altura del primero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos"
+    ],
+    "anim": [
+     {
+      "que": "esc_malos",
+      "en": "palabra:memoriza",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     260,
+     840,
+     2.1
+    ],
+    "camara": [
+     {
+      "en": "palabra:primero",
+      "vista": [
+       330,
+       860,
+       2.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL PIE MEMORIZA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:memoriza",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:pie",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:primero",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Si el último cambia, el pie no lo espera.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos"
+    ],
+    "anim": [
+     {
+      "que": "golpe",
+      "en": "palabra:espera",
+      "como": "aparece",
+      "sonido": "impact-2",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     440,
+     880,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "20 CM ≠ 12 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:espera",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:cambia",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:espera",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cómo se hacen iguales? Mides, divides y repartes.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:Mides",
+      "vista": [
+       330,
+       840,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "MIDES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Mides",
+      "color": "#ffffff",
+      "tam": 56
+     },
+     {
+      "texto": "DIVIDES",
+      "x": 540,
+      "y": 440,
+      "en": "palabra:divides",
+      "color": "#facc15",
+      "tam": 56
+     },
+     {
+      "texto": "REPARTES",
+      "x": 540,
+      "y": 550,
+      "en": "palabra:repartes",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:iguales",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:repartes",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: tiras un hilo de nivel desde la puerta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "nivel",
+      "en": "palabra:hilo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     300,
+     820,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:puerta",
+      "vista": [
+       200,
+       800,
+       2.0
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · HILO DE NIVEL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:hilo",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Y mides hasta el piso: cincuenta y seis centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "nivel"
+    ],
+    "anim": [
+     {
+      "que": "cota_d",
+      "en": "palabra:mides",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     620,
+     860,
+     1.7
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "56 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cincuenta",
+      "color": "#ef4444",
+      "tam": 80
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:piso",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:centímetros",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: divides entre catorce. Salen cuatro escalones.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "nivel",
+     "cota_d"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · 56 ÷ 14 = 4",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#ffffff",
+      "tam": 60
+     },
+     {
+      "texto": "4 ESCALONES",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:catorce",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:cuatro",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Tres: los construyes, todos de catorce.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "nivel"
+    ],
+    "anim": [
+     {
+      "que": "escalones",
+      "en": "palabra:construyes",
+      "como": "construye"
+     }
+    ],
+    "vista": [
+     330,
+     860,
+     1.9
+    ],
+    "camara": [
+     {
+      "en": "palabra:todos",
+      "vista": [
+       330,
+       840,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 · TODOS IGUALES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:construyes",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Arriba, un descanso de un metro para abrir la puerta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [],
+    "vista": [
+     230,
+     780,
+     1.9
+    ],
+    "camara": [
+     {
+      "en": "palabra:puerta",
+      "vista": [
+       200,
+       760,
+       2.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "DESCANSO 1 M",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:descanso",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Arriba",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:puerta",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una entrada amplia y cómoda.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E10_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:amplia",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Y qué tan amplia? Con un número: sesenta y tres.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:sesenta",
+      "vista": [
+       330,
+       860,
+       1.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "63",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:sesenta",
+      "color": "#facc15",
+      "tam": 160
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:amplia",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:sesenta",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Dos peraltes más una huella, cerca de sesenta y tres centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [
+     {
+      "que": "cota_esc",
+      "en": "palabra:peraltes",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     400,
+     880,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 P + 1 H ≈ 63 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:huella",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:peraltes",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:huella",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Catorce más catorce, más treinta y cinco: sesenta y tres.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones",
+     "cota_esc"
+    ],
+    "anim": [],
+    "vista": [
+     400,
+     880,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "14 + 14 + 35 = 63",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Catorce",
+      "color": "#facc15",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Catorce",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:tres",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Peralte bajito y huella larga: así se siente amplia.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones",
+     "cota_esc"
+    ],
+    "anim": [],
+    "vista": [
+     330,
+     860,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:amplia",
+      "vista": [
+       540,
+       760,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:bajito",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:amplia",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si repartes a ojo...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:ojo",
+      "vista": [
+       330,
+       860,
+       1.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:ojo",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: el último sale de veinte, los demás de doce.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos"
+    ],
+    "anim": [
+     {
+      "que": "golpe",
+      "en": "palabra:veinte",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     }
+    ],
+    "vista": [
+     380,
+     880,
+     1.9
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "20 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:veinte",
+      "color": "#ef4444",
+      "tam": 70
+     },
+     {
+      "texto": "12 CM",
+      "x": 540,
+      "y": 450,
+      "en": "palabra:doce",
+      "color": "#ffffff",
+      "tam": 70
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:veinte",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:doce",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Alguien se cae, y demueles para colar otra vez.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos",
+     "golpe"
+    ],
+    "anim": [
+     {
+      "que": "esc_malos",
+      "en": "palabra:cae",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:demueles",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.1
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:cae",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:vez",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:cae",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Mide y divide antes de colar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:divide",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ANTES DE COLAR",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:colar",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mide",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: cuatro escalones iguales, sin tropiezos.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E10_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E10_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de colar, mándaselo a quien hará su entrada. ¿De cuánto es tu desnivel?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "esc_malos",
+     "golpe"
+    ],
+    "anim": [],
+    "vista": [
+     400,
+     860,
+     1.5
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.56,
+    "n_esc": 4,
+    "huella": 0.35,
+    "descanso": 1.0,
+    "malos": [
+     0.12,
+     0.12,
+     0.12,
+     0.2
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:cuánto"
+    },
+    {
+     "en": "palabra:cuánto",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿DE CUÁNTO ES?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:cuánto",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "entrada principal con escalones amplios (desnivel de 56 cm)",
+  "problema": "la gente se tropieza en la entrada",
+  "culpable": "no es el albañil: es repartir los escalones a ojo",
+  "regla": "todos los escalones iguales: mismo peralte, misma huella",
+  "numero": "2 peraltes + 1 huella ≈ 63 cm (14 + 14 + 35)",
+  "error": "el último escalón sale de 20 cm y los demás de 12: alguien se cae y se demuele",
+  "identidad": "quien va a hacer o rehacer la entrada de su casa",
+  "cta": "guárdalo antes de colar · mándaselo a quien hará su entrada · ¿de cuánto es tu desnivel?",
+  "primer_frame": "Blocky asustado frente a cuatro escalones con el último más alto, marcado en rojo; texto «¡AHÍ TE CAES!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se hacen iguales?» (~18 s)",
+  "«Tres: los construyes» mini-payoff (~35 s)",
+  "«¿Y qué tan amplia?» (~48 s)",
+  "«Pero si repartes a ojo…» (~68 s)"
+ ],
+ "fuera_c": [
+  "Cómo colar escalones (cimbra, armado) → video largo con profesional.",
+  "Escalones con jardinera lateral → parte 2.",
+  "Pasamanos y altura de barandal → comentario fijado / otro video."
+ ]
+}

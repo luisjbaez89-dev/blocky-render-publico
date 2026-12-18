@@ -1,0 +1,1336 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep019c",
+ "slug": "desnivel-entrada-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Ese escalón en la banqueta te lo pueden tirar",
+ "tema": "¿Cómo resolver un desnivel entre la banqueta y la entrada de la casa? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡EN LA",
+   "BANQUETA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "DESNIVEL A LA ENTRADA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E19_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "descanso",
+    "esc_banqueta",
+    "no_tocar"
+   ],
+   "vista": [
+    700,
+    850,
+    1.5
+   ],
+   "centro_y": 980,
+   "desnivel": 0.7,
+   "n_esc": 4,
+   "huella": 0.3,
+   "descanso": 5.0,
+   "rampa_pend": 0.08
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "La banqueta es vía pública: los reglamentos municipales prohíben obstruirla y la autoridad puede ordenar el retiro [VERIFICAR reglamento local].",
+  "Rampa peatonal accesible: pendiente recomendada hasta 8 % en tramos largos (guías de accesibilidad) [VERIFICAR norma aplicable].",
+  "Peralte exterior 15–18 cm, huella ≥ 30 cm: guía común [VERIFICAR reglamento municipal].",
+  "Ejemplo ilustrativo: desnivel de 70 cm y 5 m de patio frontal.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "desnivel",
+  "banqueta",
+  "escalones",
+  "rampa",
+  "entrada",
+  "límite de propiedad",
+  "Infonavit",
+  "reglamento"
+ ],
+ "publicacion": {
+  "titulo": "Ese escalón en la banqueta te lo pueden tirar",
+  "titulo_tt": "Casa más alta que la banqueta: así se resuelve",
+  "titulo_fb": "Los escalones van dentro de tu terreno, no en la banqueta",
+  "descripcion": "70 cm de desnivel: la rampa al 8 % pide casi 9 m y no cabe. Cuatro escalones de 17.5 cm caben en 90 cm, dentro de tu terreno.\n¿Cuántos centímetros tienes de desnivel?",
+  "comentario_fijado": "La banqueta es del peatón: todo el desnivel se resuelve del límite de propiedad hacia adentro. Mide con hilo de nivel, reparte escalones iguales y deja un descanso de 1 m en la puerta. ¿Cuánto mide tu desnivel? 👇",
+  "hashtags": [
+   "#banqueta",
+   "#escalones",
+   "#desnivel",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu escalón invade la banqueta.",
+   "gancho_texto": [
+    "¡TE LO",
+    "TIRAN!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:banqueta",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Tus escalones están en la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta"
+    ],
+    "anim": [
+     {
+      "que": "no_tocar",
+      "en": "palabra:banqueta",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.25
+     }
+    ],
+    "vista": [
+     700,
+     850,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:banqueta",
+      "vista": [
+       780,
+       880,
+       1.9
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "gancho_texto": [
+    "¡EN LA",
+    "BANQUETA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es falta de espacio: es dónde empiezas a bajar. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta",
+     "no_tocar"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     840,
+     1.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:bajar",
+      "vista": [
+       780,
+       880,
+       1.9
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       760,
+       1.05
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL ESPACIO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:espacio",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES DÓNDE BAJAS",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:bajar",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:espacio",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:bajar",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La banqueta no es tuya: es del peatón.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta",
+     "no_tocar"
+    ],
+    "anim": [],
+    "vista": [
+     780,
+     880,
+     1.7
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ES DEL PEATÓN",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:peatón",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:tuya",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:peatón",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Y el municipio puede ordenar que la quites.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta",
+     "no_tocar"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:quites",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.1
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ORDEN DE RETIRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:ordenar",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:municipio",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:quites",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Dónde se resuelve? Del límite hacia adentro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "no_tocar",
+      "en": "palabra:límite",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:adentro",
+      "vista": [
+       400,
+       840,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "DEL LÍMITE HACIA ADENTRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:adentro",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:resuelve",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:adentro",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: mides el desnivel con un hilo de nivel.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "cota_d",
+      "en": "palabra:desnivel",
+      "como": "aparece"
+     },
+     {
+      "que": "nivel",
+      "en": "palabra:hilo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     560,
+     840,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:hilo",
+      "vista": [
+       480,
+       820,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · MIDE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:mides",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Setenta centímetros, de la puerta a tu banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "nivel",
+     "cota_d"
+    ],
+    "anim": [],
+    "vista": [
+     620,
+     860,
+     1.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:puerta",
+      "vista": [
+       300,
+       820,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "70 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Setenta",
+      "color": "#ef4444",
+      "tam": 80
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:Setenta",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:puerta",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: ¿una rampa? Al ocho por ciento necesita casi nueve metros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso"
+    ],
+    "anim": [
+     {
+      "que": "rampa",
+      "en": "palabra:rampa",
+      "como": "aparece"
+     },
+     {
+      "que": "rampa_fuera",
+      "en": "palabra:nueve",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     760,
+     820,
+     0.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · RAMPA AL 8 %",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#ffffff",
+      "tam": 56
+     },
+     {
+      "texto": "8.75 M",
+      "x": 540,
+      "y": 450,
+      "en": "palabra:nueve",
+      "color": "#ef4444",
+      "tam": 70
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:rampa",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:metros",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "No cabe: se sale a la calle.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "rampa",
+     "rampa_fuera"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:cabe",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     }
+    ],
+    "vista": [
+     800,
+     830,
+     0.85
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:cabe",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:calle",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Tres: escalones. Cuatro de diecisiete y medio, dentro de tu terreno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "escalones",
+      "en": "palabra:escalones",
+      "como": "construye"
+     }
+    ],
+    "vista": [
+     330,
+     860,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:terreno",
+      "vista": [
+       540,
+       800,
+       1.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 · 4 × 17.5 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:escalones",
+     "hacer": "celebrar"
+    },
+    {
+     "en": "palabra:terreno",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve con escalones dentro del terreno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E19_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:dentro",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto espacio te comen? Un número: noventa centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:noventa",
+      "vista": [
+       330,
+       860,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "90 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:noventa",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:comen",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:noventa",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Tres huellas de treinta: noventa centímetros de largo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [
+     {
+      "que": "cota_esc",
+      "en": "palabra:huellas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     360,
+     880,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 × 30 = 90",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:treinta",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:huellas",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:largo",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Más un metro de descanso frente a la puerta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones",
+     "cota_esc"
+    ],
+    "anim": [],
+    "vista": [
+     220,
+     800,
+     1.9
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DESCANSO 1 M",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:descanso",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:descanso",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Te quedan más de tres metros de patio libre.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [
+     {
+      "que": "cota_l",
+      "en": "palabra:quedan",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     600,
+     860,
+     1.15
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3.10 M LIBRES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:libre",
+      "color": "#22c55e",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08,
+    "cota_l_desde": 1.9,
+    "cota_l_txt": "3.10 m"
+   },
+   "acciones": [
+    {
+     "en": "palabra:libre",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si no te alcanza el patio...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:patio",
+      "vista": [
+       640,
+       840,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:alcanza",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: sacas los escalones a la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso"
+    ],
+    "anim": [
+     {
+      "que": "esc_banqueta",
+      "en": "palabra:sacas",
+      "como": "aparece"
+     },
+     {
+      "que": "no_tocar",
+      "en": "palabra:banqueta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     700,
+     850,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:sacas",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Te ordenan quitarlos y pagas dos veces la obra.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta",
+     "no_tocar"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:quitarlos",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     },
+     {
+      "que": "tache",
+      "en": "palabra:pagas",
+      "como": "oculta"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:pagas",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.1
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:quitarlos",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:pagas",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:ordenan",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Mide antes y baja dentro de tu terreno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escalones"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:terreno",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DENTRO DE TU TERRENO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dentro",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 1.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mide",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la banqueta libre y tu entrada cómoda.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E19_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E19_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de construir, mándaselo a tu vecino. ¿Cuántos centímetros tienes de desnivel?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "descanso",
+     "esc_banqueta",
+     "no_tocar"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     840,
+     1.3
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.7,
+    "n_esc": 4,
+    "huella": 0.3,
+    "descanso": 5.0,
+    "rampa_pend": 0.08
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Cuántos"
+    },
+    {
+     "en": "palabra:Cuántos",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTO MIDE?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Cuántos",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "desnivel de 70 cm entre la banqueta y la entrada de la casa",
+  "problema": "la casa quedó alta y no sabes cómo bajar a la calle",
+  "culpable": "no es falta de espacio: es dónde empiezas a bajar",
+  "regla": "el desnivel se resuelve del límite de propiedad hacia adentro",
+  "numero": "rampa al 8 % = casi 9 m (no cabe); 4 escalones de 17.5 cm = 90 cm de largo",
+  "error": "sacar los escalones a la banqueta: te ordenan quitarlos y pagas dos veces",
+  "identidad": "quien tiene la casa más alta que la banqueta",
+  "cta": "guárdalo antes de construir · mándaselo a tu vecino · ¿cuántos centímetros tienes de desnivel?",
+  "primer_frame": "Blocky asustado; escalones rojos encima de la banqueta, zona pública marcada; texto «¡EN LA BANQUETA!»"
+ },
+ "reganchos_c": [
+  "«¿Dónde se resuelve?» (~17 s)",
+  "«No cabe: se sale a la calle» mini-payoff (~37 s)",
+  "«¿Cuánto espacio te comen?» (~50 s)",
+  "«Pero si no te alcanza el patio…» (~68 s)"
+ ],
+ "fuera_c": [
+  "Rampa en L o con descansos para accesibilidad → video largo.",
+  "Jardinera escalonada para el resto del desnivel → parte 2.",
+  "Trámite de alineamiento y permiso municipal → comentario / otro video."
+ ]
+}
