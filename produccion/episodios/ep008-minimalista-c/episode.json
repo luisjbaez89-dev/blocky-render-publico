@@ -1,0 +1,1274 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep008c",
+ "slug": "minimalista-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Pintaste hace un año y ya se cae",
+ "tema": "¿Cómo lograr una fachada minimalista sin gastar demasiado? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡YA SE",
+   "CAYÓ!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "MINIMALISTA SIN GASTAR",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E08_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "est_minimalista",
+    "pintura_caida",
+    "manchas"
+   ],
+   "vista": [
+    540,
+    720,
+    1.25
+   ],
+   "centro_y": 980
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Preparación de superficie: retirar pintura floja, resanar, dejar secar, sellar y aplicar dos manos (fichas técnicas de pinturas para exterior).",
+  "Rendimiento: el de cada pintura viene en su etiqueta (m²/L por mano); varía por marca [VERIFICAR en la lata].",
+  "Canalizaciones eléctricas antes de acabados; la conexión la hace un electricista.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "fachada",
+  "minimalista",
+  "pintura",
+  "resane",
+  "sellador",
+  "metros cuadrados",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Pintaste hace un año y ya se cae",
+  "titulo_tt": "Minimalista no es caro: es quitar",
+  "titulo_fb": "Pintar sobre lo flojo te hace pagar la fachada dos veces",
+  "descripcion": "Quita lo que estorba, raspa, resana, sella y da dos manos. Calcula los m² y compra exacto.\n¿Qué le quitarías primero a tu fachada?",
+  "comentario_fijado": "Orden: quitar protección vieja y cables, raspar lo flojo, resanar, dejar secar, sellador y dos manos. Frente de 6 × 3 m = 18 m²: divide entre lo que rinde tu pintura (lo dice la lata) y compras lo justo. Cables y luces: con un electricista. ¿Qué le quitarías primero? 👇",
+  "hashtags": [
+   "#fachadaminimalista",
+   "#fachada",
+   "#pintura",
+   "#remodelacion",
+   "#casainfonavit",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Otra vez se cae la pintura! Y apenas tiene un año.",
+   "gancho_texto": [
+    "¡OTRA",
+    "VEZ!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:cae",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡No puede ser! Pintaste hace un año y ya se cae.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [
+     {
+      "que": "pintura_caida",
+      "en": "palabra:puede",
+      "como": "aparece"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:año",
+      "como": "aparece"
+     },
+     {
+      "que": "pintura_caida",
+      "en": "palabra:cae",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540,
+     720,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:puede",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:cae",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡YA SE",
+    "CAYÓ!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "glass-break",
+     "en": "palabra:cae",
+     "vol": 0.3
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No fue la pintura barata: fue pintar encima. Al final, el error que pagas dos veces.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.35
+    ],
+    "camara": [
+     {
+      "en": "palabra:encima",
+      "vista": [
+       300,
+       640,
+       1.8
+      ]
+     },
+     {
+      "en": "palabra:veces",
+      "vista": [
+       540,
+       700,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA PINTURA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:barata",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES PINTAR ENCIMA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:encima",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:barata",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:encima",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:veces",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Debajo había pintura floja, grietas y humedad.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "est_minimalista",
+      "en": "palabra:Debajo",
+      "como": "oculta"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:humedad",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     400,
+     760,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:humedad",
+      "vista": [
+       300,
+       900,
+       1.8
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "DEBAJO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Debajo",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Debajo",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:humedad",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Lo nuevo se pega a lo flojo, y se cae junto.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas",
+     "cables",
+     "proteccion"
+    ],
+    "anim": [
+     {
+      "que": "pintura_caida",
+      "en": "palabra:cae",
+      "como": "sacude",
+      "sonido": "impact-1",
+      "vol": 0.25
+     }
+    ],
+    "vista": [
+     300,
+     640,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:cae",
+      "vista": [
+       540,
+       700,
+       1.2
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:flojo",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:cae",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Minimalista es caro? No. Minimalista es quitar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas",
+     "cables",
+     "proteccion",
+     "colores"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:No",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:quitar",
+      "vista": [
+       540,
+       740,
+       1.25
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "¿CARO?",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:caro",
+      "color": "#ffffff",
+      "tam": 64
+     },
+     {
+      "texto": "ES QUITAR",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:quitar",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:caro",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:quitar",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso uno: fuera protección vieja, cables y colores.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas",
+     "cables",
+     "proteccion",
+     "colores"
+    ],
+    "anim": [
+     {
+      "que": "proteccion",
+      "en": "palabra:protección",
+      "como": "oculta"
+     },
+     {
+      "que": "cables",
+      "en": "palabra:cables",
+      "como": "oculta"
+     },
+     {
+      "que": "colores",
+      "en": "palabra:colores",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:cables",
+      "vista": [
+       400,
+       560,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · QUITA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:protección",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:colores",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Lo que no aporta, estorba. Y quitarlo cuesta cero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       760,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "QUITAR = $0",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cuesta",
+      "color": "#22c55e",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:estorba",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:cero",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso dos: raspa lo flojo, resana y deja secar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "pintura_caida",
+      "en": "palabra:raspa",
+      "como": "oculta"
+     },
+     {
+      "que": "resane",
+      "en": "palabra:resana",
+      "como": "aparece"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:secar",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     400,
+     760,
+     1.45
+    ],
+    "camara": [
+     {
+      "en": "palabra:secar",
+      "vista": [
+       540,
+       720,
+       1.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "2 · PREPARA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:raspa",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:secar",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Ya está firme. Ahora sí: sellador.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "resane"
+    ],
+    "anim": [
+     {
+      "que": "sellador",
+      "en": "palabra:sellador",
+      "como": "barrido"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:firme",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     720,
+     1.15
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SELLADOR",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:sellador",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:firme",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso tres: blanco liso, pretil oscuro y madera en una franja.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "resane",
+     "sellador"
+    ],
+    "anim": [
+     {
+      "que": "est_minimalista",
+      "en": "palabra:blanco",
+      "como": "barrido"
+     },
+     {
+      "que": "resane",
+      "en": "palabra:blanco+0.7",
+      "como": "oculta"
+     },
+     {
+      "que": "sellador",
+      "en": "palabra:blanco+0.7",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:madera",
+      "vista": [
+       600,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 · ACABADO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:madera",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Puerta y herrería, del mismo oscuro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E08_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:oscuro",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Y cuánta pintura compras? Aquí va el número.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:número",
+      "vista": [
+       540,
+       760,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL NÚMERO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:número",
+      "color": "#facc15",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuánta",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:número",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Dos manos de pintura, siempre sobre el sellador seco.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     740,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 MANOS",
+      "x": 540,
+      "y": 400,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:manos",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Un frente de seis por tres: dieciocho metros cuadrados.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "limite"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     720,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "6 m × 3 m",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:seis",
+      "color": "#ffffff",
+      "tam": 60
+     },
+     {
+      "texto": "= 18 m²",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:dieciocho",
+      "color": "#22c55e",
+      "tam": 100
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:seis",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:dieciocho",
+     "hacer": "feliz"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Por dos manos, entre lo que rinde la lata, y compras lo justo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "18 m² × 2 ÷ RENDIMIENTO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dos",
+      "color": "#ffffff",
+      "tam": 46
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:dos",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:justo",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si te saltas el paso dos...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:dos",
+      "vista": [
+       400,
+       760,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:saltas",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: pintar sobre lo flojo. Se ve bien un mes.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "est_minimalista",
+      "en": "palabra:pintar",
+      "como": "barrido"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:mes",
+      "vista": [
+       540,
+       700,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:flojo",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:bien",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Luego se ampolla, se cae, y pagas pintura y mano de obra otra vez.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [
+     {
+      "que": "pintura_caida",
+      "en": "palabra:ampolla",
+      "como": "aparece"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:cae",
+      "como": "aparece"
+     },
+     {
+      "que": "pintura_caida",
+      "en": "palabra:cae",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:pagas",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     400,
+     720,
+     1.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:pagas",
+      "vista": [
+       540,
+       700,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:ampolla",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:pagas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:vez",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Luego",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: limpio, claro y sin gastar de más.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E08_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E08_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de pintar, mándaselo a quien va a remodelar. ¿Qué le quitarías primero?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "pintura_caida",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     720,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ QUITARÍAS?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s20"
+  }
+ ],
+ "ficha_c": {
+  "tema": "fachada minimalista con poco presupuesto",
+  "problema": "la pintura nueva se cae en un año",
+  "culpable": "no fue la pintura barata: fue pintar encima de lo flojo",
+  "regla": "minimalista es quitar y preparar, no comprar",
+  "numero": "2 manos sobre sellador; frente de 6 × 3 m = 18 m² para pedir la pintura exacta",
+  "error": "pintar sobre lo flojo: se ampolla y pagas dos veces",
+  "identidad": "quien quiere su fachada moderna con poco dinero",
+  "cta": "guárdalo antes de pintar · mándaselo a quien va a remodelar · ¿qué le quitarías primero?",
+  "primer_frame": "Blocky asustado frente a una fachada blanca a la que se le caen las placas de pintura; texto «¡YA SE CAYÓ!»"
+ },
+ "reganchos_c": [
+  "«¿Minimalista es caro? No» (~20 s)",
+  "«Ya está firme. Ahora sí» mini-payoff (~33 s)",
+  "«¿Y cuánta pintura? El número» (~50 s)",
+  "«Pero si te saltas el paso dos…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Marcas y precios de pintura → no se recomiendan marcas (sin verificar).",
+  "Impermeabilizante del pretil y la losa → video aparte.",
+  "Colores exactos → ep007c (estilos)."
+ ]
+}
