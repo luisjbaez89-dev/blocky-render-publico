@@ -1,0 +1,1316 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep020c",
+ "slug": "jardin-frente-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu jardinera le está mojando la casa",
+ "tema": "¿Cómo diseñar un jardín pequeño al frente de tu casa? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE MOJA",
+   "EL MURO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "JARDÍN AL FRENTE",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E20_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "jardinera_j",
+    "tierra_j",
+    "plantas_j",
+    "humedad",
+    "salitre",
+    "agua_j"
+   ],
+   "centro_y": 980,
+   "vista": [
+    220,
+    860,
+    2.85
+   ],
+   "desnivel": 0.15,
+   "puerta": false
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Humedad por capilaridad: el agua del suelo sube por muros de block o tabique en contacto con tierra húmeda (fenómeno conocido).",
+  "Jardineras: impermeabilizar el muro en contacto, capa de grava y dren de salida; profundidad de tierra de 30–45 cm para arbustos y pastos (guía común) [VERIFICAR según especie].",
+  "La jardinera va dentro del predio; la banqueta no se modifica (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "jardín",
+  "jardinera",
+  "humedad",
+  "salitre",
+  "impermeabilizar",
+  "dren",
+  "fachada",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu jardinera le está mojando la casa",
+  "titulo_tt": "Jardín al frente sin humedad: 4 capas",
+  "titulo_fb": "La tierra pegada al muro te mancha la sala",
+  "descripcion": "Impermeabilizas el muro, pones dren, 10 cm de grava y 40 cm de tierra. Así el agua sale y el muro queda seco.\n¿Qué vas a plantar?",
+  "comentario_fijado": "Antes de llenar la jardinera: impermeabiliza el muro, deja un tubo de dren abajo, 10 cm de grava y unos 40 cm de tierra. Plantas de poca agua. La jardinera va dentro de tu terreno, no en la banqueta. ¿Qué vas a plantar? 👇",
+  "hashtags": [
+   "#jardin",
+   "#jardinera",
+   "#humedad",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu jardín le está mojando la sala.",
+   "gancho_texto": [
+    "¡SALA",
+    "MOJADA!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:sala",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Tu jardinera está mojando el muro de tu casa.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "palabra:mojando",
+      "como": "sube"
+     },
+     {
+      "que": "agua_j",
+      "en": "palabra:muro",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     250,
+     870,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:casa",
+      "vista": [
+       150,
+       830,
+       3.4
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "gancho_texto": [
+    "¡SE MOJA",
+    "EL MURO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es la lluvia: es la tierra pegada al muro. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "agua_j"
+    ],
+    "anim": [],
+    "vista": [
+     260,
+     860,
+     2.72
+    ],
+    "camara": [
+     {
+      "en": "palabra:pegada",
+      "vista": [
+       200,
+       860,
+       3.4
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       400,
+       780,
+       1.92
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA LLUVIA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:lluvia",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES LA TIERRA PEGADA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:pegada",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:lluvia",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:pegada",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La tierra húmeda toca el muro todo el día.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "agua_j",
+      "en": "palabra:toca",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     220,
+     880,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TOCA EL MURO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:toca",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:húmeda",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:toca",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Y el agua sube por el block como esponja.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "agua_j"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "palabra:sube",
+      "como": "sube"
+     },
+     {
+      "que": "salitre",
+      "en": "palabra:esponja",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     140,
+     830,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SUBE COMO ESPONJA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:esponja",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:sube",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:esponja",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cómo se hace bien? Con cuatro capas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:capas",
+      "vista": [
+       250,
+       860,
+       2.56
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 CAPAS",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuatro",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:bien",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:capas",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: impermeabilizas el muro antes de llenar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j"
+    ],
+    "anim": [
+     {
+      "que": "impermeable",
+      "en": "palabra:impermeabilizas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     250,
+     870,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       170,
+       860,
+       3.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · IMPERMEABLE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:impermeabilizas",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: un tubo de dren abajo, para que salga el agua.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j"
+    ],
+    "anim": [
+     {
+      "que": "dren",
+      "en": "palabra:tubo",
+      "como": "aparece"
+     },
+     {
+      "que": "gotea",
+      "en": "palabra:salga",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     320,
+     900,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · DREN",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tubo",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:agua",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Tres: diez centímetros de grava.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren"
+    ],
+    "anim": [
+     {
+      "que": "grava_j",
+      "en": "palabra:grava",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     250,
+     870,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · 10 CM DE GRAVA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:grava",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Cuatro: tierra y plantas de poca agua.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j"
+    ],
+    "anim": [
+     {
+      "que": "tierra_j",
+      "en": "palabra:tierra",
+      "como": "aparece"
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:plantas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     250,
+     870,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:agua",
+      "vista": [
+       260,
+       840,
+       2.88
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 · TIERRA Y PLANTAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:plantas",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Así el agua baja, sale por el dren y el muro queda seco.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "gotea",
+      "en": "palabra:sale",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:seco",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     300,
+     860,
+     2.56
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:baja",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:seco",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un jardín pequeño bien drenado.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E20_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:drenado",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánta tierra? Un número: cuarenta centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuarenta",
+      "vista": [
+       260,
+       870,
+       2.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "40 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuarenta",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:cuarenta",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Cuarenta de tierra para arbustos y pastos.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "cota_j",
+      "en": "palabra:tierra",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     330,
+     880,
+     3.36
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:arbustos",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:pastos",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Más diez de grava: medio metro de jardinera.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j",
+     "cota_j"
+    ],
+    "anim": [],
+    "vista": [
+     330,
+     880,
+     3.04
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "40 + 10 = 50 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:medio",
+      "color": "#ffffff",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:grava",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:jardinera",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Y la jardinera va dentro de tu terreno, no en la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "no_tocar",
+      "en": "palabra:banqueta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     600,
+     840,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DENTRO DE TU TERRENO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dentro",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:dentro",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si llenas directo contra el muro...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       220,
+       860,
+       2.88
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: humedad y salitre en tu sala.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "palabra:humedad",
+      "como": "sube"
+     },
+     {
+      "que": "salitre",
+      "en": "palabra:salitre",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     140,
+     830,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "HUMEDAD + SALITRE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:salitre",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:humedad",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:sala",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Picas el aplanado, impermeabilizas y vuelves a pintar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "salitre"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "palabra:Picas",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:pintar",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     400,
+     760,
+     1.76
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Picas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:pintar",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Picas",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Impermeabiliza y pon dren antes de llenar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "impermeable",
+     "jardinera_j",
+     "dren",
+     "grava_j",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:dren",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     400,
+     760,
+     1.76
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ANTES DE LLENAR",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:llenar",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Impermeabiliza",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: jardín al frente y el muro seco.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E20_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E20_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de plantar, mándaselo a quien tiene jardinera. ¿Qué vas a plantar?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "salitre"
+    ],
+    "anim": [],
+    "vista": [
+     220,
+     850,
+     2.88
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ VAS A PLANTAR?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "jardín pequeño al frente: jardinera junto al muro de la casa",
+  "problema": "la pared de la sala se mancha y se descarapela",
+  "culpable": "no es la lluvia: es la tierra húmeda pegada al muro",
+  "regla": "jardinera con muro impermeabilizado, dren y grava antes de la tierra",
+  "numero": "40 cm de tierra + 10 cm de grava = 50 cm de jardinera",
+  "error": "llenar directo contra el muro: humedad y salitre; picar, impermeabilizar y repintar",
+  "identidad": "quien quiere un jardín pequeño al frente de su casa",
+  "cta": "guárdalo antes de plantar · mándaselo a quien tiene jardinera · ¿qué vas a plantar?",
+  "primer_frame": "Blocky asustado; jardinera pegada al muro y manchas de humedad subiendo por la pared; texto «¡SE MOJA EL MURO!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se hace bien?» (~17 s)",
+  "«Cuatro: tierra y plantas» mini-payoff (~35 s)",
+  "«¿Cuánta tierra?» (~47 s)",
+  "«Pero si llenas directo…» (~68 s)"
+ ],
+ "fuera_c": [
+  "Qué plantas aguantan el sol de Monterrey → parte 2.",
+  "Riego por goteo barato → video aparte.",
+  "Cómo quitar el salitre que ya tienes → comentario / otro video."
+ ]
+}

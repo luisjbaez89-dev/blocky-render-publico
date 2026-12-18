@@ -1,0 +1,1386 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep015c",
+ "slug": "zapata-aislada-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu zapata se oxida por dentro y no la ves",
+ "tema": "¿Cómo se construye una zapata aislada? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡VARILLA EN",
+   "LA TIERRA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "ZAPATA AISLADA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E15_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "excav",
+    "parrilla_suelo",
+    "columna_arm",
+    "oxido"
+   ],
+   "centro_y": 980,
+   "vista": [
+    497,
+    990,
+    2.85
+   ],
+   "desnivel": 0.15,
+   "col_x": 2.3,
+   "zap_b": 1.2,
+   "zap_df": 1.0,
+   "col_top": 0.6,
+   "rotulo": false
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Solución conceptual: dimensiones, profundidad y acero de la zapata los define el cálculo estructural y el estudio de suelo.",
+  "Recubrimiento mínimo del acero: NTC Concreto / ACI 318 (ACI pide 7.5 cm si se cuela contra el suelo; con plantilla suele usarse 5 cm) [VERIFICAR norma aplicable].",
+  "Plantilla de concreto pobre de unos 5 cm y calzas (separadores) bajo la parrilla: práctica común.",
+  "Curado húmedo de al menos 7 días: práctica común (ACI 308) [VERIFICAR].",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "zapata",
+  "zapata aislada",
+  "cimentación",
+  "plantilla",
+  "calzas",
+  "recubrimiento",
+  "varilla",
+  "construcción"
+ ],
+ "publicacion": {
+  "titulo": "Tu zapata se oxida por dentro y no la ves",
+  "titulo_tt": "Zapata aislada en 5 pasos (sin varilla en la tierra)",
+  "titulo_fb": "La varilla de tu zapata nunca debe tocar la tierra",
+  "descripcion": "Excavas, plantilla de 5 cm, parrilla sobre calzas, armado de la columna, colado y 7 días de curado. El tamaño y el acero los da el cálculo.\n¿Usas calzas o piedras?",
+  "comentario_fijado": "La parrilla va sobre calzas encima de una plantilla, con recubrimiento alrededor del acero. Tamaño, profundidad y varilla los define el cálculo de un profesional. Curado con agua, al menos 7 días. ¿Usas calzas o piedras? 👇",
+  "hashtags": [
+   "#zapata",
+   "#cimentacion",
+   "#construccion",
+   "#obranegra",
+   "#albañileria",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu varilla está tocando la tierra.",
+   "gancho_texto": [
+    "¡TOCA LA",
+    "TIERRA!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Colaste la zapata con la varilla en la tierra.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm"
+    ],
+    "anim": [
+     {
+      "que": "oxido",
+      "en": "palabra:tierra",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:varilla",
+      "vista": [
+       497,
+       1030,
+       3.4
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:tierra",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "gancho_texto": [
+    "¡VARILLA EN",
+    "LA TIERRA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el concreto: es que la varilla quedó sin recubrimiento. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm",
+     "oxido"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [
+     {
+      "en": "palabra:recubrimiento",
+      "vista": [
+       497,
+       1030,
+       3.4
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       497,
+       960,
+       2.24
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL CONCRETO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:concreto",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES LA VARILLA EXPUESTA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:recubrimiento",
+      "color": "#facc15",
+      "tam": 44
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:concreto",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:recubrimiento",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La humedad de la tierra llega al acero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm"
+    ],
+    "anim": [
+     {
+      "que": "oxido",
+      "en": "palabra:acero",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1040,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "LA HUMEDAD LLEGA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:llega",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:humedad",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:acero",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "El acero se oxida, se hincha y revienta el concreto.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm",
+     "oxido",
+     "zapata"
+    ],
+    "anim": [
+     {
+      "que": "zapata",
+      "en": "palabra:hincha",
+      "como": "sacude"
+     },
+     {
+      "que": "grieta_z",
+      "en": "palabra:revienta",
+      "como": "dibuja"
+     }
+    ],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SE HINCHA Y REVIENTA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:revienta",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:oxida",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:revienta",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cómo se hace? En cinco pasos.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [
+     {
+      "en": "palabra:cinco",
+      "vista": [
+       497,
+       1000,
+       2.88
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "5 PASOS",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cinco",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:hace",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:pasos",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: excavas a la profundidad que marca el plano.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "excav",
+      "en": "palabra:excavas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [
+     {
+      "en": "palabra:plano",
+      "vista": [
+       497,
+       1010,
+       3.04
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · EXCAVA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:excavas",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:plano",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: una plantilla de concreto pobre, cinco centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav"
+    ],
+    "anim": [
+     {
+      "que": "plantilla",
+      "en": "palabra:plantilla",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1040,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · PLANTILLA 5 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:plantilla",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:centímetros",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Tres: la parrilla sobre calzas, nunca sobre la tierra.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla"
+    ],
+    "anim": [
+     {
+      "que": "calzas",
+      "en": "palabra:calzas",
+      "como": "aparece"
+     },
+     {
+      "que": "parrilla",
+      "en": "palabra:parrilla",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1040,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · PARRILLA SOBRE CALZAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 46
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:parrilla",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:nunca",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Cuatro: amarras el armado de la columna.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla"
+    ],
+    "anim": [
+     {
+      "que": "columna_arm",
+      "en": "palabra:armado",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:columna",
+      "vista": [
+       497,
+       960,
+       2.56
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 · ARMADO DE COLUMNA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:amarras",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Cinco: cuelas, vibras y curas siete días con agua.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm"
+    ],
+    "anim": [
+     {
+      "que": "zapata",
+      "en": "palabra:cuelas",
+      "como": "aparece"
+     },
+     {
+      "que": "columna",
+      "en": "palabra:vibras",
+      "como": "aparece"
+     },
+     {
+      "que": "curado",
+      "en": "palabra:curas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "5 · CURA 7 DÍAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:siete",
+      "color": "#38bdf8",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuelas",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:agua",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la parrilla sobre sus calzas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E15_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:calzas",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto concreto debe cubrir la varilla? Un número: cinco.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [
+     {
+      "en": "palabra:cinco",
+      "vista": [
+       497,
+       1040,
+       3.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "5 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cinco",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:cubrir",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:cinco",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Al menos cinco centímetros de concreto alrededor del acero.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm"
+    ],
+    "anim": [
+     {
+      "que": "cota_rec",
+      "en": "palabra:cinco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     1040,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:alrededor",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:acero",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Las calzas te dan esos cinco sin adivinar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm",
+     "cota_rec"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     1040,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIN ADIVINAR",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:adivinar",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:calzas",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:adivinar",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "El tamaño y el acero los decide el cálculo, no el ojo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm",
+     "zapata",
+     "columna"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TAMAÑO = CÁLCULO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cálculo",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tamaño",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:ojo",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si cuelas directo sobre la tierra...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     960,
+     2.24
+    ],
+    "camara": [
+     {
+      "en": "palabra:tierra",
+      "vista": [
+       497,
+       1040,
+       3.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: la varilla se oxida por dentro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm",
+     "zapata"
+    ],
+    "anim": [
+     {
+      "que": "oxido",
+      "en": "palabra:oxida",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ÓXIDO POR DENTRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dentro",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:varilla",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:oxida",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Y reforzar una zapata enterrada cuesta más que hacerla.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm",
+     "zapata",
+     "columna",
+     "oxido",
+     "grieta_z"
+    ],
+    "anim": [
+     {
+      "que": "dinero",
+      "en": "palabra:cuesta",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     497,
+     860,
+     1.92
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:reforzar",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:reforzar",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Plantilla y calzas, siempre.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "plantilla",
+     "calzas",
+     "parrilla",
+     "columna_arm",
+     "zapata",
+     "columna"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:siempre",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     497,
+     860,
+     1.92
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "PLANTILLA + CALZAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Plantilla",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:siempre",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: zapata colada, curada y lista para la columna.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E15_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E15_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de colar, mándaselo a tu maestro de obra. ¿Usas calzas o piedras?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "excav",
+     "parrilla_suelo",
+     "columna_arm",
+     "oxido"
+    ],
+    "anim": [],
+    "vista": [
+     497,
+     1010,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 2.3,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "col_top": 0.6,
+    "rotulo": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Usas"
+    },
+    {
+     "en": "palabra:Usas",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CALZAS O PIEDRAS?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Usas",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "cómo se construye una zapata aislada (proceso conceptual)",
+  "problema": "la zapata ya colada se agrieta y la columna pierde apoyo",
+  "culpable": "no es el concreto: es la varilla sin recubrimiento, tocando la tierra",
+  "regla": "plantilla, calzas y recubrimiento: el acero nunca toca la tierra",
+  "numero": "al menos 5 cm de concreto alrededor del acero (con plantilla) [VERIFICAR]",
+  "error": "colar con la varilla en la tierra: se oxida por dentro y reforzar cuesta más que hacerla",
+  "identidad": "quien va a cimentar una columna o supervisa a su maestro de obra",
+  "cta": "guárdalo antes de colar · mándaselo a tu maestro de obra · ¿usas calzas o piedras?",
+  "primer_frame": "Blocky asustado; parrilla de varilla tirada en el fondo de la excavación, con óxido; texto «¡VARILLA EN LA TIERRA!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se hace?» (~16 s)",
+  "«Cuatro: amarras el armado» mini-payoff (~33 s)",
+  "«¿Cuánto concreto debe cubrir?» (~45 s)",
+  "«Pero si cuelas directo…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Cómo se calcula el tamaño de la zapata → video con profesional.",
+  "Dosificación de la plantilla y del concreto → otro video.",
+  "Zapata corrida vs aislada → parte 2."
+ ]
+}

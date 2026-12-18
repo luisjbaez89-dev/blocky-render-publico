@@ -175,8 +175,9 @@ def cochera2d_js(P, props, t_de, dur):
         js.append(f'tl.set({q("forro")}, {{ opacity: 0.22 }}, 0);')
     if "agua_frente" in estado:
         js.append(f'tl.set("#{P}agua_frente", {{ opacity: 1, height: {props.get("agua_frente_px", 300)} }}, 0);')
-    if "grieta" in estado:
-        js.append(f'tl.set({q("grieta")}, {{ strokeDashoffset: 0 }}, 0);')
+    for e in estado:
+        if e.startswith("grieta"):
+            js.append(f'tl.set({q(e)}, {{ strokeDashoffset: 0 }}, 0);')
     if "hojas" in estado:
         for k in range(4):
             js.append(f'tl.set({q(f"hj{k}")}, {{ y: 150 }}, 0);')
@@ -268,6 +269,9 @@ def cochera2d_js(P, props, t_de, dur):
             js.append(f'tl.fromTo({q(e)}, {{ opacity: 0 }}, {{ opacity: 1, duration: 0.07, yoyo: true, repeat: 9, ease: "none", immediateRender: false }}, {t:.3f});')
             js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, {t + 0.72:.3f});')
             sfx += [("impact-2", 0.35, t), ("glass-break", 0.2, t + 0.1)]
+        elif como == "hunde":                                # se hunde en la tierra
+            js.append(f'tl.to({q(e)}, {{ y: {a.get("dy", 26)}, duration: {a.get("dur", 0.7)}, ease: "power2.in" }}, {t:.3f});')
+            sfx.append(("impact-2", 0.3, t + 0.5))
         elif como == "sacude":
             js.append(f'tl.to({q(e)}, {{ x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }}, {t:.3f});')
         if a.get("sonido"):
@@ -289,7 +293,7 @@ FK = 1000 / 6.0
 def FX(m): return 40 + FK * m
 def FY(h): return 1000 - FK * h
 LOSA_H, TOPE_H = 2.7, 3.0
-APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta"}   # elementos que nacen del piso
+APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta", "jardinera_j", "plantas_j", "plantilla", "calzas", "zapata", "columna", "losa_cochera"}   # elementos que nacen del piso
 PUERTA, VENTANA, ACENTO, PORTON = (0.3, 1.2, 2.1), (1.5, 3.0, 0.9, 2.0), (3.1, 3.5), (3.6, 5.9, 2.3)
 ESTILOS2D = {
     "original":     {"muro": "#d8c7a3", "pretil": "#b7a582", "puerta": "#6b4f2a", "marco": "#4d7c5a", "porton": "#7c8a6e", "acento": None},
@@ -450,7 +454,9 @@ def AX(m): return 170 + AK * m
 def AY(h): return 950 - AK * h
 MURO, LP, BQ, BH = 0.0, 5.0, 6.4, 0.15        # paramento de la casa, límite de propiedad, guarnición, altura de banqueta
 OPCIONALES += ["descanso", "escalones", "esc_malos", "golpe", "nivel", "cota_d", "cota_esc", "rampa", "rampa_fuera", "esc_banqueta",
-               "rampa_auto", "rampa_corta", "rampa_banq", "auto", "chispas", "piso_flojo", "cota_l"]
+               "rampa_auto", "rampa_corta", "rampa_banq", "auto", "chispas", "piso_flojo", "cota_l", "jardinera_j", "grava_j", "tierra_j", "plantas_j", "impermeable", "dren", "gotea", "agua_j", "humedad", "salitre", "cota_j",
+               "excav", "plantilla", "calzas", "parrilla", "parrilla_suelo", "oxido", "zapata", "columna_arm", "columna", "zap_chica",
+               "grieta", "grieta_z", "grieta_suelo", "curado", "cota_rec", "losa_cochera", "espera", "cota_espera", "cuarto", "cuarto_hecho", "cargas"]
 CONCRETO, CONC_OSC = "#d4d4d8", "#a1a1aa"
 
 
@@ -519,11 +525,12 @@ def acceso2d_svg(P, props):
              + f'<text x="{AX((LP + BQ) / 2):.0f}" y="{AY(BH) + 0.1 * AK:.0f}" fill="{TINTA}" font-family="{FUENTE}" font-weight="900" font-size="24" text-anchor="middle">BANQUETA</text>')
     # patio / cochera (firme al nivel de banqueta) y casa
     s.append(_rect(AX(MURO), AY(BH), (LP - MURO) * AK, 0.12 * AK, CONC_OSC)
-             + f'<text x="{AX((MURO + LP) / 2):.0f}" y="{AY(BH) + 0.95 * AK:.0f}" fill="#fff" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">TU TERRENO</text>')
+             + (f'<text x="{AX((MURO + LP) / 2):.0f}" y="{AY(BH) + 0.95 * AK:.0f}" fill="#fff" font-family="{FUENTE}" font-weight="900" font-size="30" '
+                f'text-anchor="middle">TU TERRENO</text>' if props.get("rotulo", True) else ""))
     s.append(_rect(AX(-3), AY(H), (MURO + 3) * AK, (H - BH + 0.4) * AK, CONCRETO))                       # firme de la casa sobre relleno
     s.append(_rect(AX(-3), AY(H + 2.7), (MURO + 3) * AK, 2.7 * AK, "#f8fafc")                                # la casa (muro)
-             + _rect(AX(MURO - 1.05), AY(H + 2.1), 0.9 * AK, 2.1 * AK, "#7c4a1e")                          # puerta
-             + f'<circle cx="{AX(MURO - 0.27):.0f}" cy="{AY(H + 1.05):.0f}" r="7" fill="{AMAR}"/>'
+             + ((_rect(AX(MURO - 1.05), AY(H + 2.1), 0.9 * AK, 2.1 * AK, "#7c4a1e")                        # puerta
+                 + f'<circle cx="{AX(MURO - 0.27):.0f}" cy="{AY(H + 1.05):.0f}" r="7" fill="{AMAR}"/>') if props.get("puerta", True) else "")
              + _rect(AX(-2.6), AY(H + 2.2), 1.2 * AK, 1.0 * AK, "#7dd3fc", 'style="stroke:#111827;stroke-width:8"')   # ventana
              + _rect(AX(-3), AY(H + 2.85), (MURO + 3.3) * AK, 0.15 * AK, "#9ca3af")                        # losa con alero
              + _rect(AX(-3), AY(H + 3.15), (MURO + 3.3) * AK, 0.3 * AK, "#cbd5e1")                         # pretil
@@ -581,12 +588,115 @@ def acceso2d_svg(P, props):
         for dx, dy, c in ((-60, -50, AMAR), (-80, 0, "#fb923c"), (-50, 40, AMAR), (20, -70, "#fb923c"), (-30, -80, AMAR))) + '</g>')
     s.append(f'<g id="{q("piso_flojo")}" opacity="0"><path d="M{AX(xd) - 4:.0f},{AY(H) - 6:.0f} h-90 M{AX(xd) + 40:.0f},{AY(H) + 4:.0f} l-30,26 l24,20 l-20,30" '
              f'stroke="{ROJO}" stroke-width="7" fill="none"/></g>')
+    s.extend(_acc_jardin(P, props, H))
+    s.extend(_acc_estructura(P, props, H))
     s.append(f'<g id="{q("no_tocar")}" opacity="0"><rect x="{AX(LP):.0f}" y="{AY(H + 3.3):.0f}" width="2400" height="{(H + 3.6) * AK:.0f}" fill="{ROJO}" opacity=".22"/></g>')
     s.append(f'<g id="{q("dinero")}" opacity="0"><text x="540" y="560" fill="{VERDE}" stroke="{TINTA}" stroke-width="8" paint-order="stroke" '
              f'font-family="{FUENTE}" font-weight="900" font-size="150" text-anchor="middle">$$$</text></g>')
     s.append(f'<g id="{q("tache")}" opacity="0"><path d="M440,380 L640,580 M640,380 L440,580" stroke="{ROJO}" stroke-width="30" stroke-linecap="round"/></g>')
     s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M430,480 L510,560 L660,380" stroke="{VERDE}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
     return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
+
+
+
+def _grieta(P, ident, pts, ancho=7):
+    d = "M" + " L".join(f"{x:.0f},{y:.0f}" for x, y in pts)
+    return (f'<path id="{P}{ident}" opacity="0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="{d}" stroke="{TINTA}" '
+            f'stroke-width="{ancho}" fill="none" stroke-linejoin="round"/>')
+
+
+def _acc_jardin(P, props, H):
+    """Jardinera pegada al muro de la casa, en corte: caja, impermeable, dren, grava, tierra, plantas; humedad y salitre en el muro."""
+    q = lambda i: f'{P}{i}'
+    x1, ht = 1.2, BH + 0.6                                   # ancho interior y borde superior de la jardinera
+    s = []
+    s.append(f'<g id="{q("humedad")}" opacity="0">' + "".join(
+        f'<ellipse cx="{AX(m):.0f}" cy="{AY(h):.0f}" rx="{rx}" ry="{ry}" fill="#57534e" opacity=".55"/>'
+        for m, h, rx, ry in ((-0.3, 0.9, 70, 110), (-0.75, 0.75, 60, 80), (-0.2, 1.35, 50, 60), (-1.2, 0.6, 50, 50))) + '</g>')
+    s.append(f'<g id="{q("salitre")}" opacity="0">' + "".join(
+        f'<circle cx="{AX(m):.0f}" cy="{AY(h):.0f}" r="{r}" fill="#fff"/>'
+        for m, h, r in ((-0.25, 1.1, 7), (-0.5, 0.95, 5), (-0.15, 0.7, 6), (-0.8, 0.85, 5), (-0.35, 1.4, 4), (-1.1, 0.65, 6), (-0.6, 1.2, 4))) + '</g>')
+    s.append(f'<g id="{q("impermeable")}" opacity="0"><rect x="{AX(-0.05):.0f}" y="{AY(ht + 0.05):.0f}" width="{0.06 * AK:.0f}" '
+             f'height="{(ht + 0.05 - BH) * AK:.0f}" fill="#111827"/></g>')
+    s.append(f'<g id="{q("jardinera_j")}" opacity="0">{_rect(AX(x1), AY(ht), 0.14 * AK, (ht - BH) * AK, "#9ca3af")}'
+             f'<path d="M{AX(0):.0f},{AY(BH):.0f} H{AX(x1):.0f}" stroke="{TINTA}" stroke-width="6"/></g>')
+    s.append(f'<g id="{q("grava_j")}" opacity="0"><rect x="{AX(0):.0f}" y="{AY(BH + 0.1):.0f}" width="{x1 * AK:.0f}" height="{0.1 * AK:.0f}" fill="#a8a29e"/>'
+             + "".join(f'<circle cx="{AX(0.06 + 0.11 * k):.0f}" cy="{AY(BH + 0.05) + (k % 2) * 4:.0f}" r="5" fill="#78716c"/>' for k in range(11)) + '</g>')
+    s.append(f'<g id="{q("tierra_j")}" opacity="0"><rect x="{AX(0):.0f}" y="{AY(BH + 0.5):.0f}" width="{x1 * AK:.0f}" height="{0.4 * AK:.0f}" fill="#5b3a1e"/></g>')
+    s.append(f'<g id="{q("plantas_j")}" opacity="0">' + "".join(
+        f'<path d="M{AX(m):.0f},{AY(BH + 0.5):.0f} l-34,-60 l30,40 l0,-80 l14,80 l30,-58 l-22,78 Z" fill="#4d7c5a" stroke="#14532d" stroke-width="3"/>'
+        for m in (0.3, 0.78)) + f'<circle cx="{AX(1.02):.0f}" cy="{AY(BH + 0.58):.0f}" r="20" fill="#65a30d" stroke="#14532d" stroke-width="3"/></g>')
+    s.append(f'<g id="{q("dren")}" opacity="0"><rect x="{AX(x1 - 0.1):.0f}" y="{AY(BH + 0.08):.0f}" width="{0.36 * AK:.0f}" height="{0.07 * AK:.0f}" '
+             f'rx="4" fill="#f97316" stroke="{TINTA}" stroke-width="3"/></g>')
+    s.append(f'<g id="{q("gotea")}" opacity="0">' + "".join(
+        f'<path d="M{AX(x1 + 0.28) + 6 * k:.0f},{AY(BH + 0.03) + 14 * k:.0f} q-6,10 0,14 q6,-4 0,-14" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>' for k in range(3)) + '</g>')
+    s.append(f'<g id="{q("agua_j")}" opacity="0">' + "".join(
+        f'<path d="M{AX(0.45):.0f},{AY(h):.0f} H{AX(0.05):.0f} m20,-14 l-20,14 l20,14" stroke="{CYAN}" stroke-width="7" fill="none"/>' for h in (BH + 0.2, BH + 0.38)) + '</g>')
+    s.append(f'<g id="{q("cota_j")}" opacity="0">'
+             f'{_cota(AX(x1 + 0.3), AY(BH + 0.5), AX(x1 + 0.3), AY(BH + 0.1), "40 cm", AX(x1 + 0.38), AY(BH + 0.3) + 12, "#2563eb", 34, "start")}'
+             f'{_cota(AX(x1 + 0.3), AY(BH + 0.1), AX(x1 + 0.3), AY(BH), "10", AX(x1 + 0.38), AY(BH + 0.03) + 10, "#78716c", 28, "start")}</g>')
+    return s
+
+
+def _acc_estructura(P, props, H):
+    """Columna con su zapata aislada (en corte, bajo tierra), armado, losa de cochera, varillas de espera y el cuarto futuro."""
+    q = lambda i: f'{P}{i}'
+    XC = props.get("col_x", 4.4); CW = 0.3; cx = XC + CW / 2
+    B = props.get("zap_b", 1.2); ZH = 0.25; ZB = BH - props.get("zap_df", 1.0)
+    top = props.get("col_top", H + 2.7)
+    LOSA = H + 2.7
+    ACERO = "#b45309"
+    s = []
+    s.append(f'<g id="{q("excav")}" opacity="0"><rect x="{AX(cx - B / 2 - 0.12):.0f}" y="{AY(BH):.0f}" width="{(B + 0.24) * AK:.0f}" '
+             f'height="{(BH - ZB + 0.05) * AK:.0f}" fill="#c4a27a" stroke="{TINTA}" stroke-width="4" stroke-dasharray="14 8"/></g>')
+    s.append(f'<g id="{q("plantilla")}" opacity="0">{_rect(AX(cx - B / 2 - 0.05), AY(ZB), (B + 0.1) * AK, 0.05 * AK, "#9ca3af")}</g>')
+    s.append(f'<g id="{q("zapata")}" opacity="0"><rect x="{AX(cx - B / 2):.0f}" y="{AY(ZB + ZH):.0f}" width="{B * AK:.0f}" height="{ZH * AK:.0f}" '
+             f'fill="{CONCRETO}" fill-opacity=".8" stroke="{TINTA}" stroke-width="5"/><rect x="{AX(XC):.0f}" y="{AY(BH):.0f}" width="{CW * AK:.0f}" '
+             f'height="{(BH - ZB - ZH) * AK:.0f}" fill="{CONCRETO}" fill-opacity=".8" stroke="{TINTA}" stroke-width="5"/></g>')
+    s.append(f'<g id="{q("calzas")}" opacity="0">' + "".join(
+        f'<rect x="{AX(m) - 9:.0f}" y="{AY(ZB + 0.05):.0f}" width="18" height="{0.05 * AK:.0f}" fill="#57534e"/>' for m in (cx - B / 2 + 0.15, cx, cx + B / 2 - 0.15)) + '</g>')
+
+    def parrilla(y):
+        return (f'<path d="M{AX(cx - B / 2 + 0.05):.0f},{AY(y):.0f} H{AX(cx + B / 2 - 0.05):.0f}" stroke="{ACERO}" stroke-width="6"/>'
+                + "".join(f'<circle cx="{AX(cx - B / 2 + 0.1 + 0.15 * k):.0f}" cy="{AY(y) - 7:.0f}" r="6" fill="{ACERO}" stroke="{TINTA}" stroke-width="2"/>'
+                          for k in range(int((B - 0.15) / 0.15) + 1)))
+    s.append(f'<g id="{q("parrilla")}" opacity="0">{parrilla(ZB + 0.05)}</g>')
+    s.append(f'<g id="{q("parrilla_suelo")}" opacity="0">{parrilla(ZB - 0.04)}</g>')
+    s.append(f'<g id="{q("oxido")}" opacity="0">' + "".join(
+        f'<circle cx="{AX(cx - B / 2 + 0.1 + 0.15 * k):.0f}" cy="{AY(ZB - 0.04) - 7:.0f}" r="16" fill="#c2410c" opacity=".55"/>'
+        for k in range(int((B - 0.15) / 0.15) + 1)) + '</g>')
+    s.append(f'<g id="{q("columna")}" opacity="0">{_rect(AX(XC), AY(top), CW * AK, (top - BH) * AK, CONCRETO)}</g>')
+    estribos = "".join(f'<path d="M{AX(XC + 0.04):.0f},{AY(h):.0f} H{AX(XC + CW - 0.04):.0f}" stroke="{ACERO}" stroke-width="4"/>'
+                       for h in [ZB + ZH + 0.1 + 0.2 * k for k in range(int((top - ZB - ZH) / 0.2))])
+    s.append(f'<g id="{q("columna_arm")}" opacity="0"><path d="M{AX(XC + 0.05):.0f},{AY(ZB + 0.05):.0f} V{AY(top):.0f} M{AX(XC + CW - 0.05):.0f},{AY(ZB + 0.05):.0f} '
+             f'V{AY(top):.0f} M{AX(XC + 0.05):.0f},{AY(ZB + 0.05):.0f} h-30 M{AX(XC + CW - 0.05):.0f},{AY(ZB + 0.05):.0f} h30" stroke="{ACERO}" stroke-width="6" fill="none"/>{estribos}</g>')
+    s.append(f'<g id="{q("cota_rec")}" opacity="0">{_cota(AX(cx + B / 2 + 0.12), AY(ZB + 0.05), AX(cx + B / 2 + 0.12), AY(ZB), "5 cm", AX(cx + B / 2 + 0.2), AY(ZB) + 6, "#2563eb", 30, "start")}</g>')
+    s.append(f'<g id="{q("curado")}" opacity="0"><rect x="{AX(cx - B / 2):.0f}" y="{AY(ZB + ZH) - 6:.0f}" width="{B * AK:.0f}" height="10" fill="{CYAN}" opacity=".8"/>' + "".join(
+        f'<path d="M{AX(cx - B / 2 + 0.15 + 0.3 * k):.0f},{AY(ZB + ZH + 0.35):.0f} q-8,14 0,20 q8,-6 0,-20" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>' for k in range(4)) + '</g>')
+    # zapata chica (el error): poca base y poca profundidad, con su dado corto
+    bc, zc = 0.5, BH - 0.45
+    s.append(f'<g id="{q("zap_chica")}" opacity="0"><rect x="{AX(cx - bc / 2):.0f}" y="{AY(zc + 0.2):.0f}" width="{bc * AK:.0f}" height="{0.2 * AK:.0f}" '
+             f'fill="#fca5a5" stroke="{ROJO}" stroke-width="5"/>{_rect(AX(XC), AY(BH), CW * AK, (BH - zc - 0.2) * AK, "#fca5a5")}</g>')
+    s.append(_grieta(P, "grieta", [(AX(XC + 0.08), AY(top - 0.3)), (AX(XC + 0.2), AY(top - 0.8)), (AX(XC + 0.1), AY(top - 1.3)), (AX(XC + 0.22), AY(top - 1.9))]))
+    s.append(_grieta(P, "grieta_z", [(AX(cx - 0.2), AY(ZB)), (AX(cx - 0.1), AY(ZB + 0.12)), (AX(cx - 0.25), AY(ZB + 0.25))], 6))
+    s.append(_grieta(P, "grieta_suelo", [(AX(cx - 0.6), AY(BH)), (AX(cx - 0.45), AY(BH - 0.15)), (AX(cx - 0.55), AY(BH - 0.3)), (AX(cx + 0.5), AY(BH)),
+                                         (AX(cx + 0.62), AY(BH - 0.18))], 5))
+    # cochera: losa, varillas de espera, cuarto futuro y cargas
+    s.append(f'<g id="{q("losa_cochera")}" opacity="0">{_rect(AX(MURO), AY(LOSA + 0.15), (XC + CW + 0.2 - MURO) * AK, 0.15 * AK, "#9ca3af")}</g>')
+    s.append(f'<g id="{q("espera")}" opacity="0"><path d="M{AX(XC + 0.05):.0f},{AY(LOSA + 0.15):.0f} V{AY(LOSA + 0.7):.0f} M{AX(XC + CW - 0.05):.0f},{AY(LOSA + 0.15):.0f} '
+             f'V{AY(LOSA + 0.7):.0f}" stroke="{ACERO}" stroke-width="7"/></g>')
+    s.append(f'<g id="{q("cota_espera")}" opacity="0">{_cota(AX(XC + CW + 0.15), AY(LOSA + 0.7), AX(XC + CW + 0.15), AY(LOSA + 0.15), "≈ 50 cm", AX(XC + CW + 0.25), AY(LOSA + 0.42) + 12, ROJO, 34, "start")}</g>')
+    s.append(f'<g id="{q("cuarto")}" opacity="0"><rect x="{AX(MURO):.0f}" y="{AY(LOSA + 2.75):.0f}" width="{(XC + CW - MURO) * AK:.0f}" height="{2.6 * AK:.0f}" '
+             f'fill="#fff" fill-opacity=".35" stroke="#2563eb" stroke-width="6" stroke-dasharray="20 12"/><text x="{AX((MURO + XC) / 2):.0f}" y="{AY(LOSA + 1.5):.0f}" '
+             f'fill="#2563eb" font-family="{FUENTE}" font-weight="900" font-size="40" text-anchor="middle">CUARTO FUTURO</text></g>')
+    ven = _rect(AX(1.6), AY(LOSA + 2.0), 1.4 * AK, 1.0 * AK, "#7dd3fc", 'style="stroke:#111827;stroke-width:8"')
+    s.append(f'<g id="{q("cuarto_hecho")}" opacity="0">{_rect(AX(MURO), AY(LOSA + 2.75), (XC + CW - MURO) * AK, 2.6 * AK, "#f1f5f9")}{ven}'
+             f'{_rect(AX(MURO), AY(LOSA + 2.9), (XC + CW + 0.2 - MURO) * AK, 0.15 * AK, "#9ca3af")}</g>')
+    flecha = lambda x, y0, y1: (f'<path d="M{x:.0f},{y0:.0f} V{y1:.0f}" stroke="{ROJO}" stroke-width="10"/>'
+                                f'<path d="M{x - 22:.0f},{y1 - 26:.0f} L{x:.0f},{y1:.0f} L{x + 22:.0f},{y1 - 26:.0f}" stroke="{ROJO}" stroke-width="10" fill="none"/>')
+    s.append(f'<g id="{q("cargas")}" opacity="0">{flecha(AX(cx), AY(LOSA + 2.2), AY(LOSA + 0.3))}{flecha(AX(cx) + 60, AY(LOSA - 0.3), AY(BH + 0.3))}'
+             f'{flecha(AX(cx - B / 2 + 0.1), AY(ZB - 0.05), AY(ZB - 0.4))}{flecha(AX(cx + B / 2 - 0.1), AY(ZB - 0.05), AY(ZB - 0.4))}</g>')
+    return s
 
 
 MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg}
