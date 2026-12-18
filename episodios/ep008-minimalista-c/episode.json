@@ -706,6 +706,16 @@
       "que": "est_minimalista",
       "en": "palabra:blanco",
       "como": "barrido"
+     },
+     {
+      "que": "resane",
+      "en": "palabra:blanco+0.7",
+      "como": "oculta"
+     },
+     {
+      "que": "sellador",
+      "en": "palabra:blanco+0.7",
+      "como": "oculta"
      }
     ],
     "vista": [

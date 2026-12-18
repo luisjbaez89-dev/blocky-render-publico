@@ -251,7 +251,7 @@
   {
    "beat": "causa",
    "mundo": "fachada2d",
-   "texto": "Cada material grita por su lado, y el ojo se pierde.",
+   "texto": "Cada material grita, y el ojo se pierde.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -273,7 +273,7 @@
      },
      {
       "que": "mz_ladrillo",
-      "en": "palabra:lado",
+      "en": "palabra:grita+0.4",
       "como": "sacude"
      },
      {
@@ -289,7 +289,7 @@
     ],
     "camara": [
      {
-      "en": "palabra:lado",
+      "en": "palabra:grita+0.5",
       "vista": [
        700,
        640,
@@ -324,7 +324,7 @@
   {
    "beat": "causa",
    "mundo": "fachada2d",
-   "texto": "Por eso se ve vieja, aunque esté recién pintada.",
+   "texto": "Por eso se ve vieja, aunque sea nueva.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -1176,7 +1176,7 @@
   {
    "beat": "error",
    "mundo": "fachada2d",
-   "texto": "Escoge uno antes de comprar el primer bulto.",
+   "texto": "Escoge uno antes de comprar.",
    "block": {
     "x": 290,
     "y": 1910,

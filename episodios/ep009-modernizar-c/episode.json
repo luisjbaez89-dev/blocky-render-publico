@@ -169,7 +169,7 @@
   {
    "beat": "culpable",
    "mundo": "fachada2d",
-   "texto": "No fue el albañil: fue cortar estructura. Hoy, modernizar sin tocarla.",
+   "texto": "No fue el albañil: fue cortar estructura. Al final te digo cómo evitarlo.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -197,7 +197,7 @@
       ]
      },
      {
-      "en": "palabra:tocarla",
+      "en": "palabra:evitarlo",
       "vista": [
        540,
        700,
@@ -236,7 +236,7 @@
      "dir": "derecha"
     },
     {
-     "en": "palabra:tocarla",
+     "en": "palabra:evitarlo",
      "hacer": "pensar"
     }
    ],
@@ -617,6 +617,11 @@
       "que": "est_minimalista",
       "en": "palabra:pintura",
       "como": "barrido"
+     },
+     {
+      "que": "resane",
+      "en": "palabra:pintura+0.7",
+      "como": "oculta"
      },
      {
       "que": "luces",

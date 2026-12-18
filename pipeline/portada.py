@@ -129,6 +129,8 @@ def html_portada_foto(ep, carpeta):
         vis = "".join(f"#pt-{i}{{opacity:1 !important}}" for i in e2.get("estado", []))
         if "xray" in e2.get("estado", []):
             vis += "#pt-forro{opacity:.22 !important}"
+        if "grieta" in e2.get("estado", []):
+            vis += "#pt-grieta{stroke-dashoffset:0 !important}"
         partes.append(f'<style>{vis}</style><svg id="papel" viewBox="0 0 {W} {H}">{svg2}</svg>')
         if e2.get("agua_frente"):
             agua = (f'<div style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:{e2["agua_frente"] + 40}px;z-index:5;'
