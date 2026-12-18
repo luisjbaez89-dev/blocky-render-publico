@@ -30,7 +30,7 @@
   ],
   "sello": "MINIMALISTA SIN GASTAR",
   "reaccion": "sorprendido",
-  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E08_despues.png",
   "escena2d": {
    "mundo": "fachada2d",
    "estado": [
@@ -82,7 +82,7 @@
    "#casainfonavit",
    "#nuevoleon"
   ],
-  "ia": "Escena 2D animada y Blocky (personaje animado). Antes: foto real. Después: visualización digital del diseño."
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
  },
  "ganchos": [
   {
@@ -763,10 +763,10 @@
     "escala": 1.15
    },
    "props": {
-    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
-    "img_w": 1307,
-    "img_h": 1139,
-    "foco_x": 0.42,
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E08_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
     "zoom": [
      1.15,
      1.3
@@ -1169,9 +1169,9 @@
     "escala": 1.15
    },
    "props": {
-    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
-    "img_w": 1307,
-    "img_h": 1139,
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E08_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
     "foco_x": 0.5,
     "zoom": [
      1.0,
@@ -1179,7 +1179,7 @@
     ],
     "paneo_px": 0,
     "destello": {
-     "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E08_antes.png",
      "en": "t:0.0",
      "dur": 0.8
     }
