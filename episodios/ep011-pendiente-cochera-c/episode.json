@@ -1,0 +1,1193 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep011c",
+ "slug": "pendiente-cochera-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu rampa es tan corta que te come la defensa",
+ "tema": "¿Cómo resolver la pendiente de acceso de un automóvil? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡RASPA LA",
+   "DEFENSA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PENDIENTE DE COCHERA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E11_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "rampa_corta",
+    "auto",
+    "chispas"
+   ],
+   "vista": [
+    780,
+    870,
+    1.7
+   ],
+   "centro_y": 980,
+   "desnivel": 0.5,
+   "corta_l": 1.0,
+   "auto_x": 4.4
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Pendiente máxima de rampa vehicular residencial ≈ 15 %: valor de guía común; revisar el reglamento municipal [VERIFICAR].",
+  "Banqueta y guarnición son vía pública: no se rampean ni se modifican sin permiso municipal [VERIFICAR reglamento local].",
+  "Ejemplo ilustrativo: desnivel de 50 cm y 5 m de cochera.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "cochera",
+  "rampa",
+  "pendiente",
+  "defensa",
+  "banqueta",
+  "acceso vehicular",
+  "Infonavit",
+  "construcción"
+ ],
+ "publicacion": {
+  "titulo": "Tu rampa es tan corta que te come la defensa",
+  "titulo_tt": "La pendiente de cochera que no raspa",
+  "titulo_fb": "La rampa de la cochera va dentro de tu terreno",
+  "descripcion": "50 cm de desnivel en 1 m es una pared (50 %). En toda la cochera, 5 m, es 10 %: entras sin raspar.\n¿Cuánto mide tu cochera?",
+  "comentario_fijado": "Desnivel ÷ largo de la cochera = pendiente. Hasta 15 % como guía; menos es mejor. Nunca la rampa sobre la banqueta: es del peatón. Lo estructural lo revisa un profesional. ¿Cuánto mide tu cochera? 👇",
+  "hashtags": [
+   "#cochera",
+   "#rampa",
+   "#pendiente",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu carro raspa en un metro de rampa.",
+   "gancho_texto": [
+    "¡OTRA VEZ",
+    "RASPA!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:raspa",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "¡Error! Cada vez que entras, la defensa raspa.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta"
+    ],
+    "anim": [
+     {
+      "que": "auto",
+      "en": "t:0.0",
+      "como": "entra",
+      "dur": 1.0
+     },
+     {
+      "que": "chispas",
+      "en": "palabra:raspa",
+      "como": "chispea"
+     }
+    ],
+    "vista": [
+     800,
+     840,
+     1.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:defensa",
+      "vista": [
+       760,
+       880,
+       1.9
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:raspa",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡RASPA LA",
+    "DEFENSA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es tu carro: es una rampa corta. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta",
+     "auto",
+     "chispas"
+    ],
+    "anim": [],
+    "vista": [
+     700,
+     840,
+     1.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:corta",
+      "vista": [
+       700,
+       880,
+       1.8
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       760,
+       1.05
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES TU CARRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:carro",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES LA RAMPA CORTA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:corta",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:carro",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:corta",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Subes cincuenta centímetros en un metro: es una pared.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta"
+    ],
+    "anim": [
+     {
+      "que": "cota_d",
+      "en": "palabra:cincuenta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     740,
+     860,
+     1.9
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "50 %",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pared",
+      "color": "#ef4444",
+      "tam": 90
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:cincuenta",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:pared",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La nariz del carro llega a la rampa antes que la llanta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta",
+     "auto"
+    ],
+    "anim": [
+     {
+      "que": "chispas",
+      "en": "palabra:llanta",
+      "como": "chispea"
+     }
+    ],
+    "vista": [
+     800,
+     880,
+     2.1
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:nariz",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:llanta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cómo se arregla? Toda la cochera es la rampa.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta"
+    ],
+    "anim": [
+     {
+      "que": "rampa_corta",
+      "en": "palabra:cochera",
+      "como": "oculta"
+     },
+     {
+      "que": "rampa_auto",
+      "en": "palabra:rampa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     800,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TODA LA COCHERA ES RAMPA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:rampa",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:arregla",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:rampa",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Uno: mides el desnivel: cincuenta centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "nivel",
+      "en": "palabra:mides",
+      "como": "aparece"
+     },
+     {
+      "que": "cota_d",
+      "en": "palabra:desnivel",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     620,
+     850,
+     1.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · 50 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cincuenta",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:mides",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:centímetros",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Dos: mides el largo, del muro al límite: cinco metros.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "nivel",
+     "cota_d"
+    ],
+    "anim": [
+     {
+      "que": "cota_l",
+      "en": "palabra:largo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     860,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · 5 M",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cinco",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:límite",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Tres: divides. Cincuenta entre quinientos: diez por ciento.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cota_d",
+     "cota_l"
+    ],
+    "anim": [
+     {
+      "que": "rampa_auto",
+      "en": "palabra:diez",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     820,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "50 ÷ 500 = 10 %",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cincuenta",
+      "color": "#facc15",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:divides",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:diez",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Y cuelas toda la cochera con esa pendiente, sin escalón al final.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     820,
+     1.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:escalón",
+      "vista": [
+       800,
+       880,
+       1.8
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "SIN ESCALÓN",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:escalón",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:pendiente",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:final",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así entra el carro sin tocar la rampa.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E11_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:tocar",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto es lo máximo? Un número: quince.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:quince",
+      "vista": [
+       600,
+       840,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "15 %",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:quince",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:máximo",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:quince",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Hasta quince por ciento: quince centímetros por cada metro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [],
+    "vista": [
+     600,
+     860,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "15 CM POR METRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:centímetros",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:Hasta",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:metro",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Más empinado, y la defensa toca antes que la llanta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta",
+     "auto"
+    ],
+    "anim": [
+     {
+      "que": "chispas",
+      "en": "palabra:toca",
+      "como": "chispea"
+     }
+    ],
+    "vista": [
+     780,
+     880,
+     1.9
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:empinado",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:toca",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Con diez, el carro entra sin raspar.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [
+     {
+      "que": "auto",
+      "en": "palabra:carro",
+      "como": "entra"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:raspar",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     640,
+     820,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:diez",
+     "hacer": "pulgar_arriba"
+    },
+    {
+     "en": "palabra:raspar",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si quieres la cochera plana...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:plana",
+      "vista": [
+       700,
+       840,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:plana",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: haces la rampa en la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "rampa_banq",
+      "en": "palabra:rampa",
+      "como": "aparece"
+     },
+     {
+      "que": "no_tocar",
+      "en": "palabra:banqueta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     740,
+     860,
+     1.5
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:haces",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "El peatón se tropieza, el municipio te ordena demolerla.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_banq",
+     "no_tocar"
+    ],
+    "anim": [
+     {
+      "que": "dinero",
+      "en": "palabra:demolerla",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.1
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:tropieza",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:demolerla",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:tropieza",
+     "vol": 0.4
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "La pendiente va dentro de tu terreno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_auto"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:terreno",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DENTRO DE TU TERRENO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dentro",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:pendiente",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: entras sin raspar y la banqueta sigue plana.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E11_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E11_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de colar, mándaselo a quien raspa la defensa. ¿Cuánto mide tu cochera?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "rampa_corta",
+     "auto",
+     "chispas"
+    ],
+    "anim": [],
+    "vista": [
+     700,
+     840,
+     1.3
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900,
+    "desnivel": 0.5,
+    "corta_l": 1.0,
+    "auto_x": 4.4
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Cuánto"
+    },
+    {
+     "en": "palabra:Cuánto",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTO MIDE?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Cuánto",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s20"
+  }
+ ],
+ "ficha_c": {
+  "tema": "pendiente de acceso vehicular a la cochera (desnivel de 50 cm, 5 m de cochera)",
+  "problema": "la defensa raspa cada vez que entras",
+  "culpable": "no es tu carro: es una rampa corta (50 cm en 1 m = 50 %)",
+  "regla": "toda la cochera es la rampa, dentro de tu terreno",
+  "numero": "50 cm ÷ 5 m = 10 % (máximo de guía 15 %)",
+  "error": "hacer la rampa en la banqueta: el peatón se tropieza y te ordenan demolerla",
+  "identidad": "quien raspa la defensa al entrar a su cochera",
+  "cta": "guárdalo antes de colar · mándaselo a quien raspa la defensa · ¿cuánto mide tu cochera?",
+  "primer_frame": "Blocky asustado; un carro rojo raspa la defensa contra una rampa corta, con chispas; texto «¡RASPA LA DEFENSA!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se arregla?» (~18 s)",
+  "«Diez por ciento» mini-payoff (~37 s)",
+  "«¿Cuánto es lo máximo?» (~47 s)",
+  "«Pero si quieres la cochera plana…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Transiciones (quiebres suaves) para carros bajos → parte 2.",
+  "Desagüe de la cochera en pendiente → video del desagüe pluvial.",
+  "Acabados antiderrapantes → comentario fijado."
+ ]
+}
