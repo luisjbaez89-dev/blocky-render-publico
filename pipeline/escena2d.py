@@ -293,7 +293,7 @@ FK = 1000 / 6.0
 def FX(m): return 40 + FK * m
 def FY(h): return 1000 - FK * h
 LOSA_H, TOPE_H = 2.7, 3.0
-APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta", "jardinera_j", "plantas_j", "plantilla", "calzas", "zapata", "columna", "losa_cochera"}   # elementos que nacen del piso
+APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta", "jardinera_j", "plantas_j", "plantilla", "calzas", "zapata", "columna", "viga", "losa_cochera"}   # elementos que nacen del piso
 PUERTA, VENTANA, ACENTO, PORTON = (0.3, 1.2, 2.1), (1.5, 3.0, 0.9, 2.0), (3.1, 3.5), (3.6, 5.9, 2.3)
 ESTILOS2D = {
     "original":     {"muro": "#d8c7a3", "pretil": "#b7a582", "puerta": "#6b4f2a", "marco": "#4d7c5a", "porton": "#7c8a6e", "acento": None},
@@ -456,7 +456,7 @@ MURO, LP, BQ, BH = 0.0, 5.0, 6.4, 0.15        # paramento de la casa, límite de
 OPCIONALES += ["descanso", "escalones", "esc_malos", "golpe", "nivel", "cota_d", "cota_esc", "rampa", "rampa_fuera", "esc_banqueta",
                "rampa_auto", "rampa_corta", "rampa_banq", "auto", "chispas", "piso_flojo", "cota_l", "jardinera_j", "grava_j", "tierra_j", "plantas_j", "impermeable", "dren", "gotea", "agua_j", "humedad", "salitre", "cota_j",
                "excav", "plantilla", "calzas", "parrilla", "parrilla_suelo", "oxido", "zapata", "columna_arm", "columna", "zap_chica",
-               "grieta", "grieta_z", "grieta_suelo", "curado", "cota_rec", "losa_cochera", "espera", "cota_espera", "cuarto", "cuarto_hecho", "cargas"]
+               "grieta", "grieta_z", "grieta_suelo", "curado", "cota_rec", "viga", "losa_cochera", "espera", "cota_espera", "cuarto", "cuarto_hecho", "cargas"]
 CONCRETO, CONC_OSC = "#d4d4d8", "#a1a1aa"
 
 
@@ -682,6 +682,12 @@ def _acc_estructura(P, props, H):
     s.append(_grieta(P, "grieta_suelo", [(AX(cx - 0.6), AY(BH)), (AX(cx - 0.45), AY(BH - 0.15)), (AX(cx - 0.55), AY(BH - 0.3)), (AX(cx + 0.5), AY(BH)),
                                          (AX(cx + 0.62), AY(BH - 0.18))], 5))
     # cochera: losa, varillas de espera, cuarto futuro y cargas
+    VP = 0.4                                                  # peralte de la viga
+    def _viga(base, ident):
+        return (f'<g id="{q(ident)}" opacity="0">{_rect(AX(MURO), AY(base), (XC + CW + 0.2 - MURO) * AK, VP * AK, "#cbd5e1")}'
+                f'<text x="{AX((MURO + XC) / 2):.0f}" y="{AY(base - VP / 2) + 12:.0f}" fill="#475569" font-family="{FUENTE}" font-weight="900" '
+                f'font-size="34" text-anchor="middle">VIGA</text></g>')
+    s.append(_viga(LOSA, "viga"))
     s.append(f'<g id="{q("losa_cochera")}" opacity="0">{_rect(AX(MURO), AY(LOSA + 0.15), (XC + CW + 0.2 - MURO) * AK, 0.15 * AK, "#9ca3af")}</g>')
     s.append(f'<g id="{q("espera")}" opacity="0"><path d="M{AX(XC + 0.05):.0f},{AY(LOSA + 0.15):.0f} V{AY(LOSA + 0.7):.0f} M{AX(XC + CW - 0.05):.0f},{AY(LOSA + 0.15):.0f} '
              f'V{AY(LOSA + 0.7):.0f}" stroke="{ACERO}" stroke-width="7"/></g>')
@@ -691,6 +697,8 @@ def _acc_estructura(P, props, H):
              f'fill="#2563eb" font-family="{FUENTE}" font-weight="900" font-size="40" text-anchor="middle">CUARTO FUTURO</text></g>')
     ven = _rect(AX(1.6), AY(LOSA + 2.0), 1.4 * AK, 1.0 * AK, "#7dd3fc", 'style="stroke:#111827;stroke-width:8"')
     s.append(f'<g id="{q("cuarto_hecho")}" opacity="0">{_rect(AX(MURO), AY(LOSA + 2.75), (XC + CW - MURO) * AK, 2.6 * AK, "#f1f5f9")}{ven}'
+             f'{_rect(AX(XC), AY(LOSA + 2.75 - VP), CW * AK, (2.6 - VP) * AK, CONCRETO)}'
+             f'{_rect(AX(MURO), AY(LOSA + 2.75), (XC + CW + 0.2 - MURO) * AK, VP * AK, "#cbd5e1")}'
              f'{_rect(AX(MURO), AY(LOSA + 2.9), (XC + CW + 0.2 - MURO) * AK, 0.15 * AK, "#9ca3af")}</g>')
     flecha = lambda x, y0, y1: (f'<path d="M{x:.0f},{y0:.0f} V{y1:.0f}" stroke="{ROJO}" stroke-width="10"/>'
                                 f'<path d="M{x - 22:.0f},{y1 - 26:.0f} L{x:.0f},{y1:.0f} L{x + 22:.0f},{y1 - 26:.0f}" stroke="{ROJO}" stroke-width="10" fill="none"/>')

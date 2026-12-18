@@ -36,6 +36,7 @@
    "estado": [
     "zap_chica",
     "columna",
+    "viga",
     "losa_cochera",
     "cuarto_hecho",
     "grieta"
@@ -80,10 +81,10 @@
  ],
  "publicacion": {
   "titulo": "Tu cochera no aguanta el cuarto que quieres arriba",
-  "titulo_tt": "Cochera lista para un cuarto arriba: 3 cosas",
+  "titulo_tt": "Cochera lista para un cuarto arriba: zapata, columna, viga y losa",
   "titulo_fb": "Si algún día quieres un cuarto arriba, la cochera se prepara hoy",
-  "descripcion": "Zapata y columna pensadas para dos pisos, losa de concreto y varillas de espera de unos 40 diámetros. El cálculo lo hace un profesional.\n¿Qué construirías arriba?",
-  "comentario_fijado": "Si algún día vas a construir arriba de la cochera: zapatas y columnas calculadas para dos pisos, losa de concreto (no lámina) y varillas de espera protegidas. Todo con cálculo y permiso. ¿Qué construirías arriba? 👇",
+  "descripcion": "Zapata, columna, viga y losa de concreto pensadas para dos pisos, y varillas de espera de unos 40 diámetros. El cálculo lo hace un profesional.\n¿Qué construirías arriba?",
+  "comentario_fijado": "Si algún día vas a construir arriba de la cochera: zapatas, columnas y vigas calculadas para dos pisos, losa de concreto (no lámina) y varillas de espera protegidas. Todo con cálculo y permiso. ¿Qué construirías arriba? 👇",
   "hashtags": [
    "#cochera",
    "#segundopiso",
@@ -123,6 +124,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho"
     ],
@@ -194,6 +196,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho",
      "grieta"
@@ -268,7 +271,7 @@
   {
    "beat": "causa",
    "mundo": "acceso2d",
-   "texto": "El peso del cuarto baja por la columna...",
+   "texto": "El peso del cuarto baja: losa, viga, columna y zapata.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -278,6 +281,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho"
     ],
@@ -338,6 +342,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho",
      "cargas"
@@ -394,7 +399,7 @@
   {
    "beat": "regancho",
    "mundo": "acceso2d",
-   "texto": "¿Cómo se prepara hoy? Con tres cosas.",
+   "texto": "¿Cómo se prepara hoy? En cuatro piezas, de abajo hacia arriba.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -410,7 +415,7 @@
     ],
     "camara": [
      {
-      "en": "palabra:tres",
+      "en": "palabra:cuatro",
       "vista": [
        600,
        760,
@@ -420,10 +425,10 @@
     ],
     "etiquetas": [
      {
-      "texto": "3 COSAS",
+      "texto": "4 PIEZAS",
       "x": 540,
       "y": 420,
-      "en": "palabra:tres",
+      "en": "palabra:cuatro",
       "color": "#facc15",
       "tam": 120
      }
@@ -442,8 +447,9 @@
      "hacer": "pensar"
     },
     {
-     "en": "palabra:tres",
-     "hacer": "pulgar_arriba"
+     "en": "palabra:arriba",
+     "hacer": "senalar",
+     "dir": "arriba"
     }
    ],
    "id": "s05"
@@ -517,7 +523,7 @@
   {
    "beat": "paso",
    "mundo": "acceso2d",
-   "texto": "Dos: columnas, no solo castillos, en las esquinas de la cochera.",
+   "texto": "Dos: columnas en las esquinas de la cochera.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -574,7 +580,7 @@
   {
    "beat": "paso",
    "mundo": "acceso2d",
-   "texto": "Tres: losa de concreto, no lámina ni madera.",
+   "texto": "Tres: vigas que cargan la losa.",
    "block": {
     "x": 290,
     "y": 1910,
@@ -584,6 +590,65 @@
     "estado": [
      "zapata",
      "columna"
+    ],
+    "anim": [
+     {
+      "que": "viga",
+      "en": "palabra:vigas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     480,
+     600,
+     2.08
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · VIGAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:vigas",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:losa",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Cuatro: losa de concreto, no lámina ni madera.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "zapata",
+     "columna",
+     "viga"
     ],
     "anim": [
      {
@@ -600,10 +665,10 @@
     "camara": [],
     "etiquetas": [
      {
-      "texto": "3 · LOSA, NO LÁMINA",
+      "texto": "4 · LOSA, NO LÁMINA",
       "x": 540,
       "y": 330,
-      "en": "palabra:Tres",
+      "en": "palabra:Cuatro",
       "color": "#facc15",
       "tam": 56
      }
@@ -627,7 +692,7 @@
      "hacer": "negar"
     }
    ],
-   "id": "s08"
+   "id": "s09"
   },
   {
    "beat": "minipayoff",
@@ -642,6 +707,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera"
     ],
     "anim": [
@@ -681,7 +747,7 @@
      "hacer": "celebrar"
     }
    ],
-   "id": "s09"
+   "id": "s10"
   },
   {
    "beat": "paso",
@@ -696,6 +762,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera"
     ],
@@ -741,7 +808,7 @@
      "hacer": "pulgar_arriba"
     }
    ],
-   "id": "s10"
+   "id": "s11"
   },
   {
    "beat": "prueba",
@@ -770,7 +837,7 @@
      "dir": "arriba"
     }
    ],
-   "id": "s11"
+   "id": "s12"
   },
   {
    "beat": "regancho",
@@ -785,6 +852,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera"
     ],
@@ -832,7 +900,7 @@
      "hacer": "saltar"
     }
    ],
-   "id": "s12"
+   "id": "s13"
   },
   {
    "beat": "numero",
@@ -847,6 +915,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera"
     ],
@@ -886,7 +955,7 @@
      "hacer": "asentir"
     }
    ],
-   "id": "s13"
+   "id": "s14"
   },
   {
    "beat": "numero",
@@ -901,6 +970,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera"
     ],
@@ -945,7 +1015,7 @@
      "hacer": "pulgar_arriba"
     }
    ],
-   "id": "s14"
+   "id": "s15"
   },
   {
    "beat": "numero",
@@ -960,6 +1030,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera",
      "cota_espera"
@@ -999,7 +1070,7 @@
      "hacer": "asentir"
     }
    ],
-   "id": "s15"
+   "id": "s16"
   },
   {
    "beat": "regancho",
@@ -1013,7 +1084,9 @@
    "props": {
     "estado": [
      "zap_chica",
-     "columna"
+     "columna",
+     "viga",
+     "losa_cochera"
     ],
     "anim": [],
     "vista": [
@@ -1062,7 +1135,7 @@
      "vol": 0.35
     }
    ],
-   "id": "s16"
+   "id": "s17"
   },
   {
    "beat": "error",
@@ -1077,6 +1150,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera"
     ],
     "anim": [
@@ -1117,7 +1191,7 @@
      "hacer": "asustado"
     }
    ],
-   "id": "s17"
+   "id": "s18"
   },
   {
    "beat": "error",
@@ -1132,6 +1206,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho",
      "grieta"
@@ -1182,7 +1257,7 @@
      "vol": 0.4
     }
    ],
-   "id": "s18"
+   "id": "s19"
   },
   {
    "beat": "error",
@@ -1197,6 +1272,7 @@
     "estado": [
      "zapata",
      "columna",
+     "viga",
      "losa_cochera",
      "espera",
      "cuarto"
@@ -1240,7 +1316,7 @@
      "hacer": "asentir"
     }
    ],
-   "id": "s19"
+   "id": "s20"
   },
   {
    "beat": "payoff",
@@ -1273,7 +1349,7 @@
      "hacer": "celebrar"
     }
    ],
-   "id": "s20"
+   "id": "s21"
   },
   {
    "beat": "cierre",
@@ -1288,6 +1364,7 @@
     "estado": [
      "zap_chica",
      "columna",
+     "viga",
      "losa_cochera",
      "cuarto_hecho",
      "grieta"
@@ -1337,14 +1414,14 @@
      "hacer": "pensar"
     }
    ],
-   "id": "s21"
+   "id": "s22"
   }
  ],
  "ficha_c": {
   "tema": "cochera preparada hoy para construir un cuarto arriba después",
   "problema": "quieres crecer la casa hacia arriba y la cochera no aguanta",
   "culpable": "no es el cuarto: es una cochera hecha para un solo piso",
-  "regla": "zapata, columna y losa pensadas para dos pisos, y varillas de espera",
+  "regla": "el sistema completo pensado para dos pisos: zapata → columna → viga → losa, y varillas de espera",
   "numero": "varilla de espera ≈ 40 veces el diámetro (con 1/2\" ≈ 50 cm)",
   "error": "subir el cuarto sobre una cochera de un piso: la columna se raja; refuerzas o demueles",
   "identidad": "quien piensa construir un cuarto arriba de su cochera",
