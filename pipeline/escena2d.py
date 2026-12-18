@@ -1,0 +1,241 @@
+"""Mundo «cochera2d» (Fórmula C, ep012-c): cochera en corte lateral, 2D vectorial plano, a pantalla llena.
+Lluvia, losa, columna forrada de porcelanato con la bajante oculta (rayos X), registro, tubería dentro de la banqueta,
+salida por la guarnición, agua que sube en el piso y frente a Blocky, hojas que tapan la bajante y porcelanato que se rompe.
+
+Cada escena dice qué se ve desde el inicio (props.estado), qué cambia y cuándo (props.anim: {que, en, como}),
+cómo se mueve la cámara (props.vista + props.camara) y hasta 3 etiquetas grandes (props.etiquetas).
+Todo depende solo del tiempo de la línea de tiempo (contrato HyperFrames)."""
+from html import escape
+
+AMAR, CYAN, ROJO, VERDE, BLANCO, TINTA = "#facc15", "#38bdf8", "#ef4444", "#22c55e", "#ffffff", "#111827"
+FUENTE = "Montserrat, sans-serif"
+
+# elementos opcionales: ocultos salvo que la escena los pida en props.estado o los haga aparecer
+OPCIONALES = ["lluvia", "chorro", "salpica", "agua_piso", "entra", "coladera", "pend_losa", "bajante", "flujo", "flujo2", "registro",
+              "tubo", "salida", "chorro_calle", "piso_pend", "cota", "hojas", "tapon", "agua_losa", "grietas", "piezas", "dinero",
+              "tache", "palomita"]
+FLUYEN = {"lluvia": (0.32, 0, 140), "chorro": (0.5, 0, -64), "flujo": (0.6, 0, -64), "flujo2": (0.6, 0, -64), "chorro_calle": (0.5, 0, -64)}
+
+
+def _rand(n, semilla):
+    x = semilla
+    out = []
+    for _ in range(n):
+        x = (x * 1103515245 + 12345) % 2147483648
+        out.append(x / 2147483648)
+    return out
+
+
+def _etiqueta(P, i, e):
+    t = escape(e["texto"]); tam = e.get("tam", 44)
+    w = 0.66 * tam * len(e["texto"]) + 40
+    x, y = e["x"], e["y"]
+    col = e.get("color", AMAR); txt = TINTA if col in (AMAR, VERDE, CYAN, BLANCO) else BLANCO
+    return (f'<g id="{P}et{i}" opacity="0"><rect x="{x - w / 2:.0f}" y="{y - tam * 0.95:.0f}" width="{w:.0f}" height="{tam * 1.35:.0f}" rx="14" '
+            f'fill="{col}" stroke="{TINTA}" stroke-width="5"/><text x="{x}" y="{y + tam * 0.12:.0f}" fill="{txt}" font-family="{FUENTE}" '
+            f'font-weight="900" font-size="{tam}" text-anchor="middle">{t}</text></g>')
+
+
+def cochera2d_svg(P, props):
+    q = lambda i: f'{P}{i}'
+    s = []
+    # cielo de tormenta (más grande que el cuadro: la cámara nunca descubre el borde)
+    s.append(f'<defs><linearGradient id="{P}cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3350"/>'
+             f'<stop offset="1" stop-color="#4f6f93"/></linearGradient>'
+             f'<pattern id="{P}marmol" patternUnits="userSpaceOnUse" width="60" height="120">'
+             f'<rect width="60" height="120" fill="#3b2a22"/><path d="M4,10 C20,30 14,55 34,70 S50,100 58,118" stroke="#c9813d" stroke-width="3" fill="none" opacity=".85"/>'
+             f'<path d="M40,0 C36,22 48,40 30,58" stroke="#e8b07a" stroke-width="1.6" fill="none" opacity=".6"/>'
+             f'<path d="M0,60 H60" stroke="#1f1612" stroke-width="2"/></pattern></defs>')
+    s.append(f'<rect x="-1200" y="-1200" width="3480" height="4320" fill="url(#{P}cielo)"/>')
+    for cx, cy, rx in ((180, 170, 230), (560, 120, 260), (930, 190, 240), (380, 250, 200), (760, 260, 220)):
+        s.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{rx * 0.36:.0f}" fill="#16263d" opacity=".9"/>')
+    # lluvia: dos copias apiladas para que el desplazamiento sea continuo
+    r = _rand(140, 7)
+    gotas = "".join(f'<path d="M{r[2 * k] * 1300 - 110:.0f},{r[2 * k + 1] * 1150 - 160:.0f} l-10,44" stroke="#bfdbfe" stroke-width="4" '
+                    f'stroke-linecap="round" opacity=".7"/>' for k in range(70))
+    s.append(f'<g id="{q("lluvia")}" opacity="0">{gotas}<g transform="translate(0 -140)">{gotas}</g></g>')
+    # tierra bajo todo
+    s.append(f'<rect x="-1200" y="1030" width="3480" height="3000" fill="#6b4a2e"/>')
+    for k, (a, b) in enumerate(zip(r[::2][:40], r[1::2][:40])):
+        s.append(f'<circle cx="{a * 1080:.0f}" cy="{1060 + b * 190:.0f}" r="{4 + (k % 3) * 2}" fill="#56391f"/>')
+    # casa: muro con ventana y puerta
+    s.append(f'<rect x="-400" y="330" width="580" height="680" fill="#e8dcc8" stroke="{TINTA}" stroke-width="6"/>'
+             f'<rect x="30" y="440" width="110" height="120" fill="#7dd3fc" stroke="{TINTA}" stroke-width="6"/>'
+             f'<path d="M85,440 V560 M30,500 H140" stroke="{TINTA}" stroke-width="5"/>'
+             f'<rect x="40" y="690" width="120" height="310" fill="#8b5a2b" stroke="{TINTA}" stroke-width="6"/>'
+             f'<circle cx="140" cy="850" r="8" fill="{AMAR}"/>'
+             f'<text x="90" y="660" fill="{TINTA}" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">TU CASA</text>')
+    # piso de la cochera, banqueta, guarnición y calle
+    s.append(f'<rect x="180" y="1000" width="680" height="30" fill="#cfcac1" stroke="{TINTA}" stroke-width="5"/>'
+             f'<rect x="860" y="1000" width="160" height="40" fill="#a3a8b0" stroke="{TINTA}" stroke-width="5"/>'
+             f'<rect x="1020" y="1070" width="400" height="180" fill="#3d4450"/>'
+             f'<path d="M1020,1040 V1070 H1420" stroke="{TINTA}" stroke-width="6" fill="none"/>'
+             f'<path d="M1060,1150 H1140 M1200,1150 H1280" stroke="#fde68a" stroke-width="8"/>'
+             f'<text x="940" y="1080" fill="{BLANCO}" font-family="{FUENTE}" font-weight="900" font-size="22" text-anchor="middle">BANQUETA</text>'
+             f'<text x="1050" y="1215" fill="{BLANCO}" font-family="{FUENTE}" font-weight="900" font-size="24" text-anchor="start">CALLE</text>')
+    s.append(f'<path d="M860,330 V1250" stroke="{ROJO}" stroke-width="5" stroke-dasharray="16 12"/>'
+             f'<text x="872" y="352" fill="#fecaca" font-family="{FUENTE}" font-weight="900" font-size="22">LÍMITE</text>')
+    # agua en el piso (sube desde el piso)
+    s.append(f'<g id="{q("agua_piso")}" opacity="0"><path d="M180,1000 V952 q40,-14 80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t40,0 V1000 Z" '
+             f'fill="#3fa9f5" opacity=".78"/></g>')
+    s.append(f'<g id="{q("entra")}" opacity="0"><path d="M520,930 H200" stroke="{BLANCO}" stroke-width="12" stroke-linecap="round"/>'
+             f'<path d="M230,900 L190,930 L230,960" stroke="{BLANCO}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    # tubería (bajo el forro): bajante dentro de la columna, codo, tramo dentro de la banqueta y salida en la guarnición
+    baj_d, tub_d = "M792,404 Q830,404 830,440 V1020", "M830,1020 H1026"
+    for idg, d_ in (("bajante", baj_d), ("tubo", tub_d)):
+        s.append(f'<g id="{q(idg)}" opacity="0"><path d="{d_}" stroke="#0c4a6e" stroke-width="30" fill="none" stroke-linejoin="round" stroke-linecap="round"/>'
+                 f'<path d="{d_}" stroke="{CYAN}" stroke-width="20" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>')
+    for idg, d_ in (("flujo", baj_d), ("flujo2", tub_d)):
+        s.append(f'<path id="{q(idg)}" opacity="0" d="{d_}" stroke="{BLANCO}" stroke-width="8" fill="none" stroke-dasharray="20 44" stroke-linecap="round"/>')
+    s.append(f'<g id="{q("tapon")}" opacity="0"><ellipse cx="830" cy="470" rx="16" ry="36" fill="#5b3a16"/>'
+             f'<path d="M818,452 l14,10 M826,480 l-10,8" stroke="#a16207" stroke-width="4"/></g>')
+    # columna forrada (encima de la tubería; los rayos X la vuelven translúcida)
+    s.append(f'<g id="{q("forro")}"><rect x="800" y="360" width="60" height="640" fill="url(#{P}marmol)" stroke="{TINTA}" stroke-width="6"/></g>')
+    s.append(f'<g id="{q("grietas")}" opacity="0"><path d="M812,610 L836,650 L824,690 L848,740 M840,650 L856,668 M820,820 L846,860 L830,900" '
+             f'stroke="{BLANCO}" stroke-width="6" fill="none" stroke-linecap="round"/></g>')
+    s.append(f'<g id="{q("piezas")}" opacity="0">' + "".join(
+        f'<rect id="{q(f"pz{k}")}" x="{802 + (k % 2) * 28}" y="{640 + k * 70}" width="28" height="60" fill="url(#{P}marmol)" stroke="{TINTA}" stroke-width="4"/>'
+        for k in range(3)) + '</g>')
+    s.append(f'<g id="{q("registro")}" opacity="0"><rect x="806" y="962" width="48" height="38" fill="{AMAR}" stroke="{TINTA}" stroke-width="5"/>'
+             f'<path d="M814,972 H846 M814,982 H846 M814,992 H846" stroke="{TINTA}" stroke-width="3"/></g>')
+    s.append(f'<g id="{q("salida")}" opacity="0"><rect x="1016" y="1008" width="20" height="26" fill="{CYAN}" stroke="{TINTA}" stroke-width="4"/></g>')
+    s.append(f'<path id="{q("chorro_calle")}" opacity="0" d="M1036,1020 q26,4 32,52" stroke="#7dd3fc" stroke-width="12" fill="none" '
+             f'stroke-dasharray="18 14" stroke-linecap="round"/>')
+    # losa (y agua encharcada encima cuando la bajante se tapa)
+    s.append(f'<path d="M180,398 H880 V440 H180 Z" fill="#b8bcc4" stroke="{TINTA}" stroke-width="6"/>'
+             f'<text x="330" y="430" fill="{TINTA}" font-family="{FUENTE}" font-weight="900" font-size="24" text-anchor="middle">LOSA</text>')
+    s.append(f'<g id="{q("agua_losa")}" opacity="0"><path d="M180,398 V380 q35,-10 70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 t70,0 V398 Z" fill="#3fa9f5" opacity=".8"/></g>')
+    s.append(f'<g id="{q("coladera")}" opacity="0"><rect x="770" y="388" width="44" height="14" rx="3" fill="{CYAN}" stroke="{TINTA}" stroke-width="4"/></g>')
+    s.append(f'<g id="{q("pend_losa")}" opacity="0"><path d="M260,368 L700,382" stroke="{AMAR}" stroke-width="10" stroke-linecap="round"/>'
+             f'<path d="M676,360 L712,383 L674,402" stroke="{AMAR}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    # problema: gárgola y chorro que cae en la cochera
+    s.append(f'<path d="M740,440 v18 h22 v-18" fill="#9ca3af" stroke="{TINTA}" stroke-width="4"/>')
+    s.append(f'<path id="{q("chorro")}" opacity="0" d="M751,458 C751,620 742,800 735,996" stroke="#7dd3fc" stroke-width="16" fill="none" '
+             f'stroke-dasharray="26 18" stroke-linecap="round"/>')
+    s.append(f'<g id="{q("salpica")}" opacity="0"><path d="M705,990 q-20,-30 -36,-20 M765,990 q20,-30 36,-20 M735,985 v-34" stroke="#bfdbfe" '
+             f'stroke-width="8" fill="none" stroke-linecap="round"/></g>')
+    # hojas que caen en la coladera
+    s.append(f'<g id="{q("hojas")}" opacity="0">' + "".join(
+        f'<path id="{q(f"hj{k}")}" d="M{740 + k * 22},{250 + (k % 2) * 30} q16,-14 32,0 q-16,14 -32,0 Z" fill="{["#65a30d", "#a16207", "#4d7c0f", "#ca8a04"][k % 4]}" '
+        f'stroke="{TINTA}" stroke-width="3"/>' for k in range(4)) + '</g>')
+    # piso con pendiente y cota del número principal
+    s.append(f'<g id="{q("piso_pend")}" opacity="0"><path d="M240,975 L760,985" stroke="{AMAR}" stroke-width="10" stroke-linecap="round"/>'
+             f'<path d="M736,962 L772,985 L734,1006" stroke="{AMAR}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    s.append(f'<g id="{q("cota")}" opacity="0"><path d="M200,900 V1000 M184,900 H216 M184,1000 H216" stroke="{VERDE}" stroke-width="7"/>'
+             f'<path d="M200,900 L840,1000" stroke="{VERDE}" stroke-width="5" stroke-dasharray="14 10"/></g>')
+    s.append(f'<g id="{q("dinero")}" opacity="0"><text x="660" y="760" fill="{VERDE}" stroke="{TINTA}" stroke-width="8" paint-order="stroke" '
+             f'font-family="{FUENTE}" font-weight="900" font-size="120" text-anchor="middle">$$$</text></g>')
+    s.append(f'<g id="{q("tache")}" opacity="0"><path d="M560,560 L700,700 M700,560 L560,700" stroke="{ROJO}" stroke-width="26" stroke-linecap="round"/></g>')
+    s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M560,640 L620,700 L730,560" stroke="{VERDE}" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    for i, e in enumerate(props.get("etiquetas", [])):
+        s.append(_etiqueta(P, i, e))
+    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]))}">' + "".join(s) + "</g>"
+
+
+def cochera2d_over(P, props):
+    """Agua frente a Blocky (primer plano): sube desde abajo cuando la escena lo pide."""
+    return (f'<div id="{P}agua_frente" style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:0;z-index:8;opacity:0;'
+            f'background:linear-gradient(#60b8f7ee,#1d6fb8f2);border-top:10px solid #bfdbfe;border-radius:40px 40px 0 0"></div>')
+
+
+def _tr(v):
+    cx, cy, z = v
+    return f"translate({540 - z * cx:.1f} {640 - z * cy:.1f}) scale({z})"
+
+
+def cochera2d_js(P, props, t_de, dur):
+    """Línea de tiempo del mundo: cámara, estado inicial, cambios en las palabras clave, flujos continuos y etiquetas."""
+    js, sfx = [], []
+    q = lambda i: f'"#{P}{i}"'
+    estado = set(props.get("estado", []))
+    v0 = props.get("vista", [540, 640, 1.0])
+    empuje = props.get("empuje", 1.06)
+    # cámara: parte de la vista de la escena y empuja despacio; movimientos extra en sus palabras
+    js.append(f'tl.set({q("w2")}, {{ attr: {{ transform: "{_tr(v0)}" }} }}, 0);')
+    marcas = [(0.0, v0)] + [(t_de(c["en"]), c["vista"]) for c in props.get("camara", [])]
+    for k, (t, v) in enumerate(marcas):
+        fin = marcas[k + 1][0] if k + 1 < len(marcas) else dur
+        if k > 0:
+            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(v)}" }}, duration: 0.5, ease: "power3.inOut" }}, {t:.3f});')
+            sfx.append(("whoosh-1", 0.15, t))
+        vz = [v[0], v[1], v[2] * empuje]
+        t1 = t + (0.5 if k > 0 else 0)
+        if fin - t1 > 0.4:
+            js.append(f'tl.to({q("w2")}, {{ attr: {{ transform: "{_tr(vz)}" }}, duration: {fin - t1:.2f}, ease: "none" }}, {t1:.3f});')
+    # estado inicial
+    for e in OPCIONALES:
+        if e in estado:
+            js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, 0);')
+    if "xray" in estado:
+        js.append(f'tl.set({q("forro")}, {{ opacity: 0.22 }}, 0);')
+    if "agua_frente" in estado:
+        js.append(f'tl.set("#{P}agua_frente", {{ opacity: 1, height: {props.get("agua_frente_px", 300)} }}, 0);')
+    if "hojas" in estado:
+        for k in range(4):
+            js.append(f'tl.set({q(f"hj{k}")}, {{ y: 150 }}, 0);')
+    if "chorro" in estado:
+        sfx.append(("swell-short", 0.12, 0.0))
+
+    def fluir(e, t0):
+        per, a, b = FLUYEN[e]
+        n = max(1, int((dur - t0) / per))
+        prop = "y" if e == "lluvia" else "strokeDashoffset"
+        js.append(f'tl.fromTo({q(e)}, {{ {prop}: {a} }}, {{ {prop}: {b}, duration: {per}, ease: "none", repeat: {n}, immediateRender: false }}, {t0:.3f});')
+
+    for e in FLUYEN:
+        if e in estado:
+            fluir(e, 0.0)
+    for a in props.get("anim", []):
+        t = t_de(a["en"]); e = a["que"]; como = a["como"]
+        if como == "aparece":
+            js.append(f'tl.fromTo({q(e)}, {{ opacity: 0, scale: 0.6 }}, {{ opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)", '
+                      f'transformOrigin: "50% 50%", immediateRender: false }}, {t:.3f});')
+            sfx.append(("pop-1", 0.22, t))
+            if e in FLUYEN:
+                fluir(e, t)
+        elif como == "oculta":
+            js.append(f'tl.to({q(e)}, {{ opacity: 0, duration: 0.25 }}, {t:.3f});')
+        elif como == "sube":                                  # agua que sube desde abajo
+            if e == "agua_frente":
+                js.append(f'tl.fromTo("#{P}agua_frente", {{ opacity: 1, height: 0 }}, {{ height: {a.get("px", 300)}, duration: {a.get("dur", 1.4)}, '
+                          f'ease: "power1.out", immediateRender: false }}, {t:.3f});')
+            else:
+                js.append(f'tl.fromTo({q(e)}, {{ opacity: 1, scaleY: 0 }}, {{ scaleY: 1, duration: {a.get("dur", 1.2)}, ease: "power1.out", '
+                          f'transformOrigin: "50% 100%", immediateRender: false }}, {t:.3f});')
+            sfx.append(("swell-short", 0.18, t))
+        elif como == "baja":
+            if e == "agua_frente":
+                js.append(f'tl.to("#{P}agua_frente", {{ height: 0, duration: {a.get("dur", 1.0)}, ease: "power2.in" }}, {t:.3f});')
+            else:
+                js.append(f'tl.to({q(e)}, {{ scaleY: 0, duration: {a.get("dur", 1.0)}, ease: "power2.in", transformOrigin: "50% 100%" }}, {t:.3f});')
+            sfx.append(("whoosh-reverse", 0.15, t))
+        elif como == "xray":
+            js.append(f'tl.to({q("forro")}, {{ opacity: 0.22, duration: 0.4 }}, {t:.3f});')
+            sfx.append(("tech-digital-whoosh", 0.25, t))
+        elif como == "forrar":
+            js.append(f'tl.to({q("forro")}, {{ opacity: 1, duration: 0.45 }}, {t:.3f});')
+            sfx.append(("wood-hit", 0.3, t))
+        elif como == "caen_hojas":
+            js.append(f'tl.set({q("hojas")}, {{ opacity: 1 }}, {t:.3f});')
+            for k in range(4):
+                js.append(f'tl.fromTo({q(f"hj{k}")}, {{ y: -260, x: {(-30 if k % 2 else 30)}, rotation: 0 }}, {{ y: 150, x: 0, rotation: {180 + k * 40}, '
+                          f'duration: {1.0 + 0.15 * k:.2f}, ease: "power1.in", immediateRender: false }}, {t + 0.15 * k:.3f});')
+            sfx.append(("paper-flip", 0.3, t))
+        elif como == "rompe":                                 # golpes, grietas y piezas que caen
+            js.append(f'tl.fromTo({q("grietas")}, {{ opacity: 0 }}, {{ opacity: 1, duration: 0.08, immediateRender: false }}, {t:.3f});')
+            js.append(f'tl.to({q("forro")}, {{ x: 8, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }}, {t:.3f});')
+            js.append(f'tl.set({q("piezas")}, {{ opacity: 1 }}, {t + 0.35:.3f});')
+            for k in range(3):
+                js.append(f'tl.fromTo({q(f"pz{k}")}, {{ y: 0, rotation: 0, opacity: 1 }}, {{ y: {380 - k * 60}, x: {(-70 if k % 2 else 60)}, '
+                          f'rotation: {(-60 if k % 2 else 75)}, duration: 0.8, ease: "power2.in", immediateRender: false }}, {t + 0.35 + 0.12 * k:.3f});')
+            sfx += [("glass-break", 0.45, t), ("impact-2", 0.35, t + 0.35)]
+        elif como == "sacude":
+            js.append(f'tl.to({q(e)}, {{ x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }}, {t:.3f});')
+        if a.get("sonido"):
+            sfx.append((a["sonido"], a.get("vol", 0.35), t))
+    for i, e in enumerate(props.get("etiquetas", [])):
+        t = t_de(e.get("en", "t:0.2"))
+        js.append(f'tl.fromTo({q(f"et{i}")}, {{ opacity: 0, scale: 0.4, rotation: -6 }}, {{ opacity: 1, scale: 1, rotation: -2, duration: 0.3, '
+                  f'ease: "back.out(2.6)", transformOrigin: "50% 50%", immediateRender: false }}, {t:.3f});')
+        sfx.append(("pop-1", 0.2, t))
+    return js, sfx

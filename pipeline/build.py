@@ -12,7 +12,8 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mundos  # noqa: E402
-import croquis  # noqa: E402
+import croquis
+import escena2d  # noqa: E402
 
 PIPE = os.path.dirname(os.path.abspath(__file__))
 LIB_JS = open(os.path.join(PIPE, "lib", "block.js"), encoding="utf-8").read()
@@ -514,6 +515,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         fondo = mundos.fondo_cuarto(P, props)
     elif mundo in ("comparar", "lista", "planta"):
         fondo = plano_fondo(P)
+    elif mundo == "cochera2d":
+        fondo = ""                                   # el mundo 2D trae su propio cielo (Fórmula C)
     elif mundo == "foto":
         # Fondo fijo de escenario (Blender + pase de IA, D-0023): recorte 9:16 con paneo/zoom suave (Ken Burns)
         iw, ih = props.get("img_w", 1344), props.get("img_h", 768)
@@ -571,6 +574,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         world.append(mundos.acabados_svg(P, props))
     if mundo == "frente":
         world.append(mundos.frente_svg(P, props))
+    if mundo == "cochera2d":
+        world.append(escena2d.cochera2d_svg(P, props))
     cq_grupos = None
     if foto_ficha:
         world.append(foto_ficha[0]); cq_grupos = foto_ficha[1]
@@ -596,6 +601,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         over.append(f'<div id="{P}titulo" class="bk-title"><span>{esc(esc_cfg["titulo"])}</span></div>')
     if mundo == "comparar":
         over.append(mundos.comparar_html(P, props))
+    if mundo == "cochera2d":
+        over.append(escena2d.cochera2d_over(P, props))
     if mundo == "lista":
         over.append(mundos.lista_html(P, props))
     if mundo == "estudio":
@@ -677,6 +684,9 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
     if cq_grupos:
         citas = {g: LEAD + resolver_t(m, pal, voz["duracion"]) for g, m in props.get("en", {}).items()}
         cj, cs = croquis.croquis_js(P, cq_grupos, LEAD + 0.1, LEAD + max(1.0, voz["duracion"] * 0.72), citas)
+        js += cj; sfx += cs
+    if mundo == "cochera2d":
+        cj, cs = escena2d.cochera2d_js(P, props, lambda m: LEAD + resolver_t(m, pal, voz["duracion"]), dur)
         js += cj; sfx += cs
     if esc_cfg.get("titulo"):
         js.append(f'tl.fromTo("#{P}titulo", {{ opacity: 0, y: -14 }}, {{ opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }}, 0.05);')

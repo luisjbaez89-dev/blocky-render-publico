@@ -22,7 +22,8 @@ import tempfile
 PIPE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, PIPE)
 import build  # noqa: E402
-import croquis  # noqa: E402
+import croquis
+import escena2d  # noqa: E402
 import mundos  # noqa: E402
 
 W, H = build.W, build.H
@@ -122,6 +123,13 @@ def html_portada_foto(ep, carpeta):
         if cfg.get("mini"):
             src, _ = foto(cfg["despues"]); fx, fy, z = cfg["mini"]
             partes.append(f'<div id="mini" style="background-image:url({src});{recorte(360, 300, iw, ih, fx, fy, z)}"><span>ASÍ QUEDÓ</span></div>')
+    elif modo == "escena2d":                         # Fórmula C: la escena 2D del problema a sangre (lluvia, chorro, agua)
+        e2 = dict(cfg.get("escena2d", {}))
+        svg2 = escena2d.cochera2d_svg("pt-", e2)
+        vis = "".join(f"#pt-{i}{{opacity:1 !important}}" for i in e2.get("estado", []))
+        if "xray" in e2.get("estado", []):
+            vis += "#pt-forro{opacity:.22 !important}"
+        partes.append(f'<style>{vis}</style><svg id="papel" viewBox="0 0 {W} {H}">{svg2}</svg>')
     elif cfg.get("antes") and cfg.get("despues"):
         for i, (n, rot, col) in enumerate(((cfg["antes"], "ANTES", "#dc2626"), (cfg["despues"], "DESPUÉS", "#16a34a"))):
             src, fx = foto(n)
@@ -148,7 +156,7 @@ def html_portada_foto(ep, carpeta):
         svg = (croquis.papel("cq-") + svg).replace('href="assets/', f'href="file:///{adir}/')
         cq = (f'<div id="cq" style="top:{c.get("y", 1010)}px"><svg viewBox="{vx} {vy} {vw} {vh}" width="100%" height="100%" '
               f'preserveAspectRatio="xMidYMid slice">{svg}</svg></div>')
-    if modo == "plano":                              # el plano ya es lo dominante: título arriba, sin recuadro
+    if modo in ("plano", "escena2d"):                # el dibujo ya es lo dominante: título arriba, sin recuadro
         cq = ""
         cfg = dict(cfg, y=cfg.get("y_plano", 210), y_sello=cfg.get("y_sello_plano", 455), y_busto=cfg.get("y_busto_plano", 1430))
     return f"""<!doctype html><html><head><meta charset="utf-8">
@@ -177,7 +185,7 @@ def html_portada_foto(ep, carpeta):
 #marca{{position:absolute;left:{mp["x"]}px;top:{mp["y"]}px;width:{mp["ancho"]}px;opacity:{mp["opacidad"]};z-index:9}}
 </style></head><body>
 {"".join(partes)}
-{'' if modo == "plano" else '<div id="oscuro"></div>'}
+{'' if modo in ("plano", "escena2d") else '<div id="oscuro"></div>'}
 <img id="busto" src="{busto}">
 {cq}
 <div id="txt">{lineas}</div>
