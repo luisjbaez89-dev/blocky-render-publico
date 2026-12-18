@@ -1,0 +1,56 @@
+{
+ "comun": "Photorealistic architectural photograph, eye level, three-quarter view from the public sidewalk of the front yard and entrance of a small one-story Mexican social-housing house in Monterrey, Nuevo León, flat roof with a short parapet, the house floor is raised above the street, the public concrete sidewalk and curb in the foreground stay flat, level and untouched, neighboring houses at the sides, clear blue sky, soft afternoon light, sharp, realistic materials. No people, no text, no letters, no logos, no watermark.",
+ "imagenes": [
+  {
+   "id": "E10_despues",
+   "semilla": 1001,
+   "prompt": "Wide comfortable entrance: four equal low concrete steps with deep treads, light gray finish with dark nosing strips, a one meter landing in front of the door, low planters with grasses at both sides, warm wall lights, white walls."
+  },
+  {
+   "id": "E10_antes",
+   "editar": "E10_despues",
+   "semilla": 1002,
+   "prompt": "replace the stairs with rough unfinished concrete steps of different heights, the lowest step clearly much taller than the others, chipped edges, dirt and debris, no planters, no lights, stained walls."
+  },
+  {
+   "id": "E10_detalle",
+   "solo": true,
+   "semilla": 1003,
+   "prompt": "Close-up of wide low exterior concrete entrance steps with deep treads and warm LED strip lights under each nosing, ornamental grasses at the side, small modern Mexican house."
+  },
+  {
+   "id": "E19_despues",
+   "semilla": 1901,
+   "prompt": "The house sits 70 centimeters above the sidewalk; four equal concrete steps and a landing at the door are built inside the front yard, the rest of the front patio is flat and held by a raised stone planter with plants, a slim black handrail, warm gray walls."
+  },
+  {
+   "id": "E19_antes",
+   "editar": "E19_despues",
+   "semilla": 1902,
+   "prompt": "remove the steps and planter: the front patio is raised flat up to the edge and rough cracked concrete steps stick out onto the public sidewalk, blocking it, dirty walls, no plants."
+  },
+  {
+   "id": "E19_detalle",
+   "solo": true,
+   "semilla": 1903,
+   "prompt": "Exterior concrete entrance steps with a slim black steel handrail beside a raised planter of natural stone with agaves, small Mexican house, daylight."
+  },
+  {
+   "id": "E11_despues",
+   "semilla": 1101,
+   "prompt": "The whole front garage floor is one gentle continuous slope of broom-finished concrete from the house down to the property line, a small red hatchback car parked on it, white walls with a dark gray garage frame, a narrow planter at the side."
+  },
+  {
+   "id": "E11_antes",
+   "editar": "E11_despues",
+   "semilla": 1102,
+   "prompt": "remove the car; the garage floor is flat and ends in a very short, steep, rough concrete ramp at the property line with scrape marks and a broken edge."
+  },
+  {
+   "id": "E11_detalle",
+   "solo": true,
+   "semilla": 1103,
+   "prompt": "Low-angle close-up of the front bumper of a small red car driving over a gentle concrete driveway slope without touching it, small Mexican house, daylight."
+  }
+ ]
+}

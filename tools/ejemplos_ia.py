@@ -56,6 +56,9 @@ for e in M["imagenes"]:
         p = ("Edit image 0. Keep exactly the same house, camera position, framing, perspective, size of walls, door and window openings, "
              f"neighbors and sidewalk. Change only this: {e['prompt']} Photorealistic, no text, no people.")
         im = llamar(p, w, hh, e["semilla"], [ref(base)])
+    elif e.get("solo"):                                   # detalle: sin la descripción común de la casa
+        p = f"{e['prompt']} Photorealistic photograph, sharp, natural light. No people, no text, no letters, no logos, no watermark."
+        im = llamar(p, w, hh, e["semilla"])
     else:
         p = f"{e['prompt']} {comun}"
         im = llamar(p, w, hh, e["semilla"])
