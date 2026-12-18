@@ -521,11 +521,13 @@ def acceso2d_svg(P, props):
     s.append(_rect(AX(MURO), AY(BH), (LP - MURO) * AK, 0.12 * AK, CONC_OSC)
              + f'<text x="{AX((MURO + LP) / 2):.0f}" y="{AY(BH) + 0.95 * AK:.0f}" fill="#fff" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">TU TERRENO</text>')
     s.append(_rect(AX(-3), AY(H), (MURO + 3) * AK, (H - BH + 0.4) * AK, CONCRETO))                       # firme de la casa sobre relleno
-    s.append(_rect(AX(MURO - 0.15), AY(H + 2.7), 0.15 * AK, 0.6 * AK, "#f1f5f9")                           # muro sobre la puerta
+    s.append(_rect(AX(-3), AY(H + 2.7), (MURO + 3) * AK, 2.7 * AK, "#f8fafc")                                # la casa (muro)
+             + _rect(AX(MURO - 1.05), AY(H + 2.1), 0.9 * AK, 2.1 * AK, "#7c4a1e")                          # puerta
+             + f'<circle cx="{AX(MURO - 0.27):.0f}" cy="{AY(H + 1.05):.0f}" r="7" fill="{AMAR}"/>'
+             + _rect(AX(-2.6), AY(H + 2.2), 1.2 * AK, 1.0 * AK, "#7dd3fc", 'style="stroke:#111827;stroke-width:8"')   # ventana
              + _rect(AX(-3), AY(H + 2.85), (MURO + 3.3) * AK, 0.15 * AK, "#9ca3af")                        # losa con alero
-             + _rect(AX(MURO - 0.15), AY(H + 2.1), 0.06 * AK, 2.1 * AK, "#7c4a1e")                         # puerta
              + _rect(AX(-3), AY(H + 3.15), (MURO + 3.3) * AK, 0.3 * AK, "#cbd5e1")                         # pretil
-             + f'<text x="{AX(-0.8):.0f}" y="{AY(H + 1.2):.0f}" fill="#64748b" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">CASA</text>')
+             + f'<text x="{AX(-2.0):.0f}" y="{AY(H + 0.6):.0f}" fill="#64748b" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">CASA</text>')
     s.append(f'<path d="M{AX(LP):.0f},{AY(-0.35):.0f} V{AY(H + 3.3):.0f}" stroke="{ROJO}" stroke-width="7" stroke-dasharray="20 12"/>'
              f'<text x="{AX(LP) - 10:.0f}" y="{AY(H + 3.4):.0f}" fill="{ROJO}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
              f'font-weight="900" font-size="28" text-anchor="end">LÍMITE DE PROPIEDAD</text>')
@@ -548,7 +550,7 @@ def acceso2d_svg(P, props):
     s.append(f'<g id="{q("cota_d")}" opacity="0">{_cota(AX(xc), AY(H), AX(xc), AY(BH), props.get("cota_txt", f"{D * 100:.0f} cm"), AX(xc) - 22, AY((H + BH) / 2) + 15, ROJO, 46, "end")}</g>')
     x1, h0, h1, r = capas[0]; xn = capas[1][0] if len(capas) > 1 else xd
     s.append(f'<g id="{q("cota_esc")}" opacity="0">'
-             f'{_cota(AX(x1) + 22, AY(h1), AX(x1) + 22, AY(h0), f"{r * 100:.0f} cm", AX(x1) + 40, AY((h0 + h1) / 2) + 14, "#2563eb", 36, "start")}'
+             f'{_cota(AX(x1) + 22, AY(h1), AX(x1) + 22, AY(h0), f"{r * 100:.1f}".rstrip("0").rstrip(".") + " cm", AX(x1) + 40, AY((h0 + h1) / 2) + 14, "#2563eb", 36, "start")}'
              f'{_cota(AX(xn), AY(h1) - 26, AX(x1), AY(h1) - 26, f"{hu * 100:.0f} cm", AX((xn + x1) / 2), AY(h1) - 44, "#2563eb", 36)}</g>')
     # rampa peatonal (no cabe: se sale del terreno) y escalones sobre la banqueta
     L = D / props.get("rampa_pend", 0.08)

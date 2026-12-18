@@ -38,12 +38,12 @@
     "auto",
     "chispas"
    ],
+   "centro_y": 980,
    "vista": [
     780,
     870,
-    1.7
+    2.55
    ],
-   "centro_y": 980,
    "desnivel": 0.5,
    "corta_l": 1.0,
    "auto_x": 4.4
@@ -133,7 +133,7 @@
     "vista": [
      800,
      840,
-     1.3
+     2.08
     ],
     "camara": [
      {
@@ -141,12 +141,12 @@
       "vista": [
        760,
        880,
-       1.9
+       3.04
       ]
      }
     ],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -194,7 +194,7 @@
     "vista": [
      700,
      840,
-     1.3
+     2.08
     ],
     "camara": [
      {
@@ -202,7 +202,7 @@
       "vista": [
        700,
        880,
-       1.8
+       2.88
       ]
      },
      {
@@ -210,7 +210,7 @@
       "vista": [
        540,
        760,
-       1.05
+       1.68
       ]
      }
     ],
@@ -232,7 +232,7 @@
       "tam": 56
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -277,7 +277,7 @@
     "vista": [
      740,
      860,
-     1.9
+     3.04
     ],
     "camara": [],
     "etiquetas": [
@@ -290,7 +290,7 @@
       "tam": 90
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -332,11 +332,11 @@
     "vista": [
      800,
      880,
-     2.1
+     3.36
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -382,7 +382,7 @@
     "vista": [
      540,
      800,
-     1.05
+     1.68
     ],
     "camara": [],
     "etiquetas": [
@@ -395,7 +395,7 @@
       "tam": 50
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -438,7 +438,7 @@
     "vista": [
      620,
      850,
-     1.6
+     2.56
     ],
     "camara": [],
     "etiquetas": [
@@ -451,7 +451,7 @@
       "tam": 64
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -493,7 +493,7 @@
     "vista": [
      540,
      860,
-     1.05
+     1.68
     ],
     "camara": [],
     "etiquetas": [
@@ -506,7 +506,7 @@
       "tam": 64
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -549,7 +549,7 @@
     "vista": [
      540,
      820,
-     1.05
+     1.68
     ],
     "camara": [],
     "etiquetas": [
@@ -562,7 +562,7 @@
       "tam": 60
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -596,7 +596,7 @@
     "vista": [
      540,
      820,
-     1.2
+     1.92
     ],
     "camara": [
      {
@@ -604,7 +604,7 @@
       "vista": [
        800,
        880,
-       1.8
+       2.88
       ]
      }
     ],
@@ -618,7 +618,7 @@
       "tam": 56
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -681,7 +681,7 @@
     "vista": [
      540,
      760,
-     1.0
+     1.6
     ],
     "camara": [
      {
@@ -689,7 +689,7 @@
       "vista": [
        600,
        840,
-       1.3
+       2.08
       ]
      }
     ],
@@ -703,7 +703,7 @@
       "tam": 140
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -737,7 +737,7 @@
     "vista": [
      600,
      860,
-     1.4
+     2.24
     ],
     "camara": [],
     "etiquetas": [
@@ -750,7 +750,7 @@
       "tam": 56
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -792,11 +792,11 @@
     "vista": [
      780,
      880,
-     1.9
+     3.04
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -843,11 +843,11 @@
     "vista": [
      640,
      820,
-     1.2
+     1.92
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -881,7 +881,7 @@
     "vista": [
      540,
      760,
-     1.0
+     1.6
     ],
     "camara": [
      {
@@ -889,7 +889,7 @@
       "vista": [
        700,
        840,
-       1.3
+       2.08
       ]
      }
     ],
@@ -903,7 +903,7 @@
       "tam": 60
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -949,11 +949,11 @@
     "vista": [
      740,
      860,
-     1.5
+     2.4
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -996,11 +996,11 @@
     "vista": [
      540,
      760,
-     1.1
+     1.76
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -1049,7 +1049,7 @@
     "vista": [
      540,
      760,
-     1.05
+     1.68
     ],
     "camara": [],
     "etiquetas": [
@@ -1062,7 +1062,7 @@
       "tam": 50
      }
     ],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
@@ -1127,11 +1127,11 @@
     "vista": [
      700,
      840,
-     1.3
+     2.08
     ],
     "camara": [],
     "etiquetas": [],
-    "centro_y": 900,
+    "centro_y": 1000,
     "desnivel": 0.5,
     "corta_l": 1.0,
     "auto_x": 4.4
