@@ -1,0 +1,23 @@
+{
+ "comun": "Photorealistic architectural photograph, eye level, three-quarter view from the public sidewalk of the front of a small Mexican social-housing house in Monterrey, Nuevo León, flat roof with a short parapet, the public concrete sidewalk and curb in the foreground stay flat, level and untouched, neighboring houses at the sides, clear blue sky, soft afternoon light, sharp, realistic materials. No people, no text, no letters, no logos, no watermark.",
+ "imagenes": [
+  {"id": "E21_despues", "semilla": 2101,
+   "prompt": "Two-story house: a second floor was added on top of the original one-story house, matching white walls, clean straight walls without cracks, aligned windows on both floors, a concrete slab with a thin parapet on top, warm wall lights."},
+  {"id": "E21_antes", "editar": "E21_despues", "semilla": 2102,
+   "prompt": "remove the second floor completely: the house is only one story with a flat concrete roof and short parapet, slightly weathered paint, same door and lower window."},
+  {"id": "E21_detalle", "solo": true, "semilla": 2103,
+   "prompt": "Photorealistic photograph of a small exploratory pit dug in the ground right next to the base of an existing house wall in Mexico, exposing the old stone masonry strip foundation under the wall, a folding measuring tape held vertically in the pit, soil piled beside, daylight. No people, no text, no logos."},
+  {"id": "E22_despues", "semilla": 2201,
+   "prompt": "One-story house with a carport in front: a flat steel-deck concrete roof over the parking space supported by two slim square steel posts near the front of the property and anchored to the house wall at the top concrete band, a small red car parked underneath, the roof ends inside the property line, clean modern finish."},
+  {"id": "E22_antes", "editar": "E22_despues", "semilla": 2202,
+   "prompt": "remove the carport roof and its steel posts completely: an open uncovered concrete parking pad in front of the house, the same red car parked in the sun."},
+  {"id": "E22_detalle", "solo": true, "semilla": 2203,
+   "prompt": "Close-up photorealistic photograph of the base of a square steel post bolted with a steel base plate and four anchor bolts with nuts onto a small cast concrete pedestal, garage floor around it, daylight. No people, no text, no logos."},
+  {"id": "E17_despues", "semilla": 1701,
+   "prompt": "One-story house facade with a new large horizontal window with a dark aluminum frame and clear glass, a clean concrete lintel band above the window and a sloped concrete sill below, white walls without cracks, wooden front door."},
+  {"id": "E17_antes", "editar": "E17_despues", "semilla": 1702,
+   "prompt": "replace the large window with a small old square window with a rusty iron frame, the wall around it slightly stained, the rest of the facade the same."},
+  {"id": "E17_detalle", "solo": true, "semilla": 1703,
+   "prompt": "Close-up photorealistic photograph of the exterior concrete window sill under a dark aluminum window, the sill slopes outward and has a small drip groove underneath its front edge, a water drop falling from the edge, white plastered wall, daylight. No people, no text, no logos."}
+ ]
+}
