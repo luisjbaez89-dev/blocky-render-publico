@@ -1,0 +1,1318 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1090,
+ "duracion_min": 85,
+ "id": "ep007c",
+ "slug": "estilos-fachada-c",
+ "formato_viral": "error_comun",
+ "emocion": "asombro",
+ "titulo": "Tu fachada no está pasada de moda: está mezclada",
+ "tema": "¿Qué estilos de fachada están de moda actualmente? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡TODO",
+   "MEZCLADO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "5 ESTILOS DE MODA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "colores",
+    "mz_piedra",
+    "mz_ladrillo",
+    "mz_madera",
+    "cables"
+   ],
+   "vista": [
+    540,
+    720,
+    1.25
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Estilos de fachada residencial comunes en México: minimalista, industrial, mexicano contemporáneo, mediterráneo y contemporáneo con piedra (ilustrativo, no exhaustivo).",
+  "Regla 60-30-10 de proporción de color: guía común de diseño, no norma técnica.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "fachada",
+  "estilos",
+  "minimalista",
+  "industrial",
+  "mexicano contemporáneo",
+  "mediterráneo",
+  "piedra",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu fachada no está pasada de moda: está mezclada",
+  "titulo_tt": "5 estilos de moda y el error que los arruina",
+  "titulo_fb": "Agregar un material cada año te obliga a repintar todo",
+  "descripcion": "Cinco estilos de moda en la misma casa, y la regla para no fallar: uno solo, tres colores, 60-30-10.\n¿Cuál escoges: 1, 2, 3, 4 o 5?",
+  "comentario_fijado": "Minimalista, industrial, mexicano contemporáneo, mediterráneo o piedra: escoge uno y repite sus tres colores en puerta, ventana y herrería (60 % claro, 30 % oscuro, 10 % acento). Cambiar acabados no toca la estructura; abrir o agrandar huecos, solo con un profesional. ¿Cuál escoges? 👇",
+  "hashtags": [
+   "#fachada",
+   "#fachadas",
+   "#remodelacion",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Antes: foto real. Después: visualización digital del diseño."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu fachada tiene tres estilos peleándose.",
+   "gancho_texto": [
+    "¡3 ESTILOS",
+    "PELEANDO!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡Error! Piedra, ladrillo y madera en la misma fachada.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cables"
+    ],
+    "anim": [
+     {
+      "que": "mz_piedra",
+      "en": "palabra:Piedra",
+      "como": "aparece"
+     },
+     {
+      "que": "mz_ladrillo",
+      "en": "palabra:ladrillo",
+      "como": "aparece"
+     },
+     {
+      "que": "mz_madera",
+      "en": "palabra:madera",
+      "como": "aparece"
+     },
+     {
+      "que": "colores",
+      "en": "palabra:fachada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     720,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:fachada",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡TODO",
+    "MEZCLADO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No está pasada de moda: está mezclada. Al final, el error que te obliga a repintar.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "colores",
+     "mz_piedra",
+     "mz_ladrillo",
+     "mz_madera",
+     "cables"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.35
+    ],
+    "camara": [
+     {
+      "en": "palabra:mezclada",
+      "vista": [
+       300,
+       760,
+       1.7
+      ]
+     },
+     {
+      "en": "palabra:repintar",
+      "vista": [
+       540,
+       700,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA MODA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:moda",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES LA MEZCLA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:mezclada",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:moda",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:mezclada",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:repintar",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Cada material grita por su lado, y el ojo no sabe a dónde ver.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "colores",
+     "mz_piedra",
+     "mz_ladrillo",
+     "mz_madera",
+     "cables"
+    ],
+    "anim": [
+     {
+      "que": "mz_piedra",
+      "en": "palabra:grita",
+      "como": "sacude"
+     },
+     {
+      "que": "mz_ladrillo",
+      "en": "palabra:lado",
+      "como": "sacude"
+     },
+     {
+      "que": "mz_madera",
+      "en": "palabra:ojo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     250,
+     780,
+     1.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:lado",
+      "vista": [
+       700,
+       640,
+       1.6
+      ]
+     },
+     {
+      "en": "palabra:ojo",
+      "vista": [
+       540,
+       700,
+       1.15
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:grita",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:ojo",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Por eso se ve vieja, aunque esté recién pintada.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "colores",
+     "mz_piedra",
+     "mz_ladrillo",
+     "mz_madera",
+     "cables"
+    ],
+    "anim": [
+     {
+      "que": "manchas",
+      "en": "palabra:vieja",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.3
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SE VE VIEJA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:vieja",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:vieja",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Entonces cuál está de moda? Hay cinco, pero escoges uno.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "colores",
+     "mz_piedra",
+     "mz_ladrillo",
+     "mz_madera"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:uno",
+      "como": "aparece",
+      "sonido": "buzzer-1",
+      "vol": 0.2
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:cinco",
+      "vista": [
+       540,
+       760,
+       1.25
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "5 ESTILOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cinco",
+      "color": "#ffffff",
+      "tam": 64
+     },
+     {
+      "texto": "ESCOGES 1",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:moda",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:uno",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Uno: minimalista. Blanco liso, pretil oscuro y una franja de madera.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "est_minimalista",
+      "en": "palabra:minimalista",
+      "como": "barrido"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:madera",
+      "vista": [
+       600,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · MINIMALISTA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Blanco",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Dos: industrial. Concreto aparente, ladrillo y acero negro.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [
+     {
+      "que": "est_industrial",
+      "en": "palabra:industrial",
+      "como": "barrido"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:ladrillo",
+      "vista": [
+       620,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "2 · INDUSTRIAL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:acero",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Tres: mexicano contemporáneo. Colores tierra, celosía de barro y agaves.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_industrial"
+    ],
+    "anim": [
+     {
+      "que": "est_mexicano",
+      "en": "palabra:mexicano",
+      "como": "barrido"
+     },
+     {
+      "que": "plantas",
+      "en": "palabra:agaves",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:celosía",
+      "vista": [
+       620,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 · MEXICANO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:agaves",
+     "hacer": "feliz"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Cuatro: mediterráneo. Blanco, zoclo de piedra y macetas de barro.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_mexicano"
+    ],
+    "anim": [
+     {
+      "que": "est_mediterraneo",
+      "en": "palabra:mediterráneo",
+      "como": "barrido"
+     },
+     {
+      "que": "macetas",
+      "en": "palabra:macetas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:zoclo",
+      "vista": [
+       400,
+       880,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 · MEDITERRÁNEO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:macetas",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y cinco: un solo muro de piedra oscura, con puerta de madera.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_mediterraneo"
+    ],
+    "anim": [
+     {
+      "que": "est_piedra",
+      "en": "palabra:cinco",
+      "como": "barrido"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:piedra",
+      "vista": [
+       640,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "5 · PIEDRA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cinco",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:piedra",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve uno solo, bien hecho.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:solo",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cómo no fallar? Con un número: tres.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:tres",
+      "vista": [
+       540,
+       760,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 160
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:fallar",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:tres",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Un color claro, uno oscuro y un acento.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     760,
+     1.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:oscuro",
+      "vista": [
+       540,
+       560,
+       1.6
+      ]
+     },
+     {
+      "en": "palabra:acento",
+      "vista": [
+       600,
+       760,
+       1.7
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "CLARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:claro",
+      "color": "#ffffff",
+      "tam": 56
+     },
+     {
+      "texto": "OSCURO",
+      "x": 540,
+      "y": 430,
+      "en": "palabra:oscuro",
+      "color": "#111827",
+      "tam": 56
+     },
+     {
+      "texto": "ACENTO",
+      "x": 540,
+      "y": 530,
+      "en": "palabra:acento",
+      "color": "#b7793f",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:claro",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:acento",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Sesenta por ciento claro, treinta oscuro, diez de acento.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "60 %",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Sesenta",
+      "color": "#ffffff",
+      "tam": 80
+     },
+     {
+      "texto": "30 %",
+      "x": 540,
+      "y": 450,
+      "en": "palabra:treinta",
+      "color": "#111827",
+      "tam": 80
+     },
+     {
+      "texto": "10 %",
+      "x": 540,
+      "y": 570,
+      "en": "palabra:diez",
+      "color": "#b7793f",
+      "tam": 80
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:treinta",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:diez",
+     "hacer": "feliz"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Y repites el oscuro en puerta, ventana y herrería.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces"
+    ],
+    "anim": [],
+    "vista": [
+     400,
+     780,
+     1.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:ventana",
+      "vista": [
+       540,
+       760,
+       1.6
+      ]
+     },
+     {
+      "en": "palabra:herrería",
+      "vista": [
+       740,
+       820,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:puerta",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si te enamoras de todos...",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:todos",
+      "vista": [
+       540,
+       760,
+       1.35
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:todos",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: cada año le agregas uno. Piedra, ladrillo, otro color.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [
+     {
+      "que": "mz_piedra",
+      "en": "palabra:Piedra",
+      "como": "aparece"
+     },
+     {
+      "que": "mz_ladrillo",
+      "en": "palabra:ladrillo",
+      "como": "aparece"
+     },
+     {
+      "que": "colores",
+      "en": "palabra:color",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     760,
+     1.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:ladrillo",
+      "vista": [
+       560,
+       700,
+       1.4
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:agregas",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:color",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Y al final, lo tienes que picar y repintar todo.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "mz_piedra",
+     "mz_ladrillo",
+     "colores"
+    ],
+    "anim": [
+     {
+      "que": "mz_piedra",
+      "en": "palabra:picar",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:repintar",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     720,
+     1.15
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:picar",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:todo",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:final",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Escoge uno antes de comprar el primer bulto.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:uno",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ANTES DE COMPRAR",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:comprar",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Escoge",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "La misma casa, sin mover un muro: así quedó.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de comprar, mándaselo a quien va a remodelar. ¿Uno, dos, tres, cuatro o cinco?",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "colores",
+     "mz_piedra",
+     "mz_ladrillo",
+     "mz_madera",
+     "cables"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     720,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1180,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1180,
+     "hasta": "palabra:Uno"
+    },
+    {
+     "en": "palabra:Uno",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁL ESCOGES?",
+     "y": 1180
+    },
+    {
+     "en": "palabra:Uno",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "estilos de fachada de moda (casa Infonavit de 6 m)",
+  "problema": "la fachada se ve vieja aunque esté recién pintada",
+  "culpable": "no es la moda: es mezclar piedra, ladrillo, madera y colores",
+  "regla": "un solo estilo por fachada",
+  "numero": "3 colores en proporción 60-30-10 (claro, oscuro, acento)",
+  "error": "agregar un material cada año; al final se pica y se repinta todo",
+  "identidad": "quien va a remodelar su fachada y no sabe qué estilo escoger",
+  "cta": "guárdalo antes de comprar · mándaselo a quien va a remodelar · ¿cuál escoges?",
+  "primer_frame": "Blocky asustado frente a una fachada con piedra, ladrillo, madera y tres colores; texto «¡TODO MEZCLADO!»"
+ },
+ "reganchos_c": [
+  "«¿Entonces cuál está de moda?» (~20 s)",
+  "«Cuatro: mediterráneo…» mini-payoff (~35 s)",
+  "«¿Cómo no fallar? Con un número» (~50 s)",
+  "«Pero si te enamoras de todos…» (~67 s)"
+ ],
+ "fuera_c": [
+  "Precios por estilo → video largo (varían por ciudad; no verificados).",
+  "Materiales de cada estilo a detalle → serie por estilo.",
+  "Colores exactos (códigos) → comentario fijado / parte 2."
+ ]
+}

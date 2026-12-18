@@ -1,0 +1,1238 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1090,
+ "duracion_min": 85,
+ "id": "ep009c",
+ "slug": "modernizar-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Agrandaste la ventana y se rajó el muro",
+ "tema": "¿Cómo modernizar una fachada sin modificar su estructura? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE RAJÓ",
+   "EL MURO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "MODERNIZA SIN DEMOLER",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "ventana_grande",
+    "grieta",
+    "manchas"
+   ],
+   "vista": [
+    540,
+    720,
+    1.25
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Muros de carga, losa y vanos forman la estructura: abrir o agrandar requiere revisión de un profesional y licencia (reglamentos municipales, NL).",
+  "Instalaciones antes de acabados; la conexión la hace un electricista.",
+  "Un pergolado ligero se apoya en sus propias columnas; colgar peso de la losa sin revisión no es recomendable.",
+  "Medida de ventana 1.50 × 1.10 m: ejemplo ilustrativo, no del proyecto.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "fachada",
+  "estructura",
+  "muro de carga",
+  "losa",
+  "ventana",
+  "andamio",
+  "poliducto",
+  "pérgola"
+ ],
+ "publicacion": {
+  "titulo": "Agrandaste la ventana y se rajó el muro",
+  "titulo_tt": "Moderniza tu fachada sin tocar la estructura",
+  "titulo_fb": "Cortar este muro te sale más caro que toda la remodelación",
+  "descripcion": "Prepara, mete instalaciones antes, cambia acabados y ventana en el mismo hueco. Lo estructural, con un profesional.\n¿Qué paso te falta?",
+  "comentario_fijado": "Lo que no se toca sin un profesional: muros de carga, losa y tamaño de huecos. Lo que sí: pintura, recubrimientos, puerta y ventana en el mismo hueco, pérgola con sus propias columnas, jardinera sobre el piso y luces con poliducto antes de acabar. Si quieres un hueco más grande, primero cálculo y permiso. ¿Qué paso te falta? 👇",
+  "hashtags": [
+   "#fachada",
+   "#remodelacion",
+   "#construccion",
+   "#casainfonavit",
+   "#estructura",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Antes: foto real. Después: visualización digital del diseño."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Querías más luz, y ahora tienes una grieta.",
+   "gancho_texto": [
+    "¡UNA",
+    "GRIETA!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:grieta",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡Cuidado! Agrandaste la ventana y se rajó el muro.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_original",
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "ventana_grande",
+      "en": "palabra:Agrandaste",
+      "como": "aparece"
+     },
+     {
+      "que": "grieta",
+      "en": "palabra:rajó",
+      "como": "dibuja"
+     },
+     {
+      "que": "escombro",
+      "en": "palabra:muro",
+      "como": "cae"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.25
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cuidado",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "saltar"
+    }
+   ],
+   "gancho_texto": [
+    "¡SE RAJÓ",
+    "EL MURO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "cinematic-deep-boom",
+     "en": "palabra:rajó",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No fue el albañil: fue cortar estructura. Al final, cómo modernizar sin tocarla.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "ventana_grande",
+     "grieta",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     680,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:estructura",
+      "vista": [
+       700,
+       620,
+       1.9
+      ]
+     },
+     {
+      "en": "palabra:tocarla",
+      "vista": [
+       540,
+       700,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL ALBAÑIL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:albañil",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "ES LA ESTRUCTURA",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:estructura",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:albañil",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:estructura",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:tocarla",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "El muro carga la losa, y el hueco de la ventana ya está calculado.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "carga",
+      "en": "palabra:carga",
+      "como": "aparece",
+      "sonido": "impact-1",
+      "vol": 0.25
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [
+     {
+      "en": "palabra:hueco",
+      "vista": [
+       540,
+       760,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL MURO CARGA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:carga",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:carga",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:calculado",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Si lo agrandas, la carga busca salida: grietas.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "manchas",
+     "carga"
+    ],
+    "anim": [
+     {
+      "que": "vano_grande",
+      "en": "palabra:agrandas",
+      "como": "aparece"
+     },
+     {
+      "que": "grieta",
+      "en": "palabra:grietas",
+      "como": "dibuja"
+     }
+    ],
+    "vista": [
+     640,
+     680,
+     1.45
+    ],
+    "camara": [
+     {
+      "en": "palabra:grietas",
+      "vista": [
+       720,
+       600,
+       1.9
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:agrandas",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:grietas",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Entonces no se puede modernizar? Sí, y sin tocarla.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "manchas",
+     "pintura_caida"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:Sí",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:tocarla",
+      "vista": [
+       540,
+       760,
+       1.25
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "SIN TOCARLA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tocarla",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:modernizar",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:Sí",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso uno: prepara. Andamio firme, raspa y resana.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "manchas",
+     "pintura_caida"
+    ],
+    "anim": [
+     {
+      "que": "andamio",
+      "en": "palabra:Andamio",
+      "como": "aparece"
+     },
+     {
+      "que": "pintura_caida",
+      "en": "palabra:raspa",
+      "como": "oculta"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:raspa",
+      "como": "oculta"
+     },
+     {
+      "que": "resane",
+      "en": "palabra:resana",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     400,
+     760,
+     1.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:resana",
+      "vista": [
+       540,
+       720,
+       1.15
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 · PREPARA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:firme",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso dos: instalaciones antes de acabados. Poliducto para la luz.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "resane",
+     "andamio"
+    ],
+    "anim": [
+     {
+      "que": "poliducto",
+      "en": "palabra:Poliducto",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.25
+    ],
+    "camara": [
+     {
+      "en": "palabra:luz",
+      "vista": [
+       400,
+       600,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "2 · INSTALACIONES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dos",
+      "color": "#facc15",
+      "tam": 48
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:Poliducto",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Así no rompes el acabado nuevo.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "resane",
+     "andamio",
+     "poliducto"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:rompes",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     720,
+     1.1
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:rompes",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Paso tres: pintura clara y un acento, en el mismo hueco.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "resane",
+     "andamio",
+     "poliducto"
+    ],
+    "anim": [
+     {
+      "que": "andamio",
+      "en": "palabra:Paso",
+      "como": "oculta"
+     },
+     {
+      "que": "est_minimalista",
+      "en": "palabra:pintura",
+      "como": "barrido"
+     },
+     {
+      "que": "luces",
+      "en": "palabra:acento",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     740,
+     1.15
+    ],
+    "camara": [
+     {
+      "en": "palabra:hueco",
+      "vista": [
+       640,
+       720,
+       1.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 · ACABADOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:acento",
+     "hacer": "feliz"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y la pérgola, con sus propias columnas, no colgada de la losa.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces"
+    ],
+    "anim": [
+     {
+      "que": "pergola",
+      "en": "palabra:pérgola",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     780,
+     760,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:losa",
+      "vista": [
+       780,
+       560,
+       1.7
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "COLUMNAS PROPIAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:columnas",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:columnas",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:losa",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Plantas y luz cálida, y se ve otra casa.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:otra",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Qué tan grande queda la ventana? Igual.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces",
+     "pergola"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     720,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "¿MÁS GRANDE?",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:grande",
+      "color": "#ffffff",
+      "tam": 60
+     },
+     {
+      "texto": "IGUAL",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:Igual",
+      "color": "#22c55e",
+      "tam": 80
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:grande",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:Igual",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Por ejemplo, uno cincuenta por uno diez. No se mueve ni un centímetro.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces",
+     "pergola"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     720,
+     1.55
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1.50 × 1.10 m",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cincuenta",
+      "color": "#facc15",
+      "tam": 72
+     },
+     {
+      "texto": "0 cm MÁS",
+      "x": 540,
+      "y": 470,
+      "en": "palabra:centímetro",
+      "color": "#22c55e",
+      "tam": 64
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:cincuenta",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:centímetro",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Cambias el marco y el vidrio, no el hueco.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces",
+     "pergola"
+    ],
+    "anim": [],
+    "vista": [
+     640,
+     720,
+     1.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:hueco",
+      "vista": [
+       640,
+       700,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:marco",
+     "hacer": "pulgar_arriba"
+    },
+    {
+     "en": "palabra:hueco",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si quieres más luz y cortas el muro...",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces",
+     "pergola"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       640,
+       700,
+       1.5
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:cortas",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: agrandar el hueco sin un profesional.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces"
+    ],
+    "anim": [
+     {
+      "que": "vano_grande",
+      "en": "palabra:agrandar",
+      "como": "aparece"
+     },
+     {
+      "que": "ventana_grande",
+      "en": "palabra:hueco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     640,
+     700,
+     1.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:profesional",
+      "vista": [
+       640,
+       640,
+       1.7
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:agrandar",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:profesional",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Se raja el muro, y pagas refuerzo, demolición y acabado otra vez. Todo, por unos centímetros.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces",
+     "ventana_grande"
+    ],
+    "anim": [
+     {
+      "que": "grieta",
+      "en": "palabra:raja",
+      "como": "dibuja"
+     },
+     {
+      "que": "escombro",
+      "en": "palabra:muro",
+      "como": "cae"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:pagas",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     640,
+     680,
+     1.5
+    ],
+    "camara": [
+     {
+      "en": "palabra:pagas",
+      "vista": [
+       540,
+       700,
+       1.1
+      ]
+     }
+    ],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:raja",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:pagas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:vez",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:raja",
+     "vol": 0.4
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Si necesitas más hueco, primero lo calcula un profesional, con permiso.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "est_minimalista",
+     "luces"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:profesional",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.05
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "CÁLCULO + PERMISO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:permiso",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ]
+   },
+   "acciones": [
+    {
+     "en": "palabra:profesional",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: moderna, y con la misma estructura.",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/SEQ-004/visualizacion.png",
+    "img_w": 1307,
+    "img_h": 1139,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/SEQ-004/origen.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de remodelar, mándaselo a quien quiere agrandar su ventana. ¿Qué paso te falta?",
+   "block": {
+    "x": 290,
+    "y": 1880,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "ventana_grande",
+     "grieta",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     740,
+     1.25
+    ],
+    "camara": [],
+    "etiquetas": []
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1180,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1180,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ TE FALTA?",
+     "y": 1180
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s20"
+  }
+ ],
+ "ficha_c": {
+  "tema": "modernizar la fachada sin tocar la estructura",
+  "problema": "agrandar un hueco raja el muro",
+  "culpable": "no fue el albañil: fue cortar un muro que carga la losa",
+  "regla": "se cambia todo menos muros de carga, losa y tamaño de huecos",
+  "numero": "el hueco se queda igual: 1.50 × 1.10 m (ejemplo); cambias marco y vidrio, no el hueco",
+  "error": "agrandar el hueco sin un profesional: grieta, refuerzo, demolición y acabado de nuevo",
+  "identidad": "quien quiere una fachada moderna sin obra mayor",
+  "cta": "guárdalo antes de remodelar · mándaselo a quien quiere agrandar su ventana · ¿qué paso te falta?",
+  "primer_frame": "Blocky asustado; la ventana agrandada y una grieta que se abre en el muro; texto «¡SE RAJÓ EL MURO!»"
+ },
+ "reganchos_c": [
+  "«¿Entonces no se puede modernizar?» (~20 s)",
+  "«Así no rompes el acabado nuevo» mini-payoff (~33 s)",
+  "«¿Qué tan grande queda la ventana?» (~50 s)",
+  "«Pero si quieres más luz y cortas el muro…» (~67 s)"
+ ],
+ "fuera_c": [
+  "Cómo se refuerza un hueco (cerramiento, castillos) → solo concepto en video largo; lo calcula un profesional.",
+  "Permiso municipal para modificar fachada → parte 2.",
+  "Elección de ventana (aluminio, PVC) → ep017 (puertas y ventanas)."
+ ]
+}

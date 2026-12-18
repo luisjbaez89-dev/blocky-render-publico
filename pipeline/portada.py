@@ -125,7 +125,7 @@ def html_portada_foto(ep, carpeta):
             partes.append(f'<div id="mini" style="background-image:url({src});{recorte(360, 300, iw, ih, fx, fy, z)}"><span>ASÍ QUEDÓ</span></div>')
     elif modo == "escena2d":                         # Fórmula C: la escena 2D del problema a sangre (lluvia, chorro, agua)
         e2 = dict(cfg.get("escena2d", {}))
-        svg2 = escena2d.cochera2d_svg("pt-", e2)
+        svg2 = escena2d.MUNDOS[e2.get("mundo", "cochera2d")]("pt-", e2)
         vis = "".join(f"#pt-{i}{{opacity:1 !important}}" for i in e2.get("estado", []))
         if "xray" in e2.get("estado", []):
             vis += "#pt-forro{opacity:.22 !important}"

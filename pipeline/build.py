@@ -516,7 +516,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         fondo = mundos.fondo_cuarto(P, props)
     elif mundo in ("comparar", "lista", "planta"):
         fondo = plano_fondo(P)
-    elif mundo == "cochera2d":
+    elif mundo in escena2d.MUNDOS:
         fondo = ""                                   # el mundo 2D trae su propio cielo (Fórmula C)
     elif mundo == "foto":
         # Fondo fijo de escenario (Blender + pase de IA, D-0023): recorte 9:16 con paneo/zoom suave (Ken Burns)
@@ -575,8 +575,8 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         world.append(mundos.acabados_svg(P, props))
     if mundo == "frente":
         world.append(mundos.frente_svg(P, props))
-    if mundo == "cochera2d":
-        world.append(escena2d.cochera2d_svg(P, props))
+    if mundo in escena2d.MUNDOS:
+        world.append(escena2d.MUNDOS[mundo](P, props))
     cq_grupos = None
     if foto_ficha:
         world.append(foto_ficha[0]); cq_grupos = foto_ficha[1]
@@ -602,7 +602,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         over.append(f'<div id="{P}titulo" class="bk-title"><span>{esc(esc_cfg["titulo"])}</span></div>')
     if mundo == "comparar":
         over.append(mundos.comparar_html(P, props))
-    if mundo == "cochera2d":
+    if mundo in escena2d.MUNDOS:
         over.append(escena2d.cochera2d_over(P, props))
     if mundo == "lista":
         over.append(mundos.lista_html(P, props))
@@ -686,7 +686,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         citas = {g: LEAD + resolver_t(m, pal, voz["duracion"]) for g, m in props.get("en", {}).items()}
         cj, cs = croquis.croquis_js(P, cq_grupos, LEAD + 0.1, LEAD + max(1.0, voz["duracion"] * 0.72), citas)
         js += cj; sfx += cs
-    if mundo == "cochera2d":
+    if mundo in escena2d.MUNDOS:
         cj, cs = escena2d.cochera2d_js(P, props, lambda m: LEAD + resolver_t(m, pal, voz["duracion"]), dur)
         js += cj; sfx += cs
     if esc_cfg.get("titulo"):
