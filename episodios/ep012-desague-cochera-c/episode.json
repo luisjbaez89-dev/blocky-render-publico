@@ -44,7 +44,7 @@
     700,
     1.35
    ],
-   "agua_frente": 430
+   "agua_frente": 230
   },
   "busto_w": 620,
   "y_busto_plano": 1240
@@ -133,7 +133,7 @@
       "que": "agua_frente",
       "en": "palabra:mete",
       "como": "sube",
-      "px": 520,
+      "px": 360,
       "dur": 1.4
      }
     ],
@@ -232,7 +232,7 @@
       "tam": 44
      }
     ],
-    "agua_frente_px": 520
+    "agua_frente_px": 360
    },
    "acciones": [
     {
@@ -313,7 +313,7 @@
   {
    "beat": "causa",
    "mundo": "cochera2d",
-   "texto": "El piso parejo no la saca: se va a tu puerta.",
+   "texto": "El piso parejo la manda a tu puerta.",
    "blocky": {
     "x": -120,
     "y": 1260,
@@ -370,7 +370,7 @@
    },
    "acciones": [
     {
-     "en": "palabra:no",
+     "en": "palabra:parejo",
      "hacer": "negar"
     }
    ],
@@ -811,7 +811,7 @@
   {
    "beat": "regancho",
    "mundo": "cochera2d",
-   "texto": "¿Y la lluvia del piso? Aquí va el número.",
+   "texto": "¿Y la lluvia del piso? El número.",
    "blocky": {
     "x": -120,
     "y": 1260,
