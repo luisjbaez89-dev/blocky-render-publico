@@ -194,7 +194,11 @@ def cochera2d_js(P, props, t_de, dur):
             fluir(e, 0.0)
     for a in props.get("anim", []):
         t = t_de(a["en"]); e = a["que"]; como = a["como"]
-        if como == "aparece":
+        if como == "aparece" and e in APOYADOS:             # va en el piso: cae corto y asienta (sin escalar, termina exacto en su sitio)
+            js.append(f'tl.fromTo({q(e)}, {{ opacity: 0, y: -70 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "bounce.out", '
+                      f'immediateRender: false }}, {t:.3f});')
+            sfx.append(("pop-1", 0.22, t))
+        elif como == "aparece":
             js.append(f'tl.fromTo({q(e)}, {{ opacity: 0, scale: 0.6 }}, {{ opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.4)", '
                       f'transformOrigin: "50% 50%", immediateRender: false }}, {t:.3f});')
             sfx.append(("pop-1", 0.22, t))
@@ -251,6 +255,19 @@ def cochera2d_js(P, props, t_de, dur):
                 js.append(f'tl.fromTo({q(f"ec{k}")}, {{ y: 0, rotation: 0 }}, {{ y: {520 - 60 * k}, x: {(-40 if k % 2 else 50)}, rotation: {(-70 if k % 2 else 80)}, '
                           f'duration: 0.75, ease: "power2.in", immediateRender: false }}, {t + 0.12 * k:.3f});')
             sfx.append(("impact-2", 0.35, t + 0.5))
+        elif como == "construye":                            # capas que se apilan una por una (escalones)
+            k_n = len(_capas(props, e == "esc_malos"))
+            js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, {t:.3f});')
+            for k in range(k_n):
+                js.append(f'tl.fromTo({q(f"{e}_{k}")}, {{ opacity: 0, y: -60 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "bounce.out", immediateRender: false }}, {t + 0.28 * k:.3f});')
+                sfx.append(("wood-hit", 0.25, t + 0.28 * k))
+        elif como == "entra":                                # el auto llega desde la calle
+            js.append(f'tl.fromTo({q(e)}, {{ opacity: 1, x: {a.get("dx", 900)} }}, {{ x: 0, duration: {a.get("dur", 1.1)}, ease: "power2.out", immediateRender: false }}, {t:.3f});')
+            sfx.append(("whoosh-1", 0.3, t))
+        elif como == "chispea":                              # chispas que parpadean (la defensa raspa)
+            js.append(f'tl.fromTo({q(e)}, {{ opacity: 0 }}, {{ opacity: 1, duration: 0.07, yoyo: true, repeat: 9, ease: "none", immediateRender: false }}, {t:.3f});')
+            js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, {t + 0.72:.3f});')
+            sfx += [("impact-2", 0.35, t), ("glass-break", 0.2, t + 0.1)]
         elif como == "sacude":
             js.append(f'tl.to({q(e)}, {{ x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }}, {t:.3f});')
         if a.get("sonido"):
@@ -272,6 +289,7 @@ FK = 1000 / 6.0
 def FX(m): return 40 + FK * m
 def FY(h): return 1000 - FK * h
 LOSA_H, TOPE_H = 2.7, 3.0
+APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta"}   # elementos que nacen del piso
 PUERTA, VENTANA, ACENTO, PORTON = (0.3, 1.2, 2.1), (1.5, 3.0, 0.9, 2.0), (3.1, 3.5), (3.6, 5.9, 2.3)
 ESTILOS2D = {
     "original":     {"muro": "#d8c7a3", "pretil": "#b7a582", "puerta": "#6b4f2a", "marco": "#4d7c5a", "porton": "#7c8a6e", "acento": None},
@@ -422,4 +440,151 @@ def fachada2d_svg(P, props):
     return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
 
 
-MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg}
+# ======================================================================
+# Mundo «acceso2d» (Fórmula C, accesos): corte lateral casa → patio/cochera → límite de propiedad → banqueta → calle.
+# El desnivel entre el piso de la casa y la banqueta (props.desnivel, m) se resuelve SIEMPRE dentro del terreno (RW-09).
+# Escalones que se construyen capa por capa (iguales o mal hechos), hilo de nivel y cotas, rampa peatonal que no cabe,
+# rampa de cochera (toda la cochera en pendiente), rampa corta que hace raspar la defensa, y lo que invade la banqueta.
+AK = 1000 / 7.5
+def AX(m): return 170 + AK * m
+def AY(h): return 950 - AK * h
+MURO, LP, BQ, BH = 0.0, 5.0, 6.4, 0.15        # paramento de la casa, límite de propiedad, guarnición, altura de banqueta
+OPCIONALES += ["descanso", "escalones", "esc_malos", "golpe", "nivel", "cota_d", "cota_esc", "rampa", "rampa_fuera", "esc_banqueta",
+               "rampa_auto", "rampa_corta", "rampa_banq", "auto", "chispas", "piso_flojo", "cota_l"]
+CONCRETO, CONC_OSC = "#d4d4d8", "#a1a1aa"
+
+
+def _acc_geo(props):
+    D = props.get("desnivel", 0.56); H = BH + D
+    n = props.get("n_esc") or max(1, round(D / 0.17))
+    return D, H, n, props.get("huella", 0.30), MURO + props.get("descanso", 1.0)
+
+
+def _capas(props, malos=False):
+    """Escalones como capas apiladas, de la más baja a la más alta (la última es el descanso). (x_fin, h_base, h_tope, peralte)"""
+    D, H, n, hu, xd = _acc_geo(props)
+    r = props.get("malos", [D / 3] * 3) if malos else [D / n] * n
+    niv = [H]
+    for x in r:
+        niv.append(niv[-1] - x)
+    return [(xd + i * hu, niv[i + 1], niv[i], r[i]) for i in reversed(range(len(r)))]
+
+
+def _capa_rect(x1, h0, h1, fill, extra=""):
+    return _rect(AX(MURO), AY(h1), (x1 - MURO) * AK, (h1 - h0) * AK, fill, extra)
+
+
+def _cota(x0, y0, x1, y1, txt, tx, ty, col=ROJO, tam=40, anchor="middle"):
+    return (f'<path d="M{x0:.0f},{y0:.0f} L{x1:.0f},{y1:.0f}" stroke="{col}" stroke-width="6"/>'
+            f'<circle cx="{x0:.0f}" cy="{y0:.0f}" r="9" fill="{col}"/><circle cx="{x1:.0f}" cy="{y1:.0f}" r="9" fill="{col}"/>'
+            f'<text x="{tx:.0f}" y="{ty:.0f}" fill="{col}" stroke="#fff" stroke-width="8" paint-order="stroke" font-family="{FUENTE}" '
+            f'font-weight="900" font-size="{tam}" text-anchor="{anchor}">{escape(txt)}</text>')
+
+
+def _auto(fx):
+    """Auto de lado, de frente hacia la casa (izquierda); fx = defensa delantera (m). Llantas sobre la banqueta."""
+    b = BH
+    cuerpo = (f'M{AX(fx):.0f},{AY(b + 0.24):.0f} L{AX(fx):.0f},{AY(b + 0.72):.0f} L{AX(fx + 1.15):.0f},{AY(b + 0.86):.0f} '
+              f'L{AX(fx + 1.75):.0f},{AY(b + 1.38):.0f} L{AX(fx + 3.4):.0f},{AY(b + 1.38):.0f} L{AX(fx + 4.0):.0f},{AY(b + 0.9):.0f} '
+              f'L{AX(fx + 4.35):.0f},{AY(b + 0.8):.0f} L{AX(fx + 4.35):.0f},{AY(b + 0.24):.0f} Z')
+    vid = (f'M{AX(fx + 1.35):.0f},{AY(b + 0.9):.0f} L{AX(fx + 1.85):.0f},{AY(b + 1.3):.0f} L{AX(fx + 2.55):.0f},{AY(b + 1.3):.0f} '
+           f'L{AX(fx + 2.55):.0f},{AY(b + 0.9):.0f} Z M{AX(fx + 2.68):.0f},{AY(b + 0.9):.0f} L{AX(fx + 2.68):.0f},{AY(b + 1.3):.0f} '
+           f'L{AX(fx + 3.3):.0f},{AY(b + 1.3):.0f} L{AX(fx + 3.75):.0f},{AY(b + 0.9):.0f} Z')
+    ll = "".join(f'<circle cx="{AX(fx + m):.0f}" cy="{AY(b + 0.31):.0f}" r="{0.31 * AK:.0f}" fill="#1f2937" stroke="{TINTA}" stroke-width="5"/>'
+                 f'<circle cx="{AX(fx + m):.0f}" cy="{AY(b + 0.31):.0f}" r="{0.15 * AK:.0f}" fill="#9ca3af"/>' for m in (0.85, 3.45))
+    return (f'<g><path d="{cuerpo}" fill="#dc2626" stroke="{TINTA}" stroke-width="6" stroke-linejoin="round"/>'
+            f'<path d="{vid}" fill="#bae6fd" stroke="{TINTA}" stroke-width="4"/>'
+            f'<rect x="{AX(fx) - 6:.0f}" y="{AY(b + 0.42):.0f}" width="26" height="22" fill="#fde047" stroke="{TINTA}" stroke-width="3"/>{ll}</g>')
+
+
+def acceso2d_svg(P, props):
+    q = lambda i: f'{P}{i}'
+    D, H, n, hu, xd = _acc_geo(props)
+    s = [f'<defs><linearGradient id="{P}cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3e8"/><stop offset="1" stop-color="#cdeafc"/></linearGradient>'
+         f'<clipPath id="{P}fuera"><rect x="{AX(LP):.0f}" y="-1200" width="3000" height="4000"/></clipPath>'
+         f'<pattern id="{P}tierra" patternUnits="userSpaceOnUse" width="70" height="70"><rect width="70" height="70" fill="#8b6a45"/>'
+         f'<circle cx="16" cy="20" r="5" fill="#6f5233"/><circle cx="50" cy="48" r="4" fill="#6f5233"/></pattern>'
+         f'<pattern id="{P}rojo" patternUnits="userSpaceOnUse" width="28" height="28"><rect width="28" height="28" fill="#fecaca"/>'
+         f'<path d="M0,28 L28,0" stroke="{ROJO}" stroke-width="6"/></pattern></defs>']
+    s.append(f'<rect x="-1200" y="-1200" width="3480" height="4320" fill="url(#{P}cielo)"/>')
+    s.append(f'<circle cx="900" cy="170" r="80" fill="#fde047"/><circle cx="900" cy="170" r="110" fill="#fde047" opacity=".25"/>')
+    for cx, cy, rx in ((260, 200, 150), (640, 130, 120), (980, 330, 110)):
+        s.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{rx * 0.38:.0f}" fill="#fff" opacity=".85"/>')
+    # terreno, calle y banqueta
+    s.append(f'<rect x="-1200" y="{AY(BH):.0f}" width="3480" height="3000" fill="url(#{P}tierra)"/>')
+    s.append(f'<rect x="{AX(BQ):.0f}" y="{AY(0):.0f}" width="2400" height="{0.3 * AK:.0f}" fill="#3d4450" stroke="{TINTA}" stroke-width="5"/>'
+             f'<rect x="{AX(BQ):.0f}" y="{AY(BH):.0f}" width="2400" height="{BH * AK - 2:.0f}" fill="#cdeafc"/>'
+             f'<text x="{AX(BQ + 0.75):.0f}" y="{AY(-0.2):.0f}" fill="#fde68a" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">CALLE</text>')
+    s.append(_rect(AX(LP), AY(BH), (BQ - LP) * AK, 0.14 * AK, "#b8bcc4") + _rect(AX(BQ) - 14, AY(BH), 18, BH * AK, "#9ca3af")
+             + f'<text x="{AX((LP + BQ) / 2):.0f}" y="{AY(BH) + 0.1 * AK:.0f}" fill="{TINTA}" font-family="{FUENTE}" font-weight="900" font-size="24" text-anchor="middle">BANQUETA</text>')
+    # patio / cochera (firme al nivel de banqueta) y casa
+    s.append(_rect(AX(MURO), AY(BH), (LP - MURO) * AK, 0.12 * AK, CONC_OSC)
+             + f'<text x="{AX((MURO + LP) / 2):.0f}" y="{AY(BH) + 0.95 * AK:.0f}" fill="#fff" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">TU TERRENO</text>')
+    s.append(_rect(AX(-3), AY(H), (MURO + 3) * AK, (H - BH + 0.4) * AK, CONCRETO))                       # firme de la casa sobre relleno
+    s.append(_rect(AX(MURO - 0.15), AY(H + 2.7), 0.15 * AK, 0.6 * AK, "#f1f5f9")                           # muro sobre la puerta
+             + _rect(AX(-3), AY(H + 2.85), (MURO + 3.3) * AK, 0.15 * AK, "#9ca3af")                        # losa con alero
+             + _rect(AX(MURO - 0.15), AY(H + 2.1), 0.06 * AK, 2.1 * AK, "#7c4a1e")                         # puerta
+             + _rect(AX(-3), AY(H + 3.15), (MURO + 3.3) * AK, 0.3 * AK, "#cbd5e1")                         # pretil
+             + f'<text x="{AX(-0.8):.0f}" y="{AY(H + 1.2):.0f}" fill="#64748b" font-family="{FUENTE}" font-weight="900" font-size="30" text-anchor="middle">CASA</text>')
+    s.append(f'<path d="M{AX(LP):.0f},{AY(-0.35):.0f} V{AY(H + 3.3):.0f}" stroke="{ROJO}" stroke-width="7" stroke-dasharray="20 12"/>'
+             f'<text x="{AX(LP) - 10:.0f}" y="{AY(H + 3.4):.0f}" fill="{ROJO}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
+             f'font-weight="900" font-size="28" text-anchor="end">LÍMITE DE PROPIEDAD</text>')
+    # escalones (capas: esc_0 la más baja … la última es el descanso) y escalones mal hechos
+    capas = _capas(props)
+    s.append(f'<g id="{q("descanso")}" opacity="0">{_capa_rect(xd, BH, H, CONCRETO)}</g>')
+    s.append(f'<g id="{q("escalones")}" opacity="0">' + "".join(
+        f'<g id="{q(f"escalones_{k}")}">{_capa_rect(x1, h0, h1, CONCRETO)}</g>' for k, (x1, h0, h1, r) in enumerate(capas)) + '</g>')
+    malos = _capas(props, True); rmax = max(c[3] for c in malos)
+    s.append(f'<g id="{q("esc_malos")}" opacity="0">' + "".join(
+        f'<g id="{q(f"esc_malos_{k}")}">{_capa_rect(x1, h0, h1, "#fca5a5" if r == rmax else CONCRETO)}</g>' for k, (x1, h0, h1, r) in enumerate(malos)) + '</g>')
+    gx, gh = next((c[0], c[2]) for c in malos if c[3] == rmax)
+    s.append(f'<g id="{q("golpe")}" opacity="0"><path d="M{AX(gx):.0f},{AY(gh) - 70:.0f} l18,44 l46,-10 l-30,36 l30,36 l-46,-8 l-18,44 l-18,-44 l-46,8 l30,-36 l-30,-36 l46,10 Z" '
+             f'fill="{AMAR}" stroke="{ROJO}" stroke-width="6" transform="translate(0 0)"/>'
+             f'{_cota(AX(gx) + 30, AY(gh), AX(gx) + 30, AY(gh - rmax), f"{rmax * 100:.0f} cm", AX(gx) + 50, AY(gh - rmax / 2) + 14, ROJO, 38, "start")}</g>')
+    # hilo de nivel y cota del desnivel
+    xc = LP - 0.25
+    s.append(f'<g id="{q("nivel")}" opacity="0"><path d="M{AX(MURO):.0f},{AY(H):.0f} H{AX(xc):.0f}" stroke="#2563eb" stroke-width="5" stroke-dasharray="16 10"/>'
+             f'<rect x="{AX(xc) - 10:.0f}" y="{AY(H) - 16:.0f}" width="70" height="26" rx="6" fill="#facc15" stroke="{TINTA}" stroke-width="4"/></g>')
+    s.append(f'<g id="{q("cota_d")}" opacity="0">{_cota(AX(xc), AY(H), AX(xc), AY(BH), props.get("cota_txt", f"{D * 100:.0f} cm"), AX(xc) - 22, AY((H + BH) / 2) + 15, ROJO, 46, "end")}</g>')
+    x1, h0, h1, r = capas[0]; xn = capas[1][0] if len(capas) > 1 else xd
+    s.append(f'<g id="{q("cota_esc")}" opacity="0">'
+             f'{_cota(AX(x1) + 22, AY(h1), AX(x1) + 22, AY(h0), f"{r * 100:.0f} cm", AX(x1) + 40, AY((h0 + h1) / 2) + 14, "#2563eb", 36, "start")}'
+             f'{_cota(AX(xn), AY(h1) - 26, AX(x1), AY(h1) - 26, f"{hu * 100:.0f} cm", AX((xn + x1) / 2), AY(h1) - 44, "#2563eb", 36)}</g>')
+    # rampa peatonal (no cabe: se sale del terreno) y escalones sobre la banqueta
+    L = D / props.get("rampa_pend", 0.08)
+    rp = f'M{AX(xd):.0f},{AY(H):.0f} L{AX(xd + L):.0f},{AY(BH):.0f} L{AX(xd):.0f},{AY(BH):.0f} Z'
+    s.append(f'<g id="{q("rampa")}" opacity="0"><path d="{rp}" fill="{CONCRETO}" stroke="{TINTA}" stroke-width="5"/></g>')
+    s.append(f'<g id="{q("rampa_fuera")}" opacity="0"><path d="{rp}" fill="url(#{P}rojo)" stroke="{ROJO}" stroke-width="6" clip-path="url(#{P}fuera)"/></g>')
+    rb = D / n; capas_b = ""
+    for j in range(1, n):                                  # escalones que bajan del límite hacia la calle, sobre la banqueta
+        h1 = H - j * rb; h0 = BH if j == n - 1 else H - (j + 1) * rb
+        capas_b += _rect(AX(LP), AY(h1), j * hu * AK, (h1 - h0) * AK, f"url(#{P}rojo)", f"style='stroke:{ROJO};stroke-width:6'")
+    s.append(f'<g id="{q("esc_banqueta")}" opacity="0">{capas_b}</g>')
+    xl = props.get("cota_l_desde", MURO)
+    s.append(f'<g id="{q("cota_l")}" opacity="0">{_cota(AX(xl), AY(BH) + 0.4 * AK, AX(LP), AY(BH) + 0.4 * AK, props.get("cota_l_txt", f"{LP - xl:.2f} m"), AX((xl + LP) / 2), AY(BH) + 0.4 * AK - 18, "#fde047", 44)}</g>')
+    # cochera: toda la cochera en pendiente, rampa corta (raspa) y rampa sobre la banqueta
+    s.append(f'<g id="{q("rampa_auto")}" opacity="0"><path d="M{AX(MURO):.0f},{AY(H):.0f} L{AX(LP):.0f},{AY(BH):.0f} L{AX(MURO):.0f},{AY(BH):.0f} Z" '
+             f'fill="{CONCRETO}" stroke="{TINTA}" stroke-width="5"/></g>')
+    lc = props.get("corta_l", 0.9)
+    s.append(f'<g id="{q("rampa_corta")}" opacity="0"><path d="M{AX(MURO):.0f},{AY(H):.0f} L{AX(LP - lc):.0f},{AY(H):.0f} L{AX(LP):.0f},{AY(BH):.0f} '
+             f'L{AX(MURO):.0f},{AY(BH):.0f} Z" fill="{CONCRETO}" stroke="{TINTA}" stroke-width="5"/></g>')
+    s.append(f'<g id="{q("rampa_banq")}" opacity="0"><path d="M{AX(MURO):.0f},{AY(H):.0f} L{AX(LP):.0f},{AY(H):.0f} L{AX(LP):.0f},{AY(BH):.0f} L{AX(MURO):.0f},{AY(BH):.0f} Z" '
+             f'fill="{CONCRETO}" stroke="{TINTA}" stroke-width="5"/><path d="M{AX(LP):.0f},{AY(H):.0f} L{AX(BQ - 0.05):.0f},{AY(BH):.0f} L{AX(LP):.0f},{AY(BH):.0f} Z" '
+             f'fill="url(#{P}rojo)" stroke="{ROJO}" stroke-width="6"/></g>')
+    fx = props.get("auto_x", LP - 0.6)
+    s.append(f'<g id="{q("auto")}" opacity="0">{_auto(fx)}</g>')
+    cx, cy = AX(fx + 0.08), AY(BH + 0.24)
+    s.append(f'<g id="{q("chispas")}" opacity="0">' + "".join(
+        f'<path d="M{cx:.0f},{cy:.0f} l{dx},{dy}" stroke="{c}" stroke-width="8" stroke-linecap="round"/>'
+        for dx, dy, c in ((-60, -50, AMAR), (-80, 0, "#fb923c"), (-50, 40, AMAR), (20, -70, "#fb923c"), (-30, -80, AMAR))) + '</g>')
+    s.append(f'<g id="{q("piso_flojo")}" opacity="0"><path d="M{AX(xd) - 4:.0f},{AY(H) - 6:.0f} h-90 M{AX(xd) + 40:.0f},{AY(H) + 4:.0f} l-30,26 l24,20 l-20,30" '
+             f'stroke="{ROJO}" stroke-width="7" fill="none"/></g>')
+    s.append(f'<g id="{q("no_tocar")}" opacity="0"><rect x="{AX(LP):.0f}" y="{AY(H + 3.3):.0f}" width="2400" height="{(H + 3.6) * AK:.0f}" fill="{ROJO}" opacity=".22"/></g>')
+    s.append(f'<g id="{q("dinero")}" opacity="0"><text x="540" y="560" fill="{VERDE}" stroke="{TINTA}" stroke-width="8" paint-order="stroke" '
+             f'font-family="{FUENTE}" font-weight="900" font-size="150" text-anchor="middle">$$$</text></g>')
+    s.append(f'<g id="{q("tache")}" opacity="0"><path d="M440,380 L640,580 M640,380 L440,580" stroke="{ROJO}" stroke-width="30" stroke-linecap="round"/></g>')
+    s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M430,480 L510,560 L660,380" stroke="{VERDE}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
+
+
+MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg}
