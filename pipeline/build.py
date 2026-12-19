@@ -688,7 +688,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
         z0, z1 = props.get("zoom", [1.0, 1.08])
         dx = props.get("paneo_px", 0)
         js.append(f'tl.fromTo("#{P}foto", {{ scale: {max(1.0, z0)}, x: 0 }}, {{ scale: {max(1.0, z1)}, x: {dx}, duration: {dur:.2f}, ease: "none", '
-                  f'svgOrigin: "{W / 2} {H / 2}" }}, 0);')
+                  f'svgOrigin: "{W / 2} {H * props.get("foco_y", 0.5):.0f}" }}, 0);')
     if mundo == "foto" and roblox and not props.get("sin_golpe"):
         js.append(f'tl.fromTo("#{P}cam", {{ scale: 1.14, rotation: {-1.5 if len(P) % 2 else 1.5} }}, {{ scale: 1, rotation: 0, duration: 0.42, ease: "power3.out", transformOrigin: "50% 45%" }}, 0);')
         sfx.append(("whoosh-1", 0.25, 0.0))

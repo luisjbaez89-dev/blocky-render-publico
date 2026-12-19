@@ -742,7 +742,7 @@ def _acc_estructura(P, props, H):
              f'V{AY(LOSA + 0.7):.0f}" stroke="{ACERO}" stroke-width="7"/></g>')
     s.append(f'<g id="{q("cota_espera")}" opacity="0">{_cota(AX(XC + CW + 0.15), AY(LOSA + 0.7), AX(XC + CW + 0.15), AY(LOSA + 0.15), "≈ 50 cm", AX(XC + CW + 0.25), AY(LOSA + 0.42) + 12, ROJO, 34, "start")}</g>')
     s.append(f'<g id="{q("cuarto")}" opacity="0"><rect x="{AX(MURO):.0f}" y="{AY(LOSA + 2.75):.0f}" width="{(XC + CW - MURO) * AK:.0f}" height="{2.6 * AK:.0f}" '
-             f'fill="#fff" fill-opacity=".35" stroke="#2563eb" stroke-width="6" stroke-dasharray="20 12"/><text x="{AX((MURO + XC) / 2):.0f}" y="{AY(LOSA + 1.5):.0f}" '
+             f'fill="#eef2f7" fill-opacity=".9" stroke="#2563eb" stroke-width="6" stroke-dasharray="20 12"/><text x="{AX((MURO + XC) / 2):.0f}" y="{AY(LOSA + 1.5):.0f}" '
              f'fill="#2563eb" font-family="{FUENTE}" font-weight="900" font-size="40" text-anchor="middle">CUARTO FUTURO</text></g>')
     ven = _rect(AX(1.6), AY(LOSA + 2.0), 1.4 * AK, 1.0 * AK, "#7dd3fc", 'style="stroke:#111827;stroke-width:8"')
     s.append(f'<g id="{q("cuarto_hecho")}" opacity="0">{_rect(AX(MURO), AY(LOSA + 2.75), (XC + CW - MURO) * AK, 2.6 * AK, "#f1f5f9")}{ven}'

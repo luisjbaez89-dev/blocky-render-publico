@@ -1484,7 +1484,7 @@
   {
    "beat": "numero",
    "mundo": "acceso2d",
-   "texto": "Más diez de grava abajo: medio metro de jardinera, nada más.",
+   "texto": "Más diez de grava abajo: medio metro de jardinera.",
    "props": {
     "estado": [
      "barda_fondo",
@@ -2215,7 +2215,145 @@
   {
    "beat": "cierre",
    "mundo": "acceso2d",
-   "texto": "Guárdalo antes de plantar y mándaselo a quien tiene jardinera. ¿Qué plantarías?",
+   "texto": "Guárdalo antes de plantar y mándaselo a quien tiene jardinera.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "impermeable",
+     "jardinera_j",
+     "grava_j",
+     "dren",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "ruta_dren",
+      "en": "palabra:Guárdalo",
+      "como": "dibuja",
+      "dur": 1.2
+     },
+     {
+      "que": "gotea",
+      "en": "palabra:mándaselo",
+      "como": "aparece"
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:jardinera",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "sostener",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera terminada",
+    "evento": "llueve y el agua sale por el dren mientras aparece el CTA",
+    "estado_despues": "jardinera drenando, lista para guardar",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "acc_jar_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "lluvia + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Y tú, ¿qué plantarías en la tuya?",
    "props": {
     "estado": [
      "barda_fondo",
@@ -2234,18 +2372,13 @@
      },
      {
       "que": "rebota",
-      "en": "palabra:Guárdalo",
+      "en": "t:0.1",
       "como": "aparece"
      },
      {
-      "que": "plantas_j",
-      "en": "palabra:jardinera",
-      "como": "late"
-     },
-     {
-      "que": "rebota",
+      "que": "seco",
       "en": "palabra:plantarías",
-      "como": "late"
+      "como": "aparece"
      }
     ],
     "vista": [
@@ -2263,31 +2396,15 @@
    },
    "acciones": [
     {
-     "en": "palabra:Guárdalo",
+     "en": "palabra:tú",
      "hacer": "mojarse",
-     "dur": 1.6
+     "dur": 1.4
     },
     {
-     "en": "palabra:Guárdalo",
-     "hacer": "cta",
-     "tipo": "guardar",
-     "texto": "GUÁRDALO",
-     "y": 1120,
-     "hasta": "palabra:mándaselo"
-    },
-    {
-     "en": "palabra:mándaselo",
-     "hacer": "cta",
-     "tipo": "compartir",
-     "texto": "MÁNDASELO",
-     "y": 1120,
-     "hasta": "palabra:Qué"
-    },
-    {
-     "en": "palabra:Qué",
+     "en": "palabra:qué",
      "hacer": "cta",
      "tipo": "comentar",
-     "texto": "¿QUÉ VAS A PLANTAR?",
+     "texto": "¿QUÉ PLANTARÍAS?",
      "y": 1120
     }
    ],
@@ -2300,7 +2417,7 @@
     "blocky_accion": "mojarse",
     "camara": "fijo",
     "asset_id": "acc_esquina_bucle",
-    "overlay": "¿QUÉ VAS A PLANTAR?",
+    "overlay": "¿QUÉ PLANTARÍAS?",
     "sfx": "lluvia + pop",
     "payoff_parcial": false,
     "sujeto": [
@@ -2355,7 +2472,7 @@
      "vol": 0.18
     }
    ],
-   "id": "s22"
+   "id": "s23"
   }
  ],
  "ficha_c": {
