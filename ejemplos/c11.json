@@ -1,0 +1,7 @@
+{
+ "comun": "Photorealistic construction photograph, daylight, sharp, realistic materials. No people, no text, no letters, no logos, no watermark.",
+ "imagenes": [
+  {"id": "E13_espera", "solo": true, "semilla": 1311,
+   "prompt": "High-angle close-up photograph looking down at the top of a square gray reinforced concrete column flush with a concrete roof slab of a carport, four vertical steel rebar starter bars sticking up about half a meter from the column top, each capped with an orange plastic safety cap, the rough concrete slab surface fills the whole frame around them, a measuring tape lying on the slab, no sky visible, soft afternoon light. No people, no text, no letters, no logos, no watermark."}
+ ]
+}
