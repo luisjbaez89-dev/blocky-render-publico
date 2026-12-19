@@ -1,0 +1,1183 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep023c",
+ "slug": "remodelacion-terminada-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu fachada recién pintada ya está chorreada",
+ "tema": "¿Qué detalles hacen que una remodelación se vea bien terminada? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡YA ESTÁ",
+   "CHORREADA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "REMODELACIÓN BIEN TERMINADA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E23_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "escurre",
+    "manchas"
+   ],
+   "centro_y": 980,
+   "vista": [
+    540,
+    640,
+    1.3
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Gotero (goterón) bajo bordes de losa, pretil y repisón: ranura del orden de 1 cm para cortar el escurrimiento (práctica común) [VERIFICAR].",
+  "Zoclo de 20–40 cm contra el salpicado de lluvia y tierra (práctica común) [VERIFICAR].",
+  "Aristas (boquillas) a hilo y plomo; cables dentro de poliducto o canaleta, nada colgando.",
+  "Solo se trabaja la fachada propia: banqueta y vecinos no se tocan (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "remodelación",
+  "fachada",
+  "gotero",
+  "zoclo",
+  "acabados",
+  "pintura",
+  "remates",
+  "Monterrey"
+ ],
+ "publicacion": {
+  "titulo": "Tu fachada recién pintada ya está chorreada",
+  "titulo_tt": "4 remates de una remodelación bien terminada",
+  "titulo_fb": "Sin gotero, la fachada se chorrea en meses",
+  "descripcion": "Gotero bajo la orilla del techo (una ranura de 1 cm), aristas a hilo, zoclo de unos 30 cm y cables dentro de poliducto. Primero los remates, luego la pintura.\n¿Qué remate le falta a tu casa?",
+  "comentario_fijado": "Antes de pintar: gotero bajo la orilla de la losa y el pretil, aristas rectas en puertas y ventanas, zoclo abajo y cables dentro de poliducto. Así la pintura dura. ¿Qué remate le falta a tu casa? 👇",
+  "hashtags": [
+   "#remodelacion",
+   "#fachada",
+   "#acabados",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Tu fachada nueva se va a chorrear.",
+   "gancho_texto": [
+    "¡SE VA A",
+    "CHORREAR!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:chorrear",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡Error! Pintaste la fachada y en tres meses ya está chorreada.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "escurre",
+      "en": "palabra:chorreada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     640,
+     1.3
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:chorreada",
+     "hacer": "senalar",
+     "dir": "arriba"
+    }
+   ],
+   "gancho_texto": [
+    "¡YA ESTÁ",
+    "CHORREADA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No es la pintura: son los remates que nadie hizo. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escurre"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     640,
+     1.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:remates",
+      "vista": [
+       540,
+       580,
+       1.8
+      ]
+     },
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       700,
+       1.0
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA PINTURA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pintura",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "FALTAN LOS REMATES",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:remates",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:pintura",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:remates",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "El agua del techo corre por la orilla y baja por el muro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "escurre",
+      "en": "palabra:baja",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     580,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL AGUA BAJA POR EL MURO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:muro",
+      "color": "#ef4444",
+      "tam": 44
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:orilla",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Y abajo, la lluvia salpica tierra y mancha el muro.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escurre"
+    ],
+    "anim": [
+     {
+      "que": "manchas",
+      "en": "palabra:mancha",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     930,
+     1.5
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SALPICA Y MANCHA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:mancha",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:salpica",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:mancha",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Qué hace que se vea bien terminada? Cuatro remates.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:Cuatro",
+      "vista": [
+       540,
+       700,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 REMATES",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:terminada",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:remates",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Uno: gotero bajo la orilla del techo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "gotero_p",
+      "en": "palabra:gotero",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     580,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · GOTERO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:gotero",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:techo",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Dos: aristas a hilo en puertas y ventanas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p"
+    ],
+    "anim": [
+     {
+      "que": "aristas",
+      "en": "palabra:aristas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     380,
+     760,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · ARISTAS A HILO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:aristas",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:ventanas",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Tres: un zoclo abajo que aguante el salpicado.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas"
+    ],
+    "anim": [
+     {
+      "que": "zoclo_n",
+      "en": "palabra:zoclo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     930,
+     1.5
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · ZOCLO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Tres",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:zoclo",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:salpicado",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Cuatro: los cables, dentro de poliducto.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n"
+    ],
+    "anim": [
+     {
+      "que": "cables_ok",
+      "en": "palabra:poliducto",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     600,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "4 · CABLES OCULTOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:poliducto",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Así el agua cae lejos del muro, y la fachada dura limpia.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok"
+    ],
+    "anim": [
+     {
+      "que": "det_gotero",
+      "en": "palabra:lejos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     360,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:lejos",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:limpia",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una arista a hilo, bien rematada.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E23_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:arista",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cuánto mide un gotero? Un número: uno.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok",
+     "det_gotero"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     360,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:uno",
+      "vista": [
+       540,
+       330,
+       2.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:uno",
+      "color": "#facc15",
+      "tam": 140
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:mide",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:uno",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Una ranura de un centímetro bajo la orilla.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok",
+     "det_gotero"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     360,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "RANURA DE 1 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:ranura",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:ranura",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:orilla",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "La gota no puede dar la vuelta y cae al suelo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok",
+     "det_gotero"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     360,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "LA GOTA CAE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cae",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:gota",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:suelo",
+     "hacer": "senalar",
+     "dir": "abajo"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Y el zoclo, de unos treinta centímetros, recibe lo que salpica.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     930,
+     1.5
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ZOCLO ≈ 30 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:treinta",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:zoclo",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:salpica",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si pintas sin remates...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:remates",
+      "vista": [
+       540,
+       620,
+       1.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:remates",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: chorreones negros bajo el techo en unos meses.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "escurre",
+      "en": "palabra:chorreones",
+      "como": "aparece"
+     },
+     {
+      "que": "manchas",
+      "en": "palabra:meses",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     620,
+     1.3
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "CHORREONES NEGROS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:negros",
+      "color": "#ef4444",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:chorreones",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:meses",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Lavas, raspas y vuelves a pintar cada año.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escurre",
+     "manchas"
+    ],
+    "anim": [
+     {
+      "que": "escurre",
+      "en": "palabra:Lavas",
+      "como": "sacude"
+     },
+     {
+      "que": "dinero",
+      "en": "palabra:año",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Lavas",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:año",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:Lavas",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Primero los remates, luego la pintura.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "gotero_p",
+     "aristas",
+     "zoclo_n",
+     "cables_ok"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:pintura",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "REMATES PRIMERO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Primero",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: fachada limpia y bien rematada.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E23_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E23_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de pintar, mándaselo a quien va a remodelar. ¿Qué remate le falta a tu casa?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "escurre",
+     "manchas"
+    ],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ REMATE TE FALTA?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "remates de una remodelación bien terminada",
+  "problema": "la fachada recién pintada se chorrea y se mancha en meses",
+  "culpable": "no es la pintura: faltan los remates",
+  "regla": "gotero bajo la orilla, aristas a hilo, zoclo abajo y cables en poliducto",
+  "numero": "gotero: ranura de 1 cm bajo la orilla; zoclo de unos 30 cm",
+  "error": "pintar sin remates: chorreones negros en meses; lavar, raspar y repintar cada año",
+  "identidad": "quien va a remodelar o pintar su fachada",
+  "cta": "guárdalo antes de pintar · mándaselo a quien va a remodelar · ¿qué remate le falta a tu casa?",
+  "primer_frame": "Blocky asustado; fachada recién pintada con chorreones negros bajo la orilla del techo; texto «¡YA ESTÁ CHORREADA!»"
+ },
+ "reganchos_c": [
+  "«¿Qué hace que se vea bien terminada?» (~16 s)",
+  "«Cuatro: cables ocultos» mini-payoff (~32 s)",
+  "«¿Cuánto mide un gotero?» (~45 s)",
+  "«Pero si pintas sin remates…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Sellador y pintura para exterior en Monterrey → video aparte.",
+  "Cómo se hace un gotero en una losa existente → parte 2.",
+  "Zoclo de piedra vs pintura epóxica → otro video."
+ ]
+}

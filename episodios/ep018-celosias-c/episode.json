@@ -1,0 +1,1219 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+16%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1262,
+ "duracion_min": 85,
+ "id": "ep018c",
+ "slug": "celosias-c",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu celosía se va a caer sobre la banqueta",
+ "tema": "¿Cómo construir una celosía en la fachada? · Fórmula C «El error caro»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡CELOSÍA",
+   "SIN MARCO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "CELOSÍAS",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E18_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "cel_mal",
+    "cel_viento"
+   ],
+   "centro_y": 980,
+   "vista": [
+    407,
+    760,
+    1.6
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "La celosía no es muro de carga: se confina con castillos y dala y lleva refuerzo horizontal (práctica común).",
+  "Escalerilla de refuerzo cada 2–3 hiladas [VERIFICAR con el fabricante de la pieza o el cálculo].",
+  "Altura y viento: una pantalla alta trabaja como vela; la revisión por viento se hace con NTC/Manual CFE de Diseño por Viento [VERIFICAR].",
+  "La celosía va dentro del predio; la banqueta no se toca (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "celosía",
+  "fachada",
+  "castillos",
+  "dala",
+  "escalerilla",
+  "privacidad",
+  "sombra",
+  "Monterrey"
+ ],
+ "publicacion": {
+  "titulo": "Tu celosía se va a caer sobre la banqueta",
+  "titulo_tt": "Celosía que no se cae: base, castillos, escalerilla y dala",
+  "titulo_fb": "La celosía sin marco se voltea con el viento",
+  "descripcion": "Base de concreto, castillos a los lados, escalerilla cada 3 hiladas, dala arriba, mortero completo y a plomo. Y dentro de tu terreno.\n¿De barro o de concreto?",
+  "comentario_fijado": "Una celosía no es muro de carga: va con base, castillos, escalerilla de acero cada 2–3 hiladas y dala arriba. Si es alta, que revisen el viento. Siempre dentro de tu terreno. ¿De barro o de concreto? 👇",
+  "hashtags": [
+   "#celosia",
+   "#fachada",
+   "#construccion",
+   "#casainfonavit",
+   "#arquitectura",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [
+  {
+   "texto": "¡Error! Esa celosía apilada se va a voltear.",
+   "gancho_texto": [
+    "¡SE VA A",
+    "VOLTEAR!"
+   ],
+   "acciones": [
+    {
+     "en": "palabra:voltear",
+     "hacer": "asustado"
+    }
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "¡Error! Tu celosía está apilada, sin nada que la amarre.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [
+     {
+      "que": "cel_viento",
+      "en": "palabra:amarre",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Error",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:apilada",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "gancho_texto": [
+    "¡CELOSÍA",
+    "SIN MARCO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No es la pieza: es que no tiene marco. Al final, lo que te cuesta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuesta",
+      "vista": [
+       540,
+       700,
+       1.0
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA PIEZA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pieza",
+      "color": "#ef4444",
+      "tam": 56
+     },
+     {
+      "texto": "NO TIENE MARCO",
+      "x": 540,
+      "y": 460,
+      "en": "palabra:marco",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:pieza",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:marco",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:cuesta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "La celosía tiene huecos: es ligera y frágil a la vez.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     760,
+     2.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "LIGERA Y FRÁGIL",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:frágil",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:huecos",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:frágil",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Y el viento empuja todo el tablero como una vela.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [
+     {
+      "que": "cel_viento",
+      "en": "palabra:viento",
+      "como": "aparece"
+     },
+     {
+      "que": "cel_mal",
+      "en": "palabra:empuja",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "COMO UNA VELA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:vela",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:viento",
+     "hacer": "asustado"
+    },
+    {
+     "en": "palabra:vela",
+     "hacer": "abrir_brazos"
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cómo se levanta bien? Con un marco de cuatro partes.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuatro",
+      "vista": [
+       407,
+       760,
+       1.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "4 PARTES",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuatro",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:levanta",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:partes",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Uno: una base de concreto que la levante del piso.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "cel_base",
+      "en": "palabra:base",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     960,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "1 · BASE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Uno",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:base",
+     "hacer": "senalar",
+     "dir": "abajo"
+    },
+    {
+     "en": "palabra:piso",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Dos: castillos a los dos lados.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base"
+    ],
+    "anim": [
+     {
+      "que": "cel_castillos",
+      "en": "palabra:castillos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "2 · CASTILLOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Dos",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:castillos",
+     "hacer": "senalar",
+     "dir": "izquierda"
+    },
+    {
+     "en": "palabra:lados",
+     "hacer": "abrir_brazos"
+    }
+   ],
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Tres: escalerilla de acero cada tres hiladas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos"
+    ],
+    "anim": [
+     {
+      "que": "cel_panel",
+      "en": "palabra:Tres",
+      "como": "aparece"
+     },
+     {
+      "que": "cel_escalerilla",
+      "en": "palabra:escalerilla",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "3 · ESCALERILLA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:acero",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:acero",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:hiladas",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Cuatro: una dala arriba que amarra todo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla"
+    ],
+    "anim": [
+     {
+      "que": "cel_dala",
+      "en": "palabra:dala",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     580,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "4 · DALA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuatro",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:dala",
+     "hacer": "senalar",
+     "dir": "arriba"
+    },
+    {
+     "en": "palabra:todo",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Así el viento empuja, pero el marco lo aguanta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala"
+    ],
+    "anim": [
+     {
+      "que": "cel_viento",
+      "en": "palabra:viento",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:aguanta",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:viento",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:aguanta",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la escalerilla entre las hiladas.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E18_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:escalerilla",
+     "hacer": "senalar",
+     "dir": "derecha"
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "¿Cada cuánto va el acero? Un número: tres.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:tres",
+      "vista": [
+       407,
+       760,
+       2.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 160
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:acero",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:tres",
+     "hacer": "saltar"
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Una escalerilla cada tres hiladas de celosía.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala"
+    ],
+    "anim": [
+     {
+      "que": "cel_cota",
+      "en": "palabra:hiladas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     470,
+     760,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:escalerilla",
+     "hacer": "senalar",
+     "dir": "derecha"
+    },
+    {
+     "en": "palabra:celosía",
+     "hacer": "asentir"
+    }
+   ],
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Y cada hilada, con mortero completo y a plomo.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala",
+     "cel_cota"
+    ],
+    "anim": [
+     {
+      "que": "v_plomo",
+      "en": "palabra:plomo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "MORTERO COMPLETO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:mortero",
+      "color": "#ffffff",
+      "tam": 52
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:mortero",
+     "hacer": "pensar"
+    },
+    {
+     "en": "palabra:plomo",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Y la celosía va dentro de tu terreno, no en la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala"
+    ],
+    "anim": [
+     {
+      "que": "limite",
+      "en": "palabra:terreno",
+      "como": "aparece"
+     },
+     {
+      "que": "no_tocar",
+      "en": "palabra:banqueta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DENTRO DE TU TERRENO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:dentro",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:terreno",
+     "hacer": "pulgar_arriba"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "negar"
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si la apilas sin marco...",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:marco",
+      "vista": [
+       407,
+       760,
+       2.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:marco",
+     "hacer": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "palabra:Pero",
+     "vol": 0.35
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: el viento la voltea y cae a la banqueta.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal"
+    ],
+    "anim": [
+     {
+      "que": "cel_viento",
+      "en": "palabra:viento",
+      "como": "aparece"
+     },
+     {
+      "que": "cel_mal",
+      "en": "palabra:voltea",
+      "como": "oculta"
+     },
+     {
+      "que": "cel_caida",
+      "en": "palabra:voltea",
+      "como": "aparece"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:banqueta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     407,
+     880,
+     1.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "¡ENCIMA DE QUIEN PASE!",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:banqueta",
+      "color": "#ef4444",
+      "tam": 46
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:voltea",
+     "hacer": "saltar"
+    },
+    {
+     "en": "palabra:banqueta",
+     "hacer": "asustado"
+    }
+   ],
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "La tiras, pagas los daños y la vuelves a hacer.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_caida"
+    ],
+    "anim": [
+     {
+      "que": "dinero",
+      "en": "palabra:daños",
+      "como": "aparece",
+      "sonido": "kaching-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     540,
+     700,
+     1.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:tiras",
+     "hacer": "negar"
+    },
+    {
+     "en": "palabra:hacer",
+     "hacer": "negar"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "oh-no-voice",
+     "en": "palabra:tiras",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Base, castillos, escalerilla y dala.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_base",
+     "cel_castillos",
+     "cel_panel",
+     "cel_escalerilla",
+     "cel_dala"
+    ],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:dala",
+      "como": "aparece",
+      "sonido": "ding-1",
+      "vol": 0.3
+     }
+    ],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "CON MARCO, SIEMPRE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Base",
+      "color": "#facc15",
+      "tam": 56
+     }
+    ],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:dala",
+     "hacer": "pulgar_arriba"
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: celosía firme, sombra y privacidad.",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E18_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E18_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:quedó",
+     "hacer": "celebrar"
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de levantarla, mándaselo a quien quiere celosía. ¿De barro o de concreto?",
+   "block": {
+    "x": 290,
+    "y": 1910,
+    "escala": 1.15
+   },
+   "props": {
+    "estado": [
+     "cel_mal",
+     "cel_viento"
+    ],
+    "anim": [],
+    "vista": [
+     407,
+     780,
+     1.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 900
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:De"
+    },
+    {
+     "en": "palabra:De",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿BARRO O CONCRETO?",
+     "y": 1120
+    },
+    {
+     "en": "palabra:De",
+     "hacer": "pensar"
+    }
+   ],
+   "id": "s21"
+  }
+ ],
+ "ficha_c": {
+  "tema": "celosía en la fachada: cómo se levanta para que no se caiga",
+  "problema": "la celosía apilada se voltea con el viento",
+  "culpable": "no es la pieza: la celosía no tiene marco",
+  "regla": "base, castillos a los lados, escalerilla cada 3 hiladas y dala arriba",
+  "numero": "escalerilla cada 3 hiladas",
+  "error": "apilarla sin marco: el viento la voltea y cae a la banqueta; la tiras, pagas daños y la rehaces",
+  "identidad": "quien quiere sombra y privacidad con celosía",
+  "cta": "guárdalo antes de levantarla · mándaselo a quien quiere celosía · ¿de barro o de concreto?",
+  "primer_frame": "Blocky asustado; celosía de barro apilada sin marco frente a la ventana y viento empujándola; texto «¡CELOSÍA SIN MARCO!»"
+ },
+ "reganchos_c": [
+  "«¿Cómo se levanta bien?» (~16 s)",
+  "«Cuatro: la dala» mini-payoff (~32 s)",
+  "«¿Cada cuánto va el acero?» (~45 s)",
+  "«Pero si la apilas sin marco…» (~66 s)"
+ ],
+ "fuera_c": [
+  "Celosía de barro vs concreto vs aluminio → video aparte.",
+  "Cuánta sombra da una celosía al poniente → parte 2.",
+  "Cómo se sella una celosía de barro → otro video."
+ ]
+}
