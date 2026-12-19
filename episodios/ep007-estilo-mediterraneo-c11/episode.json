@@ -842,7 +842,7 @@
   {
    "beat": "numero",
    "mundo": "fachada2d",
-   "texto": "¿Qué tan alto? Unos treinta centímetros, arriba del salpicado.",
+   "texto": "¿Qué tan alto? Treinta centímetros, arriba del salpicado.",
    "props": {
     "estado": [
      "est_medit_sin",
@@ -881,7 +881,7 @@
       "texto": "30 CM",
       "x": 540,
       "y": 420,
-      "en": "palabra:treinta",
+      "en": "palabra:Treinta",
       "color": "#facc15",
       "tam": 130
      }
@@ -1338,7 +1338,7 @@
     "asset_id": "foto_ED_detalle",
     "overlay": "",
     "sfx": "whoosh + zip",
-    "payoff_parcial": false,
+    "payoff_parcial": true,
     "sujeto": [
      440.0,
      516.7,

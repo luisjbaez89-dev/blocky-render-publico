@@ -209,9 +209,9 @@
      }
     ],
     "vista": [
-     415.0,
-     820.0,
-     3.0
+     390.0,
+     881.8,
+     4.4
     ],
     "camara": [],
     "etiquetas": [
@@ -246,15 +246,15 @@
     "sfx": "espátula + error",
     "payoff_parcial": false,
     "sujeto": [
-     240.0,
-     516.7,
+     190.0,
+     683.3,
      590.0,
      1000.0
     ]
    },
    "block": {
     "ancla": [
-     531.7,
+     481.7,
      1000.0
     ],
     "alto_pct": 26
@@ -290,9 +290,9 @@
      }
     ],
     "vista": [
-     173.3,
-     820.0,
-     3.0
+     165.0,
+     837.2,
+     4.3
     ],
     "camara": [],
     "etiquetas": [
@@ -328,16 +328,16 @@
     "sfx": "golpe metálico",
     "payoff_parcial": true,
     "sujeto": [
-     40.0,
-     516.7,
-     306.7,
+     56.7,
+     600.0,
+     273.3,
      1000.0
     ],
     "primitiva": "rayos_x_recorrido"
    },
    "block": {
     "ancla": [
-     281.7,
+     256.7,
      1000.0
     ],
     "alto_pct": 26
@@ -622,9 +622,9 @@
      }
     ],
     "vista": [
-     406.7,
-     819.4,
-     3.1
+     831.7,
+     820.0,
+     3.0
     ],
     "camara": [],
     "etiquetas": [],
@@ -657,16 +657,16 @@
     "sfx": "tick + swell",
     "payoff_parcial": false,
     "sujeto": [
-     206.7,
-     500.0,
-     606.7,
+     656.7,
+     516.7,
+     1023.3,
      1000.0
     ],
     "primitiva": "time_lapse"
    },
    "block": {
     "ancla": [
-     523.3,
+     723.3,
      1000.0
     ],
     "alto_pct": 26
@@ -698,16 +698,16 @@
     ],
     "vista": [
      415.0,
-     820.0,
-     3.0
+     842.9,
+     4.2
     ],
     "camara": [
      {
       "en": "palabra:crudo",
       "vista": [
        415.0,
-       820.0,
-       2.82
+       842.9,
+       3.948
       ]
      }
     ],
@@ -742,15 +742,15 @@
     "sfx": "pop + ding",
     "payoff_parcial": true,
     "sujeto": [
-     240.0,
-     516.7,
-     590.0,
+     290.0,
+     600.0,
+     540.0,
      1000.0
     ]
    },
    "block": {
     "ancla": [
-     531.7,
+     523.3,
      1000.0
     ],
     "alto_pct": 26
@@ -781,9 +781,9 @@
      }
     ],
     "vista": [
-     173.3,
-     820.0,
-     3.0
+     165.0,
+     837.2,
+     4.3
     ],
     "camara": [],
     "etiquetas": [],
@@ -809,16 +809,16 @@
     "sfx": "lija + whoosh",
     "payoff_parcial": false,
     "sujeto": [
-     40.0,
-     516.7,
-     306.7,
+     56.7,
+     600.0,
+     273.3,
      1000.0
     ],
     "primitiva": "construccion_por_piezas"
    },
    "block": {
     "ancla": [
-     281.7,
+     256.7,
      1000.0
     ],
     "alto_pct": 26
@@ -1369,7 +1369,7 @@
     "asset_id": "foto_EI_detalle",
     "overlay": "",
     "sfx": "whoosh + zip",
-    "payoff_parcial": false,
+    "payoff_parcial": true,
     "sujeto": [
      440.0,
      516.7,
@@ -1599,9 +1599,9 @@
      }
     ],
     "vista": [
-     406.7,
-     819.4,
-     3.1
+     806.7,
+     881.8,
+     4.4
     ],
     "camara": [],
     "etiquetas": [
@@ -1636,15 +1636,15 @@
     "sfx": "kaching + brocha",
     "payoff_parcial": false,
     "sujeto": [
-     206.7,
-     500.0,
      606.7,
+     683.3,
+     1006.7,
      1000.0
     ]
    },
    "block": {
     "ancla": [
-     523.3,
+     731.7,
      1000.0
     ],
     "alto_pct": 26

@@ -740,6 +740,11 @@
       "como": "brota"
      },
      {
+      "que": "madera_nueva",
+      "en": "palabra:escurre",
+      "como": "sacude"
+     },
+     {
       "que": "palomita",
       "en": "palabra:seca",
       "como": "aparece"
@@ -976,6 +981,11 @@
      "madera_sello"
     ],
     "anim": [
+     {
+      "que": "rastreles",
+      "en": "palabra:madera",
+      "como": "sacude"
+     },
      {
       "que": "rastreles",
       "en": "palabra:aire",
@@ -1224,11 +1234,18 @@
    },
    "acciones": [
     {
-     "en": "palabra:madera",
+     "en": "palabra:franja",
      "hacer": "medir",
      "dir": "arriba",
      "largo": 0.8,
-     "dur": 1.8
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:separada",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.2
     }
    ],
    "sb": {
@@ -1242,7 +1259,7 @@
     "asset_id": "foto_EM_detalle",
     "overlay": "",
     "sfx": "whoosh + zip",
-    "payoff_parcial": false,
+    "payoff_parcial": true,
     "sujeto": [
      440.0,
      516.7,

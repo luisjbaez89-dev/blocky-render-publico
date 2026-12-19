@@ -375,7 +375,8 @@ def _estilo(P, k):
         s += _rect(FX(0), FY(0.5), 6 * FK, 0.5 * FK, f"url(#{P}piedra_clara)")
     s += _rect(FX(x0), FY(hp), (x1 - x0) * FK, hp * FK, e["puerta"], f'style="stroke:{e["marco"]};stroke-width:8"')
     s += f'<circle cx="{FX(x1) - 22:.0f}" cy="{FY(1.05):.0f}" r="8" fill="{AMAR}"/>'
-    s += _rect(FX(v0), FY(z1), (v1 - v0) * FK, (z1 - z0) * FK, "#7dd3fc", f'style="stroke:{e["marco"]};stroke-width:10"')
+    # vidrio entintado (2026-12-19): el celeste #7dd3fc se leía como cielo en la QA de encuadre; g < 140 ya no cuenta como cielo
+    s += _rect(FX(v0), FY(z1), (v1 - v0) * FK, (z1 - z0) * FK, "#4f86a8", f'style="stroke:{e["marco"]};stroke-width:10"')
     s += f'<path d="M{FX((v0 + v1) / 2):.0f},{FY(z1):.0f}V{FY(z0):.0f}" stroke="{e["marco"]}" stroke-width="8"/>'
     s += f'<path d="M{FX(v0) + 20:.0f},{FY(z1) + 20:.0f}l50,50M{FX(v0) + 20:.0f},{FY(z1) + 60:.0f}l26,26" stroke="#e0f2fe" stroke-width="5"/>'
     s += _rect(FX(p0), FY(hq), (p1 - p0) * FK, hq * FK, e["porton"])
