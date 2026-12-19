@@ -991,7 +991,7 @@ MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": ac
 # Fórmula C1.1 (eventos): piezas que cambian de estado en el corte lateral y Blocky dentro de la escena.
 OPCIONALES += ["barda_fondo", "muro_fondo", "repinte", "charco_j", "concreto_cae", "tapas_espera", "nube", "capilar", "ruta_agua", "ruta_dren", "rebota", "infla", "escamas", "picado", "aplanado", "seco",
                "ruta_carga", "pesos", "desconcha", "chorrea_tierra", "mancha_sala", "alerta_col", "zap_grande_cota"]
-APOYADOS |= {"pesos"}
+APOYADOS |= {"pesos", "cuarto", "cuarto_hecho"}   # C1.1: escalar elementos grandes desde el centro deja un corrimiento residual
 
 
 def _ruta(P, ident, pts, col, ancho=16):
