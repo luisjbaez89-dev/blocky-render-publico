@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+3%",
+  "velocidad": "-1%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -1403,6 +1403,11 @@
       "que": "calor",
       "en": "palabra:sol",
       "como": "brota"
+     },
+     {
+      "que": "repinte_t",
+      "en": "palabra:chillón",
+      "como": "sacude"
      }
     ],
     "vista": [
@@ -1715,6 +1720,11 @@
       "que": "repinte_t",
       "en": "palabra:tono",
       "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:pondrías",
+      "como": "aparece"
      }
     ],
     "vista": [

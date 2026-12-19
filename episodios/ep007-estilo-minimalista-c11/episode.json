@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+3%",
+  "velocidad": "-3%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -182,7 +182,7 @@
   {
    "beat": "culpable",
    "mundo": "fachada2d",
-   "texto": "No es mala suerte: es madera de interior pegada al muro.",
+   "texto": "No es mala suerte: es madera de interior, pegada directo al muro.",
    "props": {
     "estado": [
      "est_minimalista",
@@ -489,7 +489,7 @@
   {
    "beat": "regancho",
    "mundo": "fachada2d",
-   "texto": "La regla: la madera de fachada se escoge para el sol.",
+   "texto": "La regla: la madera de fachada se escoge para el sol, no la foto.",
    "props": {
     "estado": [
      "est_minimalista",
@@ -571,7 +571,7 @@
   {
    "beat": "paso",
    "mundo": "fachada2d",
-   "texto": "Madera para exterior, o una imitación que no se pudre.",
+   "texto": "Usa madera para exterior, o una imitación que no se pudre.",
    "props": {
     "estado": [
      "est_minimalista",
@@ -891,6 +891,11 @@
     ],
     "anim": [
      {
+      "que": "madera_nueva",
+      "en": "palabra:número",
+      "como": "sacude"
+     },
+     {
       "que": "madera_sello",
       "en": "palabra:sellador",
       "como": "barrido",
@@ -1125,7 +1130,7 @@
   {
    "beat": "minipayoff",
    "mundo": "fachada2d",
-   "texto": "Y el blanco sigue limpio: el agua ya no se queda.",
+   "texto": "Y el blanco de abajo sigue limpio: el agua ya no se queda.",
    "props": {
     "estado": [
      "est_minimalista",
@@ -1205,7 +1210,7 @@
   {
    "beat": "prueba",
    "mundo": "foto",
-   "texto": "Así se ve una franja de madera bien montada sobre blanco.",
+   "texto": "Así se ve una franja de madera bien montada, separada, sobre blanco.",
    "props": {
     "imagen": "ASSETS/escenarios/EJEMPLOS/EM_detalle.png",
     "img_w": 1024,
@@ -1547,7 +1552,7 @@
    },
    "acciones": [
     {
-     "en": "palabra:madera",
+     "en": "palabra:fachada",
      "hacer": "colocar"
     }
    ],

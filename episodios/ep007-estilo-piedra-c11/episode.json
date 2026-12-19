@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+3%",
+  "velocidad": "-3%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -972,7 +972,16 @@
      825.0,
      3.2
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:apretando",
+      "vista": [
+       590.0,
+       825.0,
+       3.456
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },
@@ -1705,7 +1714,7 @@
   {
    "beat": "cierre",
    "mundo": "fachada2d",
-   "texto": "Y tú, ¿piedra natural o de imitación, que pesa menos?",
+   "texto": "Y tú, ¿piedra natural o de imitación?",
    "props": {
     "estado": [
      "est_piedra_sin",
@@ -1720,7 +1729,7 @@
      },
      {
       "que": "palomita",
-      "en": "palabra:menos",
+      "en": "palabra:imitación",
       "como": "aparece"
      }
     ],

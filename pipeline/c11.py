@@ -254,7 +254,9 @@ def validar(epdir, con_voz=False):
         eventos.sort()
         g = [b - a for a, b in zip([0.0] + eventos, eventos + [total])]
         if max(g) > CFG["evento_max"] + 0.01:
-            (err if con_voz else av)(f"hay {max(g):.1f} s sin evento irreversible (máx {CFG['evento_max']})")
+            i = g.index(max(g)); t0 = ([0.0] + eventos)[i]
+            donde = next((s_["id"] for s_, t_ in zip(esc, T) if t_["t0"] <= t0 < t_["t0"] + t_["dur"]), "?")
+            (err if con_voz else av)(f"hay {max(g):.1f} s sin evento irreversible desde {t0:.1f} s ({donde}) (máx {CFG['evento_max']})")
     gp = [b - a for a, b in zip([0.0] + payoffs, payoffs + [total])]
     if max(gp) > CFG["payoff_max"]:
         err(f"hay {max(gp):.1f} s sin payoff parcial (máx {CFG['payoff_max']})")

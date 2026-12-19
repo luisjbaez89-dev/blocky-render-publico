@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+3%",
+  "velocidad": "-1%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -842,7 +842,7 @@
   {
    "beat": "numero",
    "mundo": "fachada2d",
-   "texto": "¿Qué tan alto? Unos treinta centímetros: arriba de donde salpica.",
+   "texto": "¿Qué tan alto? Unos treinta centímetros, arriba del salpicado.",
    "props": {
     "estado": [
      "est_medit_sin",
@@ -851,8 +851,13 @@
     ],
     "anim": [
      {
+      "que": "zoclo_m",
+      "en": "palabra:alto",
+      "como": "sacude"
+     },
+     {
       "que": "salpica_f",
-      "en": "palabra:salpica",
+      "en": "palabra:salpicado",
       "como": "brota"
      }
     ],
@@ -863,7 +868,7 @@
     ],
     "camara": [
      {
-      "en": "palabra:salpica",
+      "en": "palabra:salpicado",
       "vista": [
        390.0,
        881.8,

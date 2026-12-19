@@ -1023,7 +1023,16 @@
      819.4,
      3.1
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:negro",
+      "vista": [
+       406.7,
+       819.4,
+       3.348
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },
@@ -1829,6 +1838,11 @@
       "que": "acero_n",
       "en": "palabra:herrería",
       "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:óxido",
+      "como": "aparece"
      }
     ],
     "vista": [
