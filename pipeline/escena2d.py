@@ -334,6 +334,15 @@ def FY(h): return 1000 - FK * h
 LOSA_H, TOPE_H = 2.7, 3.0
 APOYADOS = {"pergola", "jardinera", "andamio", "plantas", "macetas", "descanso", "rampa", "rampa_auto", "rampa_corta", "rampa_banq", "esc_banqueta", "jardinera_j", "plantas_j", "plantilla", "calzas", "zapata", "columna", "viga", "losa_cochera", "techo_caido", "poste", "dado_t", "v_cerramiento", "v_marco", "cel_base", "cel_panel", "cel_castillos", "cel_dala", "cel_caida", "zoclo_n"}   # elementos que nacen del piso
 PUERTA, VENTANA, ACENTO, PORTON = (0.3, 1.2, 2.1), (1.5, 3.0, 0.9, 2.0), (3.1, 3.5), (3.6, 5.9, 2.3)
+def _muro_d(h1=None):
+    """Trazo del muro de fachada SIN vanos (puerta, ventana, franja de acento, portón), regla evenodd: las capas de pintura,
+    sellador o deslavado se aplican solo al muro y dejan ver lo que hay en los vanos (2026-12-19)."""
+    h1 = LOSA_H if h1 is None else h1
+    r = lambda m0, h0, m1, hh: f"M{FX(m0):.0f},{FY(hh):.0f}H{FX(m1):.0f}V{FY(h0):.0f}H{FX(m0):.0f}Z"
+    return (r(0, 0, 6, h1) + r(PUERTA[0], 0, PUERTA[1], PUERTA[2]) + r(VENTANA[0], VENTANA[2], VENTANA[1], VENTANA[3])
+            + r(ACENTO[0], 0, ACENTO[1], h1) + r(PORTON[0], 0, PORTON[1], PORTON[2]))
+
+
 ESTILOS2D = {
     "original":     {"muro": "#d8c7a3", "pretil": "#b7a582", "puerta": "#6b4f2a", "marco": "#4d7c5a", "porton": "#7c8a6e", "acento": None},
     "minimalista":  {"muro": "#f8fafc", "pretil": "#1f2937", "puerta": "#1f2937", "marco": "#111827", "porton": "#1f2937", "acento": "madera"},
@@ -452,8 +461,7 @@ def fachada2d_svg(P, props):
         f'<rect x="{FX(a) - 6:.0f}" y="{FY(b) - 40:.0f}" width="84" height="64" rx="10" fill="#c7c2b8" stroke="#8a857c" stroke-width="3"/>'
         for a, b in ((0.2, 2.3), (1.3, 0.6), (3.2, 1.6), (2.5, 2.45), (0.8, 1.6), (5.1, 2.55))) + '</g>')
     s.append(f'<clipPath id="{P}c_sellador"><rect id="{P}cr_sellador" x="-600" y="-600" width="2400" height="2400"/></clipPath>'
-             f'<g id="{q("sellador")}" opacity="0" clip-path="url(#{P}c_sellador)"><rect x="{FX(0):.0f}" y="{FY(LOSA_H):.0f}" width="{6 * FK:.0f}" '
-             f'height="{LOSA_H * FK:.0f}" fill="#ffffff" opacity=".55"/></g>')
+             f'<g id="{q("sellador")}" opacity="0" clip-path="url(#{P}c_sellador)"><path d="{_muro_d()}" fill-rule="evenodd" fill="#ffffff" opacity=".55"/></g>')
     s.append(f'<g id="{q("calor")}" opacity="0">' + "".join(
         f'<path d="M{FX(m):.0f},{FY(0.8):.0f} q14,-30 0,-60 t0,-60 t0,-60" stroke="{ROJO}" stroke-width="8" fill="none" stroke-linecap="round"/>'
         for m in (0.8, 2.2, 4.2, 5.2)) + '</g>')
@@ -1056,8 +1064,9 @@ def _fach_c11(P, props):
     # MEXICANO · el color tierra que se deslava
     manchas = "".join(f'<ellipse cx="{FX(m):.0f}" cy="{FY(h):.0f}" rx="{r * FK:.0f}" ry="{r * 0.7 * FK:.0f}" fill="#f2c4a2" opacity=".78"/>'
                       for m, h, r in ((4.3, 2.3, 0.9), (5.4, 1.8, 0.7), (2.6, 2.45, 0.6), (0.7, 2.4, 0.55), (4.9, 0.9, 0.6), (1.4, 1.6, 0.4)))
-    s.append(clip("deslavado", manchas))
-    s.append(clip("repinte_t", _rect(FX(0), FY(LOSA_H), 6 * FK, LOSA_H * FK, "#c96f3b", 'opacity=".96"')))
+    s.append(f'<clipPath id="{P}c_muro_solo"><path d="{_muro_d()}" clip-rule="evenodd"/></clipPath>')
+    s.append(clip("deslavado", f'<g clip-path="url(#{P}c_muro_solo)">{manchas}</g>'))
+    s.append(clip("repinte_t", f'<path d="{_muro_d()}" fill-rule="evenodd" fill="#c96f3b" opacity=".96"/>'))
     mx = lambda x0, col, txt, i, extra="": (f'<g id="{q(i)}" opacity="0">{_rect(FX(x0), FY(0.8), 0.62 * FK, 0.62 * FK, col, extra)}'
                                              f'{_rotulo(FX(x0 + 0.31), FY(0.43), txt, "#fff", 44)}</g>')
     s.append(mx(1.58, "#b4532a", "A", "muestra_a"))
