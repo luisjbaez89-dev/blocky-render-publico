@@ -6,6 +6,7 @@ Cada escena dice qué se ve desde el inicio (props.estado), qué cambia y cuánd
 cómo se mueve la cámara (props.vista + props.camara) y hasta 3 etiquetas grandes (props.etiquetas).
 Todo depende solo del tiempo de la línea de tiempo (contrato HyperFrames)."""
 from html import escape
+import re
 
 AMAR, CYAN, ROJO, VERDE, BLANCO, TINTA = "#facc15", "#38bdf8", "#ef4444", "#22c55e", "#ffffff", "#111827"
 FUENTE = "Montserrat, sans-serif"
@@ -138,6 +139,16 @@ def cochera2d_over(P, props):
         et += (f'<div id="{P}et{i}" style="position:absolute;left:{e.get("x", 540) - 540}px;width:1080px;top:{e["y"] - tam}px;text-align:center;'
                f'z-index:6;opacity:0"><span style="display:inline-block;background:{col};color:{txt};font-family:{FUENTE};font-weight:900;'
                f'font-size:{tam}px;padding:6px 26px;border-radius:16px;border:6px solid {TINTA};box-shadow:0 10px 26px rgba(0,0,0,.45)">{escape(e["texto"])}</span></div>')
+    lp = props.get("lapso")
+    if lp:
+        et += (f'<div id="{P}lapso_noche" style="position:absolute;inset:0;background:#0b1530;z-index:5;opacity:0"></div>'
+               f'<div id="{P}lapso" style="position:absolute;left:300px;width:480px;top:430px;z-index:7;opacity:0;text-align:center">'
+               f'<svg viewBox="0 0 120 120" width="120" height="120" style="display:block;margin:0 auto"><circle cx="60" cy="60" r="54" fill="#fff" stroke="{TINTA}" stroke-width="8"/>'
+               f'<path d="M60 60 V22" stroke="{TINTA}" stroke-width="7" stroke-linecap="round"/><path id="{P}lapso_aguja" d="M60 60 L88 60" stroke="{ROJO}" '
+               f'stroke-width="7" stroke-linecap="round"/><circle cx="60" cy="60" r="7" fill="{TINTA}"/></svg>'
+               + "".join(f'<div id="{P}lapso_t{k}" style="position:absolute;left:0;width:480px;top:128px;opacity:0"><span style="display:inline-block;'
+                         f'background:{TINTA};color:{AMAR};font-family:{FUENTE};font-weight:900;font-size:52px;padding:6px 24px;border-radius:14px">{escape(p_)}</span></div>'
+                         for k, p_ in enumerate(lp["pasos"])) + '</div>')
     return et + (f'<div id="{P}agua_frente" style="position:absolute;left:-40px;bottom:-40px;width:1160px;height:0;z-index:8;opacity:0;'
             f'background:linear-gradient(#60b8f7ee,#1d6fb8f2);border-top:10px solid #bfdbfe;border-radius:40px 40px 0 0"></div>')
 
@@ -272,10 +283,32 @@ def cochera2d_js(P, props, t_de, dur):
         elif como == "hunde":                                # se hunde en la tierra
             js.append(f'tl.to({q(e)}, {{ y: {a.get("dy", 26)}, duration: {a.get("dur", 0.7)}, ease: "power2.in" }}, {t:.3f});')
             sfx.append(("impact-2", 0.3, t + 0.5))
+        elif como == "desprende":                            # trozos <id>_0.._2 que se sueltan y caen al piso
+            js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, {t:.3f});')
+            for k in range(3):
+                js.append(f'tl.fromTo({q(f"{e}_{k}")}, {{ y: 0, x: 0, rotation: 0 }}, {{ y: {a.get("caida", 260) - 30 * k}, x: {(-30 if k % 2 else 40)}, '
+                          f'rotation: {(-80 if k % 2 else 95)}, duration: 0.55, ease: "power2.in", immediateRender: false }}, {t + 0.1 * k:.3f});')
+            sfx += [("glass-break", 0.3, t), ("impact-2", 0.3, t + 0.5)]
+        elif como == "late":                                 # pulso de alerta (crece y regresa)
+            js.append(f'tl.set({q(e)}, {{ opacity: 1 }}, {t:.3f});')
+            js.append(f'tl.fromTo({q(e)}, {{ scale: 1 }}, {{ scale: 1.12, duration: 0.18, yoyo: true, repeat: 3, ease: "sine.inOut", '
+                      f'transformOrigin: "50% 50%", immediateRender: false }}, {t:.3f});')
         elif como == "sacude":
             js.append(f'tl.to({q(e)}, {{ x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }}, {t:.3f});')
         if a.get("sonido"):
             sfx.append((a["sonido"], a.get("vol", 0.35), t))
+    lp = props.get("lapso")
+    if lp:                                                    # time-lapse: el reloj avanza, el sol cruza y el cielo parpadea
+        t0, t1 = t_de(lp["en"]), t_de(lp.get("hasta", "fin")) if lp.get("hasta") else dur - 0.2
+        paso = (t1 - t0) / max(1, len(lp["pasos"]))
+        js.append(f'tl.fromTo("#{P}lapso", {{ opacity: 0, y: -30 }}, {{ opacity: 1, y: 0, duration: 0.25, ease: "back.out(2)", immediateRender: false }}, {t0:.3f});')
+        js.append(f'tl.fromTo("#{P}lapso_aguja", {{ rotation: 0 }}, {{ rotation: {360 * len(lp["pasos"])}, svgOrigin: "60 60", duration: {t1 - t0:.2f}, ease: "none", immediateRender: false }}, {t0:.3f});')
+        for k in range(len(lp["pasos"])):
+            js.append(f'tl.set("#{P}lapso_t{k}", {{ opacity: 1 }}, {t0 + k * paso:.3f});')
+            if k:
+                js.append(f'tl.set("#{P}lapso_t{k - 1}", {{ opacity: 0 }}, {t0 + k * paso:.3f});')
+            js.append(f'tl.fromTo("#{P}lapso_noche", {{ opacity: 0 }}, {{ opacity: 0.35, duration: {paso / 2:.2f}, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }}, {t0 + k * paso:.3f});')
+            sfx.append(("tick-1" if k == 0 else "whoosh-1", 0.3, t0 + k * paso))
     for i, e in enumerate(props.get("etiquetas", [])):
         t = t_de(e.get("en", "t:0.2"))
         js.append(f'tl.fromTo({q(f"et{i}")}, {{ opacity: 0, scale: 0.4, rotation: -6 }}, {{ opacity: 1, scale: 1, rotation: -2, duration: 0.3, '
@@ -547,6 +580,7 @@ def acceso2d_svg(P, props):
     s.append(f'<path d="M{AX(LP):.0f},{AY(-0.35):.0f} V{AY(H + 3.3):.0f}" stroke="{ROJO}" stroke-width="7" stroke-dasharray="20 12"/>'
              f'<text x="{AX(LP) - 10:.0f}" y="{AY(props.get("lp_txt_h", H + 3.4)):.0f}" fill="{ROJO}" stroke="#fff" stroke-width="7" paint-order="stroke" font-family="{FUENTE}" '
              f'font-weight="900" font-size="28" text-anchor="end">LÍMITE DE PROPIEDAD</text>')
+    s.extend(_acc_fondo(P, props, H))
     # escalones (capas: esc_0 la más baja … la última es el descanso) y escalones mal hechos
     capas = _capas(props)
     s.append(f'<g id="{q("descanso")}" opacity="0">{_capa_rect(xd, BH, H, CONCRETO)}</g>')
@@ -601,12 +635,16 @@ def acceso2d_svg(P, props):
     s.extend(_acc_estructura(P, props, H))
     s.extend(_acc_techo(P, props, H))
     s.extend(_acc_casa(P, props, H))
+    s.extend(_acc_c11(P, props, H))
     s.append(f'<g id="{q("no_tocar")}" opacity="0"><rect x="{AX(LP):.0f}" y="{AY(H + 3.3):.0f}" width="2400" height="{(H + 3.6) * AK:.0f}" fill="{ROJO}" opacity=".22"/></g>')
     s.append(f'<g id="{q("dinero")}" opacity="0"><text x="540" y="560" fill="{VERDE}" stroke="{TINTA}" stroke-width="8" paint-order="stroke" '
              f'font-family="{FUENTE}" font-weight="900" font-size="150" text-anchor="middle">$$$</text></g>')
     s.append(f'<g id="{q("tache")}" opacity="0"><path d="M440,380 L640,580 M640,380 L440,580" stroke="{ROJO}" stroke-width="30" stroke-linecap="round"/></g>')
     s.append(f'<g id="{q("palomita")}" opacity="0"><path d="M430,480 L510,560 L660,380" stroke="{VERDE}" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>')
-    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
+    svg = "".join(s)
+    if props.get("rotulos") is False:                       # C1.1: fuera rótulos decorativos que compiten con los subtítulos
+        svg = re.sub(r'<text[^>]*>(CALLE|BANQUETA|CASA|TU TERRENO|LÍMITE DE PROPIEDAD|VIGA)</text>', "", svg)
+    return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + svg + "</g>"
 
 
 
@@ -947,3 +985,125 @@ def _fach_remates(P, props):
 
 
 MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg}
+
+
+# ======================================================================
+# Fórmula C1.1 (eventos): piezas que cambian de estado en el corte lateral y Blocky dentro de la escena.
+OPCIONALES += ["barda_fondo", "muro_fondo", "repinte", "charco_j", "concreto_cae", "tapas_espera", "nube", "capilar", "ruta_agua", "ruta_dren", "rebota", "infla", "escamas", "picado", "aplanado", "seco",
+               "ruta_carga", "pesos", "desconcha", "chorrea_tierra", "mancha_sala", "alerta_col", "zap_grande_cota"]
+APOYADOS |= {"pesos"}
+
+
+def _ruta(P, ident, pts, col, ancho=16):
+    d = "M" + " L".join(f"{x:.0f},{y:.0f}" for x, y in pts)
+    return (f'<g id="{P}{ident}" opacity="0" stroke-dasharray="1" stroke-dashoffset="1" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+            f'<path pathLength="1" d="{d}" stroke="#ffffff" stroke-width="{ancho + 10}" opacity=".7"/>'
+            f'<path pathLength="1" d="{d}" stroke="{col}" stroke-width="{ancho}"/></g>')
+
+
+def _acc_c11(P, props, H):
+    q = lambda i: f'{P}{i}'
+    s = []
+    # lluvia sobre todo el corte (dos copias apiladas: desplazamiento continuo) y nube que llega
+    gotas = "".join(f'<path d="M{AX(-2.6 + 0.37 * k) + (k * 37) % 50:.0f},{AY(4.6) + (k * 53) % 140:.0f} l-10,44" stroke="#bfdbfe" stroke-width="6" '
+                    f'stroke-linecap="round"/>' for k in range(19))
+    filas = "".join(f'<g transform="translate(0 {140 * j})">{gotas}</g>' for j in range(5))
+    s.append(f'<g id="{q("lluvia")}" opacity="0">{filas}<g transform="translate(0 -140)">{gotas}</g></g>')
+    s.append(f'<g id="{q("nube")}" opacity="0">' + "".join(
+        f'<ellipse cx="{AX(m):.0f}" cy="{AY(h):.0f}" rx="{rx}" ry="{rx * 0.55:.0f}" fill="#64748b"/>' for m, h, rx in
+        ((-1.4, 4.3, 120), (-0.4, 4.5, 150), (0.8, 4.3, 130), (1.9, 4.45, 110))) + '</g>')
+    # agua por capilaridad dentro del muro (rayos X) y recorridos
+    s.append(f'<g id="{q("capilar")}" opacity="0"><rect x="{AX(-0.32):.0f}" y="{AY(1.45):.0f}" width="{0.3 * AK:.0f}" height="{(1.45 - BH) * AK:.0f}" '
+             f'fill="#e0f2fe" opacity=".55" stroke="#0369a1" stroke-width="4" stroke-dasharray="10 8"/>' + "".join(
+        f'<circle cx="{AX(-0.28 + 0.07 * (k % 4)):.0f}" cy="{AY(BH + 0.08 + 0.1 * (k // 4)):.0f}" r="7" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>'
+        for k in range(48)) + '</g>')
+    s.append(_ruta(P, "ruta_agua", [(AX(0.7), AY(BH + 0.62)), (AX(0.6), AY(BH + 0.25)), (AX(0.03), AY(BH + 0.2)), (AX(-0.15), AY(BH + 0.25)),
+                                    (AX(-0.15), AY(1.35)), (AX(-0.95), AY(1.35))], CYAN))
+    s.append(_ruta(P, "ruta_dren", [(AX(0.7), AY(BH + 0.62)), (AX(0.7), AY(BH + 0.07)), (AX(1.45), AY(BH + 0.07)), (AX(1.6), AY(BH - 0.02))], CYAN))
+    s.append(f'<g id="{q("rebota")}" opacity="0">' + "".join(
+        f'<path d="M{AX(0.12):.0f},{AY(h):.0f} l46,-16 m-46,16 l46,16" stroke="{CYAN}" stroke-width="7" stroke-linecap="round" fill="none"/>'
+        for h in (BH + 0.25, BH + 0.45)) + '</g>')
+    # la sala del otro lado: pintura que se infla, escamas que caen, aplanado picado, mancha grande y muro seco
+    s.append(f'<g id="{q("mancha_sala")}" opacity="0"><path d="M{AX(-2.2):.0f},{AY(H):.0f} Q{AX(-1.9):.0f},{AY(1.2):.0f} {AX(-1.3):.0f},{AY(1.05):.0f} '
+             f'Q{AX(-0.8):.0f},{AY(1.5):.0f} {AX(-0.35):.0f},{AY(1.2):.0f} L{AX(-0.35):.0f},{AY(H):.0f} Z" fill="#78716c" opacity=".55"/></g>')
+    s.append(f'<g id="{q("infla")}" opacity="0">' + "".join(
+        f'<ellipse cx="{AX(m):.0f}" cy="{AY(h):.0f}" rx="{r}" ry="{r * 0.7:.0f}" fill="#f8fafc" stroke="#94a3b8" stroke-width="4"/>'
+        for m, h, r in ((-0.6, 0.75, 26), (-1.0, 0.95, 20), (-1.5, 0.7, 24), (-0.85, 1.15, 16))) + '</g>')
+    s.append(f'<g id="{q("escamas")}" opacity="0">' + "".join(
+        f'<path id="{q(f"escamas_{k}")}" d="M{AX(m):.0f},{AY(h):.0f} l34,6 l-6,24 l-30,-4 Z" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>'
+        for k, (m, h) in enumerate(((-0.6, 0.85), (-1.0, 1.0), (-1.5, 0.78)))) + '</g>')
+    s.append(f'<g id="{q("picado")}" opacity="0"><path d="M{AX(-1.9):.0f},{AY(H + 0.05):.0f} L{AX(-1.85):.0f},{AY(1.35):.0f} L{AX(-0.4):.0f},{AY(1.45):.0f} '
+             f'L{AX(-0.35):.0f},{AY(H + 0.05):.0f} Z" fill="#a8a29e" stroke="{TINTA}" stroke-width="4" stroke-dasharray="12 8"/></g>')
+    s.append(f'<g id="{q("aplanado")}" opacity="0">' + "".join(
+        f'<path id="{q(f"aplanado_{k}")}" d="M{AX(m):.0f},{AY(h):.0f} l50,10 l-10,40 l-48,-8 Z" fill="#e7e5e4" stroke="#57534e" stroke-width="4"/>'
+        for k, (m, h) in enumerate(((-0.7, 1.2), (-1.2, 0.95), (-1.6, 1.25)))) + '</g>')
+    s.append(f'<g id="{q("repinte")}" opacity="0"><path d="M{AX(-2.25):.0f},{AY(H + 0.02):.0f} V{AY(1.6):.0f} H{AX(-0.3):.0f} V{AY(H + 0.02):.0f} Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/></g>')
+    s.append(f'<g id="{q("charco_j")}" opacity="0"><rect x="{AX(0.02):.0f}" y="{AY(BH + 0.16):.0f}" width="{1.18 * AK:.0f}" height="{0.16 * AK:.0f}" fill="{CYAN}" opacity=".8"/></g>')
+    s.append(f'<g id="{q("concreto_cae")}" opacity="0">' + "".join(
+        f'<path d="M{AX(0.6 + 0.9 * k):.0f},{AY(H + 3.6):.0f} l70,0 l-14,60 l-44,0 Z" fill="#9ca3af" stroke="{TINTA}" stroke-width="4"/>' for k in range(4)) + '</g>')
+    s.append(f'<g id="{q("seco")}" opacity="0"><rect x="{AX(-2.3):.0f}" y="{AY(1.6):.0f}" width="{1.95 * AK:.0f}" height="{(1.6 - H) * AK:.0f}" rx="18" '
+             f'fill="none" stroke="{VERDE}" stroke-width="10"/></g>')
+    s.append(f'<g id="{q("chorrea_tierra")}" opacity="0">' + "".join(
+        f'<path d="M{AX(m):.0f},{AY(BH + 0.62):.0f} q8,30 0,60" stroke="#5b3a1e" stroke-width="10" stroke-linecap="round" fill="none"/>' for m in (0.15, 0.45)) + '</g>')
+    # estructura (cochera): recorrido de la carga, pesos que caen sobre la losa, concreto que se desconcha, alerta
+    XC = props.get("col_x", 4.4); CW = 0.3; cx = XC + CW / 2
+    B = props.get("zap_b", 1.2); ZB = BH - props.get("zap_df", 1.0)
+    LOSA = H + 2.7
+    s.append(_ruta(P, "ruta_carga", [(AX(2.0), AY(LOSA + 1.6)), (AX(2.0), AY(LOSA + 0.08)), (AX(cx - 0.05), AY(LOSA + 0.08)), (AX(cx), AY(LOSA - 0.25)),
+                                     (AX(cx), AY(ZB + 0.25)), (AX(cx - B / 2 + 0.1), AY(ZB - 0.1))], "#f97316", 18))
+    s.append(f'<g id="{q("pesos")}" opacity="0">' + "".join(
+        f'<g><rect x="{AX(m):.0f}" y="{AY(LOSA + 0.15 + hh):.0f}" width="{ww * AK:.0f}" height="{hh * AK:.0f}" rx="8" fill="{c}" stroke="{TINTA}" stroke-width="5"/>'
+        f'<text x="{AX(m + ww / 2):.0f}" y="{AY(LOSA + 0.15 + hh / 2) + 14:.0f}" fill="#fff" stroke="{TINTA}" stroke-width="6" paint-order="stroke" font-family="{FUENTE}" '
+        f'font-weight="900" font-size="34" text-anchor="middle">{t}</text></g>'
+        for m, ww, hh, c, t in ((0.4, 1.3, 0.9, "#a8a29e", "MUROS"), (1.9, 0.8, 1.1, "#38bdf8", "TINACO"), (2.9, 1.2, 0.7, "#a16207", "MUEBLES"))) + '</g>')
+    s.append(f'<g id="{q("desconcha")}" opacity="0">' + "".join(
+        f'<path id="{q(f"desconcha_{k}")}" d="M{AX(XC + 0.02 + 0.09 * k):.0f},{AY(LOSA - 0.6 - 0.35 * k):.0f} l26,4 l-4,22 l-24,-6 Z" fill="{CONC_OSC}" '
+        f'stroke="{TINTA}" stroke-width="3"/>' for k in range(3)) + '</g>')
+    s.append(f'<g id="{q("tapas_espera")}" opacity="0">' + "".join(
+        f'<rect x="{AX(m) - 14:.0f}" y="{AY(LOSA + 0.74):.0f}" width="28" height="30" rx="8" fill="#2563eb" stroke="{TINTA}" stroke-width="3"/>'
+        for m in (XC + 0.05, XC + CW - 0.05)) + '</g>')
+    s.append(f'<g id="{q("alerta_col")}" opacity="0"><rect x="{AX(XC - 0.12):.0f}" y="{AY(LOSA - 0.1):.0f}" width="{(CW + 0.24) * AK:.0f}" '
+             f'height="{(LOSA - 0.1 - BH) * AK:.0f}" rx="14" fill="none" stroke="{ROJO}" stroke-width="10" stroke-dasharray="22 12"/></g>')
+    s.append(f'<g id="{q("zap_grande_cota")}" opacity="0">{_cota(AX(cx - B / 2), AY(ZB) + 34, AX(cx + B / 2), AY(ZB) + 34, "MÁS ANCHA", AX(cx), AY(ZB) + 84, "#2563eb", 34)}</g>')
+    return s
+
+
+def ancla_blocky(P, cfg, props, t_de, dur):
+    """Blocky de pie en un punto del mundo (cfg.ancla = [x, y] del mundo; sin mundo 2D, en pantalla). Su alto en pantalla es
+    cfg.alto_pct (% del alto del cuadro) con la vista inicial, y sigue a la cámara (posición y escala) como si estuviera en la escena."""
+    wx, wy = cfg["ancla"]
+    e0 = cfg.get("alto_pct", 24) / 100 * 1920 / 440
+    nuevo = dict(cfg, escala=round(e0, 3))
+    if props is None:
+        nuevo.update(x=wx, y=wy)
+        return nuevo, []
+    cy0 = props.get("centro_y", 640)
+    pant = lambda v: (540 + v[2] * (wx - v[0]), cy0 + v[2] * (wy - v[1]), v[2])
+    v0 = props.get("vista", [540, 640, 1.0])
+    x0, y0, z0 = pant(v0)
+    nuevo.update(x=round(x0, 1), y=round(y0, 1))
+    emp = props.get("empuje", 1.06)
+    js = [f'tl.set("#{P}rig", {{ x: 0, y: 0, scale: 1, transformOrigin: "{300 * e0:.1f}px {556 * e0:.1f}px" }}, 0);']
+    marcas = [(0.0, v0)] + [(t_de(c["en"]), c["vista"]) for c in props.get("camara", [])]
+    for k, (t, v) in enumerate(marcas):
+        fin = marcas[k + 1][0] if k + 1 < len(marcas) else dur
+        if k > 0:
+            x, y, z = pant(v)
+            js.append(f'tl.to("#{P}rig", {{ x: {x - x0:.1f}, y: {y - y0:.1f}, scale: {z / z0:.4f}, duration: 0.5, ease: "power3.inOut" }}, {t:.3f});')
+        t1 = t + (0.5 if k > 0 else 0)
+        if fin - t1 > 0.4:
+            x, y, z = pant([v[0], v[1], v[2] * emp])
+            js.append(f'tl.to("#{P}rig", {{ x: {x - x0:.1f}, y: {y - y0:.1f}, scale: {z / z0:.4f}, duration: {fin - t1:.2f}, ease: "none" }}, {t1:.3f});')
+    return nuevo, js
+
+
+def _acc_fondo(P, props, H):
+    """Lo que se ve detrás en el corte (C1.1): la barda de la colindancia detrás del patio y el muro del fondo de la cochera."""
+    q = lambda i: f'{P}{i}'
+    XC = props.get("col_x", 4.4); LOSA = H + 2.7
+    def muro(ident, x0, x1, h0, h1, fill, junta):
+        filas = "".join(f'<path d="M{AX(x0):.0f},{AY(h):.0f} H{AX(x1):.0f}" stroke="{junta}" stroke-width="3"/>' for h in
+                        [h0 + 0.2 * k for k in range(1, int((h1 - h0) / 0.2) + 1)])
+        return f'<g id="{q(ident)}" opacity="0">{_rect(AX(x0), AY(h1), (x1 - x0) * AK, (h1 - h0) * AK, fill, "style=\'stroke:none\'")}{filas}</g>'
+    return [muro("barda_fondo", MURO, LP, BH, 2.4, "#e9dcc3", "#d6c4a3"),
+            muro("muro_fondo", MURO, XC, BH, LOSA, "#e2e8f0", "#cbd5e1")]

@@ -1,0 +1,2683 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+6%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep013c11",
+ "slug": "cuarto-arriba-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Mañana cuelan tu cochera: esto se decide hoy",
+ "tema": "¿Cómo preparar una cochera para construir un cuarto arriba en el futuro? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡MAÑANA",
+   "CUELAN!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "COCHERA PARA 2 PISOS",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E13_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "muro_fondo",
+    "barda_fondo",
+    "zap_chica",
+    "columna",
+    "viga",
+    "losa_cochera",
+    "cuarto_hecho",
+    "grieta",
+    "alerta_col",
+    "ruta_carga"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    650.0,
+    756.9,
+    2.6
+   ],
+   "desnivel": 0.15,
+   "col_x": 4.1,
+   "zap_b": 1.2,
+   "zap_df": 1.0,
+   "rotulo": false,
+   "rotulos": false,
+   "lp_txt_h": 6.3
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Solución conceptual: dimensiones de zapata, columna, viga, losa y acero las define el cálculo estructural de un profesional, con licencia.",
+  "Sistema: cimentación → columnas → vigas → losa (la carga baja en ese orden).",
+  "Longitud de anclaje/traslape del orden de 40 diámetros: regla práctica común; la real la fija el cálculo (NTC Concreto) [VERIFICAR].",
+  "Varillas de espera protegidas de la corrosión hasta continuar la obra (práctica común) [VERIFICAR método].",
+  "La cimentación va dentro del predio; banqueta y vecinos no se tocan (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "cochera",
+  "cuarto arriba",
+  "zapata",
+  "columna",
+  "viga",
+  "losa",
+  "varillas de espera",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Mañana cuelan tu cochera: esto se decide hoy",
+  "titulo_tt": "La cochera que aguanta el cuarto de arriba",
+  "titulo_fb": "Si algún día quieres un cuarto arriba, la cochera se calcula hoy",
+  "descripcion": "Zapata para dos pisos, columnas y vigas que llevan la losa, y varillas de espera de unos 40 diámetros (≈ 50 cm con 1/2\"). El cálculo lo hace un profesional.\n¿Qué harías arriba?",
+  "comentario_fijado": "Si algún día vas a construir arriba de la cochera: zapatas, columnas y vigas calculadas para dos pisos, losa de concreto y varillas de espera protegidas. Todo con cálculo y permiso. ¿Qué harías arriba? 👇",
+  "hashtags": [
+   "#cochera",
+   "#segundopiso",
+   "#columna",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "Subiste el cuarto, y la columna de tu cochera ya se está rajando.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto_hecho"
+    ],
+    "anim": [
+     {
+      "que": "grieta",
+      "en": "t:0.0",
+      "como": "dibuja",
+      "dur": 2.4
+     },
+     {
+      "que": "columna",
+      "en": "palabra:rajando",
+      "como": "sacude"
+     },
+     {
+      "que": "alerta_col",
+      "en": "palabra:columna",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:rajando",
+      "vista": [
+       703.3,
+       813.3,
+       3.6
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:Subiste",
+     "hacer": "sostener",
+     "dur": 2.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cochera con el cuarto arriba recién construido",
+    "evento": "la columna se raja mientras Blocky sostiene la losa",
+    "estado_despues": "grieta abierta en la columna",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "zoom_in",
+    "asset_id": "est_col_raja",
+    "overlay": "¡SE RAJA LA COLUMNA!",
+    "sfx": "crujido + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "gancho_texto": [
+    "¡SE RAJA LA",
+    "COLUMNA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "whip-crack",
+     "en": "t:0.1",
+     "vol": 0.5
+    },
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.35
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el cuarto: abajo hay una zapata hecha para un solo piso.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "excav",
+      "en": "palabra:abajo",
+      "como": "aparece"
+     },
+     {
+      "que": "zap_chica",
+      "en": "palabra:zapata",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     716.7,
+     910.0,
+     4.5
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "NO ES EL CUARTO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cuarto",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:No",
+     "hacer": "palear",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso de la cochera, la cimentación no se ve",
+    "evento": "Blocky escarba y aparece la zapata chica",
+    "estado_despues": "zapata chica a la vista",
+    "presion": "costo",
+    "blocky_accion": "palear",
+    "camara": "corte_detalle",
+    "asset_id": "est_zap_chica",
+    "overlay": "NO ES EL CUARTO",
+    "sfx": "pala x2 + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     596.7,
+     790.0,
+     836.7,
+     1110.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     650.0,
+     930.0
+    ],
+    "alto_pct": 22
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "El peso baja por la losa, la viga y la columna, hasta la zapata.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto_hecho"
+    ],
+    "anim": [
+     {
+      "que": "ruta_carga",
+      "en": "palabra:peso",
+      "como": "dibuja",
+      "dur": 2.6
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:columna",
+      "vista": [
+       703.3,
+       846.7,
+       3.0
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:peso",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 1.2,
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "estructura quieta",
+    "evento": "rayos X: la carga recorre losa → viga → columna → zapata",
+    "estado_despues": "se ve todo el camino de la carga",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "paneo",
+    "asset_id": "est_ruta_carga",
+    "overlay": "EL PESO BAJA",
+    "sfx": "whoosh digital",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "primitiva": "rayos_x_recorrido",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "sfx": [
+    {
+     "id": "tech-digital-whoosh",
+     "en": "palabra:peso",
+     "vol": 0.3
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Arriba cargan muros, tinaco y muebles. Toneladas que nunca esperó.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "pesos",
+      "en": "palabra:Arriba",
+      "como": "aparece"
+     },
+     {
+      "que": "columna",
+      "en": "palabra:Toneladas",
+      "como": "sacude"
+     },
+     {
+      "que": "zap_chica",
+      "en": "palabra:esperó",
+      "como": "hunde",
+      "dy": 16
+     }
+    ],
+    "vista": [
+     503.3,
+     705.0,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:Toneladas",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa vacía",
+    "evento": "caen encima muros, tinaco y muebles",
+    "estado_despues": "la columna tiembla y la zapata baja",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "est_pesos_mal",
+    "overlay": "TONELADAS",
+    "sfx": "golpe x3 + oof",
+    "payoff_parcial": false,
+    "sujeto": [
+     196.7,
+     163.3,
+     783.3,
+     1083.3
+    ],
+    "primitiva": "prueba_de_empuje",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ],
+     [
+      223.3,
+      383.3,
+      716.7,
+      530.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 20
+   },
+   "sfx": [
+    {
+     "id": "impact-2",
+     "en": "palabra:Arriba",
+     "vol": 0.4
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La zapata chica se hunde, y la columna se raja.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "pesos"
+    ],
+    "anim": [
+     {
+      "que": "zap_chica",
+      "en": "palabra:hunde",
+      "como": "hunde",
+      "dy": 24
+     },
+     {
+      "que": "grieta_suelo",
+      "en": "palabra:hunde",
+      "como": "dibuja"
+     },
+     {
+      "que": "grieta",
+      "en": "palabra:raja",
+      "como": "dibuja"
+     },
+     {
+      "que": "desconcha",
+      "en": "palabra:raja",
+      "como": "desprende"
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:columna",
+      "vista": [
+       716.7,
+       846.7,
+       3.6
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:zapata",
+     "hacer": "empujar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "estructura cargada",
+    "evento": "la zapata se hunde y la columna se raja y suelta concreto",
+    "estado_despues": "columna rajada y zapata hundida",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "zoom_in",
+    "asset_id": "est_col_hunde",
+    "overlay": "SE HUNDE",
+    "sfx": "rumble + vidrio",
+    "payoff_parcial": true,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ],
+     [
+      223.3,
+      383.3,
+      716.7,
+      530.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "sfx": [
+    {
+     "id": "cinematic-rumble-riser",
+     "en": "palabra:hunde",
+     "vol": 0.4
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Esto se decide hoy, porque mañana cuelan la losa y ya no hay vuelta.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga"
+    ],
+    "anim": [
+     {
+      "que": "concreto_cae",
+      "en": "palabra:cuelan",
+      "como": "aparece"
+     },
+     {
+      "que": "losa_cochera",
+      "en": "palabra:losa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     690.0,
+     455.0,
+     4.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3,
+    "lapso": {
+     "en": "palabra:hoy",
+     "pasos": [
+      "HOY",
+      "MAÑANA: COLADO"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:decide",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "cimbra lista, sin losa",
+    "evento": "corre el reloj: mañana cae el concreto de la losa",
+    "estado_despues": "losa colada: ya no hay vuelta",
+    "presion": "obra_manana",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "est_colado",
+    "overlay": "MAÑANA SE CUELA",
+    "sfx": "tick + golpes",
+    "payoff_parcial": false,
+    "sujeto": [
+     543.3,
+     296.7,
+     836.7,
+     630.0
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     603.3,
+     530.0
+    ],
+    "alto_pct": 22
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "La regla: la cochera se calcula hoy para el peso de mañana.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "cuarto",
+      "en": "palabra:regla",
+      "como": "aparece"
+     },
+     {
+      "que": "pesos",
+      "en": "palabra:peso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     503.3,
+     705.0,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "HOY, PARA MAÑANA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:mañana",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:calcula",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cochera de un piso",
+    "evento": "aparece el cuarto futuro con su peso sobre la losa",
+    "estado_despues": "la cochera ya cuenta con el piso de arriba",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "est_regla",
+    "overlay": "HOY, PARA MAÑANA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     196.7,
+     163.3,
+     783.3,
+     1083.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      183.3,
+      756.7,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ],
+     [
+      223.3,
+      383.3,
+      716.7,
+      530.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 20
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "La zapata, más ancha y más honda, pensada para dos pisos.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "excav"
+    ],
+    "anim": [
+     {
+      "que": "zapata",
+      "en": "palabra:zapata",
+      "como": "aparece"
+     },
+     {
+      "que": "zap_grande_cota",
+      "en": "palabra:ancha",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     716.7,
+     910.0,
+     4.5
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "PARA DOS PISOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pisos",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:zapata",
+     "hacer": "palear",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "excavación vacía",
+    "evento": "Blocky cava y se cuela una zapata más ancha y honda",
+    "estado_despues": "zapata para dos pisos",
+    "presion": "obra_manana",
+    "blocky_accion": "palear",
+    "camara": "fijo",
+    "asset_id": "est_zap_grande",
+    "overlay": "PARA DOS PISOS",
+    "sfx": "pala + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     596.7,
+     790.0,
+     836.7,
+     1110.0
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     650.0,
+     930.0
+    ],
+    "alto_pct": 22
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Encima, la columna con su acero, bien amarrada a esa zapata.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata"
+    ],
+    "anim": [
+     {
+      "que": "columna_arm",
+      "en": "palabra:Encima",
+      "como": "aparece"
+     },
+     {
+      "que": "columna",
+      "en": "palabra:amarrada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     716.7,
+     827.1,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:acero",
+     "hacer": "martillar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "zapata sola",
+    "evento": "se arma el acero y se cuela la columna",
+    "estado_despues": "columna amarrada a la zapata",
+    "presion": "obra_manana",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "est_col_arma",
+    "overlay": "AMARRADA",
+    "sfx": "martillo x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Arriba, las vigas reciben la losa y llevan el peso a las columnas.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna"
+    ],
+    "anim": [
+     {
+      "que": "viga",
+      "en": "palabra:vigas",
+      "como": "aparece"
+     },
+     {
+      "que": "losa_cochera",
+      "en": "palabra:losa",
+      "como": "aparece"
+     },
+     {
+      "que": "ruta_carga",
+      "en": "palabra:llevan",
+      "como": "dibuja",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:vigas",
+     "hacer": "sostener",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "columna sola",
+    "evento": "llega la viga, luego la losa, y la carga baja por la viga a la columna",
+    "estado_despues": "zapata → columna → viga → losa completos",
+    "presion": "obra_manana",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "est_viga",
+    "overlay": "LA VIGA",
+    "sfx": "golpe + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Ahora carga el mismo peso, y nada se mueve.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "pesos",
+      "en": "palabra:carga",
+      "como": "aparece"
+     },
+     {
+      "que": "columna",
+      "en": "palabra:mueve",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     503.3,
+     705.0,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:carga",
+     "hacer": "empujar",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:mueve",
+     "hacer": "palomita",
+     "x": 820,
+     "y": 640
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa vacía",
+    "evento": "caen los mismos muros, tinaco y muebles",
+    "estado_despues": "la estructura ni se mueve",
+    "presion": "obra_manana",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "est_pesos_ok",
+    "overlay": "NI SE MUEVE",
+    "sfx": "golpe x3 + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     196.7,
+     163.3,
+     783.3,
+     1083.3
+    ],
+    "primitiva": "prueba_de_empuje",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ],
+     [
+      223.3,
+      383.3,
+      716.7,
+      530.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 20
+   },
+   "sfx": [
+    {
+     "id": "impact-2",
+     "en": "palabra:carga",
+     "vol": 0.4
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Lo último: arriba de cada columna dejas varillas de espera.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto"
+    ],
+    "anim": [
+     {
+      "que": "espera",
+      "en": "palabra:varillas",
+      "como": "sube",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     690.0,
+     455.0,
+     4.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:varillas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "losa terminada sin nada arriba",
+    "evento": "salen las varillas de espera sobre la columna",
+    "estado_despues": "varillas listas para el cuarto",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "est_espera",
+    "overlay": "VARILLAS DE ESPERA",
+    "sfx": "pop + metal",
+    "payoff_parcial": false,
+    "sujeto": [
+     543.3,
+     296.7,
+     836.7,
+     630.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      183.3,
+      756.7,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     603.3,
+     530.0
+    ],
+    "alto_pct": 22
+   },
+   "sfx": [
+    {
+     "id": "metal-clang",
+     "en": "palabra:espera",
+     "vol": 0.3
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánto dejas? Cuarenta veces el grueso de la varilla que usas.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto",
+     "espera"
+    ],
+    "anim": [
+     {
+      "que": "cota_espera",
+      "en": "palabra:Cuarenta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     730.0,
+     460.0,
+     5.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:varilla",
+      "vista": [
+       730.0,
+       478.3,
+       5.8
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "40 × DIÁMETRO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Cuarenta",
+      "color": "#facc15",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:dejas",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.7,
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "varillas sin medida",
+    "evento": "Blocky mide y aparece la cota de 40 diámetros",
+    "estado_despues": "cota visible sobre las varillas",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "est_espera_cota",
+    "overlay": "40 × DIÁMETRO",
+    "sfx": "zip + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     623.3,
+     390.0,
+     836.7,
+     630.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      183.3,
+      756.7,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     676.7,
+     530.0
+    ],
+    "alto_pct": 22
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Con varilla de media pulgada, son unos cincuenta centímetros.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto",
+     "espera",
+     "cota_espera"
+    ],
+    "anim": [
+     {
+      "que": "cota_espera",
+      "en": "palabra:cincuenta",
+      "como": "late"
+     },
+     {
+      "que": "tapas_espera",
+      "en": "palabra:media",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     730.0,
+     478.3,
+     5.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:centímetros",
+      "vista": [
+       703.3,
+       450.5,
+       4.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "≈ 50 CM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cincuenta",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:cincuenta",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "cota de 40 diámetros",
+    "evento": "la cota se traduce a unos 50 cm",
+    "estado_despues": "medida en centímetros a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "est_espera_cota",
+    "overlay": "≈ 50 CM",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     623.3,
+     390.0,
+     836.7,
+     630.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      183.3,
+      756.7,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     676.7,
+     530.0
+    ],
+    "alto_pct": 22
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Pasan los años, subes el cuarto, y la cochera ni se entera.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "espera"
+    ],
+    "anim": [
+     {
+      "que": "cuarto_hecho",
+      "en": "palabra:subes",
+      "como": "aparece"
+     },
+     {
+      "que": "ruta_carga",
+      "en": "palabra:entera",
+      "como": "dibuja",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     503.3,
+     705.0,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 AÑO",
+      "5 AÑOS",
+      "10 AÑOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:subes",
+     "hacer": "martillar",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:entera",
+     "hacer": "palomita",
+     "x": 820,
+     "y": 600
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cochera con varillas de espera",
+    "evento": "pasan los años y se construye el cuarto encima",
+    "estado_despues": "cuarto arriba y la estructura intacta",
+    "presion": "meses",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "est_cuarto_ok",
+    "overlay": "NI SE ENTERA",
+    "sfx": "tick + martillo + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     196.7,
+     163.3,
+     783.3,
+     1083.3
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 20
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ven las varillas de espera, protegidas y listas.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E13_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:varillas",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo de la cochera",
+    "evento": "corte a la foto real de varillas de espera",
+    "estado_despues": "varillas reales a la vista",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_E13_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": false,
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.06
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si la haces solo para hoy, para ahorrarte la zapata...",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "excav"
+    ],
+    "anim": [
+     {
+      "que": "zap_chica",
+      "en": "palabra:Pero",
+      "como": "aparece"
+     },
+     {
+      "que": "columna",
+      "en": "palabra:hoy",
+      "como": "aparece"
+     },
+     {
+      "que": "viga",
+      "en": "palabra:ahorrarte",
+      "como": "aparece"
+     },
+     {
+      "que": "losa_cochera",
+      "en": "palabra:zapata",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:zapata",
+      "vista": [
+       703.3,
+       813.3,
+       3.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:haces",
+     "hacer": "palear",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "excavación lista",
+    "evento": "Blocky pone una zapata chica para ahorrar",
+    "estado_despues": "cochera de un solo piso",
+    "presion": "costo",
+    "blocky_accion": "palear",
+    "camara": "zoom_in",
+    "asset_id": "est_mal_otra_vez",
+    "overlay": "PERO SI…",
+    "sfx": "pala + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: subes el cuarto y la columna truena.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "cuarto_hecho",
+      "en": "palabra:subes",
+      "como": "aparece"
+     },
+     {
+      "que": "grieta",
+      "en": "palabra:truena",
+      "como": "dibuja",
+      "dur": 0.5
+     },
+     {
+      "que": "desconcha",
+      "en": "palabra:truena",
+      "como": "desprende"
+     }
+    ],
+    "vista": [
+     503.3,
+     705.0,
+     2.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:truena",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cochera de un piso",
+    "evento": "sube el cuarto y la columna truena",
+    "estado_despues": "columna rota bajo el cuarto",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "est_truena",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crujido + oof",
+    "payoff_parcial": false,
+    "sujeto": [
+     196.7,
+     163.3,
+     783.3,
+     1083.3
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 20
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    },
+    {
+     "id": "whip-crack",
+     "en": "palabra:truena",
+     "vol": 0.55
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Apuntalas, refuerzas columna y zapata, o demueles el cuarto.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zap_chica",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "cuarto_hecho",
+     "grieta"
+    ],
+    "anim": [
+     {
+      "que": "alerta_col",
+      "en": "palabra:refuerzas",
+      "como": "late"
+     },
+     {
+      "que": "cuarto_hecho",
+      "en": "palabra:demueles",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "O DEMUELES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:demueles",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:Apuntalas",
+     "hacer": "sostener",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto sobre la columna rota",
+    "evento": "Blocky apuntala; el cuarto se tiene que quitar",
+    "estado_despues": "cuarto demolido",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "est_demoler",
+    "overlay": "O DEMUELES",
+    "sfx": "oof + vidrio",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "sfx": [
+    {
+     "id": "glass-break",
+     "en": "palabra:demueles",
+     "vol": 0.35
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Eso cuesta más que hacerla bien: calcúlala con un profesional.",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera"
+    ],
+    "anim": [
+     {
+      "que": "ruta_carga",
+      "en": "palabra:calcúlala",
+      "como": "dibuja",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:cuesta",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuesta",
+     "hacer": "martillar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cochera reparada",
+    "evento": "la cuenta crece y luego se ve la estructura calculada",
+    "estado_despues": "estructura correcta con su ruta de carga",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "est_cuenta",
+    "overlay": "$$$",
+    "sfx": "kaching x2 + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:cuesta",
+     "vol": 0.35
+    },
+    {
+     "id": "ding-1",
+     "en": "palabra:profesional",
+     "vol": 0.3
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: cochera abajo, cuarto arriba y sin grietas.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E13_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E13_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuarto",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:grietas",
+     "hacer": "palomita",
+     "x": 540,
+     "y": 700
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "casa con su cuarto arriba",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_E13_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.75
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de colar y mándaselo a quien quiere crecer. ¿Qué harías arriba?",
+   "props": {
+    "estado": [
+     "muro_fondo",
+     "barda_fondo",
+     "zapata",
+     "columna",
+     "viga",
+     "losa_cochera",
+     "espera",
+     "cuarto_hecho"
+    ],
+    "anim": [
+     {
+      "que": "ruta_carga",
+      "en": "t:0.1",
+      "como": "dibuja",
+      "dur": 1.2
+     },
+     {
+      "que": "tapas_espera",
+      "en": "palabra:Guárdalo",
+      "como": "aparece"
+     },
+     {
+      "que": "cuarto_hecho",
+      "en": "palabra:crecer",
+      "como": "late"
+     },
+     {
+      "que": "espera",
+      "en": "palabra:harías",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     670.0,
+     790.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "col_x": 4.1,
+    "zap_b": 1.2,
+    "zap_df": 1.0,
+    "rotulo": false,
+    "rotulos": false,
+    "lp_txt_h": 6.3
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "sostener",
+     "dur": 1.8
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ HARÍAS ARRIBA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio, ahora calculado",
+    "evento": "la carga baja limpia y la columna no se raja",
+    "estado_despues": "columna sana bajo el cuarto (bucle)",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "est_bucle",
+    "overlay": "¿QUÉ HARÍAS ARRIBA?",
+    "sfx": "whoosh + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     510.0,
+     863.3,
+     1083.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      716.7,
+      550.0,
+      756.7,
+      930.0
+     ],
+     [
+      170.0,
+      163.3,
+      783.3,
+      530.0
+     ],
+     [
+      170.0,
+      530.0,
+      783.3,
+      603.3
+     ],
+     [
+      170.0,
+      550.0,
+      716.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "cochera preparada hoy para un cuarto arriba después",
+  "problema": "subes el cuarto y la columna de la cochera se raja",
+  "culpable": "no es el cuarto: es una cochera hecha para un solo piso",
+  "regla": "la cochera se calcula hoy para el peso de mañana (cimentación → columnas → vigas → losa)",
+  "numero": "varilla de espera ≈ 40 diámetros (con 1/2\" ≈ 50 cm)",
+  "error": "subir el cuarto sobre una cochera de un piso: apuntalar, reforzar columna y zapata, o demoler",
+  "identidad": "quien piensa construir un cuarto arriba de su cochera",
+  "cta": "guárdalo antes de colar · mándaselo a quien quiere crecer su casa · ¿qué harías arriba?",
+  "primer_frame": "la columna rajándose bajo el cuarto mientras Blocky sostiene la losa"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "obra_manana",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "prueba_de_empuje",
+   "construccion_por_piezas",
+   "time_lapse",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "la cochera se calcula hoy para el peso de mañana (cimentación → columnas → vigas → losa)",
+  "numero": "varilla de espera ≈ 40 diámetros",
+  "numero_secundario": "≈ 50 cm con varilla de 1/2\"",
+  "pasos": [
+   "zapata más ancha y honda, para dos pisos",
+   "columnas y vigas que llevan la losa",
+   "varillas de espera protegidas"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

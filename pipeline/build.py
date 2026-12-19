@@ -25,6 +25,7 @@ GHOST = os.environ.get("BLOCKY_LIB") or os.path.join(os.path.expanduser("~"), ".
 W, H, FPS = 1080, 1920, 30
 SUELO = 1000          # línea de suelo de los mundos exteriores
 LEAD, COLA, COLA_FINAL = 0.15, 0.3, 1.6
+C11, C11_COLA_VOZ = False, 0.22   # Fórmula C1.1 (eventos): ep["c11"] activa voz recortada, pausas cortas y mezcla con ducking
 MARCA_DEF = os.path.join(PIPE, "marca", "kuxmal-marca.png")   # marca de agua por defecto (todos los videos)
 MARCA_POS = {"x": 48, "y": 178, "ancho": 250, "opacidad": 0.8}
 # Formato horizontal (YouTube largo): la escena vertical se ve en una ventana de 1080×1080 (franja y=HZ_Y0…HZ_Y0+1080)
@@ -56,6 +57,18 @@ SFX_AUTO = {
     "mostrar": [("pop-3", 0.3, 0.0)],
     "rayos_x": [("tech-digital-whoosh", 0.35, -0.05)],
     "cota": [("whoosh-cine", 0.25, 0.0)],
+    # acciones físicas (C1.1)
+    "empujar": [("impact-1", 0.3, 0.2), ("oof-voice", 0.25, 0.25)],
+    "sostener": [("oof-voice", 0.3, 0.15)],
+    "cargar": [("oof-voice", 0.3, 0.15)],
+    "pintar": [("wood-sanding", 0.3, 0.0)],
+    "martillar": [("metal-clang", 0.3, 0.28), ("metal-clang", 0.25, 0.64)],
+    "raspar": [("wood-plane", 0.35, 0.1)],
+    "palear": [("wood-hit", 0.3, 0.15), ("wood-hit", 0.25, 0.65)],
+    "medir": [("cartoon-zip", 0.35, 0.25)],
+    "mojarse": [("swell-short", 0.25, 0.0), ("reaction-gasp", 0.25, 0.1)],
+    "caerse": [("reaction-slide-whistle", 0.3, 0.0), ("impact-2", 0.35, 0.32)],
+    "colocar": [("wood-hit", 0.35, 0.25)],
 }
 
 
@@ -84,6 +97,16 @@ def rig_svg(P, cfg):
         <g id="{P}armL"><path d="M136 300 Q96 342 90 402" stroke="#4b5563" stroke-width="24" fill="none" stroke-linecap="round"/>
           <circle cx="89" cy="410" r="21" fill="#f8fafc" stroke="#d1d5db" stroke-width="3"/></g>
         <g id="{P}armR"><path d="M464 300 Q504 342 510 402" stroke="#4b5563" stroke-width="24" fill="none" stroke-linecap="round"/>
+          <g id="{P}t_brocha" opacity="0"><rect x="505" y="398" width="12" height="74" rx="4" fill="#92400e"/><rect x="495" y="470" width="32" height="12" fill="#9ca3af"/>
+            <path d="M495 482 h32 l-3 34 h-26 Z" fill="#f1f5f9" stroke="#111827" stroke-width="3"/></g>
+          <g id="{P}t_martillo" opacity="0"><rect x="505" y="396" width="12" height="104" rx="4" fill="#92400e"/>
+            <rect x="476" y="494" width="70" height="28" rx="5" fill="#374151" stroke="#111827" stroke-width="3"/></g>
+          <g id="{P}t_pala" opacity="0"><rect x="506" y="392" width="10" height="128" rx="4" fill="#92400e"/>
+            <path d="M488 518 h46 l-6 50 l-17 18 l-17 -18 Z" fill="#9ca3af" stroke="#111827" stroke-width="3"/></g>
+          <g id="{P}t_espatula" opacity="0"><rect x="505" y="398" width="12" height="50" rx="4" fill="#1f2937"/>
+            <path d="M494 446 h34 l4 40 h-42 Z" fill="#e5e7eb" stroke="#111827" stroke-width="3"/></g>
+          <g id="{P}t_cinta" opacity="0"><rect id="{P}t_cinta_l" x="503" y="428" width="16" height="300" fill="#facc15" stroke="#111827" stroke-width="2" transform="scale(1 0)"/>
+            <rect x="488" y="392" width="46" height="40" rx="8" fill="#facc15" stroke="#111827" stroke-width="4"/></g>
           <circle id="{P}handR" cx="511" cy="410" r="21" fill="#f8fafc" stroke="#d1d5db" stroke-width="3"/></g>
         <rect x="130" y="200" width="340" height="270" rx="18" fill="#a8a29e" stroke="#78716c" stroke-width="8"/>
         <rect x="162" y="378" width="110" height="70" rx="8" fill="#78716c"/>
@@ -98,6 +121,9 @@ def rig_svg(P, cfg):
         <g id="{P}helmet"><path d="M146 206 Q150 120 300 116 Q450 120 454 206 Z" fill="#f97316"/>
           <rect x="128" y="196" width="344" height="22" rx="11" fill="#ea580c"/><rect x="290" y="118" width="20" height="82" rx="6" fill="#ea580c"/></g>
       </g></g></g></g></g>
+      <g id="{P}gotas_b" opacity="0" fill="#38bdf8" stroke="#0369a1" stroke-width="3">
+        <path d="M200 40 q-10 18 0 26 q10 -8 0 -26Z"/><path d="M300 0 q-10 18 0 26 q10 -8 0 -26Z"/><path d="M400 50 q-10 18 0 26 q10 -8 0 -26Z"/>
+        <path d="M250 100 q-10 18 0 26 q10 -8 0 -26Z"/><path d="M360 120 q-10 18 0 26 q10 -8 0 -26Z"/></g>
     </svg>"""
 
 
@@ -638,6 +664,10 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
             over.append(f'<div id="{P}ac{i}" class="bk-stamp" style="left:{a.get("x",540)-60}px;top:{a.get("y",600)-60}px;background:{"#16a34a" if ok else "#dc2626"};opacity:0">{"✓" if ok else "✗"}</div>')
 
     roblox = bool(esc_cfg.get("blocky"))
+    ancla_js = []
+    if esc_cfg.get("block") and esc_cfg["block"].get("ancla") and not roblox:
+        esc_cfg["block"], ancla_js = escena2d.ancla_blocky(P, esc_cfg["block"], props if mundo in escena2d.MUNDOS else None,
+                                                          lambda m: LEAD + resolver_t(m, pal, voz["duracion"]), dur)
     rig = titere_html(P, esc_cfg["blocky"]) if roblox else (rig_svg(P, esc_cfg["block"]) if esc_cfg.get("block") else "")
     CH = "RB" if roblox else "BL"
     for i, a in enumerate(acciones):          # detalles de la foto: anillo + texto en el centro de interés
@@ -762,6 +792,7 @@ def escena(esc_cfg, voz, P, dur, mundo_prev, energia=2):
                 sfx.append(("wood-hit", 0.3, t + k * paso))
     for s_ in esc_cfg.get("sfx", []):
         sfx.append((s_["id"], s_.get("vol", 0.4), LEAD + resolver_t(s_["en"], pal, voz["duracion"])))
+    js += ancla_js
     if esc_cfg.get("js"):
         js.append(esc_cfg["js"])
     if mundo_prev is not None and mundo != mundo_prev:
@@ -814,6 +845,25 @@ def hasattr_action(h):
 # Subtítulos
 # ======================================================================
 KEY_DEFAULT = set()
+
+
+def musica_c11(escenas, total, meta, vol, md):
+    """Música en tramos continuos (data-media-start): baja (ducking) en el número principal y en el error caro, y se corta
+    0.7 s justo antes del error caro para que el golpe suene solo."""
+    t_err = next((e["_t0"] for e in escenas if e["beat"] == "error"), None)
+    duck = [(e["_t0"], e["_t0"] + e["_dur"]) for e in escenas if e["beat"] in ("numero", "error")]
+    cortes = sorted({0.0, total} | {md * j for j in range(1, int(total / md) + 1)} | {a for a, _ in duck} | {b for _, b in duck} | ({t_err - 0.7, t_err} if t_err else set()))
+    out = []
+    for k, (a, b) in enumerate(zip(cortes, cortes[1:])):
+        if b - a < 0.05 or (t_err and t_err - 0.7 <= a < t_err):
+            continue
+        v = vol * (0.45 if any(x <= a < y for x, y in duck) else 1.0)
+        fi = 0.6 if a == 0 else (0.25 if t_err and abs(a - t_err) < 1e-6 else 0.08)
+        fo = 2.0 if b >= total - 1e-6 else (0.3 if t_err and abs(b - (t_err - 0.7)) < 1e-6 else 0.08)
+        out.append(f'<audio id="musica{k}" class="clip" src="assets/musica/{meta["file"]}" data-start="{a:.3f}" data-duration="{b - a:.3f}" '
+                   f'data-media-start="{a % md:.3f}" data-track-index="{4 if k % 2 == 0 else 20}" data-volume="{v:.4f}" '
+                   f'data-fade-in="{fi}" data-fade-out="{fo}"></audio>')
+    return out
 
 
 def subs_html(grupos_palabras, dur, clave):
@@ -916,6 +966,10 @@ def main():
     raiz = os.environ.get("BLOCKY_RAIZ") or os.getcwd()
     global SUBS_TOP, TITERE
     SUBS_TOP = ep.get("subs_top")
+    global C11, LEAD, COLA, COLA_FINAL
+    C11 = bool(ep.get("c11"))
+    if C11:
+        LEAD, COLA, COLA_FINAL = ep["c11"].get("lead", 0.08), ep["c11"].get("cola", 0.05), ep["c11"].get("cola_final", 1.2)
     if any(e.get("blocky") for e in ep["escenas"]):
         tdir = os.path.join(raiz, TITERE_DIR)
         TITERE = json.load(open(os.path.join(tdir, "titere.json"), encoding="utf-8"))
@@ -941,6 +995,8 @@ def main():
     for i, e in enumerate(escenas):
         voz = json.load(open(os.path.join(epdir, "voz", f"{e['id']}.json"), encoding="utf-8"))
         shutil.copy(os.path.join(epdir, "voz", f"{e['id']}.mp3"), os.path.join(adir, "voz", f"{e['id']}.mp3"))
+        if C11:                                          # C1.1: sin silencio muerto (pausa entre frases ≤ 0.35 s salvo golpe marcado)
+            voz["duracion"] = min(voz["duracion"], voz["palabras"][-1]["e"] + C11_COLA_VOZ)
         dur = LEAD + voz["duracion"] + (COLA_FINAL if i == len(escenas) - 1 else COLA) + e.get("pausa", 0)
         P = e["id"] + "-"
         html, sfx = escena(e, voz, P, dur, mundo_prev, ep.get("energia", 2))
@@ -954,7 +1010,7 @@ def main():
             words_all.append({"w": w["w"], "s": round(t0 + LEAD + w["s"], 3), "e": round(t0 + LEAD + w["e"], 3)})
         for sid, vol, t in sfx:
             sfx_all.append((sid, vol, t0 + max(0.0, t)))
-        e["_t0"] = t0
+        e["_t0"], e["_dur"] = t0, dur
         t0 += dur
     total = round(t0, 3)
     panel, caps = panel_horizontal(ep, escenas, total) if HZ else ("", [])
@@ -990,6 +1046,9 @@ def main():
         meta = mus_man[mus["pista"]]
         shutil.copy(os.path.join(GHOST, "music", meta["file"]), os.path.join(adir, "musica", meta["file"]))
         md, xf, ts, k = float(meta["duration"]), 2.0, 0.0, 0
+        if C11:
+            audios += musica_c11(escenas, total, meta, mus.get("volumen", 0.07), md)
+            ts = total
         while ts < total - 0.5:
             d = min(md, total - ts)
             fin = ts + d >= total - 0.01
@@ -1041,7 +1100,9 @@ def main():
 </html>
 """
     open(os.path.join(prj, "index.html"), "w", encoding="utf-8", newline="\n").write(index)
-    json.dump({"duracion": total, "escenas": [{"id": e["id"], "beat": e["beat"]} for e in escenas], "capitulos": caps},
+    json.dump({"duracion": total, "escenas": [{"id": e["id"], "beat": e["beat"], "t0": round(e["_t0"], 3), "dur": round(e["_dur"], 3),
+                                               "golpe": bool(e.get("golpe")), "sb": e.get("sb")} for e in escenas], "capitulos": caps,
+               "palabras": words_all if C11 else None},
               open(os.path.join(prj, "build-info.json"), "w", encoding="utf-8"))
     if ep.get("publicacion"):
         import publicacion

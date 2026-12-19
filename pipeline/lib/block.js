@@ -233,6 +233,97 @@ window.BL = (function () {
       tl.to(q(P, o.que), { opacity: 0.35, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, t + 0.2);
     },
   };
+  // ---------- acciones físicas (Fórmula C1.1: Blocky actúa sobre el problema, no presenta) ----------
+  const HERR = ["brocha", "martillo", "pala", "espatula", "cinta"];
+  const herr = (tl, P, t, que) => HERR.forEach((h) => tl.set(q(P, "t_" + h), { opacity: h === que ? 1 : 0 }, t));
+  const reposo = (tl, P, t) => {
+    arm(tl, P, "L", 0, t, 0.3); arm(tl, P, "R", 0, t + 0.04, 0.3);
+    tl.to(q(P, "tilt"), { rotation: 0, svgOrigin: O.feet, duration: 0.3, ease: "power2.inOut" }, t);
+    squash(tl, P, t, 1, 1, 0.3); brows(tl, P, t, 0);
+  };
+  const F = {
+    empujar(tl, P, t, o) {
+      const d = o && o.dir === "izquierda" ? -1 : 1, dur = (o && o.dur) || 1.4, n = Math.max(1, Math.round(dur / 0.24));
+      tl.to(q(P, "tilt"), { rotation: 12 * d, svgOrigin: O.feet, duration: 0.2, ease: "power2.out" }, t);
+      if (d > 0) { arm(tl, P, "R", -88, t, 0.2, "power3.out"); arm(tl, P, "L", -72, t, 0.2, "power3.out"); }
+      else { arm(tl, P, "L", 88, t, 0.2, "power3.out"); arm(tl, P, "R", 72, t, 0.2, "power3.out"); }
+      squash(tl, P, t, 0.95, 1.04, 0.2); brows(tl, P, t, 4, -14, 14);
+      tl.to(q(P, "bob"), { x: 9 * d, duration: 0.12, yoyo: true, repeat: 2 * n - 1, ease: "sine.inOut" }, t + 0.2);
+      reposo(tl, P, t + dur);
+    },
+    sostener(tl, P, t, o) {
+      const dur = (o && o.dur) || 1.6, n = Math.max(1, Math.round(dur / 0.16));
+      arm(tl, P, "L", 160, t, 0.22, "power3.out"); arm(tl, P, "R", -160, t, 0.22, "power3.out");
+      squash(tl, P, t + 0.15, 0.9, 1.07, 0.2); brows(tl, P, t, 3, -14, 14);
+      tl.to(q(P, "tilt"), { rotation: 2.5, svgOrigin: O.feet, duration: 0.08, yoyo: true, repeat: 2 * n - 1, ease: "sine.inOut" }, t + 0.3);
+      reposo(tl, P, t + dur);
+    },
+    cargar(tl, P, t, o) { F.sostener(tl, P, t, o); },
+    pintar(tl, P, t, o) {
+      const dur = (o && o.dur) || 1.6, n = Math.max(1, Math.round(dur / 0.32));
+      herr(tl, P, t, "brocha");
+      tl.fromTo(q(P, "armR"), { rotation: -70 }, { rotation: -150, svgOrigin: O.armR, duration: 0.16, yoyo: true, repeat: 2 * n - 1, ease: "sine.inOut", immediateRender: false }, t);
+      tl.to(q(P, "tilt"), { rotation: 4, svgOrigin: O.feet, duration: 0.3 }, t);
+      reposo(tl, P, t + dur); herr(tl, P, t + dur + 0.3, (o && o.queda) ? "brocha" : "");
+    },
+    martillar(tl, P, t, o) {
+      const dur = (o && o.dur) || 1.5, n = Math.max(1, Math.round(dur / 0.36)), h = (o && o.herr) || "martillo";
+      herr(tl, P, t, h);
+      for (let i = 0; i < n; i++) {
+        const tt = t + i * 0.36;
+        tl.to(q(P, "armR"), { rotation: -165, svgOrigin: O.armR, duration: 0.16, ease: "power2.out" }, tt);
+        tl.to(q(P, "armR"), { rotation: -55, svgOrigin: O.armR, duration: 0.1, ease: "power3.in" }, tt + 0.18);
+        squash(tl, P, tt + 0.28, 0.95, 1.03, 0.06); squash(tl, P, tt + 0.34, 1, 1, 0.1);
+      }
+      brows(tl, P, t, 4, -10, 10);
+      reposo(tl, P, t + n * 0.36 + 0.05); herr(tl, P, t + n * 0.36 + 0.4, "");
+    },
+    raspar(tl, P, t, o) { F.martillar(tl, P, t, Object.assign({ herr: "espatula" }, o || {})); },
+    palear(tl, P, t, o) {
+      const dur = (o && o.dur) || 1.6, n = Math.max(1, Math.round(dur / 0.5));
+      herr(tl, P, t, "pala");
+      tl.to(q(P, "tilt"), { rotation: 10, svgOrigin: O.feet, duration: 0.25, ease: "power2.out" }, t);
+      for (let i = 0; i < n; i++) {
+        const tt = t + i * 0.5;
+        tl.to(q(P, "armR"), { rotation: -20, svgOrigin: O.armR, duration: 0.18, ease: "power2.in" }, tt);
+        tl.to(q(P, "armR"), { rotation: -120, svgOrigin: O.armR, duration: 0.24, ease: "power2.out" }, tt + 0.2);
+        squash(tl, P, tt + 0.15, 0.93, 1.04, 0.1); squash(tl, P, tt + 0.3, 1, 1, 0.15);
+      }
+      reposo(tl, P, t + n * 0.5); herr(tl, P, t + n * 0.5 + 0.35, "");
+    },
+    medir(tl, P, t, o) {
+      const dir = (o && o.dir) || "derecha", rot = { derecha: -92, arriba: -178, abajo: -8 }[dir] || -92, l = (o && o.largo) || 1;
+      herr(tl, P, t, "cinta");
+      arm(tl, P, "R", rot, t, 0.25, "back.out(1.6)");
+      tl.fromTo(q(P, "t_cinta_l"), { scaleY: 0 }, { scaleY: l, svgOrigin: "511 428", duration: 0.55, ease: "power2.out", immediateRender: false }, t + 0.25);
+      tl.to(q(P, "pupils"), { x: 12, y: -4, duration: 0.2 }, t);
+      const fin = t + ((o && o.dur) || 1.8);
+      tl.to(q(P, "t_cinta_l"), { scaleY: 0, svgOrigin: "511 428", duration: 0.2, ease: "power2.in" }, fin);
+      reposo(tl, P, fin + 0.15); herr(tl, P, fin + 0.45, "");
+    },
+    mojarse(tl, P, t, o) {
+      const dur = (o && o.dur) || 1.6, n = Math.max(1, Math.round(dur / 0.4));
+      tl.set(q(P, "gotas_b"), { opacity: 1 }, t);
+      tl.fromTo(q(P, "gotas_b"), { y: -60 }, { y: 70, duration: 0.4, ease: "none", repeat: n - 1, immediateRender: false }, t);
+      tl.set(q(P, "gotas_b"), { opacity: 0 }, t + n * 0.4);
+      brows(tl, P, t, -10, 12, -12); arm(tl, P, "L", 150, t, 0.25); arm(tl, P, "R", -150, t, 0.25);   // se tapa la cabeza
+      tl.to(q(P, "tilt"), { rotation: 3, svgOrigin: O.feet, duration: 0.05, yoyo: true, repeat: Math.round(dur / 0.1), ease: "none" }, t + 0.2);
+      reposo(tl, P, t + dur);
+    },
+    caerse(tl, P, t, o) {
+      const d = o && o.dir === "izquierda" ? -1 : 1;
+      brows(tl, P, t, -14, 12, -12);
+      tl.to(q(P, "tilt"), { rotation: 78 * d, svgOrigin: O.feet, duration: 0.32, ease: "power2.in" }, t);
+      squash(tl, P, t + 0.32, 0.9, 1.05, 0.08); squash(tl, P, t + 0.4, 1, 1, 0.2);
+      tl.to(q(P, "tilt"), { rotation: 0, svgOrigin: O.feet, duration: 0.45, ease: "back.out(1.6)" }, t + ((o && o.dur) || 1.0));
+    },
+    colocar(tl, P, t, o) {
+      arm(tl, P, "R", -48, t, 0.2); arm(tl, P, "L", 48, t, 0.2);
+      squash(tl, P, t + 0.1, 0.9, 1.06, 0.15); squash(tl, P, t + 0.3, 1, 1, 0.25, "back.out(2)");
+      reposo(tl, P, t + ((o && o.dur) || 0.9));
+    },
+  };
+  Object.assign(A, F);
   A.tache = A.sello;
   A.palomita = A.sello;
   return A;

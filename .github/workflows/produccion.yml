@@ -69,8 +69,12 @@ jobs:
           key: biblioteca-${{ hashFiles('biblioteca/*/manifest.json') }}
       - name: Audio de Mixkit (se descarga, no se redistribuye)
         run: python tools/mixkit.py biblioteca
+      - name: C1.1 guion + storyboard (antes de producir)
+        run: if jq -e .c11 "$EP/episode.json" >/dev/null; then python pipeline/c11.py "$EP"; fi
       - name: Voz
         run: python pipeline/voz.py "$EP"
+      - name: C1.1 con tiempos reales de voz (si falla, no se renderiza)
+        run: if jq -e .c11 "$EP/episode.json" >/dev/null; then python pipeline/c11.py "$EP" --voz; fi
       - name: Build
         run: python pipeline/build.py "$EP"
       - name: Portada
@@ -97,6 +101,9 @@ jobs:
       - name: Verificar
         if: inputs.render != 'no'
         run: ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of csv=p=0 "$EP/renders/${{ matrix.ep }}.mp4"
+      - name: QA C1.1 post-render (solo publica lo que pasa)
+        if: inputs.render != 'no'
+        run: if jq -e .c11 "$EP/episode.json" >/dev/null; then python pipeline/qa_c11.py "$EP" "$EP/renders/${{ matrix.ep }}.mp4"; fi
       - name: Empaquetar
         if: always()
         run: |

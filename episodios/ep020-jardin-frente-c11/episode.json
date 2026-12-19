@@ -1,0 +1,2397 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+6%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep020c11",
+ "slug": "jardin-frente-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu jardinera le está mojando la sala",
+ "tema": "¿Cómo diseñar un jardín pequeño al frente de tu casa? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡CADA LLUVIA",
+   "SUBE MÁS!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "JARDINERA SIN HUMEDAD",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/E20_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "barda_fondo",
+    "barda_fondo",
+    "jardinera_j",
+    "tierra_j",
+    "plantas_j",
+    "humedad",
+    "salitre",
+    "capilar",
+    "ruta_agua"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    223.3,
+    805.0,
+    4.0
+   ],
+   "desnivel": 0.15,
+   "puerta": false,
+   "rotulo": false,
+   "rotulos": false
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Humedad por capilaridad: el agua del suelo sube por muros de block o tabique en contacto con tierra húmeda (fenómeno conocido).",
+  "Jardineras: impermeabilizar el muro en contacto, capa de grava y dren de salida; 30–45 cm de tierra para arbustos y pastos (guía común) [VERIFICAR según especie].",
+  "La jardinera va dentro del predio; la banqueta no se modifica (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "jardín",
+  "jardinera",
+  "humedad",
+  "salitre",
+  "barrera",
+  "dren",
+  "grava",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu jardinera le está mojando la sala",
+  "titulo_tt": "Cada lluvia sube la mancha: es la jardinera",
+  "titulo_fb": "La tierra pegada al muro te mancha la sala",
+  "descripcion": "Barrera en el muro, grava con tubo de dren abajo y 40 cm de tierra con plantas de poca agua. Así cada lluvia sale por el tubo y no por tu sala.\n¿Qué vas a plantar?",
+  "comentario_fijado": "Antes de llenar la jardinera: impermeabiliza la cara del muro, pon grava con un tubo de dren hacia afuera y unos 40 cm de tierra. Riega poco y con plantas de poca agua. La jardinera va dentro de tu terreno, no en la banqueta. ¿Qué vas a plantar? 👇",
+  "hashtags": [
+   "#jardin",
+   "#jardinera",
+   "#humedad",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "Cada vez que llueve, esta mancha sube un poco más por tu muro.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "lluvia"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "t:0.0",
+      "como": "sube",
+      "dur": 2.6
+     },
+     {
+      "que": "nube",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "salitre",
+      "en": "palabra:más",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     270.0,
+     813.3,
+     3.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       223.3,
+       827.7,
+       4.4
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cada",
+     "hacer": "mojarse",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro con una mancha chica y lluvia cayendo",
+    "evento": "la mancha sube por el muro mientras llueve",
+    "estado_despues": "mancha alta y oscura",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "zoom_in",
+    "asset_id": "acc_esquina_lluvia",
+    "overlay": "¡SE MOJA EL MURO!",
+    "sfx": "lluvia + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     116.7,
+     683.3,
+     423.3,
+     976.7
+    ],
+    "primitiva": "lluvia_y_escurrimiento",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "gancho_texto": [
+    "¡SE MOJA",
+    "EL MURO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es la lluvia. Es la tierra que pegaste contra el muro.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "salitre"
+    ],
+    "anim": [
+     {
+      "que": "ruta_agua",
+      "en": "palabra:tierra",
+      "como": "dibuja",
+      "dur": 1.6
+     },
+     {
+      "que": "agua_j",
+      "en": "palabra:pegaste",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     156.7,
+     840.0,
+     5.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "NO ES LA LLUVIA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:lluvia",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:No",
+     "hacer": "palear",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "tierra pegada al muro, el agua no se ve",
+    "evento": "rayos X: el agua viaja de la tierra al muro",
+    "estado_despues": "se ve el camino del agua hacia la casa",
+    "presion": "lluvia",
+    "blocky_accion": "palear",
+    "camara": "corte_detalle",
+    "asset_id": "acc_muro_xray",
+    "overlay": "NO ES LA LLUVIA",
+    "sfx": "pala + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     50.0,
+     710.0,
+     270.0,
+     976.7
+    ],
+    "primitiva": "rayos_x_recorrido",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     226.0,
+     863.3
+    ],
+    "alto_pct": 22
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "La tierra se queda mojada días, y el block se la chupa.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "salitre",
+     "agua_j"
+    ],
+    "anim": [
+     {
+      "que": "capilar",
+      "en": "palabra:días",
+      "como": "sube",
+      "dur": 2.0
+     },
+     {
+      "que": "humedad",
+      "en": "palabra:chupa",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     156.7,
+     840.0,
+     5.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SE LA CHUPA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:chupa",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:La",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 1.1,
+     "dur": 2.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "el muro por dentro está seco arriba",
+    "evento": "el agua sube dentro del block como esponja",
+    "estado_despues": "el muro mojado por dentro hasta la ventana",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "acc_muro_capilar",
+    "overlay": "SE LA CHUPA",
+    "sfx": "zip + swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     50.0,
+     710.0,
+     270.0,
+     976.7
+    ],
+    "primitiva": "rayos_x_recorrido",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     226.0,
+     863.3
+    ],
+    "alto_pct": 22
+   },
+   "sfx": [
+    {
+     "id": "swell-short",
+     "en": "palabra:días",
+     "vol": 0.25
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Del otro lado, en tu sala, la pintura se infla y se cae.",
+   "props": {
+    "estado": [
+     "humedad",
+     "salitre"
+    ],
+    "anim": [
+     {
+      "que": "mancha_sala",
+      "en": "palabra:sala",
+      "como": "sube",
+      "dur": 1.0
+     },
+     {
+      "que": "infla",
+      "en": "palabra:infla",
+      "como": "aparece"
+     },
+     {
+      "que": "escamas",
+      "en": "palabra:cae",
+      "como": "desprende",
+      "caida": 200
+     }
+    ],
+    "vista": [
+     16.7,
+     786.5,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:infla",
+     "hacer": "raspar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared de la sala pintada",
+    "evento": "la pintura se infla y las escamas caen",
+    "estado_despues": "pared descarapelada con mancha",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "corte_detalle",
+    "asset_id": "acc_sala_infla",
+    "overlay": "¡SE CAE LA PINTURA!",
+    "sfx": "espátula + vidrio",
+    "payoff_parcial": true,
+    "sujeto": [
+     -150.0,
+     656.7,
+     170.0,
+     910.0
+    ],
+    "masas": [
+     [
+      -123.3,
+      750.0,
+      123.3,
+      910.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     70.0,
+     910.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Pintas encima, y con la siguiente lluvia la mancha regresa.",
+   "props": {
+    "estado": [
+     "humedad",
+     "salitre",
+     "mancha_sala"
+    ],
+    "anim": [
+     {
+      "que": "repinte",
+      "en": "palabra:Pintas",
+      "como": "aparece"
+     },
+     {
+      "que": "repinte",
+      "en": "palabra:regresa",
+      "como": "oculta"
+     },
+     {
+      "que": "mancha_sala",
+      "en": "palabra:regresa",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     16.7,
+     786.5,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "¡REGRESA!",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:regresa",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false,
+    "lapso": {
+     "en": "palabra:siguiente",
+     "pasos": [
+      "1 LLUVIA",
+      "3 LLUVIAS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pintas",
+     "hacer": "pintar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared manchada",
+    "evento": "repintas y en la siguiente lluvia la mancha vuelve a salir",
+    "estado_despues": "la mancha regresó sobre la pintura nueva",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "acc_sala_repinte",
+    "overlay": "¡REGRESA!",
+    "sfx": "brocha + tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     -150.0,
+     656.7,
+     170.0,
+     910.0
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      -123.3,
+      750.0,
+      123.3,
+      910.0
+     ],
+     [
+      -130.0,
+      736.7,
+      130.0,
+      910.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     70.0,
+     910.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "La salida no es pintar: es que el agua no toque tu muro.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "tierra_j",
+     "plantas_j",
+     "humedad",
+     "agua_j"
+    ],
+    "anim": [
+     {
+      "que": "tierra_j",
+      "en": "palabra:agua",
+      "como": "baja",
+      "dur": 0.9
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:agua",
+      "como": "oculta"
+     },
+     {
+      "que": "agua_j",
+      "en": "palabra:toque",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     270.0,
+     813.3,
+     3.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:toque",
+      "vista": [
+       270.0,
+       798.8,
+       3.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "QUE NO LO TOQUE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:toque",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:salida",
+     "hacer": "palear",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tierra pegada al muro",
+    "evento": "Blocky saca la tierra y el muro queda libre",
+    "estado_despues": "jardinera vacía, el muro deja de recibir agua",
+    "presion": "lluvia",
+    "blocky_accion": "palear",
+    "camara": "zoom_out",
+    "asset_id": "acc_esquina_vacia",
+    "overlay": "QUE NO LO TOQUE",
+    "sfx": "pala x2 + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     116.7,
+     683.3,
+     423.3,
+     976.7
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Antes de rellenar, una barrera: impermeabilizas la cara del muro.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "humedad"
+    ],
+    "anim": [
+     {
+      "que": "impermeable",
+      "en": "palabra:barrera",
+      "como": "sube",
+      "dur": 1.4
+     },
+     {
+      "que": "humedad",
+      "en": "palabra:impermeabilizas",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:barrera",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "muro desnudo junto a la jardinera vacía",
+    "evento": "Blocky pinta la membrana impermeable en el muro",
+    "estado_despues": "muro forrado con barrera negra",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "acc_jar_barrera",
+    "overlay": "LA BARRERA",
+    "sfx": "brocha",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Llueve otra vez: el agua choca con la barrera y no entra.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "impermeable",
+     "tierra_j"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "palabra:Llueve",
+      "como": "aparece"
+     },
+     {
+      "que": "agua_j",
+      "en": "palabra:agua",
+      "como": "aparece"
+     },
+     {
+      "que": "rebota",
+      "en": "palabra:choca",
+      "como": "aparece"
+     },
+     {
+      "que": "capilar",
+      "en": "palabra:entra",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     156.7,
+     840.0,
+     5.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:choca",
+     "hacer": "empujar",
+     "dir": "izquierda",
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:entra",
+     "hacer": "palomita",
+     "x": 330,
+     "y": 760
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera con barrera bajo la lluvia",
+    "evento": "el agua choca con la membrana y rebota",
+    "estado_despues": "el muro sigue seco por dentro",
+    "presion": "lluvia",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "acc_muro_rebota",
+    "overlay": "YA NO ENTRA",
+    "sfx": "lluvia + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     50.0,
+     710.0,
+     270.0,
+     976.7
+    ],
+    "primitiva": "lluvia_y_escurrimiento",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     226.0,
+     863.3
+    ],
+    "alto_pct": 22
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Llueve",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:Llueve",
+     "vol": 0.18
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Pero el agua se queda ahí abajo, encharcada, sin salida.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "impermeable",
+     "tierra_j"
+    ],
+    "anim": [
+     {
+      "que": "charco_j",
+      "en": "palabra:abajo",
+      "como": "sube",
+      "dur": 1.2
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:encharcada",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:encharcada",
+      "vista": [
+       250.0,
+       862.7,
+       5.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "SIN SALIDA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:salida",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:agua",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "tierra húmeda",
+    "evento": "el agua se junta al fondo de la jardinera",
+    "estado_despues": "charco en el fondo, sin salida",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "acc_jar_charco",
+    "overlay": "SIN SALIDA",
+    "sfx": "swell + error",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Por eso abajo va una cama de grava y un tubo de dren.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "impermeable",
+     "charco_j"
+    ],
+    "anim": [
+     {
+      "que": "charco_j",
+      "en": "palabra:abajo",
+      "como": "baja",
+      "dur": 0.6
+     },
+     {
+      "que": "grava_j",
+      "en": "palabra:grava",
+      "como": "aparece"
+     },
+     {
+      "que": "dren",
+      "en": "palabra:dren",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:grava",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:dren",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "fondo de la jardinera vacío",
+    "evento": "Blocky coloca la grava y el tubo de dren",
+    "estado_despues": "grava y dren en el fondo",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "acc_jar_grava",
+    "overlay": "GRAVA + DREN",
+    "sfx": "piedras + madera",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Llueve fuerte: el agua cruza la grava y sale por el tubo.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "impermeable",
+     "grava_j",
+     "dren",
+     "tierra_j"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "palabra:Llueve",
+      "como": "aparece"
+     },
+     {
+      "que": "ruta_dren",
+      "en": "palabra:cruza",
+      "como": "dibuja",
+      "dur": 1.4
+     },
+     {
+      "que": "gotea",
+      "en": "palabra:sale",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:cruza",
+     "hacer": "sostener",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:tubo",
+     "hacer": "palomita",
+     "x": 880,
+     "y": 1060
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera completa bajo la lluvia",
+    "evento": "el agua baja, cruza la grava y sale por el tubo",
+    "estado_despues": "la jardinera escurre por el dren",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "acc_jar_drena",
+    "overlay": "¡SALE EL AGUA!",
+    "sfx": "lluvia + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "primitiva": "lluvia_y_escurrimiento",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Llueve",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:Llueve",
+     "vol": 0.18
+    }
+   ],
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Encima va la tierra, con plantas que piden poca agua.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "impermeable",
+     "grava_j",
+     "dren"
+    ],
+    "anim": [
+     {
+      "que": "tierra_j",
+      "en": "palabra:tierra",
+      "como": "sube",
+      "dur": 0.9
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:plantas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "palear",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera con grava",
+    "evento": "Blocky echa la tierra y aparecen las plantas",
+    "estado_despues": "jardinera llena y con plantas",
+    "presion": "lluvia",
+    "blocky_accion": "palear",
+    "camara": "fijo",
+    "asset_id": "acc_jar_tierra",
+    "overlay": "POCA AGUA",
+    "sfx": "pala + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "¿Cuánta tierra le pones? Cuarenta centímetros bastan para las raíces.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "impermeable",
+     "jardinera_j",
+     "grava_j",
+     "dren",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "cota_j",
+      "en": "palabra:Cuarenta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     296.7,
+     846.7,
+     4.8
+    ],
+    "camara": [
+     {
+      "en": "palabra:bastan",
+      "vista": [
+       296.7,
+       859.6,
+       5.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "40 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:Cuarenta",
+      "color": "#facc15",
+      "tam": 130
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.55,
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera llena sin medidas",
+    "evento": "Blocky mide la tierra y se dibuja la cota de 40 cm",
+    "estado_despues": "cota de 40 cm visible",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "acc_jar_cota",
+    "overlay": "40 CM",
+    "sfx": "zip + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     170.0,
+     776.7,
+     396.7,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     236.7,
+     863.3
+    ],
+    "alto_pct": 22
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Más diez de grava abajo: medio metro de jardinera, nada más.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "impermeable",
+     "jardinera_j",
+     "grava_j",
+     "dren",
+     "tierra_j",
+     "plantas_j",
+     "cota_j"
+    ],
+    "anim": [
+     {
+      "que": "grava_j",
+      "en": "palabra:grava",
+      "como": "late"
+     },
+     {
+      "que": "jardinera_j",
+      "en": "palabra:metro",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     296.7,
+     859.6,
+     5.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:metro",
+      "vista": [
+       276.7,
+       827.7,
+       4.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "+10 DE GRAVA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:diez",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:grava",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "cota de la tierra",
+    "evento": "la grava se marca y la jardinera completa queda medida",
+    "estado_despues": "medida total: medio metro",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "acc_jar_cota",
+    "overlay": "+10 DE GRAVA",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     170.0,
+     776.7,
+     396.7,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     236.7,
+     863.3
+    ],
+    "alto_pct": 22
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Pasan meses de lluvias, y la pared de tu sala sigue seca.",
+   "props": {
+    "estado": [
+     "humedad"
+    ],
+    "anim": [
+     {
+      "que": "humedad",
+      "en": "palabra:Pasan",
+      "como": "oculta"
+     },
+     {
+      "que": "seco",
+      "en": "palabra:seca",
+      "como": "aparece"
+     },
+     {
+      "que": "lluvia",
+      "en": "palabra:lluvias",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     16.7,
+     786.5,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES",
+      "1 AÑO"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "pintar",
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:seca",
+     "hacer": "palomita",
+     "x": 360,
+     "y": 760
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared de la sala recién pintada",
+    "evento": "pasan meses de lluvias y la pared no se mancha",
+    "estado_despues": "pared seca y limpia",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "acc_sala_seca",
+    "overlay": "SIGUE SECA",
+    "sfx": "tick + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     -150.0,
+     656.7,
+     170.0,
+     910.0
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     70.0,
+     910.0
+    ],
+    "alto_pct": 24
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una jardinera con su salida de agua lista.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E20_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:salida",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.8,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "plano del dibujo",
+    "evento": "corte a la foto real de una jardinera bien drenada",
+    "estado_despues": "se ve la jardinera real",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_E20_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": false,
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si la llenas directo contra el muro desnudo...",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j"
+    ],
+    "anim": [
+     {
+      "que": "tierra_j",
+      "en": "palabra:Pero",
+      "como": "sube",
+      "dur": 1.4
+     },
+     {
+      "que": "humedad",
+      "en": "palabra:desnudo",
+      "como": "sube",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     270.0,
+     813.3,
+     3.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       210.0,
+       832.2,
+       4.6
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:llenas",
+     "hacer": "palear",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "jardinera vacía junto al muro desnudo",
+    "evento": "Blocky la llena directo y la humedad empieza a subir",
+    "estado_despues": "tierra pegada al muro otra vez",
+    "presion": "costo",
+    "blocky_accion": "palear",
+    "camara": "zoom_in",
+    "asset_id": "acc_esquina_mal",
+    "overlay": "PERO SI…",
+    "sfx": "pala + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     116.7,
+     683.3,
+     423.3,
+     976.7
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: picas todo el aplanado de la sala.",
+   "props": {
+    "estado": [
+     "humedad",
+     "salitre",
+     "mancha_sala"
+    ],
+    "anim": [
+     {
+      "que": "aplanado",
+      "en": "palabra:picas",
+      "como": "desprende",
+      "caida": 300
+     },
+     {
+      "que": "picado",
+      "en": "palabra:aplanado",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     16.7,
+     786.5,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:picas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared de la sala manchada",
+    "evento": "Blocky pica el aplanado y los pedazos caen",
+    "estado_despues": "pared picada hasta el block",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "acc_sala_picada",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + martillo + vidrio",
+    "payoff_parcial": false,
+    "sujeto": [
+     -150.0,
+     656.7,
+     170.0,
+     910.0
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      -123.3,
+      750.0,
+      123.3,
+      910.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     70.0,
+     910.0
+    ],
+    "alto_pct": 24
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Vacías la jardinera, impermeabilizas y la vuelves a llenar.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "jardinera_j",
+     "tierra_j",
+     "humedad"
+    ],
+    "anim": [
+     {
+      "que": "tierra_j",
+      "en": "palabra:Vacías",
+      "como": "baja",
+      "dur": 0.7
+     },
+     {
+      "que": "impermeable",
+      "en": "palabra:impermeabilizas",
+      "como": "sube",
+      "dur": 0.8
+     },
+     {
+      "que": "tierra_j",
+      "en": "palabra:llenar",
+      "como": "sube",
+      "dur": 0.7
+     }
+    ],
+    "vista": [
+     276.7,
+     827.7,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "DOS VECES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:vuelves",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Vacías",
+     "hacer": "palear",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "jardinera llena sin barrera",
+    "evento": "se vacía, se impermeabiliza y se vuelve a llenar",
+    "estado_despues": "la obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "palear",
+    "camara": "fijo",
+    "asset_id": "acc_jar_rehacer",
+    "overlay": "DOS VECES",
+    "sfx": "pala x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     156.7,
+     763.3,
+     403.3,
+     963.3
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Y pagas aplanado y pintura dos veces.",
+   "props": {
+    "estado": [
+     "picado",
+     "mancha_sala"
+    ],
+    "anim": [
+     {
+      "que": "picado",
+      "en": "palabra:aplanado",
+      "como": "oculta"
+     },
+     {
+      "que": "repinte",
+      "en": "palabra:pintura",
+      "como": "aparece"
+     },
+     {
+      "que": "seco",
+      "en": "palabra:veces",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     16.7,
+     786.5,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "pintar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared picada",
+    "evento": "se reaplana y se repinta: el costo crece",
+    "estado_despues": "pared nueva… pagada dos veces",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "acc_sala_cuenta",
+    "overlay": "$$$",
+    "sfx": "kaching + brocha",
+    "payoff_parcial": false,
+    "sujeto": [
+     -150.0,
+     656.7,
+     170.0,
+     910.0
+    ],
+    "masas": [
+     [
+      -123.3,
+      750.0,
+      123.3,
+      910.0
+     ],
+     [
+      -130.0,
+      736.7,
+      130.0,
+      910.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     70.0,
+     910.0
+    ],
+    "alto_pct": 24
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.35
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:pintura",
+     "vol": 0.3
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: jardín al frente y el muro seco.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E20_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/E20_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:seco",
+     "hacer": "palomita",
+     "x": 540,
+     "y": 700
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "jardín terminado y muro seco",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_E20_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.08
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de plantar y mándaselo a quien tiene jardinera. ¿Qué plantarías?",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "impermeable",
+     "jardinera_j",
+     "grava_j",
+     "dren",
+     "tierra_j",
+     "plantas_j"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "rebota",
+      "en": "palabra:Guárdalo",
+      "como": "aparece"
+     },
+     {
+      "que": "plantas_j",
+      "en": "palabra:jardinera",
+      "como": "late"
+     },
+     {
+      "que": "rebota",
+      "en": "palabra:plantarías",
+      "como": "late"
+     }
+    ],
+    "vista": [
+     270.0,
+     813.3,
+     3.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "mojarse",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120,
+     "hasta": "palabra:Qué"
+    },
+    {
+     "en": "palabra:Qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿QUÉ VAS A PLANTAR?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio, ahora con barrera y dren",
+    "evento": "llueve y el muro ya no se moja",
+    "estado_despues": "muro seco bajo la lluvia (bucle)",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "acc_esquina_bucle",
+    "overlay": "¿QUÉ VAS A PLANTAR?",
+    "sfx": "lluvia + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     116.7,
+     683.3,
+     423.3,
+     976.7
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      170.0,
+      850.0,
+      348.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ],
+     [
+      170.0,
+      770.0,
+      336.7,
+      863.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     363.3,
+     930.0
+    ],
+    "alto_pct": 23
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.18
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "jardín pequeño al frente: jardinera junto al muro de la casa",
+  "problema": "cada lluvia, la pared de la sala se mancha y se descarapela",
+  "culpable": "no es la lluvia: es la tierra húmeda pegada al muro",
+  "regla": "el agua de la jardinera necesita salida; el muro, una barrera",
+  "numero": "40 cm de tierra (+10 cm de grava)",
+  "error": "llenar directo contra el muro: picar el aplanado, vaciar, impermeabilizar y repintar: la obra dos veces",
+  "identidad": "quien quiere un jardín pequeño al frente de su casa",
+  "cta": "guárdalo antes de plantar · mándaselo a quien tiene jardinera · ¿qué vas a plantar?",
+  "primer_frame": "lluvia cayendo y la mancha subiendo por el muro mientras Blocky se moja junto a la jardinera"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "lluvia",
+  "primitivas": [
+   "lluvia_y_escurrimiento",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "caida_y_rotura",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el agua de la jardinera necesita salida; el muro, una barrera",
+  "numero": "40 cm de tierra",
+  "numero_secundario": "10 cm de grava",
+  "pasos": [
+   "barrera impermeable en la cara del muro",
+   "grava y tubo de dren abajo",
+   "tierra y plantas de poca agua"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
