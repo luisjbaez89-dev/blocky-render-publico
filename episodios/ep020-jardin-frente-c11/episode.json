@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+6%",
+  "velocidad": "+0%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -2046,7 +2046,7 @@
   {
    "beat": "error",
    "mundo": "acceso2d",
-   "texto": "Y pagas aplanado y pintura dos veces.",
+   "texto": "Y pagas aplanado y pintura, todo dos veces.",
    "props": {
     "estado": [
      "picado",

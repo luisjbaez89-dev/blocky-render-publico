@@ -482,7 +482,7 @@
   {
    "beat": "causa",
    "mundo": "acceso2d",
-   "texto": "Arriba cargan muros, tinaco y muebles. Toneladas que nunca esperó.",
+   "texto": "Arriba cargan muros, tinaco y muebles: toneladas.",
    "props": {
     "estado": [
      "muro_fondo",
@@ -500,12 +500,12 @@
      },
      {
       "que": "columna",
-      "en": "palabra:Toneladas",
+      "en": "palabra:muebles",
       "como": "sacude"
      },
      {
       "que": "zap_chica",
-      "en": "palabra:esperó",
+      "en": "palabra:toneladas",
       "como": "hunde",
       "dy": 16
      }
@@ -515,7 +515,16 @@
      705.0,
      2.0
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:tinaco",
+      "vista": [
+       556.7,
+       734.3,
+       2.3
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000,
     "desnivel": 0.15,
@@ -528,7 +537,7 @@
    },
    "acciones": [
     {
-     "en": "palabra:Toneladas",
+     "en": "palabra:toneladas",
      "hacer": "caerse",
      "dur": 1.0
     }
