@@ -104,7 +104,7 @@ def main():
         F.append(f"6 · primer y último cuadro sin cambio de estado (dif {dm:.1f})")
     # 7 · cielo/calle vacío: píxeles de cielo por escena (prom.)
     r, g_, b = fr[..., 0], fr[..., 1], fr[..., 2]
-    cielo = ((b > r + 35) & (b >= g_ - 5) & (b > 150)).mean(axis=(1, 2))
+    cielo = ((b > r + 35) & (b >= g_ - 5) & (b > 150) & (g_ > 140)).mean(axis=(1, 2))   # g > 140: el azul profundo (puertas) no es cielo
     for e in info["escenas"]:
         a, z = int(e["t0"] * FPS), int((e["t0"] + e["dur"]) * FPS)
         if z > a and cielo[a:z].mean() > 0.25:

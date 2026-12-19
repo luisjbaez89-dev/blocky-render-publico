@@ -15,7 +15,7 @@ FUENTE = "Montserrat, sans-serif"
 OPCIONALES = ["lluvia", "chorro", "salpica", "agua_piso", "entra", "coladera", "pend_losa", "bajante", "flujo", "flujo2", "registro",
               "tubo", "salida", "chorro_calle", "piso_pend", "cota", "hojas", "tapon", "agua_losa", "grietas", "piezas", "dinero",
               "tache", "palomita"]
-FLUYEN = {"lluvia": (0.32, 0, 140), "chorro": (0.5, 0, -64), "flujo": (0.6, 0, -64), "flujo2": (0.6, 0, -64), "chorro_calle": (0.5, 0, -64)}
+FLUYEN = {"lluvia_f": (0.32, 0, 140), "lluvia": (0.32, 0, 140), "chorro": (0.5, 0, -64), "flujo": (0.6, 0, -64), "flujo2": (0.6, 0, -64), "chorro_calle": (0.5, 0, -64)}
 
 
 def _rand(n, semilla):
@@ -198,7 +198,7 @@ def cochera2d_js(P, props, t_de, dur):
     def fluir(e, t0):
         per, a, b = FLUYEN[e]
         n = max(1, int((dur - t0) / per))
-        prop = "y" if e == "lluvia" else "strokeDashoffset"
+        prop = "y" if e in ("lluvia", "lluvia_f") else "strokeDashoffset"
         js.append(f'tl.fromTo({q(e)}, {{ {prop}: {a} }}, {{ {prop}: {b}, duration: {per}, ease: "none", repeat: {n}, immediateRender: false }}, {t0:.3f});')
 
     for e in FLUYEN:
@@ -216,6 +216,12 @@ def cochera2d_js(P, props, t_de, dur):
             sfx.append(("pop-1", 0.22, t))
             if e in FLUYEN:
                 fluir(e, t)
+        elif como == "brota":                                 # aparece sin moverse ni escalar (manchas, óxido, lluvia)
+            js.append(f'tl.fromTo({q(e)}, {{ opacity: 0 }}, {{ opacity: 1, duration: {a.get("dur", 0.5)}, ease: "power1.out", immediateRender: false }}, {t:.3f});')
+            if e in FLUYEN:
+                fluir(e, t)
+            if a.get("sonido") is None:
+                sfx.append(("swell-short", 0.16, t))
         elif como == "oculta":
             js.append(f'tl.to({q(e)}, {{ opacity: 0, duration: 0.25 }}, {t:.3f});')
         elif como == "sube":                                  # agua que sube desde abajo
@@ -335,6 +341,8 @@ ESTILOS2D = {
     "mexicano":     {"muro": "#d9824b", "pretil": "#7c2d12", "puerta": "#78350f", "marco": "#422006", "porton": "#92400e", "acento": "celosia"},
     "mediterraneo": {"muro": "#fdfcf8", "pretil": "#e7e5e4", "puerta": "#1d4ed8", "marco": "#1e3a8a", "porton": "#1d4ed8", "acento": None, "zoclo": True},
     "piedra":       {"muro": "#d1d5db", "pretil": "#374151", "puerta": "#92400e", "marco": "#111827", "porton": "#4b5563", "acento": "piedra"},
+    "medit_sin":    {"muro": "#fdfcf8", "pretil": "#e7e5e4", "puerta": "#1d4ed8", "marco": "#1e3a8a", "porton": "#1d4ed8", "acento": None},
+    "piedra_sin":   {"muro": "#d1d5db", "pretil": "#374151", "puerta": "#92400e", "marco": "#111827", "porton": "#4b5563", "acento": None},
 }
 OPCIONALES += [f"est_{k}" for k in ESTILOS2D if k != "original"] + [
     "pintura_caida", "manchas", "cables", "proteccion", "colores", "mz_piedra", "mz_ladrillo", "mz_madera", "resane", "sellador",
@@ -343,7 +351,13 @@ OPCIONALES += [f"est_{k}" for k in ESTILOS2D if k != "original"] + [
     "v_plomo", "v_detalle", "v_agua", "grieta_v", "v_cargas", "v_cerr_puerta", "v_manchas",
     "cel_base", "cel_panel", "cel_castillos", "cel_dala", "cel_escalerilla", "cel_cota", "cel_mal", "cel_caida", "cel_viento",
     "escurre", "gotero_p", "aristas", "zoclo_n", "det_gotero", "cables_ok"]
-BARRIDO = [f"est_{k}" for k in ESTILOS2D if k != "original"] + ["sellador"]
+FACH_C11 = ["lluvia_f", "salpica_f", "lodo_base", "madera_gris", "astillas", "madera_sello", "rastreles", "madera_nueva",
+            "acero_n", "reja_n", "oxido", "primario", "esmalte_n", "salitre_l", "sello_l", "deslavado", "muestra_a", "muestra_b",
+            "muestra_a_sol", "repinte_t", "zoclo_m", "zoclo_pint", "picado_z", "base_lisa", "picado_p", "malla_p", "adhesivo_p",
+            "piedra_p", "piedra_cae", "huecos_p"]
+OPCIONALES += FACH_C11
+BARRIDO = [f"est_{k}" for k in ESTILOS2D if k != "original"] + ["sellador", "madera_sello", "madera_nueva", "sello_l", "deslavado", "repinte_t",
+                                                                  "zoclo_m", "zoclo_pint", "picado_z", "picado_p", "adhesivo_p", "piedra_p", "lodo_base", "madera_gris"]
 
 
 def _rect(x, y, w, h, fill, extra=""):
@@ -466,6 +480,7 @@ def fachada2d_svg(P, props):
     s.extend(_fach_ventana(P, props))
     s.extend(_fach_celosia(P, props))
     s.extend(_fach_remates(P, props))
+    s.extend(_fach_c11(P, props))
     # banqueta, calle y límite de propiedad
     s.append(f'<rect x="-1200" y="1000" width="3480" height="60" fill="#a3a8b0" stroke="{TINTA}" stroke-width="5"/>'
              f'<rect x="-1200" y="1060" width="3480" height="3000" fill="#3d4450"/>'
@@ -984,6 +999,95 @@ def _fach_remates(P, props):
     return s
 
 
+def _fach_c11(P, props):
+    """Fórmula C1.1, un estilo por video: lo que le pasa a cada estilo mal hecho (madera que se agrieta, acero que se oxida,
+    color que se deslava, salpicado en la base, piedra que se cae) y las piezas para hacerlo bien. Todo dentro del terreno:
+    sobre la fachada, nunca en la banqueta ni con los vecinos (RW-09)."""
+    q = lambda i: f'{P}{i}'
+    a0, a1 = ACENTO; v0, v1, z0, z1 = VENTANA; p0, p1, hp = PUERTA
+    xa, wa, ha = FX(a0), (a1 - a0) * FK, LOSA_H * FK                      # franja de acento (madera / ladrillo / piedra)
+    def clip(i, inner):                                                   # pieza que se «pinta» con barrido
+        return (f'<clipPath id="{P}c_{i}"><rect id="{P}cr_{i}" x="-600" y="-600" width="2400" height="2400"/></clipPath>'
+                f'<g id="{q(i)}" opacity="0" clip-path="url(#{P}c_{i})">{inner}</g>')
+    s = []
+    # comunes: lluvia sobre la fachada, salpicado desde el piso y lodo en la base
+    gotas = "".join(f'<path d="M{-200 + 97 * k},{150 + (k * 53) % 140} l-14,46" stroke="#e0f2fe" stroke-width="6" stroke-linecap="round" opacity=".85"/>'
+                    for k in range(16)) 
+    filas = "".join(f'<g transform="translate({(j % 2) * 48} {140 * j})">{gotas}</g>' for j in range(7))
+    s.append(f'<g id="{q("lluvia_f")}" opacity="0">{filas}<g transform="translate(0 -140)">{gotas}</g></g>')
+    s.append(f'<g id="{q("salpica_f")}" opacity="0">' + "".join(
+        f'<path d="M{FX(m):.0f},1000 q-18,-{40 + (k % 3) * 18} -34,-{70 + (k % 3) * 22}" stroke="#7c5a3a" stroke-width="5" fill="none" stroke-dasharray="6 10"/>'
+        f'<circle cx="{FX(m) - 30:.0f}" cy="{1000 - 72 - (k % 3) * 22:.0f}" r="7" fill="#7c5a3a"/>' for k, m in enumerate((0.15, 1.3, 1.9, 2.6, 3.3, 4.1, 4.9, 5.6))) + '</g>')
+    lodo = (f'<path d="M{FX(0):.0f},1000 V{FY(0.22):.0f} ' + " ".join(f'q{FK * 0.25:.0f},-{18 + (k % 2) * 20} {FK * 0.5:.0f},0' for k in range(12))
+            + f' V1000 Z" fill="#8a6a4a" opacity=".62"/>')
+    s.append(clip("lodo_base", lodo))
+    # MINIMALISTA · la franja de madera
+    gris = (f'{_rect(xa, FY(LOSA_H), wa, ha, "#9ca3af", "opacity=\".92\"")}' + "".join(
+        f'<path d="M{xa + 10 + 22 * (k % 3):.0f},{FY(2.5 - 0.42 * k):.0f} l8,40 l-6,34 l10,30" stroke="#4b5563" stroke-width="4" fill="none"/>' for k in range(6)))
+    s.append(clip("madera_gris", gris))
+    s.append(f'<g id="{q("astillas")}" opacity="0">' + "".join(
+        f'<g id="{q(f"astillas_{k}")}"><rect x="{xa + 8 + 20 * k:.0f}" y="{FY(1.9 - 0.5 * k):.0f}" width="16" height="70" fill="#a8a29e" stroke="{TINTA}" stroke-width="3"/></g>'
+        for k in range(3)) + '</g>')
+    brillo = (f'<rect x="{xa:.0f}" y="{FY(LOSA_H):.0f}" width="{wa:.0f}" height="{ha:.0f}" fill="#d08a45" opacity=".35"/>' + "".join(
+        f'<path d="M{xa + 6:.0f},{FY(2.4 - 0.55 * k):.0f} l{wa - 12:.0f},-38" stroke="#fff7ed" stroke-width="7" opacity=".8"/>' for k in range(5)))
+    s.append(clip("madera_sello", brillo))
+    s.append(f'<g id="{q("rastreles")}" opacity="0">' + "".join(
+        f'<rect x="{xa - 14:.0f}" y="{FY(2.4 - 0.6 * k):.0f}" width="{wa + 28:.0f}" height="16" fill="#57534e" stroke="{TINTA}" stroke-width="3"/>' for k in range(4))
+        + f'<path d="M{xa - 7:.0f},{FY(LOSA_H):.0f} V{FY(0.25):.0f}" stroke="#1f2937" stroke-width="6" stroke-dasharray="14 8"/></g>')
+    s.append(clip("madera_nueva", _rect(xa, FY(LOSA_H), wa, ha, f"url(#{P}madera)")))
+    # INDUSTRIAL · el acero negro y el ladrillo
+    tejaban = (f'<rect x="{FX(0.1):.0f}" y="{FY(2.42):.0f}" width="{1.35 * FK:.0f}" height="16" fill="{{c}}" stroke="{TINTA}" stroke-width="4"/>'
+               f'<path d="M{FX(1.42):.0f},{FY(2.42) + 4:.0f} L{FX(1.32):.0f},{FY(2.68):.0f} M{FX(0.12):.0f},{FY(2.42) + 4:.0f} L{FX(0.22):.0f},{FY(2.68):.0f}" stroke="{{c}}" stroke-width="7"/>')
+    barras = "".join(f'<path d="M{FX(v0) + 26 + 34 * j:.0f},{FY(z1) - 4:.0f}V{FY(z0) + 4:.0f}" stroke="{{c}}" stroke-width="9"/>' for j in range(int((v1 - v0) * FK / 34)))
+    s.append(f'<g id="{q("acero_n")}" opacity="0">{tejaban.format(c="#0b0f17")}</g>')
+    s.append(f'<g id="{q("reja_n")}" opacity="0">{barras.format(c="#0b0f17")}</g>')
+    s.append(f'<g id="{q("primario")}" opacity="0">{tejaban.format(c="#9a3412")}{barras.format(c="#9a3412")}</g>')
+    s.append(f'<g id="{q("esmalte_n")}" opacity="0">{tejaban.format(c="#111827")}{barras.format(c="#111827")}'
+             f'<path d="M{FX(0.2):.0f},{FY(2.42) + 5:.0f} h{1.1 * FK:.0f}" stroke="#94a3b8" stroke-width="3"/></g>')
+    ox = "".join(f'<path d="M{x:.0f},{y:.0f} q-6,{40 + 12 * k} 2,{90 + 20 * k} h14 q6,-{50 + 10 * k} -4,-{90 + 20 * k} Z" fill="#b45309" opacity=".65"/>'
+                 for k, (x, y) in enumerate([(FX(0.3), FY(2.38)), (FX(0.8), FY(2.38)), (FX(1.25), FY(2.38)), (FX(v0) + 30, FY(z0)), (FX(v0) + 130, FY(z0)), (FX(v1) - 40, FY(z0))]))
+    ox += "".join(f'<circle cx="{FX(0.25 + 0.28 * k):.0f}" cy="{FY(2.42) + 8:.0f}" r="7" fill="#c2410c"/>' for k in range(5))
+    s.append(f'<g id="{q("oxido")}" opacity="0">{ox}</g>')
+    s.append(f'<g id="{q("salitre_l")}" opacity="0">' + "".join(
+        f'<ellipse cx="{xa + 18 + 26 * (k % 2):.0f}" cy="{FY(0.25 + 0.28 * k):.0f}" rx="{24 + (k % 3) * 6}" ry="14" fill="#f8fafc" opacity=".85"/>' for k in range(5)) + '</g>')
+    s.append(clip("sello_l", f'<rect x="{xa:.0f}" y="{FY(LOSA_H):.0f}" width="{wa:.0f}" height="{ha:.0f}" fill="#7c2d12" opacity=".22"/>' + "".join(
+        f'<path d="M{xa + 6:.0f},{FY(2.3 - 0.6 * k):.0f} l{wa - 12:.0f},-30" stroke="#fff" stroke-width="5" opacity=".6"/>' for k in range(4))))
+    # MEXICANO · el color tierra que se deslava
+    manchas = "".join(f'<ellipse cx="{FX(m):.0f}" cy="{FY(h):.0f}" rx="{r * FK:.0f}" ry="{r * 0.7 * FK:.0f}" fill="#f2c4a2" opacity=".78"/>'
+                      for m, h, r in ((4.3, 2.3, 0.9), (5.4, 1.8, 0.7), (2.6, 2.45, 0.6), (0.7, 2.4, 0.55), (4.9, 0.9, 0.6), (1.4, 1.6, 0.4)))
+    s.append(clip("deslavado", manchas))
+    s.append(clip("repinte_t", _rect(FX(0), FY(LOSA_H), 6 * FK, LOSA_H * FK, "#c96f3b", 'opacity=".96"')))
+    mx = lambda x0, col, txt, i, extra="": (f'<g id="{q(i)}" opacity="0">{_rect(FX(x0), FY(0.8), 0.62 * FK, 0.62 * FK, col, extra)}'
+                                             f'{_rotulo(FX(x0 + 0.31), FY(0.43), txt, "#fff", 44)}</g>')
+    s.append(mx(1.58, "#b4532a", "A", "muestra_a"))
+    s.append(mx(2.3, "#a0522d", "B", "muestra_b"))
+    s.append(f'<g id="{q("muestra_a_sol")}" opacity="0"><rect x="{FX(1.58):.0f}" y="{FY(0.8):.0f}" width="{0.62 * FK:.0f}" height="{0.62 * FK:.0f}" '
+             f'fill="#f7d2b5" opacity=".75"/>{_rotulo(FX(1.89), FY(0.43), "A", "#fff", 44)}</g>')
+    # MEDITERRÁNEO · el zoclo que protege el blanco
+    s.append(clip("zoclo_m", _rect(FX(0), FY(0.3), 6 * FK, 0.3 * FK, f"url(#{P}piedra_clara)")))
+    s.append(clip("zoclo_pint", _rect(FX(0), FY(0.3), 6 * FK, 0.3 * FK, "#d6d3d1")))
+    s.append(clip("picado_z", _rect(FX(0), FY(0.3), 6 * FK, 0.3 * FK, "#b8b2a7") + "".join(
+        f'<circle cx="{FX(0.1 + 0.19 * k):.0f}" cy="{FY(0.08 + 0.07 * (k % 3)):.0f}" r="5" fill="#6b645a"/>' for k in range(31))))
+    # PIEDRA · base firme, malla, adhesivo, piedra, y la que se cae
+    s.append(f'<g id="{q("base_lisa")}" opacity="0">' + "".join(
+        f'<path d="M{xa + 4:.0f},{FY(2.5 - 0.5 * k):.0f} l{wa - 8:.0f},-44" stroke="#ffffff" stroke-width="8" opacity=".75"/>' for k in range(5)) + '</g>')
+    s.append(clip("picado_p", _rect(xa, FY(LOSA_H), wa, ha, "#a8a29e") + "".join(
+        f'<circle cx="{xa + 12 + 24 * (k % 3):.0f}" cy="{FY(2.6 - 0.12 * k):.0f}" r="5" fill="#57534e"/>' for k in range(22))))
+    rombos = "".join(f'<path d="M{xa:.0f},{FY(2.7 - 0.2 * k):.0f} l{wa:.0f},{0.2 * FK:.0f} M{xa + wa:.0f},{FY(2.7 - 0.2 * k):.0f} l-{wa:.0f},{0.2 * FK:.0f}" '
+                     f'stroke="#64748b" stroke-width="3"/>' for k in range(13))
+    anclas = "".join(f'<circle cx="{xa + wa / 2 + (k % 2 - 0.5) * wa * 0.5:.0f}" cy="{FY(2.5 - 0.4 * k):.0f}" r="9" fill="{AMAR}" stroke="{TINTA}" stroke-width="3"/>' for k in range(6))
+    s.append(f'<g id="{q("malla_p")}" opacity="0">{rombos}{anclas}</g>')
+    s.append(clip("adhesivo_p", _rect(xa, FY(LOSA_H), wa, ha, "#9ca3af") + "".join(
+        f'<path d="M{xa + 4:.0f},{FY(2.65 - 0.08 * k):.0f} h{wa - 8:.0f}" stroke="#6b7280" stroke-width="4"/>' for k in range(33))))
+    s.append(clip("piedra_p", _rect(xa, FY(LOSA_H), wa, ha, f"url(#{P}piedra)")))
+    s.append(f'<g id="{q("huecos_p")}" opacity="0">' + "".join(
+        f'<rect x="{xa + 6 + 18 * (k % 2):.0f}" y="{FY(1.9 - 0.55 * k):.0f}" width="44" height="40" fill="#e5e7eb" stroke="{TINTA}" stroke-width="3"/>' for k in range(3)) + '</g>')
+    s.append(f'<g id="{q("piedra_cae")}" opacity="0">' + "".join(
+        f'<g id="{q(f"piedra_cae_{k}")}"><rect x="{xa + 6 + 18 * (k % 2):.0f}" y="{FY(1.9 - 0.55 * k):.0f}" width="44" height="40" fill="url(#{P}piedra)" '
+        f'stroke="{TINTA}" stroke-width="3"/></g>' for k in range(3)) + '</g>')
+    return s
+
+
 MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg}
 
 
@@ -991,7 +1095,7 @@ MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": ac
 # Fórmula C1.1 (eventos): piezas que cambian de estado en el corte lateral y Blocky dentro de la escena.
 OPCIONALES += ["barda_fondo", "muro_fondo", "repinte", "charco_j", "concreto_cae", "tapas_espera", "nube", "capilar", "ruta_agua", "ruta_dren", "rebota", "infla", "escamas", "picado", "aplanado", "seco",
                "ruta_carga", "pesos", "desconcha", "chorrea_tierra", "mancha_sala", "alerta_col", "zap_grande_cota"]
-APOYADOS |= {"pesos", "cuarto", "cuarto_hecho"}   # C1.1: escalar elementos grandes desde el centro deja un corrimiento residual
+APOYADOS |= {"pesos", "cuarto", "cuarto_hecho", "rastreles", "acero_n", "reja_n", "malla_p", "muestra_a", "muestra_b", "macetas", "plantas"}   # C1.1: escalar elementos grandes desde el centro deja un corrimiento residual
 
 
 def _ruta(P, ident, pts, col, ancho=16):

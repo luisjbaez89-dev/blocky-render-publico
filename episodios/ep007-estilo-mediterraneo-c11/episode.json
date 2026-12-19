@@ -1,0 +1,1887 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+3%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep007d",
+ "slug": "estilo-mediterraneo-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu blanco mediterráneo tiene lodo hasta la rodilla",
+ "tema": "Estilo mediterráneo: el zoclo que protege el blanco · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡LODO EN",
+   "TU BLANCO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "ZOCLO DE PIEDRA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/ED_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "est_medit_sin",
+    "macetas",
+    "lodo_base",
+    "salpica_f",
+    "lluvia_f"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    406.7,
+    812.5,
+    3.2
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Zoclo: protege la base del muro del salpicado; altura de guía unos 30 cm (consistente con el episodio de remates) [VERIFICAR según sitio].",
+  "Piedra en exterior: base firme sin pintura, adhesivo para exterior y juntas selladas (práctica común) [VERIFICAR producto].",
+  "Serie basada en ep007 (5 estilos de moda). El zoclo va en la fachada, dentro del predio; la banqueta no se modifica (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "mediterráneo",
+  "fachada",
+  "zoclo",
+  "piedra",
+  "salpicado",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu blanco mediterráneo tiene lodo hasta la rodilla",
+  "titulo_tt": "La franja de lodo en tu fachada blanca: cómo se evita",
+  "titulo_fb": "Fachada blanca: abajo se protege con piedra",
+  "descripcion": "Quitas la pintura de la franja, pegas piedra con adhesivo para exterior (unos 30 cm) y sellas las juntas.\n¿Tu fachada ya tiene su franja de lodo?",
+  "comentario_fijado": "Mediterráneo = blanco, zoclo de piedra, puerta azul y macetas. El zoclo de unos 30 cm recibe el salpicado: base firme, adhesivo para exterior y juntas selladas. Pintarlo de gris no lo protege. ¿Ya tiene su franja de lodo? 👇",
+  "hashtags": [
+   "#fachadamediterranea",
+   "#fachada",
+   "#zoclo",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "Cada lluvia, el lodo salta de la banqueta y pinta tu blanco.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "salpica_f",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "lodo_base",
+      "en": "t:0.3",
+      "como": "barrido",
+      "dur": 1.8
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:pinta",
+      "vista": [
+       390.0,
+       881.8,
+       4.928
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cada",
+     "hacer": "mojarse",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base blanca limpia",
+    "evento": "la lluvia salpica lodo del piso sobre el blanco",
+    "estado_despues": "franja café en la base",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "zoom_in",
+    "asset_id": "med_lodo",
+    "overlay": "¡LODO EN TU BLANCO!",
+    "sfx": "lluvia + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento"
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡LODO EN",
+    "TU BLANCO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Una franja café, hasta la rodilla, en toda la fachada.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "salpica_f",
+      "en": "palabra:café",
+      "como": "brota"
+     },
+     {
+      "que": "lodo_base",
+      "en": "palabra:fachada",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     806.7,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:fachada",
+      "vista": [
+       390.0,
+       881.8,
+       4.4
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "HASTA LA RODILLA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:rodilla",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:rodilla",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.4,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "lodo en la base",
+    "evento": "se ve que la franja recorre toda la fachada",
+    "estado_despues": "franja medida hasta la rodilla",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "paneo",
+    "asset_id": "med_franja",
+    "overlay": "HASTA LA RODILLA",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     606.7,
+     683.3,
+     1006.7,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     731.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "No es suciedad tuya: es el agua que rebota del piso.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "palabra:agua",
+      "como": "brota"
+     },
+     {
+      "que": "salpica_f",
+      "en": "palabra:rebota",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "REBOTA DEL PISO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:rebota",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:agua",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base manchada",
+    "evento": "se ve la gota rebotar del piso a la pared",
+    "estado_despues": "culpable a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "corte_detalle",
+    "asset_id": "med_culpable",
+    "overlay": "REBOTA DEL PISO",
+    "sfx": "lluvia + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     40.0,
+     516.7,
+     306.7,
+     1000.0
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     281.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:agua",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:agua",
+     "vol": 0.18
+    }
+   ],
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "La lavas, y con la siguiente lluvia, otra vez.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "lodo_base",
+      "en": "palabra:lavas",
+      "como": "oculta"
+     },
+     {
+      "que": "lluvia_f",
+      "en": "palabra:siguiente",
+      "como": "brota"
+     },
+     {
+      "que": "lodo_base",
+      "en": "palabra:vez",
+      "como": "barrido",
+      "dur": 0.7
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:siguiente",
+     "pasos": [
+      "1 LLUVIA",
+      "2 LLUVIAS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:lavas",
+     "hacer": "raspar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base con lodo",
+    "evento": "se lava y en la siguiente lluvia vuelve",
+    "estado_despues": "otra vez lodo",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "med_lava",
+    "overlay": "¡OTRA VEZ!",
+    "sfx": "agua + tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:siguiente",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:siguiente",
+     "vol": 0.18
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Y la pintura de abajo empieza a soplarse y a caerse.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "pintura_caida",
+      "en": "palabra:soplarse",
+      "como": "brota"
+     },
+     {
+      "que": "lodo_base",
+      "en": "palabra:caerse",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     831.7,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pintura",
+     "hacer": "raspar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base manchada",
+    "evento": "la pintura de la base se sopla y se cae",
+    "estado_despues": "pintura descarapelada",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "med_sopla",
+    "overlay": "SE SOPLA",
+    "sfx": "espátula + vidrio",
+    "payoff_parcial": false,
+    "sujeto": [
+     656.7,
+     516.7,
+     1023.3,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     723.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Por eso tu mediterráneo se ve gris, aunque lo pintaste hace un mes.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base",
+     "pintura_caida"
+    ],
+    "anim": [
+     {
+      "que": "manchas",
+      "en": "palabra:gris",
+      "como": "brota"
+     },
+     {
+      "que": "macetas",
+      "en": "palabra:mes",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     415.0,
+     820.0,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:mes",
+      "vista": [
+       415.0,
+       820.0,
+       2.82
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gris",
+     "hacer": "raspar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "fachada blanca",
+    "evento": "aparecen manchas: se ve gris y vieja",
+    "estado_despues": "fachada recién pintada que se ve gris",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "zoom_out",
+    "asset_id": "med_gris",
+    "overlay": "SE VE GRIS",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     240.0,
+     516.7,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     531.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "La regla: abajo, el blanco se protege con piedra.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "lodo_base",
+      "en": "palabra:regla",
+      "como": "oculta"
+     },
+     {
+      "que": "zoclo_m",
+      "en": "palabra:piedra",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:piedra",
+      "vista": [
+       390.0,
+       881.8,
+       4.136
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "CON PIEDRA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:piedra",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base con lodo",
+    "evento": "aparece la franja de piedra en la base",
+    "estado_despues": "zoclo de piedra",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "med_regla",
+    "overlay": "CON PIEDRA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Quitas la pintura de esa franja, hasta tener base firme.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "picado_z",
+      "en": "palabra:Quitas",
+      "como": "barrido",
+      "dur": 1.4
+     },
+     {
+      "que": "lodo_base",
+      "en": "palabra:firme",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Quitas",
+     "hacer": "raspar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base pintada y manchada",
+    "evento": "Blocky quita la pintura de la franja",
+    "estado_despues": "base firme sin pintura",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "med_paso1",
+    "overlay": "BASE FIRME",
+    "sfx": "espátula",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Quitas",
+     "vol": 0.3
+    }
+   ],
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Luego, pegas piedra con adhesivo para exterior, de abajo hacia arriba.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "picado_z"
+    ],
+    "anim": [
+     {
+      "que": "zoclo_m",
+      "en": "palabra:pegas",
+      "como": "barrido",
+      "dur": 1.8
+     }
+    ],
+    "vista": [
+     806.7,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:arriba",
+      "vista": [
+       390.0,
+       881.8,
+       4.4
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegas",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:arriba",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "franja picada",
+    "evento": "Blocky pega la piedra pieza por pieza",
+    "estado_despues": "zoclo de piedra colocado",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "paneo",
+    "asset_id": "med_paso2",
+    "overlay": "ADHESIVO EXTERIOR",
+    "sfx": "golpes x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     606.7,
+     683.3,
+     1006.7,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     731.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-hit",
+     "en": "palabra:pegas",
+     "vol": 0.3
+    },
+    {
+     "id": "wood-hit",
+     "en": "palabra:abajo",
+     "vol": 0.3
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "¿Qué tan alto? Unos treinta centímetros: arriba de donde salpica.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "salpica_f",
+      "en": "palabra:salpica",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:salpica",
+      "vista": [
+       390.0,
+       881.8,
+       5.016
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "30 CM",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:treinta",
+      "color": "#facc15",
+      "tam": 130
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:alto",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.35,
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "zoclo sin medida",
+    "evento": "se mide el zoclo y el salpicado no lo rebasa",
+    "estado_despues": "cota de 30 cm visible",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "med_numero",
+    "overlay": "30 CM",
+    "sfx": "zip + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y al final, llenas las juntas y le pones sellador.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "sellador",
+      "en": "palabra:sellador",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     806.7,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "JUNTAS SELLADAS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:juntas",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:juntas",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "zoclo con juntas abiertas",
+    "evento": "se llenan las juntas y se sella",
+    "estado_despues": "zoclo sellado",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "med_paso3",
+    "overlay": "JUNTAS SELLADAS",
+    "sfx": "brocha",
+    "payoff_parcial": false,
+    "sujeto": [
+     606.7,
+     683.3,
+     1006.7,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     731.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Llueve fuerte: el lodo salta, pega en la piedra, y el blanco sigue.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "palabra:Llueve",
+      "como": "brota"
+     },
+     {
+      "que": "salpica_f",
+      "en": "palabra:salta",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIGUE BLANCO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:blanco",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Llueve",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "zoclo terminado",
+    "evento": "llueve, el lodo pega en la piedra y no en el blanco",
+    "estado_despues": "blanco limpio arriba del zoclo",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "med_lluvia_ok",
+    "overlay": "SIGUE BLANCO",
+    "sfx": "lluvia + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     40.0,
+     516.7,
+     306.7,
+     1000.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento"
+   },
+   "block": {
+    "ancla": [
+     281.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Llueve",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:Llueve",
+     "vol": 0.18
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "La piedra se limpia con agua y cepillo, sin repintar.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "lodo_base",
+      "en": "palabra:limpia",
+      "como": "oculta"
+     },
+     {
+      "que": "salpica_f",
+      "en": "palabra:agua",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cepillo",
+     "hacer": "raspar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "zoclo con lodo",
+    "evento": "Blocky lo cepilla y queda limpio",
+    "estado_despues": "zoclo limpio",
+    "presion": "lluvia",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "med_limpia",
+    "overlay": "SIN REPINTAR",
+    "sfx": "cepillo + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y tu puerta azul y tus macetas lucen sobre una base limpia.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "macetas",
+      "en": "palabra:macetas",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:limpia",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     173.3,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:macetas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base limpia sin macetas",
+    "evento": "Blocky coloca las macetas",
+    "estado_despues": "estilo completo",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "med_macetas",
+    "overlay": "ASÍ SÍ",
+    "sfx": "pop + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     40.0,
+     516.7,
+     306.7,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     281.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Pasan tres temporadas de lluvia, y la fachada sigue como nueva.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "palabra:lluvia",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:nueva",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 TEMPORADA",
+      "2 TEMPORADAS",
+      "3 TEMPORADAS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "fachada con zoclo",
+    "evento": "pasan tres temporadas de lluvia",
+    "estado_despues": "fachada como nueva",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "med_lapso",
+    "overlay": "COMO NUEVA",
+    "sfx": "tick + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:lluvia",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:lluvia",
+     "vol": 0.18
+    }
+   ],
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un zoclo de piedra bajo el blanco.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ED_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:zoclo",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.8,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real del zoclo de piedra",
+    "estado_despues": "foto de referencia",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_ED_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si solo lo pintas de gris, para que no se note...",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas"
+    ],
+    "anim": [
+     {
+      "que": "zoclo_pint",
+      "en": "palabra:pintas",
+      "como": "barrido",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:note",
+      "vista": [
+       390.0,
+       881.8,
+       4.84
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pintas",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base blanca",
+    "evento": "Blocky pinta la franja de gris en vez de piedra",
+    "estado_despues": "zoclo pintado",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "zoom_in",
+    "asset_id": "med_mal",
+    "overlay": "PERO SI…",
+    "sfx": "brocha + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: el lodo lo mancha igual, y se sopla con el agua.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_pint"
+    ],
+    "anim": [
+     {
+      "que": "lodo_base",
+      "en": "palabra:Error",
+      "como": "barrido",
+      "dur": 0.6
+     },
+     {
+      "que": "pintura_caida",
+      "en": "palabra:sopla",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     806.7,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sopla",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "zoclo pintado",
+    "evento": "el lodo lo mancha y la pintura se sopla",
+    "estado_despues": "zoclo pintado arruinado",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "med_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + oof",
+    "payoff_parcial": false,
+    "sujeto": [
+     606.7,
+     683.3,
+     1006.7,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     731.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Y cada temporada lo vuelves a pintar: pagas pintura para siempre.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_pint",
+     "lodo_base"
+    ],
+    "anim": [
+     {
+      "que": "lodo_base",
+      "en": "palabra:temporada",
+      "como": "oculta"
+     },
+     {
+      "que": "zoclo_pint",
+      "en": "palabra:pintar",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pintar",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "zoclo pintado con lodo",
+    "evento": "se repinta cada temporada",
+    "estado_despues": "el gasto se repite",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "med_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2 + brocha",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:siempre",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma casa, blanca de arriba abajo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ED_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/ED_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:casa",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "fachada mediterránea terminada",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_ED_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de pintar la base y mándaselo a quien tiene fachada blanca.",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:blanca",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "fachada terminada",
+    "evento": "llueve y aparece el CTA",
+    "estado_despues": "fachada lista para guardar",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "med_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "lluvia + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     240.0,
+     516.7,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     531.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Y tú, ¿tu fachada ya tiene su franja de lodo?",
+   "props": {
+    "estado": [
+     "est_medit_sin",
+     "macetas",
+     "zoclo_m"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_f",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "salpica_f",
+      "en": "palabra:franja",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     390.0,
+     881.8,
+     4.151
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "mojarse",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:fachada",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿YA TIENE SU FRANJA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "llueve y el lodo pega en la piedra",
+    "estado_despues": "blanco limpio (bucle)",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "med_bucle",
+    "overlay": "¿YA TIENE LODO?",
+    "sfx": "lluvia + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     683.3,
+     590.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     481.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.18
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "estilo mediterráneo: blanco, zoclo de piedra y puerta azul",
+  "problema": "cada lluvia el lodo salpica y mancha la base blanca",
+  "culpable": "no es suciedad: es el agua que rebota del piso",
+  "regla": "abajo, el blanco se protege con piedra",
+  "numero": "zoclo de unos 30 cm",
+  "error": "pintar el zoclo de gris: se mancha igual, se sopla y se repinta cada temporada",
+  "identidad": "quien tiene o quiere una fachada blanca mediterránea",
+  "cta": "guárdalo antes de pintar la base · mándaselo a quien tiene fachada blanca · ¿ya tiene su franja de lodo?",
+  "primer_frame": "lluvia salpicando lodo sobre la base blanca mientras Blocky se moja"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "lluvia",
+  "primitivas": [
+   "lluvia_y_escurrimiento",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "caida_y_rotura",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "abajo, el blanco se protege con piedra",
+  "numero": "zoclo de unos 30 cm",
+  "numero_secundario": "juntas llenas y selladas",
+  "pasos": [
+   "quitar la pintura de la franja hasta base firme",
+   "piedra con adhesivo para exterior",
+   "juntas llenas y sellador"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

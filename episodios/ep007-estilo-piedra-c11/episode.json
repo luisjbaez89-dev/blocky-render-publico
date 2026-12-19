@@ -1,0 +1,1815 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+3%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep007p",
+ "slug": "estilo-piedra-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu muro de piedra se está cayendo a pedazos",
+ "tema": "Estilo piedra: el muro de piedra que no se cae · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE CAE",
+   "LA PIEDRA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PIEDRA QUE NO SE CAE",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EP_despues.png",
+  "escena2d": {
+   "mundo": "fachada2d",
+   "estado": [
+    "est_piedra_sin",
+    "piedra_p",
+    "huecos_p",
+    "base_lisa"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    590.0,
+    750.0,
+    2.6
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Recubrimientos de piedra: superficie firme y rugosa, sin pintura ni partes flojas; adhesivo cementicio para exterior con doble untado [VERIFICAR producto].",
+  "Piedra natural en placas de 2–4 cm puede pesar del orden de 40–100 kg/m²; la piedra artificial pesa menos [VERIFICAR según espesor y tipo].",
+  "Para piedra pesada o muros altos, malla metálica anclada y repellado como base (práctica común; lo define un profesional) [VERIFICAR].",
+  "Serie basada en ep007 (5 estilos de moda). La piedra va en la fachada, dentro del predio; la banqueta no se modifica (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "piedra",
+  "fachada",
+  "adhesivo",
+  "malla",
+  "muro de piedra",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu muro de piedra se está cayendo a pedazos",
+  "titulo_tt": "La piedra que se cae de la fachada: por qué",
+  "titulo_fb": "La piedra se pega al muro, no a la pintura",
+  "descripcion": "Quitas la pintura hasta el muro firme, malla anclada si la piedra es pesada, y adhesivo de exterior en la pieza y en el muro.\n¿Natural o imitación?",
+  "comentario_fijado": "Piedra = muro de piedra oscura y puerta de madera. La piedra natural pesa mucho (más de 40 kg/m² [VERIFICAR]): va sobre muro firme sin pintura, con malla anclada si es pesada y adhesivo de exterior a doble untado. ¿Natural o imitación? 👇",
+  "hashtags": [
+   "#fachadadepiedra",
+   "#fachada",
+   "#piedra",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "fachada2d",
+   "texto": "Tu muro de piedra se ve increíble, hasta que una se cae.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "piedra_cae",
+      "en": "t:0.1",
+      "como": "desprende",
+      "caida": 520
+     },
+     {
+      "que": "huecos_p",
+      "en": "t:0.3",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:increíble",
+      "vista": [
+       590.0,
+       842.9,
+       4.2
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Tu",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro de piedra completo",
+    "evento": "una piedra se suelta y cae",
+    "estado_despues": "hueco en el muro y piedra en el piso",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "pie_cae",
+    "overlay": "¡SE CAE LA PIEDRA!",
+    "sfx": "golpe + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE CAE",
+    "LA PIEDRA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "fachada2d",
+   "texto": "Y atrás de la piedra no hay muro: hay pintura.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "base_lisa",
+      "en": "palabra:pintura",
+      "como": "brota"
+     },
+     {
+      "que": "huecos_p",
+      "en": "palabra:muro",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "HAY PINTURA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pintura",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:atrás",
+     "hacer": "empujar",
+     "dir": "izquierda",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "hueco donde estaba la piedra",
+    "evento": "se ve la pintura lisa detrás",
+    "estado_despues": "culpable a la vista",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "corte_detalle",
+    "asset_id": "pie_culpable",
+    "overlay": "HAY PINTURA",
+    "sfx": "golpe",
+    "payoff_parcial": true,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "El adhesivo se pegó a la pintura, y la pintura soltó al muro.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p",
+     "base_lisa"
+    ],
+    "anim": [
+     {
+      "que": "piedra_cae",
+      "en": "palabra:soltó",
+      "como": "desprende",
+      "caida": 520
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SE SOLTÓ",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:soltó",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:adhesivo",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro con un hueco",
+    "evento": "otra piedra cae con todo y pintura",
+    "estado_despues": "más huecos",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "pie_suelta",
+    "overlay": "SE SOLTÓ",
+    "sfx": "golpe + vidrio",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Con el sol y la lluvia se mueve, y cada mes cae otra.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "calor",
+      "en": "palabra:sol",
+      "como": "brota"
+     },
+     {
+      "que": "lluvia_f",
+      "en": "palabra:lluvia",
+      "como": "brota"
+     },
+     {
+      "que": "piedra_cae",
+      "en": "palabra:cae",
+      "como": "desprende",
+      "caida": 520
+     }
+    ],
+    "vista": [
+     406.7,
+     819.4,
+     3.1
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Con",
+     "pasos": [
+      "1 MES",
+      "3 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cae",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro con huecos",
+    "evento": "pasan los meses con sol y lluvia y siguen cayendo",
+    "estado_despues": "cada mes un hueco más",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "pie_meses",
+    "overlay": "CADA MES",
+    "sfx": "tick + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     500.0,
+     606.7,
+     1000.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     523.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:lluvia",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:lluvia",
+     "vol": 0.18
+    }
+   ],
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Y cae sobre la banqueta, donde pasa la gente.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "piedra_cae",
+      "en": "palabra:cae",
+      "como": "desprende",
+      "caida": 560
+     }
+    ],
+    "vista": [
+     806.7,
+     881.8,
+     4.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "¡CUIDADO!",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:gente",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cae",
+     "hacer": "sostener",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piedra floja",
+    "evento": "la piedra cae junto a donde pasa la gente",
+    "estado_despues": "piedra en la banqueta",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pie_peligro",
+    "overlay": "¡CUIDADO!",
+    "sfx": "golpe + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     606.7,
+     683.3,
+     1006.7,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     756.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "fachada2d",
+   "texto": "Por eso tu muro de piedra ya parece abandonado.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "manchas",
+      "en": "palabra:abandonado",
+      "como": "brota"
+     },
+     {
+      "que": "huecos_p",
+      "en": "palabra:muro",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:abandonado",
+      "vista": [
+       590.0,
+       825.0,
+       3.008
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "raspar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro con huecos",
+    "evento": "aparecen manchas: se ve abandonado",
+    "estado_despues": "muro de piedra que se ve viejo",
+    "presion": "meses",
+    "blocky_accion": "raspar",
+    "camara": "zoom_out",
+    "asset_id": "pie_viejo",
+    "overlay": "SE VE ABANDONADO",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "La regla: la piedra se pega al muro, no a la pintura.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "huecos_p",
+      "en": "palabra:regla",
+      "como": "oculta"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:muro",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:pintura",
+      "vista": [
+       590.0,
+       825.0,
+       3.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "AL MURO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pintura",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "muro con huecos",
+    "evento": "se resanan los huecos y aparece la regla",
+    "estado_despues": "muro completo",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "pie_regla",
+    "overlay": "AL MURO",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Quitas la pintura y lo flojo, hasta el muro firme.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "base_lisa"
+    ],
+    "anim": [
+     {
+      "que": "base_lisa",
+      "en": "palabra:Quitas",
+      "como": "oculta"
+     },
+     {
+      "que": "picado_p",
+      "en": "palabra:flojo",
+      "como": "barrido",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Quitas",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "franja pintada y lisa",
+    "evento": "Blocky pica la pintura hasta el muro firme",
+    "estado_despues": "base rugosa y firme",
+    "presion": "meses",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "pie_paso1",
+    "overlay": "MURO FIRME",
+    "sfx": "martillo x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Si la piedra es pesada, malla anclada al muro y un repellado.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "picado_p"
+    ],
+    "anim": [
+     {
+      "que": "malla_p",
+      "en": "palabra:malla",
+      "como": "aparece"
+     },
+     {
+      "que": "adhesivo_p",
+      "en": "palabra:repellado",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "MALLA ANCLADA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:malla",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:malla",
+     "hacer": "martillar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base picada",
+    "evento": "se ancla la malla y se repella",
+    "estado_despues": "base con malla anclada",
+    "presion": "meses",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "pie_malla",
+    "overlay": "MALLA ANCLADA",
+    "sfx": "martillo + metal",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "metal-clang",
+     "en": "palabra:anclada",
+     "vol": 0.3
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "numero",
+   "mundo": "fachada2d",
+   "texto": "Porque la piedra natural pesa más de cuarenta kilos por metro.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "picado_p",
+     "malla_p"
+    ],
+    "anim": [
+     {
+      "que": "carga",
+      "en": "palabra:pesa",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:cuarenta",
+      "vista": [
+       590.0,
+       825.0,
+       3.584
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "+40 KG / m²",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cuarenta",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:piedra",
+     "hacer": "cargar",
+     "dur": 2.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base lista",
+    "evento": "aparecen las flechas del peso que carga el muro",
+    "estado_despues": "peso a la vista",
+    "presion": "meses",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "pie_numero",
+    "overlay": "+40 KG/m²",
+    "sfx": "golpe + whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Luego, adhesivo para piedra de exterior, en la pieza y en el muro.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "picado_p",
+     "malla_p"
+    ],
+    "anim": [
+     {
+      "que": "adhesivo_p",
+      "en": "palabra:adhesivo",
+      "como": "barrido",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "PIEZA Y MURO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pieza",
+      "color": "#ffffff",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:adhesivo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:pieza",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "base con malla",
+    "evento": "Blocky unta adhesivo en el muro y en la pieza",
+    "estado_despues": "adhesivo en doble untado",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "pie_paso3",
+    "overlay": "DOBLE UNTADO",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y colocas de abajo hacia arriba, apretando cada piedra.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "adhesivo_p"
+    ],
+    "anim": [
+     {
+      "que": "piedra_p",
+      "en": "palabra:colocas",
+      "como": "barrido",
+      "dur": 1.8
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:colocas",
+     "hacer": "empujar",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base con adhesivo",
+    "evento": "se colocan las piedras de abajo hacia arriba",
+    "estado_despues": "muro de piedra completo",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "pie_coloca",
+    "overlay": "DE ABAJO HACIA ARRIBA",
+    "sfx": "golpes x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-hit",
+     "en": "palabra:abajo",
+     "vol": 0.3
+    },
+    {
+     "id": "wood-hit",
+     "en": "palabra:apretando",
+     "vol": 0.3
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Empujas con todo el cuerpo, y no se mueve ni una.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "adhesivo_p",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "carga",
+      "en": "palabra:Empujas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:una",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Empujas",
+     "hacer": "empujar",
+     "dir": "izquierda",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "muro de piedra nuevo",
+    "evento": "Blocky empuja con todo y nada se mueve",
+    "estado_despues": "muro firme",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "pie_prueba",
+    "overlay": "NI UNA",
+    "sfx": "golpe + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "fachada2d",
+   "texto": "Pasan cinco años de sol y lluvia, y el muro sigue entero.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "adhesivo_p",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "calor",
+      "en": "palabra:sol",
+      "como": "brota"
+     },
+     {
+      "que": "lluvia_f",
+      "en": "palabra:lluvia",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     406.7,
+     819.4,
+     3.1
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIGUE ENTERO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:entero",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 AÑO",
+      "3 AÑOS",
+      "5 AÑOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro recién terminado",
+    "evento": "pasan cinco años de sol y lluvia",
+    "estado_despues": "muro entero",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pie_lapso",
+    "overlay": "SIGUE ENTERO",
+    "sfx": "tick + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     500.0,
+     606.7,
+     1000.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     523.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:lluvia",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:lluvia",
+     "vol": 0.18
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "paso",
+   "mundo": "fachada2d",
+   "texto": "Y tu puerta de madera, sellada, completa el estilo.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "luces",
+      "en": "palabra:completa",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:puerta",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "puerta sin sellar y sin luces",
+    "evento": "Blocky sella la puerta y se encienden las luces",
+    "estado_despues": "estilo completo",
+    "presion": "meses",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "pie_puerta",
+    "overlay": "ASÍ SÍ",
+    "sfx": "brocha + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     40.0,
+     516.7,
+     306.7,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     281.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una piedra bien pegada: base firme y adhesivo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EP_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:piedra",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.8,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de piedra bien colocada",
+    "estado_despues": "foto de referencia",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EP_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "fachada2d",
+   "texto": "Pero si la pegas encima de la pintura, para ahorrar...",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "base_lisa"
+    ],
+    "anim": [
+     {
+      "que": "piedra_p",
+      "en": "palabra:pegas",
+      "como": "barrido",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:ahorrar",
+      "vista": [
+       590.0,
+       842.9,
+       4.62
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "muro pintado",
+    "evento": "Blocky pega la piedra directo sobre la pintura",
+    "estado_despues": "piedra sobre pintura",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "pie_mal",
+    "overlay": "PERO SI…",
+    "sfx": "golpes + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Error caro: se cae a pedazos, y quitas todo el muro de piedra.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "piedra_p",
+     "base_lisa"
+    ],
+    "anim": [
+     {
+      "que": "piedra_cae",
+      "en": "palabra:Error",
+      "como": "desprende",
+      "caida": 520
+     },
+     {
+      "que": "huecos_p",
+      "en": "palabra:pedazos",
+      "como": "brota"
+     },
+     {
+      "que": "piedra_p",
+      "en": "palabra:quitas",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:quitas",
+     "hacer": "martillar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piedra sobre pintura",
+    "evento": "se cae a pedazos y se quita todo",
+    "estado_despues": "muro sin piedra",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "pie_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + golpes",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "fachada2d",
+   "texto": "Pagas piedra otra vez, adhesivo, mano de obra, y el susto.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "base_lisa",
+     "huecos_p"
+    ],
+    "anim": [
+     {
+      "que": "huecos_p",
+      "en": "palabra:piedra",
+      "como": "oculta"
+     },
+     {
+      "que": "picado_p",
+      "en": "palabra:adhesivo",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     590.0,
+     842.9,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pagas",
+     "hacer": "cargar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "muro sin piedra",
+    "evento": "se paga todo otra vez",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "pie_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     490.0,
+     600.0,
+     690.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     665.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:Pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:obra",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma casa, con su muro de piedra firme.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EP_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EP_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:piedra",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "fachada de piedra terminada",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EP_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Guárdalo antes de pegar piedra y mándaselo a quien quiere un muro así.",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "adhesivo_p",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "calor",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:así",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     831.7,
+     820.0,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "fachada terminada",
+    "evento": "el sol pega y aparece el CTA",
+    "estado_despues": "fachada lista para guardar",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "pie_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     656.7,
+     516.7,
+     1023.3,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     706.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "fachada2d",
+   "texto": "Y tú, ¿piedra natural o de imitación, que pesa menos?",
+   "props": {
+    "estado": [
+     "est_piedra_sin",
+     "adhesivo_p",
+     "piedra_p"
+    ],
+    "anim": [
+     {
+      "que": "carga",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:menos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     825.0,
+     3.019
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "empujar",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:piedra",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿NATURAL O IMITACIÓN?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el muro carga su peso y no cae nada",
+    "estado_despues": "muro firme (bucle)",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "pie_bucle",
+    "overlay": "¿NATURAL O IMITACIÓN?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     440.0,
+     516.7,
+     740.0,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     698.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "estilo piedra: muro de piedra oscura y puerta de madera",
+  "problema": "las piedras se caen del muro",
+  "culpable": "la piedra se pegó a la pintura, no al muro",
+  "regla": "la piedra se pega al muro, no a la pintura",
+  "numero": "la piedra natural puede pesar más de 40 kg/m² [VERIFICAR]",
+  "error": "pegarla sobre la pintura: se cae a pedazos (peligro) y se quita y se paga todo otra vez",
+  "identidad": "quien quiere un muro de piedra en su fachada",
+  "cta": "guárdalo antes de pegar piedra · mándaselo a quien quiere un muro así · ¿natural o imitación?",
+  "primer_frame": "una piedra soltándose del muro y cayendo mientras Blocky la esquiva"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "meses",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "la piedra se pega al muro, no a la pintura",
+  "numero": "la piedra natural puede pesar más de 40 kg/m² [VERIFICAR]",
+  "numero_secundario": "malla anclada si la piedra es pesada [VERIFICAR]",
+  "pasos": [
+   "quitar pintura y lo flojo hasta el muro firme",
+   "malla anclada y repellado si es pesada",
+   "adhesivo de exterior en pieza y muro"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
