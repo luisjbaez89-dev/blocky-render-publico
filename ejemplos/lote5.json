@@ -1,0 +1,17 @@
+{
+ "comun": "Photorealistic architectural photograph, eye level, straight front view from across the street of a small one-story Mexican social-housing house in Monterrey, Nuevo León, flat roof with a short parapet, the public concrete sidewalk and curb in the foreground stay flat, empty and untouched, neighboring houses at the sides untouched, clear blue sky, soft afternoon light, sharp, realistic materials. No people, no text, no letters, no logos, no watermark.",
+ "imagenes": [
+  {"id": "E18_despues", "semilla": 1801,
+   "prompt": "In front of the main window, inside the property, a terracotta clay lattice screen (celosía) wall framed by slim gray concrete columns at both sides, a concrete beam on top and a low concrete base, casting patterned shadows, white walls, wooden door, small plants at the base."},
+  {"id": "E18_antes", "editar": "E18_despues", "semilla": 1802,
+   "prompt": "remove the lattice screen, its columns, beam and base completely: the main window is exposed to the street with harsh sun on it, plain wall."},
+  {"id": "E18_detalle", "solo": true, "semilla": 1803,
+   "prompt": "Close-up photorealistic photograph of a terracotta clay lattice block wall under construction, a thin steel ladder-type horizontal reinforcement visible laid in the mortar joint between two courses, a gray concrete column at the side, trowel and mortar, daylight. No people, no text, no logos."},
+  {"id": "E23_despues", "semilla": 2301,
+   "prompt": "Freshly remodeled facade, very well finished: crisp straight plaster edges around the door and windows, smooth fresh white paint, a light stone base (skirting) about 30 centimeters tall along the bottom of the wall, a clean parapet edge with no stains, no visible cables, modern wall lights."},
+  {"id": "E23_antes", "editar": "E23_despues", "semilla": 2302,
+   "prompt": "make the same facade badly finished and weathered: long dark water streaks running down from the roof edge, dirt splash stains at the bottom of the wall, no stone base, wavy uneven edges around the windows, loose electric cables hanging across the wall, peeling paint."},
+  {"id": "E23_detalle", "solo": true, "semilla": 2303,
+   "prompt": "Close-up photorealistic photograph of a perfectly straight, crisp exterior plaster corner edge next to a window frame, smooth fresh white paint, a neat sealant joint between the aluminum frame and the wall, soft raking daylight showing the flat surface. No people, no text, no logos."}
+ ]
+}
