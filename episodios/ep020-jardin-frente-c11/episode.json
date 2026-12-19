@@ -2371,14 +2371,14 @@
       "como": "aparece"
      },
      {
-      "que": "rebota",
-      "en": "t:0.1",
+      "que": "seco",
+      "en": "palabra:tú",
       "como": "aparece"
      },
      {
-      "que": "seco",
+      "que": "plantas_j",
       "en": "palabra:plantarías",
-      "como": "aparece"
+      "como": "late"
      }
     ],
     "vista": [

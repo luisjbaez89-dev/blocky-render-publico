@@ -1899,16 +1899,15 @@
    "mundo": "foto",
    "texto": "Así se ven las varillas de espera, protegidas y listas.",
    "props": {
-    "imagen": "ASSETS/escenarios/EJEMPLOS/E13_detalle.png",
+    "imagen": "ASSETS/escenarios/EJEMPLOS/E13_espera.png",
     "img_w": 1024,
     "img_h": 1024,
     "foco_x": 0.5,
     "zoom": [
-     1.45,
-     1.6
+     1.12,
+     1.3
     ],
-    "paneo_px": 0,
-    "foco_y": 0.97
+    "paneo_px": 0
    },
    "acciones": [
     {
@@ -1927,7 +1926,7 @@
     "presion": "meses",
     "blocky_accion": "medir",
     "camara": "corte_detalle",
-    "asset_id": "foto_E13_detalle",
+    "asset_id": "foto_E13_espera",
     "overlay": "",
     "sfx": "whoosh + zip",
     "payoff_parcial": false,
@@ -1935,7 +1934,7 @@
      0.9,
      0.7
     ],
-    "vacio_pct": 0.06
+    "vacio_pct": 0.0
    },
    "block": {
     "ancla": [

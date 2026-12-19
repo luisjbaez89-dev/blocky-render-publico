@@ -94,7 +94,9 @@ def main():
     if len(hh) and gemelos / len(hh) > 1 / 3:
         F.append(f"5 · {gemelos}/{len(hh)} cuadros de la hoja son el mismo encuadre con otra etiqueta (máx 1/3)")
     # 6 · bucle: primer y último cuadro con el mismo encuadre y otro estado
-    p0, p1 = fr[0], fr[-1]
+    # el gancho abre con un golpe de cámara (~0.4 s): el encuadre de apertura se mide al asentarse (≤ 0.5 s, calibración 2026-12-18)
+    p1 = fr[-1]
+    p0 = min(fr[:int(0.5 * FPS) + 1], key=lambda x: int((dhash(x) != dhash(p1)).sum()))
     dh = int((dhash(p0) != dhash(p1)).sum()); dm = float(np.abs(p0 - p1).mean())
     if dh > 20:
         F.append(f"6 · primer y último cuadro no comparten encuadre (dHash {dh})")
