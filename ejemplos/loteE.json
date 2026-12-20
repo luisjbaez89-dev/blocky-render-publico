@@ -54,6 +54,12 @@
    "solo": true,
    "semilla": 3309,
    "prompt": "Close-up photorealistic photograph of grout being applied to a light grey ceramic tile floor with a rubber grout float held diagonally, joints full and even, a damp sponge and a bucket of water next to it, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EV_antes2",
+   "editar": "EV_despues",
+   "semilla": 3315,
+   "prompt": "make a short line of floor tiles in the middle of the room slightly lifted, raised only a few centimeters into a low ridge like a small tent, the two lifted tiles cracked along the ridge and the grout around them broken. The rest of the floor stays flat."
   }
  ]
 }
