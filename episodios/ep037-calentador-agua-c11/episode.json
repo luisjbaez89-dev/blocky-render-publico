@@ -1607,6 +1607,13 @@
     {
      "en": "palabra:calentador",
      "hacer": "colocar"
+    },
+    {
+     "en": "palabra:chimenea",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.5,
+     "dur": 1.0
     }
    ],
    "sb": {

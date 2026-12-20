@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+0%",
+  "velocidad": "-5%",
   "tono": "+12Hz",
   "estilo": "plana"
  },

@@ -1910,13 +1910,11 @@
      "vecino_alto",
      "muro_liso",
      "esc_ok",
-     "hueco_ok",
-     "barandal",
-     "cota_h"
+     "hueco_ok"
     ],
     "anim": [
      {
-      "que": "cota_h",
+      "que": "esc_ok",
       "en": "t:0.0",
       "como": "sacude"
      },
