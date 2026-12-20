@@ -1,0 +1,59 @@
+{
+ "comun": "",
+ "imagenes": [
+  {
+   "id": "EK_despues",
+   "solo": true,
+   "semilla": 3401,
+   "prompt": "Photorealistic interior photograph of a small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, tiled floor, soft daylight, sharp, realistic materials. Close view of the lower part of a clean freshly painted wall with a new white double electrical outlet neatly installed flush in the wall about 30 cm above the floor, no visible cables. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EK_antes",
+   "editar": "EK_despues",
+   "semilla": 3402,
+   "prompt": "make it an improvised outlet: a thin black extension cord stapled along the wall to a surface-mounted outlet box, a lump of black electrical tape on the cord, a dark scorch mark around the outlet."
+  },
+  {
+   "id": "EK_detalle",
+   "solo": true,
+   "semilla": 3403,
+   "prompt": "Close-up photorealistic photograph of an interior block wall during a renovation: a horizontal chase cut in the wall with an orange flexible electrical conduit running inside it to a new empty rectangular electrical box, clean work, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EE_despues",
+   "solo": true,
+   "semilla": 3404,
+   "prompt": "Photorealistic interior photograph of a small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, tiled floor, soft daylight, sharp, realistic materials. A tidy small kitchen corner: a white refrigerator plugged directly into a proper wall outlet, a clean countertop with a microwave plugged into its own outlet, no extension cords, everything orderly. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EE_antes",
+   "editar": "EE_despues",
+   "semilla": 3405,
+   "prompt": "make it dangerous and messy: behind and beside the refrigerator an overloaded power strip with many plugs and tangled thin extension cords, one cord partially melted, a black scorch mark on the wall above the power strip."
+  },
+  {
+   "id": "EE_detalle",
+   "solo": true,
+   "semilla": 3406,
+   "prompt": "Close-up photorealistic photograph of a small residential electrical breaker panel with its cover closed and neat labeled circuit breakers visible through the front, mounted on a light interior wall, tidy, daylight. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EF_despues",
+   "solo": true,
+   "semilla": 3407,
+   "prompt": "Photorealistic interior photograph of a small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, tiled floor, soft daylight, sharp, realistic materials. A bedroom with an open window on one wall with a small green awning outside, and on the opposite wall a small high ventilation opening with louvers near the ceiling, light curtains moving with the breeze, bright and airy. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EF_antes",
+   "editar": "EF_despues",
+   "semilla": 3408,
+   "prompt": "make the room hot and stuffy: remove the high ventilation opening so that wall is plain, close the window, harsh hot sunlight hitting the window with no awning, heavy dark curtains half closed, a small table fan."
+  },
+  {
+   "id": "EF_detalle",
+   "solo": true,
+   "semilla": 3409,
+   "prompt": "Close-up photorealistic photograph of a small high ventilation opening with aluminum louvers installed near the ceiling of a plastered interior wall of a Mexican house, daylight coming through the louvers. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}
