@@ -1,0 +1,59 @@
+{
+ "comun": "",
+ "imagenes": [
+  {
+   "id": "EC_despues",
+   "solo": true,
+   "semilla": 3601,
+   "prompt": "Photorealistic interior photograph of a small Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, tiled floor, soft daylight, sharp realistic materials. A small simple kitchen along one wall: white base cabinets, a stainless steel sink under a window, a four-burner gas stove with a range hood above, tidy and clean. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EC_antes",
+   "editar": "EC_despues",
+   "semilla": 3602,
+   "prompt": "make it a badly moved kitchen: the sink now on the opposite wall with a long grey drain pipe running exposed along the floor, water puddle under the sink, a yellow gas hose stretched across the wall, no range hood and a grease stain on the wall."
+  },
+  {
+   "id": "EC_detalle",
+   "solo": true,
+   "semilla": 3603,
+   "prompt": "Close-up photorealistic photograph of a kitchen floor during renovation: a trench cut in the concrete floor with a new grey PVC drain pipe laid with a visible downhill slope toward the wall, a spirit level resting on the pipe, daylight. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EW_despues",
+   "solo": true,
+   "semilla": 3604,
+   "prompt": "Photorealistic photograph of the small open-air service patio (laundry area) at the back of a Mexican social-housing house in Monterrey: a white gas water heater mounted on the outside wall with its metal flue pipe going straight up above the roof edge, a gas valve and flexible connector, copper water pipes with valves, clean and tidy, daylight, high camera angle with no sky in frame. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EW_antes",
+   "editar": "EW_despues",
+   "semilla": 3605,
+   "prompt": "move the water heater indoors into a small closed bathroom with no window, flue pipe missing, black soot marks on the wall above it, a rubber hose for gas."
+  },
+  {
+   "id": "EW_detalle",
+   "solo": true,
+   "semilla": 3606,
+   "prompt": "Close-up photorealistic photograph of the top of a residential gas water heater: a galvanized metal flue pipe with a draft hood rising straight up, and a yellow gas shut-off valve with a short flexible metal connector on the side, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "ES_despues",
+   "solo": true,
+   "semilla": 3607,
+   "prompt": "Photorealistic interior photograph of a small Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, tiled floor, soft daylight, sharp realistic materials. A straight concrete staircase with light ceramic treads rising along a side wall to the upper floor, even steps, a simple black metal handrail, generous headroom above the stairs, clean and bright. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "ES_antes",
+   "editar": "ES_despues",
+   "semilla": 3608,
+   "prompt": "make it a cramped badly designed staircase: very steep uneven steps of different heights, narrow treads, the ceiling slab so low over the stairs that a person would hit their head, a red warning mark on the slab edge, no handrail."
+  },
+  {
+   "id": "ES_detalle",
+   "solo": true,
+   "semilla": 3609,
+   "prompt": "Close-up photorealistic photograph of a concrete staircase under construction: plywood formwork for even steps, a measuring tape held vertically on one step showing the step height, chalk marks on the wall for each step, daylight. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}
