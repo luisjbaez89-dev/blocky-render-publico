@@ -1,0 +1,1813 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep029c11",
+ "slug": "boquilla-adhesivo-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu loseta se despegó: la pegaron con boquilla",
+ "tema": "¿Qué diferencia hay entre boquilla y adhesivo para loseta? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE DESPEGÓ",
+   "LA LOSETA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "ADHESIVO ABAJO · BOQUILLA ARRIBA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EQ_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "loseta_n",
+    "boquilla_n",
+    "despega",
+    "agua_i"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    556.7,
+    883.3,
+    3.0
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Adhesivo para loseta (pegazulejo/cemento adhesivo): une la pieza al firme; boquilla (lechada de juntas): rellena y sella la junta (fichas técnicas de fabricantes).",
+  "Tiempo de espera antes de emboquillar: típicamente 24 h según adhesivo y clima; junta según formato y separadores (2–5 mm) [VERIFICAR con el fabricante].",
+  "Boquilla con llana de hule en diagonal y limpieza con esponja húmeda sin vaciar la junta.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "boquilla",
+  "adhesivo",
+  "loseta",
+  "piso",
+  "juntas",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu loseta se despegó: la pegaron con boquilla",
+  "titulo_tt": "Boquilla o adhesivo: no son lo mismo",
+  "titulo_fb": "El adhesivo pega abajo, la boquilla sella arriba",
+  "descripcion": "Adhesivo con llana dentada abajo, separadores, esperar un día y boquilla con llana de hule arriba.\n¿Con qué pegaron tu piso?",
+  "comentario_fijado": "El adhesivo pega la loseta al firme (llana dentada, pieza toda cubierta). La boquilla solo rellena y sella la junta: se pone un día después, con llana de hule en diagonal, y se limpia con esponja húmeda [VERIFICAR tiempos con el fabricante]. 👇",
+  "hashtags": [
+   "#loseta",
+   "#boquilla",
+   "#adhesivo",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Pegaste la loseta con boquilla, y a los meses se despegó.",
+   "props": {
+    "estado": [
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "agua_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "despega",
+      "en": "palabra:despegó",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     556.7,
+     965.0,
+     6.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:meses",
+      "vista": [
+       556.7,
+       965.0,
+       6.9
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pegaste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso con boquilla",
+    "evento": "una loseta se despega",
+    "estado_despues": "loseta suelta",
+    "presion": "obra_manana",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "bq_despega",
+    "overlay": "¡SE DESPEGÓ!",
+    "sfx": "crack + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE DESPEGÓ",
+    "LA LOSETA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "La levantas, y por detrás está limpia: nunca se pegó.",
+   "props": {
+    "estado": [
+     "loseta_n",
+     "boquilla_n",
+     "despega"
+    ],
+    "anim": [
+     {
+      "que": "despega",
+      "en": "palabra:levantas",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:pegó",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     606.7,
+     975.4,
+     6.9
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "NUNCA SE PEGÓ",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:limpia",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:levantas",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "loseta suelta",
+    "evento": "por detrás está limpia",
+    "estado_despues": "nunca se pegó",
+    "presion": "obra_manana",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "bq_limpia",
+    "overlay": "NUNCA SE PEGÓ",
+    "sfx": "pop + error",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     657.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "La boquilla no pega: solo rellena la junta entre piezas.",
+   "props": {
+    "estado": [
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "boquilla_n",
+      "en": "palabra:rellena",
+      "como": "barrido",
+      "dur": 1.0
+     },
+     {
+      "que": "tache",
+      "en": "palabra:pega",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "LA BOQUILLA NO PEGA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pega",
+      "color": "#ef4444",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:rellena",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.3,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "juntas vacías",
+    "evento": "la boquilla solo rellena la junta",
+    "estado_despues": "juntas llenas, piezas sin pegar",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "bq_culpable",
+    "overlay": "NO PEGA",
+    "sfx": "whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y el adhesivo no sella: si lo usas en la junta, se cuartea.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "boquilla_mal",
+      "en": "palabra:sella",
+      "como": "brota"
+     },
+     {
+      "que": "boquilla_mal",
+      "en": "palabra:cuartea",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sella",
+     "hacer": "raspar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "juntas con adhesivo",
+    "evento": "el adhesivo en la junta se cuartea",
+    "estado_despues": "juntas cuarteadas",
+    "presion": "obra_manana",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "bq_cuartea",
+    "overlay": "SE CUARTEA",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Se le mete el agua del trapeador, y la junta se ensucia.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_mal"
+    ],
+    "anim": [
+     {
+      "que": "agua_i",
+      "en": "palabra:agua",
+      "como": "brota"
+     },
+     {
+      "que": "boquilla_mal",
+      "en": "palabra:ensucia",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     790.0,
+     956.5,
+     4.83
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:agua",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "juntas cuarteadas",
+    "evento": "entra el agua del trapeador",
+    "estado_despues": "juntas negras",
+    "presion": "obra_manana",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "bq_agua",
+    "overlay": "SE ENSUCIA",
+    "sfx": "agua + swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento"
+   },
+   "block": {
+    "ancla": [
+     710.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Son dos productos distintos, y cada uno trabaja en su lugar.",
+   "props": {
+    "estado": [
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "adh_n",
+      "en": "palabra:productos",
+      "como": "barrido",
+      "dur": 0.8
+     },
+     {
+      "que": "boquilla_n",
+      "en": "palabra:cada",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:productos",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso sin nada",
+    "evento": "aparecen el adhesivo abajo y la boquilla arriba",
+    "estado_despues": "cada producto en su lugar",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "bq_dos",
+    "overlay": "CADA UNO EN SU LUGAR",
+    "sfx": "pop x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el adhesivo pega por abajo, la boquilla sella por arriba.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "adh_n",
+      "en": "palabra:abajo",
+      "como": "sacude"
+     },
+     {
+      "que": "boquilla_n",
+      "en": "palabra:arriba",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:arriba",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:arriba",
+      "vista": [
+       540.0,
+       913.0,
+       2.811
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "PEGA ABAJO, SELLA ARRIBA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:abajo",
+      "color": "#22c55e",
+      "tam": 50
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso",
+    "evento": "aparece la regla",
+    "estado_despues": "regla a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "bq_regla",
+    "overlay": "PEGA ABAJO, SELLA ARRIBA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El adhesivo va en el firme, con llana dentada.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "adh_n",
+      "en": "palabra:adhesivo",
+      "como": "barrido",
+      "dur": 0.9
+     },
+     {
+      "que": "llana_i",
+      "en": "palabra:llana",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     373.3,
+     938.3,
+     4.452
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:adhesivo",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme limpio",
+    "evento": "se extiende el adhesivo con llana dentada",
+    "estado_despues": "adhesivo parejo",
+    "presion": "obra_manana",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "bq_llana",
+    "overlay": "LLANA DENTADA",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     459.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Asientas la pieza y la mueves un poquito, para que agarre.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "llana_i"
+    ],
+    "anim": [
+     {
+      "que": "loseta_n",
+      "en": "palabra:Asientas",
+      "como": "barrido",
+      "dur": 0.9
+     },
+     {
+      "que": "loseta_n",
+      "en": "palabra:mueves",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     740.0,
+     965.2,
+     5.46
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Asientas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "adhesivo extendido",
+    "evento": "se asienta la loseta",
+    "estado_despues": "loseta pegada",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "bq_asienta",
+    "overlay": "ASIENTA Y MUEVE",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     669.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Volteas una de prueba: tiene que salir toda cubierta.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "cubre_ok",
+      "en": "palabra:Volteas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:cubierta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     506.7,
+     963.1,
+     6.36
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Volteas",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "loseta recién puesta",
+    "evento": "se voltea una de prueba",
+    "estado_despues": "toda cubierta",
+    "presion": "obra_manana",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "bq_voltea",
+    "overlay": "TODA CUBIERTA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     561.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Entre pieza y pieza, separadores de tres milímetros.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "separadores",
+      "en": "palabra:separadores",
+      "como": "aparece"
+     },
+     {
+      "que": "separadores",
+      "en": "palabra:tres",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:tres",
+      "vista": [
+       440.0,
+       882.1,
+       3.087
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "JUNTA DE 3 MM",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tres",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:separadores",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piezas sin separar",
+    "evento": "se ponen separadores",
+    "estado_despues": "juntas de 3 mm",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "bq_separa",
+    "overlay": "3 MM",
+    "sfx": "pop x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Y el número: esperas un día antes de echar la boquilla.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "separadores"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "palabra:esperas",
+      "como": "brota"
+     },
+     {
+      "que": "separadores",
+      "en": "palabra:boquilla",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     498.3,
+     939.4,
+     4.62
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "24 H DE ESPERA",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:día",
+      "color": "#facc15",
+      "tam": 76
+     }
+    ],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:esperas",
+     "pasos": [
+      "HOY",
+      "MAÑANA"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:esperas",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso recién pegado",
+    "evento": "pasa un día",
+    "estado_despues": "listo para boquilla",
+    "presion": "obra_manana",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "bq_numero",
+    "overlay": "24 H",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     581.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Así el adhesivo ya fraguó, y la pieza no se mueve.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "loseta_n",
+      "en": "palabra:fraguó",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:mueve",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pieza",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso de un día",
+    "evento": "Blocky pisa y no se mueve",
+    "estado_despues": "pieza firme",
+    "presion": "obra_manana",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "bq_firme",
+    "overlay": "YA FRAGUÓ",
+    "sfx": "toc + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "La boquilla se mete con llana de hule, en diagonal.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "boquilla_n",
+      "en": "palabra:boquilla",
+      "como": "barrido",
+      "dur": 1.2
+     }
+    ],
+    "vista": [
+     665.0,
+     956.1,
+     5.124
+    ],
+    "camara": [
+     {
+      "en": "palabra:diagonal",
+      "vista": [
+       665.0,
+       956.1,
+       5.636
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:boquilla",
+     "hacer": "pintar",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "juntas vacías",
+    "evento": "se mete la boquilla con llana de hule",
+    "estado_despues": "juntas llenas",
+    "presion": "obra_manana",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "bq_mete",
+    "overlay": "EN DIAGONAL",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     589.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y a los minutos limpias con esponja húmeda, sin sacarla.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "limpio_v",
+      "en": "palabra:limpias",
+      "como": "barrido",
+      "dur": 1.0
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:sacarla",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:limpias",
+     "hacer": "raspar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "boquilla sobre la loseta",
+    "evento": "se limpia con esponja",
+    "estado_despues": "loseta limpia",
+    "presion": "obra_manana",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "bq_esponja",
+    "overlay": "ESPONJA HÚMEDA",
+    "sfx": "agua",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Trapeas encima: el agua se queda arriba y no entra.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "agua_i",
+      "en": "palabra:Trapeas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:entra",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     556.7,
+     980.8,
+     7.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Trapeas",
+     "hacer": "mojarse",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso terminado",
+    "evento": "se trapea y el agua no entra",
+    "estado_despues": "juntas selladas",
+    "presion": "obra_manana",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "bq_trapea",
+    "overlay": "NO ENTRA",
+    "sfx": "agua + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento"
+   },
+   "block": {
+    "ancla": [
+     601.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una junta bien llena y pareja.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EQ_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:pareja",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EQ_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si mañana pegas con boquilla para ahorrar un bulto...",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "boquilla_n",
+      "en": "t:0.05",
+      "como": "barrido",
+      "dur": 0.6
+     },
+     {
+      "que": "loseta_n",
+      "en": "palabra:pegas",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:bulto",
+      "vista": [
+       423.3,
+       940.5,
+       4.62
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme",
+    "evento": "se pega con boquilla",
+    "estado_despues": "loseta sin adhesivo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "bq_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: se despegan, y rompes las piezas para repegar.",
+   "props": {
+    "estado": [
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "despega",
+      "en": "palabra:despegan",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:rompes",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     631.7,
+     963.6,
+     6.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:rompes",
+     "hacer": "martillar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso pegado con boquilla",
+    "evento": "se despegan y hay que romper",
+    "estado_despues": "piezas rotas",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "bq_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crack",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     684.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Pagas loseta nueva, adhesivo y mano de obra otra vez.",
+   "props": {
+    "estado": [
+     "loseta_n",
+     "despega"
+    ],
+    "anim": [
+     {
+      "que": "despega",
+      "en": "palabra:loseta",
+      "como": "oculta"
+     },
+     {
+      "que": "adh_n",
+      "en": "palabra:adhesivo",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pagas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piezas rotas",
+    "evento": "se paga todo otra vez",
+    "estado_despues": "piso hecho dos veces",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "bq_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:Pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:obra",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo piso, pegado y con juntas limpias.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EQ_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EQ_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:piso",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "piso con juntas limpias",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EQ_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de comprar bultos y mándaselo a quien va a pegar piso.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "agua_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:piso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     565.0,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "piso listo para guardar",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "bq_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     678.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿con qué pegaron tu piso: adhesivo o boquilla?",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "agua_i",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "adh_n",
+      "en": "palabra:adhesivo",
+      "como": "sacude"
+     },
+     {
+      "que": "boquilla_n",
+      "en": "palabra:boquilla",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     556.7,
+     965.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:qué",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿ADHESIVO O BOQUILLA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el piso sigue pegado",
+    "estado_despues": "piso firme (bucle)",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "bq_bucle",
+    "overlay": "¿CON QUÉ?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "diferencia entre boquilla y adhesivo para loseta",
+  "problema": "la loseta se despega a los meses",
+  "culpable": "se pegó con boquilla, que no pega: solo rellena juntas",
+  "regla": "el adhesivo pega por abajo; la boquilla sella por arriba",
+  "numero": "24 h antes de la boquilla [VERIFICAR]",
+  "error": "pegar con boquilla para ahorrar: se despegan, se rompen las piezas y se paga todo otra vez",
+  "identidad": "quien va a pegar piso",
+  "cta": "guárdalo antes de comprar bultos · mándaselo a quien va a pegar piso · ¿adhesivo o boquilla?",
+  "primer_frame": "una loseta se despega del piso mientras Blocky se cae"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "obra_manana",
+  "primitivas": [
+   "caida_y_rotura",
+   "lluvia_y_escurrimiento",
+   "construccion_por_piezas",
+   "time_lapse",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el adhesivo pega por abajo; la boquilla sella por arriba",
+  "numero": "24 h antes de la boquilla [VERIFICAR]",
+  "numero_secundario": "junta de 3 mm [VERIFICAR]",
+  "pasos": [
+   "adhesivo con llana dentada y pieza asentada",
+   "separadores y esperar un día",
+   "boquilla con llana de hule y esponja"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

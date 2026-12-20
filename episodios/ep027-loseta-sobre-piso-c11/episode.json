@@ -1,0 +1,1899 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep027c11",
+ "slug": "loseta-sobre-piso-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Pusiste loseta sobre la vieja y se quebró",
+ "tema": "¿Qué revisar antes de colocar loseta sobre un piso existente? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE QUEBRÓ",
+   "EL PISO NUEVO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "LOSETA SOBRE LOSETA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EL_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "piso_v",
+    "adh_s",
+    "loseta_s",
+    "s_rota",
+    "s_hueca",
+    "v_flojas"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    473.3,
+    865.4,
+    2.6
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Loseta sobre loseta: la base debe estar firme (sin piezas huecas), plana, limpia y desengrasada; usar adhesivo apto para sobreponer (fichas de fabricantes de adhesivos cerámicos).",
+  "Planicidad: tolerancia del orden de 3–5 mm bajo regla de 2 m según formato de pieza [VERIFICAR con la ficha del adhesivo].",
+  "El piso sube el grosor de la pieza más el adhesivo (≈ 1–1.5 cm): revisar puertas, coladeras y escalones [VERIFICAR según loseta].",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "loseta",
+  "piso",
+  "adhesivo",
+  "remodelación",
+  "nivel",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Pusiste loseta sobre la vieja y se quebró",
+  "titulo_tt": "Loseta sobre loseta: revisa esto antes",
+  "titulo_fb": "La loseta nueva es tan firme como la vieja",
+  "descripcion": "Golpea pieza por pieza, quita las huecas, nivela, desengrasa, usa adhesivo para sobreponer y recorta la puerta.\n¿Tu piso viejo suena hueco?",
+  "comentario_fijado": "Antes de poner loseta sobre loseta: golpea cada pieza (las huecas se quitan y se rellenan), revisa el nivel con regla, lava y desengrasa, usa adhesivo para sobreponer y recuerda que el piso sube cerca de 1.5 cm: la puerta se recorta [VERIFICAR]. 👇",
+  "hashtags": [
+   "#loseta",
+   "#pisos",
+   "#remodelacion",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Pusiste loseta nueva encima de la vieja, y a la semana se quebró.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s"
+    ],
+    "anim": [
+     {
+      "que": "golpes_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:encima",
+      "como": "sacude"
+     },
+     {
+      "que": "s_rota",
+      "en": "palabra:quebró",
+      "como": "dibuja",
+      "dur": 0.6
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:semana",
+      "vista": [
+       423.3,
+       940.5,
+       4.83
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pusiste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso nuevo recién puesto",
+    "evento": "la loseta nueva se quiebra",
+    "estado_despues": "losetas partidas",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "lv_quiebra",
+    "overlay": "¡SE QUEBRÓ!",
+    "sfx": "crujido + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE QUEBRÓ",
+    "EL PISO NUEVO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Le pisas y suena hueco, justo donde se quebró.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "s_rota"
+    ],
+    "anim": [
+     {
+      "que": "s_hueca",
+      "en": "palabra:hueco",
+      "como": "brota"
+     },
+     {
+      "que": "s_rota",
+      "en": "palabra:quebró",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     556.7,
+     965.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SUENA HUECO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:hueco",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pisas",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "losetas partidas",
+    "evento": "Blocky pisa y suena hueco",
+    "estado_despues": "zonas huecas marcadas",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "lv_hueco",
+    "overlay": "SUENA HUECO",
+    "sfx": "toc toc",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "No falló la nueva: debajo, la vieja ya estaba suelta.",
+   "props": {
+    "estado": [
+     "piso_v"
+    ],
+    "anim": [
+     {
+      "que": "v_flojas",
+      "en": "palabra:debajo",
+      "como": "brota"
+     },
+     {
+      "que": "hueco_v",
+      "en": "palabra:suelta",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     473.3,
+     956.5,
+     4.83
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ESTABA SUELTA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:suelta",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:debajo",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso nuevo",
+    "evento": "rayos X: debajo, las losetas viejas estaban sueltas",
+    "estado_despues": "losetas viejas flojas a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "lv_culpable",
+    "overlay": "LA VIEJA ESTABA SUELTA",
+    "sfx": "whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     553.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "La nueva se pega a la vieja, y la vieja ya no estaba pegada.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "v_flojas"
+    ],
+    "anim": [
+     {
+      "que": "adh_s",
+      "en": "palabra:nueva",
+      "como": "barrido",
+      "dur": 0.8
+     },
+     {
+      "que": "v_flojas",
+      "en": "palabra:vieja",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:pegada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     606.7,
+     975.4,
+     6.9
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:nueva",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "losetas viejas flojas",
+    "evento": "el adhesivo agarra la vieja, que está suelta",
+    "estado_despues": "pegado sobre algo flojo",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "lv_cadena",
+    "overlay": "PEGADA A LO SUELTO",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     657.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la vieja tenía un bajo: la regla no asienta.",
+   "props": {
+    "estado": [
+     "piso_v"
+    ],
+    "anim": [
+     {
+      "que": "desnivel",
+      "en": "palabra:bajo",
+      "como": "brota"
+     },
+     {
+      "que": "regla_i",
+      "en": "palabra:regla",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.9,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso viejo",
+    "evento": "aparece el bajo con la regla",
+    "estado_despues": "5 mm de desnivel",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "lv_bajo",
+    "overlay": "TIENE UN BAJO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Encima, grasa de años: el adhesivo no agarra.",
+   "props": {
+    "estado": [
+     "piso_v"
+    ],
+    "anim": [
+     {
+      "que": "grasa_v",
+      "en": "palabra:grasa",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:agarra",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     156.7,
+     938.3,
+     4.452
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "GRASA DE AÑOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:grasa",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:grasa",
+     "hacer": "raspar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso viejo",
+    "evento": "aparecen manchas de grasa y cera",
+    "estado_despues": "superficie grasosa",
+    "presion": "costo",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "lv_grasa",
+    "overlay": "GRASA DE AÑOS",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     40.0,
+     850.0,
+     340.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     227.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la puerta: el piso subió, y ya no cierra.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s"
+    ],
+    "anim": [
+     {
+      "que": "cota_alt",
+      "en": "palabra:subió",
+      "como": "brota"
+     },
+     {
+      "que": "puerta_roza",
+      "en": "palabra:cierra",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     815.0,
+     958.9,
+     5.724
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:puerta",
+     "hacer": "empujar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "puerta con el piso nuevo",
+    "evento": "el piso subió y la puerta roza",
+    "estado_despues": "puerta atorada",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "lv_puerta",
+    "overlay": "YA NO CIERRA",
+    "sfx": "rechinido",
+    "payoff_parcial": false,
+    "sujeto": [
+     756.7,
+     883.3,
+     940.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     744.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: la loseta nueva es tan firme como la vieja de abajo.",
+   "props": {
+    "estado": [
+     "piso_v"
+    ],
+    "anim": [
+     {
+      "que": "v_flojas",
+      "en": "palabra:firme",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:abajo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:abajo",
+      "vista": [
+       540.0,
+       872.7,
+       2.068
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "TAN FIRME COMO ABAJO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:abajo",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso viejo",
+    "evento": "aparece la regla",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "lv_regla",
+    "overlay": "TAN FIRME COMO LA VIEJA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Golpeas pieza por pieza con el mango del martillo.",
+   "props": {
+    "estado": [
+     "piso_v"
+    ],
+    "anim": [
+     {
+      "que": "golpes_i",
+      "en": "palabra:Golpeas",
+      "como": "brota"
+     },
+     {
+      "que": "hueco_v",
+      "en": "palabra:martillo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     423.3,
+     965.2,
+     5.46
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Golpeas",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso viejo",
+    "evento": "Blocky golpea cada pieza",
+    "estado_despues": "se marcan las que suenan huecas",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "lv_golpe",
+    "overlay": "PIEZA POR PIEZA",
+    "sfx": "toc x4",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     493.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "impact-2",
+     "en": "palabra:Golpeas",
+     "vol": 0.25
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Las que suenan huecas se quitan, y se rellena con mortero.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "v_flojas",
+     "hueco_v"
+    ],
+    "anim": [
+     {
+      "que": "hueco_v",
+      "en": "palabra:quitan",
+      "como": "oculta"
+     },
+     {
+      "que": "v_flojas",
+      "en": "palabra:quitan",
+      "como": "desprende",
+      "caida": -160
+     },
+     {
+      "que": "relleno_v",
+      "en": "palabra:rellena",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     815.0,
+     939.4,
+     4.62
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:quitan",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piezas flojas",
+    "evento": "se quitan y se rellena",
+    "estado_despues": "hueco relleno firme",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "lv_quita",
+    "overlay": "SE QUITAN",
+    "sfx": "golpe + pala",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     731.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Con la regla revisas el nivel, y los bajos se nivelan antes.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "relleno_v"
+    ],
+    "anim": [
+     {
+      "que": "regla_i",
+      "en": "palabra:regla",
+      "como": "aparece"
+     },
+     {
+      "que": "desnivel",
+      "en": "palabra:nivel",
+      "como": "brota"
+     },
+     {
+      "que": "desnivel",
+      "en": "palabra:nivelan",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.9,
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso viejo con un bajo",
+    "evento": "se revisa con regla y se nivela",
+    "estado_despues": "piso parejo",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "lv_nivel",
+    "overlay": "SE NIVELA",
+    "sfx": "zip + llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Lavas y desengrasas, para que no quede nada que despegue.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "relleno_v",
+     "grasa_v"
+    ],
+    "anim": [
+     {
+      "que": "limpio_v",
+      "en": "palabra:Lavas",
+      "como": "barrido",
+      "dur": 1.0
+     },
+     {
+      "que": "grasa_v",
+      "en": "palabra:desengrasas",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Lavas",
+     "hacer": "raspar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso grasoso",
+    "evento": "se lava y desengrasa",
+    "estado_despues": "piso limpio",
+    "presion": "costo",
+    "blocky_accion": "raspar",
+    "camara": "fijo",
+    "asset_id": "lv_lava",
+    "overlay": "SIN GRASA",
+    "sfx": "agua + cepillo",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Lavas",
+     "vol": 0.3
+    }
+   ],
+   "id": "s12"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Y el número: el piso sube cerca de un centímetro y medio.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "relleno_v"
+    ],
+    "anim": [
+     {
+      "que": "cota_alt",
+      "en": "palabra:sube",
+      "como": "brota"
+     },
+     {
+      "que": "puerta_roza",
+      "en": "palabra:centímetro",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     865.0,
+     978.6,
+     7.02
+    ],
+    "camara": [
+     {
+      "en": "palabra:centímetro",
+      "vista": [
+       865.0,
+       978.6,
+       7.862
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "+1.5 CM DE ALTURA",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:centímetro",
+      "color": "#facc15",
+      "tam": 84
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sube",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.4,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso nuevo junto a la puerta",
+    "evento": "se marca cuánto sube",
+    "estado_despues": "+1.5 cm a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "lv_numero",
+    "overlay": "+1.5 CM",
+    "sfx": "zip + swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     756.7,
+     883.3,
+     940.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     807.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Por eso la puerta se recorta antes, y cierra sin rozar.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "relleno_v",
+     "cota_alt",
+     "puerta_roza"
+    ],
+    "anim": [
+     {
+      "que": "puerta_roza",
+      "en": "palabra:recorta",
+      "como": "oculta"
+     },
+     {
+      "que": "puerta_ok",
+      "en": "palabra:recorta",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:rozar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     940.0,
+     959.6,
+     5.94
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:recorta",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "puerta que roza",
+    "evento": "se recorta la puerta",
+    "estado_despues": "puerta que cierra",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "lv_recorte",
+    "overlay": "SE RECORTA",
+    "sfx": "serrucho + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     756.7,
+     883.3,
+     940.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     871.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:recorta",
+     "vol": 0.3
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Adhesivo para sobreponer, en toda la pieza, y la loseta encima.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "relleno_v"
+    ],
+    "anim": [
+     {
+      "que": "adh_s",
+      "en": "palabra:Adhesivo",
+      "como": "barrido",
+      "dur": 1.0
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:loseta",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     348.3,
+     956.1,
+     5.124
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Adhesivo",
+     "hacer": "pintar",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:loseta",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso viejo firme y limpio",
+    "evento": "adhesivo y loseta nueva encima",
+    "estado_despues": "piso nuevo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "lv_coloca",
+    "overlay": "PARA SOBREPONER",
+    "sfx": "llana + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     423.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pisas con todo: suena macizo, y no se mueve nada.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "relleno_v"
+    ],
+    "anim": [
+     {
+      "que": "golpes_i",
+      "en": "palabra:Pisas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:macizo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     481.7,
+     974.7,
+     7.32
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SUENA MACIZO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:macizo",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pisas",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso nuevo",
+    "evento": "Blocky pisa con fuerza",
+    "estado_despues": "suena macizo",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "lv_macizo",
+    "overlay": "SUENA MACIZO",
+    "sfx": "golpe + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     529.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se revisa un piso viejo antes de taparlo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EL_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.8,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:viejo",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EL_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si la pones directo, sin revisar la vieja...",
+   "props": {
+    "estado": [
+     "piso_v",
+     "v_flojas",
+     "grasa_v"
+    ],
+    "anim": [
+     {
+      "que": "adh_s",
+      "en": "t:0.05",
+      "como": "barrido",
+      "dur": 0.8
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:directo",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:revisar",
+      "vista": [
+       440.0,
+       882.1,
+       3.032
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pones",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso viejo sin revisar",
+    "evento": "se pone la nueva encima sin revisar",
+    "estado_despues": "piso nuevo sobre algo flojo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "lv_mal",
+    "overlay": "PERO SI…",
+    "sfx": "llana + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: se quiebra, y levantas los dos pisos.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "v_flojas"
+    ],
+    "anim": [
+     {
+      "que": "s_rota",
+      "en": "palabra:quiebra",
+      "como": "dibuja",
+      "dur": 0.5
+     },
+     {
+      "que": "s_hueca",
+      "en": "palabra:levantas",
+      "como": "brota"
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:pisos",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:quiebra",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso nuevo sobre flojo",
+    "evento": "se quiebra y hay que levantar todo",
+    "estado_despues": "dos pisos que levantar",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "lv_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Pagas loseta, adhesivo y mano de obra dos veces.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "s_rota",
+     "s_hueca"
+    ],
+    "anim": [
+     {
+      "que": "s_hueca",
+      "en": "palabra:loseta",
+      "como": "oculta"
+     },
+     {
+      "que": "s_rota",
+      "en": "palabra:adhesivo",
+      "como": "oculta"
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:obra",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     740.0,
+     940.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pagas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso quebrado",
+    "evento": "se paga todo otra vez",
+    "estado_despues": "piso hecho dos veces",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "lv_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:Pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:obra",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo cuarto, con piso firme y parejo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EL_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EL_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuarto",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "piso nuevo firme",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EL_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de comprar loseta y mándaselo a quien va a remodelar.",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "relleno_v",
+     "puerta_ok"
+    ],
+    "anim": [
+     {
+      "que": "golpes_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:remodelar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "piso listo para guardar",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "lv_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿ya golpeaste tu piso viejo para ver si suena hueco?",
+   "props": {
+    "estado": [
+     "piso_v",
+     "adh_s",
+     "loseta_s",
+     "relleno_v"
+    ],
+    "anim": [
+     {
+      "que": "golpes_i",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "loseta_s",
+      "en": "palabra:golpeaste",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:hueco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:golpeaste",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TU PISO SUENA HUECO?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el piso sigue firme",
+    "estado_despues": "piso firme (bucle)",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "lv_bucle",
+    "overlay": "¿SUENA HUECO?",
+    "sfx": "toc + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "colocar loseta sobre un piso existente: qué revisar antes",
+  "problema": "la loseta nueva se quiebra y suena hueca a la semana",
+  "culpable": "la loseta vieja de abajo estaba suelta, con bajos y grasa",
+  "regla": "la loseta nueva es tan firme como la vieja de abajo",
+  "numero": "el piso sube ≈ 1.5 cm [VERIFICAR]",
+  "error": "ponerla directo: se quiebra y se levantan los dos pisos; loseta, adhesivo y mano de obra dos veces",
+  "identidad": "quien va a cambiar el piso sin demoler",
+  "cta": "guárdalo antes de comprar loseta · mándaselo a quien va a remodelar · ¿suena hueco?",
+  "primer_frame": "la loseta nueva se parte encima de la vieja mientras Blocky se cae"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "prueba_de_empuje",
+   "rayos_x_recorrido",
+   "construccion_por_piezas",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "la loseta nueva es tan firme como la vieja de abajo",
+  "numero": "el piso sube ≈ 1.5 cm [VERIFICAR]",
+  "numero_secundario": "desnivel de 5 mm con regla de 2 m [VERIFICAR]",
+  "pasos": [
+   "golpear pieza por pieza y quitar las huecas",
+   "nivelar los bajos y desengrasar",
+   "adhesivo para sobreponer y recortar la puerta"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

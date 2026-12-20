@@ -1,0 +1,1797 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "-3%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep028c11",
+ "slug": "piso-levanta-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tu piso se levantó como tienda de campaña",
+ "tema": "¿Cómo evitar que se levante el piso cerámico? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE LEVANTÓ",
+   "EL PISO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PISO QUE NO SE LEVANTA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EV_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "adh_puntos",
+    "loseta_n",
+    "junta_p",
+    "tienda",
+    "calor_i"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    523.3,
+    865.4,
+    2.6
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Levantamiento de pisos cerámicos (tenting): dilatación por temperatura sin juntas perimetrales ni de movimiento, y poca cobertura de adhesivo (guías de instalación de fabricantes).",
+  "Junta perimetral del orden de 5–8 mm oculta bajo zoclo y juntas de movimiento en áreas grandes o soleadas [VERIFICAR con la ficha del fabricante].",
+  "Adhesivo con llana dentada y cobertura total; doble encolado en piezas grandes.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "piso",
+  "loseta",
+  "junta",
+  "adhesivo",
+  "zoclo",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tu piso se levantó como tienda de campaña",
+  "titulo_tt": "El piso que se levanta: le faltó esto",
+  "titulo_fb": "El piso necesita espacio para moverse",
+  "descripcion": "Deja ≈ 5 mm junto a cada pared (lo tapa el zoclo), adhesivo con llana dentada en toda la pieza y juntas en medio en cuartos grandes.\n¿Tu piso ya se levantó?",
+  "comentario_fijado": "Para que el piso cerámico no se levante: junta de unos 5 mm junto a cada muro bajo el zoclo, adhesivo con llana dentada cubriendo toda la pieza (voltea una de prueba), separadores y juntas intermedias en cuartos grandes o con sol [VERIFICAR]. 👇",
+  "hashtags": [
+   "#piso",
+   "#loseta",
+   "#ceramica",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Tu piso se levantó solito, como una tienda de campaña.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "tienda",
+      "en": "palabra:levantó",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:tienda",
+      "vista": [
+       423.3,
+       940.5,
+       4.83
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Tu",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso plano",
+    "evento": "el piso se levanta en el centro",
+    "estado_despues": "piso abombado",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "pl_tienda",
+    "overlay": "¡SE LEVANTÓ!",
+    "sfx": "crujido + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE LEVANTÓ",
+    "EL PISO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y con un tronido seco, la loseta se partió.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "tienda"
+    ],
+    "anim": [
+     {
+      "que": "tienda",
+      "en": "palabra:tronido",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:partió",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     556.7,
+     965.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tronido",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso abombado",
+    "evento": "truena y se parte",
+    "estado_despues": "loseta partida",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "pl_truena",
+    "overlay": "¡TRONÓ!",
+    "sfx": "crack",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "No fue mala loseta: la pegaste tocando la pared.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "junta_p",
+      "en": "palabra:pegaste",
+      "como": "brota"
+     },
+     {
+      "que": "junta_p",
+      "en": "palabra:pared",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     256.7,
+     956.5,
+     4.83
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TOCA LA PARED",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pared",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegaste",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "loseta junto al muro",
+    "evento": "se marca que la loseta toca la pared",
+    "estado_despues": "sin espacio en la orilla",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "pl_culpable",
+    "overlay": "TOCANDO LA PARED",
+    "sfx": "whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     40.0,
+     850.0,
+     340.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     321.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Con el sol, el piso crece un poquito, y no tiene a dónde.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "palabra:sol",
+      "como": "brota"
+     },
+     {
+      "que": "junta_p",
+      "en": "palabra:dónde",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:poquito",
+      "vista": [
+       490.0,
+       884.6,
+       2.86
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sol",
+     "hacer": "sostener",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso tocando las paredes",
+    "evento": "el sol calienta y el piso crece",
+    "estado_despues": "piso empujando las paredes",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pl_sol",
+    "overlay": "CRECE CON EL SOL",
+    "sfx": "calor + tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Empuja contra la pared, y como no cabe, se levanta en medio.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p",
+     "calor_i"
+    ],
+    "anim": [
+     {
+      "que": "junta_p",
+      "en": "palabra:Empuja",
+      "como": "sacude"
+     },
+     {
+      "que": "tienda",
+      "en": "palabra:levanta",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     373.3,
+     938.3,
+     4.452
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Empuja",
+     "hacer": "empujar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso empujando",
+    "evento": "el piso no cabe y se levanta",
+    "estado_despues": "piso abombado",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "pl_empuja",
+    "overlay": "NO CABE",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     459.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y abajo, el adhesivo iba en puntitos: la pieza quedó hueca.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p"
+    ],
+    "anim": [
+     {
+      "que": "adh_puntos",
+      "en": "palabra:puntitos",
+      "como": "sacude"
+     },
+     {
+      "que": "despega",
+      "en": "palabra:hueca",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     606.7,
+     975.4,
+     6.9
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EN PUNTITOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:puntitos",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:abajo",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.3,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso",
+    "evento": "rayos X: el adhesivo iba en puntos",
+    "estado_despues": "pieza hueca",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "pl_puntos",
+    "overlay": "EN PUNTITOS",
+    "sfx": "whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     657.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Pasan los meses de calor, y cada verano se levanta más.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "palabra:calor",
+      "como": "brota"
+     },
+     {
+      "que": "tienda",
+      "en": "palabra:verano",
+      "como": "brota"
+     },
+     {
+      "que": "tienda",
+      "en": "palabra:más",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 VERANO",
+      "2 VERANOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso plano",
+    "evento": "pasan los veranos y se levanta",
+    "estado_despues": "piso cada vez más abombado",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pl_lapso",
+    "overlay": "CADA VERANO",
+    "sfx": "tick + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el piso necesita espacio para moverse.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "junta_ok",
+      "en": "palabra:espacio",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:moverse",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     206.7,
+     965.2,
+     5.46
+    ],
+    "camara": [
+     {
+      "en": "palabra:moverse",
+      "vista": [
+       206.7,
+       965.2,
+       5.132
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "ESPACIO PARA MOVERSE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:espacio",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso junto al muro",
+    "evento": "aparece el espacio en la orilla",
+    "estado_despues": "junta a la vista",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "pl_regla",
+    "overlay": "ESPACIO PARA MOVERSE",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     40.0,
+     850.0,
+     340.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     264.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Junto a cada pared dejas una junta de unos cinco milímetros.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "junta_ok",
+      "en": "palabra:junta",
+      "como": "brota"
+     },
+     {
+      "que": "junta_ok",
+      "en": "palabra:cinco",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     281.7,
+     939.4,
+     4.62
+    ],
+    "camara": [
+     {
+      "en": "palabra:cinco",
+      "vista": [
+       281.7,
+       939.4,
+       5.174
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "5 MM AL MURO",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:cinco",
+      "color": "#facc15",
+      "tam": 84
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pared",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.3,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso junto al muro",
+    "evento": "se deja la junta perimetral",
+    "estado_despues": "5 mm en la orilla",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "pl_numero",
+    "overlay": "5 MM",
+    "sfx": "zip + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     40.0,
+     850.0,
+     340.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     349.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El zoclo la tapa: no se ve, pero ahí sigue trabajando.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok"
+    ],
+    "anim": [
+     {
+      "que": "zoclo_i",
+      "en": "palabra:zoclo",
+      "como": "aparece"
+     },
+     {
+      "que": "junta_ok",
+      "en": "palabra:trabajando",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:zoclo",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "junta a la vista",
+    "evento": "se coloca el zoclo encima",
+    "estado_despues": "junta oculta",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "pl_zoclo",
+    "overlay": "EL ZOCLO LA TAPA",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El adhesivo va con llana dentada, cubriendo toda la pieza.",
+   "props": {
+    "estado": [
+     "junta_ok",
+     "zoclo_i"
+    ],
+    "anim": [
+     {
+      "que": "llana_i",
+      "en": "palabra:llana",
+      "como": "brota"
+     },
+     {
+      "que": "adh_n",
+      "en": "palabra:cubriendo",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     348.3,
+     956.1,
+     5.124
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:llana",
+     "hacer": "pintar",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme sin adhesivo",
+    "evento": "se extiende el adhesivo con llana dentada",
+    "estado_despues": "adhesivo parejo",
+    "presion": "meses",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "pl_llana",
+    "overlay": "LLANA DENTADA",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     423.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Volteas una pieza: tiene que salir toda cubierta.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "junta_ok",
+     "zoclo_i"
+    ],
+    "anim": [
+     {
+      "que": "cubre_ok",
+      "en": "palabra:Volteas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:cubierta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     506.7,
+     963.1,
+     6.36
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Volteas",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "pieza recién puesta",
+    "evento": "se voltea una pieza de prueba",
+    "estado_despues": "pieza toda cubierta",
+    "presion": "meses",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "pl_voltea",
+    "overlay": "TODA CUBIERTA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     473.3,
+     916.7,
+     640.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     561.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "En cuartos grandes o con mucho sol, también lleva juntas en medio.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok",
+     "zoclo_i",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "palabra:sol",
+      "como": "brota"
+     },
+     {
+      "que": "junta_m",
+      "en": "palabra:juntas",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:juntas",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso grande al sol",
+    "evento": "se marca una junta en medio",
+    "estado_despues": "junta intermedia",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "pl_junta_m",
+    "overlay": "JUNTAS EN MEDIO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y entre pieza y pieza, separadores para que la junta sea pareja.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok",
+     "zoclo_i",
+     "boquilla_n",
+     "junta_m"
+    ],
+    "anim": [
+     {
+      "que": "separadores",
+      "en": "palabra:separadores",
+      "como": "aparece"
+     },
+     {
+      "que": "boquilla_n",
+      "en": "palabra:pareja",
+      "como": "barrido",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     740.0,
+     940.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:separadores",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piezas sin separadores",
+    "evento": "se ponen separadores y boquilla",
+    "estado_despues": "juntas parejas",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "pl_separa",
+    "overlay": "SEPARADORES",
+    "sfx": "pop x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     850.0,
+     890.0,
+     1025.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     648.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan dos veranos: el piso crece, se mueve, y sigue plano.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok",
+     "zoclo_i",
+     "boquilla_n",
+     "junta_m"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "palabra:veranos",
+      "como": "brota"
+     },
+     {
+      "que": "junta_ok",
+      "en": "palabra:mueve",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:plano",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 VERANO",
+      "2 VERANOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso terminado",
+    "evento": "pasan dos veranos de calor",
+    "estado_despues": "piso plano",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pl_ok",
+    "overlay": "SIGUE PLANO",
+    "sfx": "tick + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la junta junto al muro, antes del zoclo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EV_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.4,
+     "dur": 0.9
+    },
+    {
+     "en": "palabra:zoclo",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 0.9
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EV_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si la pegas a la pared, con puntitos de adhesivo...",
+   "props": {
+    "estado": [
+     "loseta_n"
+    ],
+    "anim": [
+     {
+      "que": "junta_p",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "adh_puntos",
+      "en": "palabra:puntitos",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     256.7,
+     956.5,
+     4.83
+    ],
+    "camara": [
+     {
+      "en": "palabra:adhesivo",
+      "vista": [
+       256.7,
+       956.5,
+       5.313
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso",
+    "evento": "se pega sin junta y en puntos",
+    "estado_despues": "piso sin espacio",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "pl_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     40.0,
+     850.0,
+     340.0,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     321.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: se levanta, y se truenan las piezas.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p",
+     "calor_i"
+    ],
+    "anim": [
+     {
+      "que": "tienda",
+      "en": "palabra:levanta",
+      "como": "brota"
+     },
+     {
+      "que": "tienda",
+      "en": "palabra:truenan",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:piezas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:levanta",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso sin junta",
+    "evento": "se levanta y truena",
+    "estado_despues": "piezas rotas",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "pl_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crack",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y ya no encuentras la misma loseta: terminas cambiando todo el piso.",
+   "props": {
+    "estado": [
+     "adh_puntos",
+     "loseta_n",
+     "junta_p",
+     "tienda"
+    ],
+    "anim": [
+     {
+      "que": "tienda",
+      "en": "palabra:encuentras",
+      "como": "oculta"
+     },
+     {
+      "que": "loseta_n",
+      "en": "palabra:cambiando",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:loseta",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cambiando",
+     "hacer": "martillar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso roto",
+    "evento": "no hay piezas iguales: se cambia todo",
+    "estado_despues": "piso completo nuevo",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "pl_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:loseta",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:piso",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo cuarto, con el piso plano y firme.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EV_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EV_antes2.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuarto",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "piso plano",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EV_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de pegar tu loseta y mándaselo a quien está remodelando.",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok",
+     "zoclo_i",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:remodelando",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "piso listo para guardar",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "pl_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿tu piso ya suena hueco o se levantó?",
+   "props": {
+    "estado": [
+     "adh_n",
+     "loseta_n",
+     "junta_ok",
+     "zoclo_i",
+     "boquilla_n"
+    ],
+    "anim": [
+     {
+      "que": "calor_i",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "junta_ok",
+      "en": "palabra:hueco",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:levantó",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     423.3,
+     940.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "sostener",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:piso",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TU PISO SE LEVANTÓ?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el piso sigue plano al sol",
+    "estado_despues": "piso plano (bucle)",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "pl_bucle",
+    "overlay": "¿SE LEVANTÓ?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     515.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "cómo evitar que se levante el piso cerámico",
+  "problema": "el piso se levanta como tienda de campaña y truena",
+  "culpable": "loseta pegada contra la pared y adhesivo en puntitos: con el calor crece y no tiene a dónde",
+  "regla": "el piso necesita espacio para moverse",
+  "numero": "junta de ≈ 5 mm junto a cada pared [VERIFICAR]",
+  "error": "pegar sin junta y en puntos: se levanta, se truenan las piezas y, sin loseta igual, se cambia todo el piso",
+  "identidad": "quien va a pegar o ya tiene piso cerámico",
+  "cta": "guárdalo antes de pegar loseta · mándaselo a quien está remodelando · ¿se levantó?",
+  "primer_frame": "el piso se abomba en el centro con el sol mientras Blocky se cae"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "meses",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el piso necesita espacio para moverse",
+  "numero": "junta de ≈ 5 mm junto a cada pared [VERIFICAR]",
+  "numero_secundario": "adhesivo cubriendo toda la pieza",
+  "pasos": [
+   "junta perimetral oculta bajo el zoclo",
+   "adhesivo con llana dentada en toda la pieza",
+   "juntas intermedias y separadores"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
