@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+0%",
+  "velocidad": "-4%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -1617,6 +1617,20 @@
     {
      "en": "palabra:azotea",
      "hacer": "colocar"
+    },
+    {
+     "en": "palabra:cuarto",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 0.9
+    },
+    {
+     "en": "palabra:goteras",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.4,
+     "dur": 0.8
     }
    ],
    "sb": {
@@ -1756,6 +1770,11 @@
      {
       "que": "palomita",
       "en": "palabra:duró",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:impermeabilizante",
       "como": "sacude"
      }
     ],

@@ -2,7 +2,7 @@
  "voz": {
   "motor": "edge",
   "voz": "es-MX-JorgeNeural",
-  "velocidad": "+0%",
+  "velocidad": "-4%",
   "tono": "+12Hz",
   "estilo": "plana"
  },
@@ -663,7 +663,7 @@
   {
    "beat": "paso",
    "mundo": "interior2d",
-   "texto": "Luego pides presupuesto por partidas: material, mano de obra y tiempos.",
+   "texto": "Pides presupuesto por partidas: material, mano de obra y tiempos.",
    "props": {
     "estado": [],
     "anim": [
