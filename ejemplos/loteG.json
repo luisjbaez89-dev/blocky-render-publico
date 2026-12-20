@@ -54,6 +54,30 @@
    "solo": true,
    "semilla": 3509,
    "prompt": "Close-up photorealistic photograph of an open chase in a bathroom block wall during renovation: new white CPVC water pipes with fittings inside the chase and a round pressure-test gauge attached to the pipe, the needle steady, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EG_despues2",
+   "solo": true,
+   "semilla": 3511,
+   "prompt": "Photorealistic high-angle photograph looking down at the flat concrete rooftop of a small Mexican social-housing house in Monterrey, Nuevo León, camera pointed downward, no sky in the frame, the walls of the neighbouring houses fill the background, low parapet, white waterproofing, daylight, sharp realistic materials. A black 1100-litre plastic water tank with its lid closed sits on a level neat concrete-block base at the edge of the roof over the wall line; its outlet has a blue ball valve and a union fitting, a clean white pipe goes down. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EG_antes2",
+   "editar": "EG_despues2",
+   "semilla": 3512,
+   "prompt": "make it badly installed: the tank sits tilted directly on the bare roof without a base, lid missing, the outlet pipe glued rigid with no valve, water dripping and a wet stain spreading on the roof."
+  },
+  {
+   "id": "EH_despues2",
+   "solo": true,
+   "semilla": 3514,
+   "prompt": "Photorealistic high-angle photograph looking down at the flat concrete rooftop of a small Mexican social-housing house in Monterrey, Nuevo León, camera pointed downward, no sky in the frame, the walls of the neighbouring houses fill the background, low parapet, white waterproofing, daylight, sharp realistic materials. A black plastic water tank on a low block base in the corner of the roof, right above where two walls meet, the roof slab around it flat, dry and clean. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EH_antes2",
+   "solo": true,
+   "semilla": 3515,
+   "prompt": "Photorealistic high-angle photograph looking down at the flat concrete rooftop of a small Mexican social-housing house in Monterrey, Nuevo León, camera pointed downward, no sky in the frame, the walls of the neighbouring houses fill the background, low parapet, white waterproofing, daylight, sharp realistic materials. A black plastic water tank standing on a few loose bricks in the middle of the open roof slab, far from the parapet and the walls, a dark wet ring around it and a long hairline crack across the roof surface. No people, no text, no letters, no logos, no watermark."
   }
  ]
 }
