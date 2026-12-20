@@ -1712,8 +1712,8 @@ def _int_i(P, props):
         body += _rect(FX(xa), FY(hb + 0.12), (xb - xa) * FK, 0.24 * FK, col, f"style='stroke:{TINTA};stroke-width:4'") + _rotulo(FX((xa + xb) / 2), FY(hb) + 8, txt, TINTA, 18)
         xa = xb
     g("anticipo", body)
-    g("anticipo_mal", _rect(FX(x0), FY(hb + 0.12), (x1 - x0) * FK, 0.24 * FK, ROJO, f"style='stroke:{TINTA};stroke-width:4'")
-      + _rotulo(FX((x0 + x1) / 2), FY(hb) + 8, "TODO POR ADELANTADO", "#f8fafc", 20))
+    g("anticipo_mal", _rect(FX(2.05), FY(hb + 0.16), 1.2 * FK, 0.32 * FK, ROJO, f"style='stroke:{TINTA};stroke-width:6'")
+      + _rotulo(FX(2.65), FY(hb) + 12, "PAGADO 100 %", "#f8fafc", 27))
     g("foto_obra", hoja(0.35, 1.35, 1.35, 2.15, "#e0f2fe") + f'<path d="M{FX(0.55):.0f},{FY(1.5):.0f} V{FY(1.8):.0f} L{FX(0.85):.0f},{FY(2.0):.0f} L{FX(1.15):.0f},{FY(1.8):.0f} '
       f'V{FY(1.5):.0f} Z" fill="#fde68a" stroke="{TINTA}" stroke-width="4"/>' + _rotulo(FX(0.85), FY(1.35) + 22, "OBRA ANTERIOR", "#334155", 18))
     g("calendario", hoja(1.45, 1.95, 1.4, 2.05) + _rect(FX(1.45), FY(2.05), 0.5 * FK, 0.12 * FK, ROJO)
@@ -1722,12 +1722,13 @@ def _int_i(P, props):
       + f'<ellipse cx="{FX(2.65):.0f}" cy="{Y_V - 4:.0f}" rx="120" ry="10" fill="#a8a29e" opacity=".7"/>')
     # azotea: impermeabilizante (la capa va sobre la losa, entre pretiles)
     ya = FY(I_TECHO + 0.15)
-    g("imp_b", _rect(FX(0.15), ya - 7, 5.8 * FK, 7, "#f1f5f9"))
-    g("imp_grietas", "".join(f'<path d="M{FX(m):.0f},{ya - 7:.0f} l10,8 l-6,6" stroke="{TINTA}" stroke-width="4" fill="none"/>'
-                             f'<rect x="{FX(m) + 22:.0f}" y="{ya - 7:.0f}" width="40" height="7" fill="#a1a1aa"/>' for m in (0.5, 1.4, 2.3, 3.2, 4.1, 5.0)))
-    g("imp_c", _rect(FX(0.15), ya - 18, 5.8 * FK, 18, "#ffffff", f"style='stroke:#cbd5e1;stroke-width:3'"))
-    g("malla_c", f'<path d="M{FX(0.15):.0f},{ya - 10:.0f} H{FX(5.95):.0f}" stroke="#60a5fa" stroke-width="4" stroke-dasharray="10 6"/>'
-                 + _rotulo(FX(1.0), ya - 36, "MALLA", "#2563eb", 20))
+    g("imp_b", _rect(FX(0.15), ya - 12, 5.8 * FK, 12, "#d4d4d8", f"style='stroke:{TINTA};stroke-width:3'"))
+    g("imp_grietas", "".join(f'<path d="M{FX(m):.0f},{ya - 14:.0f} l12,10 l-8,8 l10,10" stroke="{TINTA}" stroke-width="6" fill="none"/>'
+                             f'<rect x="{FX(m) + 24:.0f}" y="{ya - 12:.0f}" width="46" height="12" fill="#78716c"/>' for m in (0.35, 0.95, 1.6, 2.3, 3.0, 3.7, 4.4, 5.1)))
+    g("imp_c", _rect(FX(0.15), ya - 30, 5.8 * FK, 30, "#ffffff", f"style='stroke:{TINTA};stroke-width:4'")
+      + _rotulo(FX(3.4), ya - 6, "CAPA GRUESA", "#0f766e", 20))
+    g("malla_c", f'<path d="M{FX(0.15):.0f},{ya - 16:.0f} H{FX(5.95):.0f}" stroke="#2563eb" stroke-width="7" stroke-dasharray="14 7"/>'
+                 + _rotulo(FX(1.0), ya - 44, "MALLA", "#2563eb", 26))
     g("lluvia_i", "".join(f'<path d="M{FX(-0.6 + 0.45 * k):.0f},{FY(5.2 - 0.9 * (k % 3)):.0f} l-26,70" stroke="#60a5fa" stroke-width="6" stroke-linecap="round"/>'
                           for k in range(14)))
     g("gotera_i", "".join(f'<path d="M{FX(1.4):.0f},{FY(I_TECHO) + 40 + 70 * k:.0f} q-8,14 0,20 q8,-6 0,-20" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>' for k in range(5))

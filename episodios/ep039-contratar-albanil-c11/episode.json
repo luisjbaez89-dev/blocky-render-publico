@@ -240,8 +240,7 @@
    "texto": "Y lo único que tienes es una servilleta con un número.",
    "props": {
     "estado": [
-     "sacos",
-     "anticipo_mal"
+     "sacos"
     ],
     "anim": [
      {
