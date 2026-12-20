@@ -1566,7 +1566,7 @@
   {
    "beat": "cierre",
    "mundo": "interior2d",
-   "texto": "Guárdalo antes de conectar otra extensión y mándaselo a quien vive con multicontactos.",
+   "texto": "Guárdalo antes de conectar otra extensión y mándaselo a quien usa multicontactos.",
    "props": {
     "estado": [
      "centro",

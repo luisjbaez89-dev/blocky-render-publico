@@ -1,0 +1,2014 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep034c11",
+ "slug": "ubicar-tinaco-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Se agrietó el techo justo debajo del tinaco",
+ "tema": "¿Dónde poner el tinaco sin afectar la estructura? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE AGRIETÓ",
+   "EL TECHO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "SOBRE EL MURO",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EH_despues2.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "vecino_alto",
+    "tinaco_c",
+    "agua_tc",
+    "carga_c",
+    "flecha_l",
+    "grieta_l"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    440.0,
+    808.3,
+    1.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Densidad del agua ≈ 1 kg/L: 1,100 L ≈ 1.1 t, más el peso del tinaco y la base.",
+  "Bajada de cargas: losa → vigas → castillos/columnas → cimentación; una carga concentrada a media losa aumenta la flecha y puede agrietarla [conceptual].",
+  "Si no hay muro o viga debajo, la ubicación la revisa un ingeniero estructurista (seguridad); el video no da dimensiones de refuerzo.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "tinaco",
+  "losa",
+  "muro de carga",
+  "castillo",
+  "estructura",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Se agrietó el techo justo debajo del tinaco",
+  "titulo_tt": "Tu tinaco pesa más de 1 tonelada",
+  "titulo_fb": "El tinaco va sobre muros, no a media losa",
+  "descripcion": "1,100 litros pesan más de una tonelada: el tinaco va sobre muros o vigas para que el peso baje por el castillo al cimiento. Sin muro debajo, pregunta a un estructurista.\n¿Tu tinaco está sobre un muro?",
+  "comentario_fijado": "El tinaco lleno pesa más de una tonelada. Ponlo sobre la línea de un muro de carga o una viga (ubícalos desde el cuarto de abajo), para que el peso baje losa → viga → castillo → cimiento. Si no hay muro debajo, que lo revise un estructurista. 👇",
+  "hashtags": [
+   "#tinaco",
+   "#estructura",
+   "#azotea",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Se agrietó el techo del cuarto, justo debajo del tinaco.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc"
+    ],
+    "anim": [
+     {
+      "que": "grieta_l",
+      "en": "t:0.1",
+      "como": "dibuja"
+     },
+     {
+      "que": "grieta_l",
+      "en": "palabra:agrietó",
+      "como": "sacude"
+     },
+     {
+      "que": "flecha_l",
+      "en": "palabra:debajo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     365.0,
+     775.0,
+     1.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:tinaco",
+      "vista": [
+       365.0,
+       775.0,
+       1.344
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:agrietó",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco a media losa",
+    "evento": "se agrieta el techo debajo",
+    "estado_despues": "grieta bajo el tinaco",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "ub_grieta",
+    "overlay": "¡SE AGRIETÓ!",
+    "sfx": "crujido + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     756.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE AGRIETÓ",
+    "EL TECHO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y cada mes, la grieta se hace un poco más larga.",
+   "props": {
+    "estado": [
+     "grieta_l"
+    ],
+    "anim": [
+     {
+      "que": "grieta_l",
+      "en": "palabra:mes",
+      "como": "sacude"
+     },
+     {
+      "que": "grieta_l",
+      "en": "palabra:larga",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:larga",
+      "vista": [
+       490.0,
+       884.6,
+       2.912
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:mes",
+     "pasos": [
+      "1 MES",
+      "3 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:grieta",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "grieta en el techo",
+    "evento": "la grieta crece con los meses",
+    "estado_despues": "grieta más larga",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "ub_crece",
+    "overlay": "CRECE CADA MES",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Arriba, el tinaco quedó lejos de los muros.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_c",
+      "en": "palabra:tinaco",
+      "como": "sacude"
+     },
+     {
+      "que": "carga_c",
+      "en": "palabra:muros",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     453.7,
+     2.7
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:lejos",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco en la azotea",
+    "evento": "se ve que está a media losa",
+    "estado_despues": "tinaco lejos de los muros",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ub_lejos",
+    "overlay": "LEJOS DEL MURO",
+    "sfx": "whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     423.3,
+     291.7,
+     656.7,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     681.7,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable es dónde quedó: a media losa, sin nada debajo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c"
+    ],
+    "anim": [
+     {
+      "que": "carga_c",
+      "en": "palabra:losa",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:debajo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     847.5,
+     1.38
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "A MEDIA LOSA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:media",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco a media losa",
+    "evento": "se ve que no hay muro debajo",
+    "estado_despues": "lugar equivocado a la vista",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "ub_culpable",
+    "overlay": "A MEDIA LOSA",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     755.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "La losa trabaja como una tabla: en medio es donde más se dobla.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c"
+    ],
+    "anim": [
+     {
+      "que": "flecha_l",
+      "en": "palabra:tabla",
+      "como": "brota"
+     },
+     {
+      "que": "flecha_l",
+      "en": "palabra:dobla",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     315.0,
+     774.2,
+     1.272
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tabla",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa derecha",
+    "evento": "la losa se dobla en medio",
+    "estado_despues": "losa doblada",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ub_dobla",
+    "overlay": "SE DOBLA",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     684.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y abajo, ese doblez se ve como grieta en el techo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c",
+     "flecha_l"
+    ],
+    "anim": [
+     {
+      "que": "grieta_l",
+      "en": "palabra:grieta",
+      "como": "dibuja"
+     },
+     {
+      "que": "flecha_l",
+      "en": "palabra:techo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     365.0,
+     890.4,
+     1.56
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:abajo",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa doblada",
+    "evento": "aparece la grieta abajo",
+    "estado_despues": "grieta en el techo",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "ub_abajo",
+    "overlay": "SE AGRIETA",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     666.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el tinaco va sobre muros o vigas, nunca a media losa.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_c",
+      "en": "palabra:regla",
+      "como": "oculta"
+     },
+     {
+      "que": "agua_tc",
+      "en": "palabra:regla",
+      "como": "oculta"
+     },
+     {
+      "que": "base_t",
+      "en": "palabra:muros",
+      "como": "brota"
+     },
+     {
+      "que": "tinaco_m",
+      "en": "palabra:vigas",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     440.0,
+     782.6,
+     1.32
+    ],
+    "camara": [
+     {
+      "en": "palabra:nunca",
+      "vista": [
+       440.0,
+       782.6,
+       1.241
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "SOBRE MUROS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:muros",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "cargar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco a media losa",
+    "evento": "el tinaco se mueve sobre el muro",
+    "estado_despues": "regla a la vista",
+    "presion": "meses",
+    "blocky_accion": "cargar",
+    "camara": "zoom_out",
+    "asset_id": "ub_regla",
+    "overlay": "SOBRE MUROS",
+    "sfx": "whoosh + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     796.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: mil cien litros de agua pesan más de una tonelada.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "peso_m",
+      "en": "palabra:litros",
+      "como": "brota"
+     },
+     {
+      "que": "carga_t",
+      "en": "palabra:tonelada",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     290.0,
+     852.2,
+     1.464
+    ],
+    "camara": [
+     {
+      "en": "palabra:tonelada",
+      "vista": [
+       290.0,
+       852.2,
+       1.61
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1.1 t",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:tonelada",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco sobre el muro",
+    "evento": "aparece el peso del agua",
+    "estado_despues": "1.1 t a la vista",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "ub_numero",
+    "overlay": "1.1 TONELADAS",
+    "sfx": "ding + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     611.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Ese peso baja por el muro, al castillo y hasta el cimiento.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "peso_m",
+     "carga_t"
+    ],
+    "anim": [
+     {
+      "que": "castillo_i",
+      "en": "palabra:castillo",
+      "como": "brota"
+     },
+     {
+      "que": "cimiento_i",
+      "en": "palabra:cimiento",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     365.0,
+     775.0,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:baja",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.7,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco sobre el muro",
+    "evento": "el peso baja hasta el cimiento",
+    "estado_despues": "camino de la carga",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ub_camino",
+    "overlay": "HASTA EL CIMIENTO",
+    "sfx": "zip x2",
+    "payoff_parcial": true,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     756.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Así trabaja la casa: losa, viga, castillo y cimiento.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "carga_t",
+     "castillo_i",
+     "cimiento_i"
+    ],
+    "anim": [
+     {
+      "que": "viga_i",
+      "en": "palabra:viga",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:cimiento",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     847.5,
+     1.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:casa",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "castillo y cimiento",
+    "evento": "aparece la viga: el sistema completo",
+    "estado_despues": "sistema estructural a la vista",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ub_sistema",
+    "overlay": "LOSA→VIGA→CIMIENTO",
+    "sfx": "pop x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     755.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Para ubicarlo, en el cuarto de abajo buscas los muros.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "viga_i",
+      "en": "palabra:cuarto",
+      "como": "brota"
+     },
+     {
+      "que": "castillo_i",
+      "en": "palabra:muros",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:ubicarlo",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto sin marcas",
+    "evento": "se ubican la viga y el castillo",
+    "estado_despues": "muro de carga ubicado",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ub_busca",
+    "overlay": "BUSCA EL MURO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Arriba marcas esa línea, y ahí va la base.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "nivel_b",
+      "en": "palabra:línea",
+      "como": "brota"
+     },
+     {
+      "que": "base_t",
+      "en": "palabra:base",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:marcas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea vacía",
+    "evento": "se marca la línea y se arma la base",
+    "estado_despues": "base sobre el muro",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ub_base",
+    "overlay": "LA BASE AQUÍ",
+    "sfx": "golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Subes el tinaco a la base, sobre el muro de carga.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "palabra:Subes",
+      "como": "brota"
+     },
+     {
+      "que": "carga_t",
+      "en": "palabra:carga",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     248.3,
+     479.1,
+     3.105
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       248.3,
+       479.1,
+       3.353
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Subes",
+     "hacer": "cargar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base sola",
+    "evento": "se sube el tinaco a la base",
+    "estado_despues": "tinaco sobre el muro",
+    "presion": "meses",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "ub_sube",
+    "overlay": "SOBRE EL MURO",
+    "sfx": "golpe sordo",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     371.5,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y si no hay muro debajo, le preguntas a un estructurista.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:muro",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:estructurista",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     315.0,
+     774.2,
+     1.272
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:preguntas",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa sin muro debajo",
+    "evento": "se pide revisión de un estructurista",
+    "estado_despues": "revisión antes de subir",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ub_estructurista",
+    "overlay": "PREGUNTA ANTES",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     684.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Lo llenas, y la losa queda derecha.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "castillo_i",
+     "cimiento_i",
+     "viga_i"
+    ],
+    "anim": [
+     {
+      "que": "carga_t",
+      "en": "palabra:llenas",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:derecha",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     365.0,
+     890.4,
+     1.56
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:llenas",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco vacío sobre el muro",
+    "evento": "se llena y la losa no se dobla",
+    "estado_despues": "losa derecha",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ub_ok",
+    "overlay": "LOSA DERECHA",
+    "sfx": "agua + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     666.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses, y el techo del cuarto sigue sin una grieta.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "viga_i",
+      "en": "palabra:techo",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:grieta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:grieta",
+      "vista": [
+       540.0,
+       913.0,
+       3.289
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "6 MESES",
+      "1 AÑO"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "techo del cuarto",
+    "evento": "pasan meses",
+    "estado_despues": "techo sin grietas",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ub_lapso",
+    "overlay": "NI UNA GRIETA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así empieza la grieta de un tinaco a media losa.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EH_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:grieta",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:losa",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EH_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si lo dejas en medio, porque ahí cabía mejor...",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_c",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "agua_tc",
+      "en": "palabra:cabía",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     590.0,
+     479.1,
+     3.105
+    ],
+    "camara": [
+     {
+      "en": "palabra:cabía",
+      "vista": [
+       590.0,
+       479.1,
+       3.416
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:dejas",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea vacía",
+    "evento": "Blocky deja el tinaco en medio",
+    "estado_despues": "tinaco a media losa",
+    "presion": "meses",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "ub_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     423.3,
+     291.7,
+     656.7,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     713.2,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: la losa se dobla, se agrieta y empieza a filtrar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c"
+    ],
+    "anim": [
+     {
+      "que": "flecha_l",
+      "en": "palabra:dobla",
+      "como": "brota"
+     },
+     {
+      "que": "grieta_l",
+      "en": "palabra:agrieta",
+      "como": "dibuja"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:filtrar",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     440.0,
+     782.6,
+     1.32
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:dobla",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa cargada en medio",
+    "evento": "se dobla, se agrieta y filtra",
+    "estado_despues": "losa dañada",
+    "presion": "meses",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "ub_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     796.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y pagas bajar el tinaco, reforzar la losa e impermeabilizar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "tinaco_c",
+     "agua_tc",
+     "carga_c",
+     "flecha_l",
+     "grieta_l"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_c",
+      "en": "palabra:bajar",
+      "como": "oculta"
+     },
+     {
+      "que": "agua_tc",
+      "en": "palabra:bajar",
+      "como": "oculta"
+     },
+     {
+      "que": "viga_i",
+      "en": "palabra:reforzar",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     290.0,
+     852.2,
+     1.464
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa agrietada",
+    "evento": "se paga bajar, reforzar e impermeabilizar",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "meses",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "ub_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     611.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:impermeabilizar",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: tinaco sobre el muro, losa sin grietas.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EH_despues2.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EH_antes2.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:tinaco",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "tinaco sobre el muro",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EH_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de mover tu tinaco y mándaselo a quien tiene azotea.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:azotea",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     148.3,
+     450.4,
+     2.862
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco sobre el muro",
+    "evento": "aparece el CTA",
+    "estado_despues": "tinaco bien ubicado",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ub_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     282.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿tu tinaco está sobre un muro?",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "castillo_i",
+     "cimiento_i",
+     "viga_i"
+    ],
+    "anim": [
+     {
+      "que": "carga_t",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:muro",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     365.0,
+     775.0,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:muro",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿ESTÁ SOBRE UN MURO?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "la losa sigue derecha",
+    "estado_despues": "estructura sana (bucle)",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ub_bucle",
+    "overlay": "¿SOBRE UN MURO?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     756.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "dónde poner el tinaco sin afectar la estructura",
+  "problema": "se agrieta el techo justo debajo del tinaco",
+  "culpable": "el tinaco quedó a media losa, sin muro ni viga debajo",
+  "regla": "el tinaco va sobre muros o vigas, nunca a media losa",
+  "numero": "1,100 litros de agua pesan más de 1.1 toneladas (1 L ≈ 1 kg)",
+  "error": "dejarlo en medio: la losa se dobla, se agrieta y filtra; se paga bajarlo, reforzar e impermeabilizar",
+  "identidad": "quien tiene o va a poner un tinaco en la azotea",
+  "cta": "guárdalo antes de mover tu tinaco · mándaselo a quien tiene azotea · ¿está sobre un muro?",
+  "primer_frame": "corte con el tinaco a media losa y la grieta abajo"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "meses",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el tinaco va sobre muros o vigas, nunca a media losa",
+  "numero": "1,100 litros de agua pesan más de 1.1 toneladas (1 L ≈ 1 kg)",
+  "numero_secundario": "la carga baja: losa → viga → castillo → cimiento",
+  "pasos": [
+   "ubicar los muros desde el cuarto de abajo",
+   "marcar la línea y armar la base encima",
+   "sin muro debajo: revisión de un estructurista"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

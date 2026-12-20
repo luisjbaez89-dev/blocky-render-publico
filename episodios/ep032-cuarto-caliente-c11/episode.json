@@ -897,7 +897,7 @@
   {
    "beat": "numero",
    "mundo": "interior2d",
-   "texto": "Y el número: con techo blanco y salida alta, baja unos siete grados.",
+   "texto": "El número: con techo blanco y salida alta, baja unos siete grados.",
    "props": {
     "estado": [
      "ventila_a",

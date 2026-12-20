@@ -1,0 +1,2019 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep033c11",
+ "slug": "revisar-tinaco-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Tinaco nuevo y a los 3 días gotea el techo",
+ "tema": "¿Qué revisar antes de instalar un tinaco? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡GOTEA",
+   "EL TECHO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "TINACO CON LLAVE",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EG_despues2.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "vecino_alto",
+    "base_mal",
+    "tinaco_m",
+    "sin_tapa",
+    "conexion_mal",
+    "goteo_t"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    165.0,
+    404.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Guías de instalación de fabricantes de tinacos: base firme y nivelada que soporte el peso lleno, llave de paso y tuerca unión en la salida, tapa cerrada [VERIFICAR guía del fabricante].",
+  "Altura recomendada del fondo del tinaco sobre la salida más alta ≈ 2 m para tener presión por gravedad [VERIFICAR fabricante].",
+  "1 litro de agua ≈ 1 kg: un tinaco de 1,100 L lleno pesa ≈ 1.1 t más su peso propio (se profundiza en ep034).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "tinaco",
+  "azotea",
+  "llave de paso",
+  "tuerca unión",
+  "flotador",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Tinaco nuevo y a los 3 días gotea el techo",
+  "titulo_tt": "Antes de subir tu tinaco, revisa esto",
+  "titulo_fb": "Un tinaco se conecta con llave y unión",
+  "descripcion": "Base de block nivelada sobre un muro, llave de paso y tuerca unión en la salida, flotador y tapa, y el fondo a unos 2 m sobre la regadera.\n¿Tu tinaco tiene llave de paso?",
+  "comentario_fijado": "Antes de subir un tinaco: ubícalo sobre un muro, arma una base nivelada, pon llave de paso y tuerca unión en la salida (para desarmar sin romper), revisa el flotador y tápalo. Altura ≈ 2 m sobre la salida más alta [VERIFICAR fabricante]. 👇",
+  "hashtags": [
+   "#tinaco",
+   "#plomeria",
+   "#azotea",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Tinaco nuevo, y a los tres días ya gotea el techo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_mal",
+     "tinaco_m",
+     "sin_tapa",
+     "conexion_mal"
+    ],
+    "anim": [
+     {
+      "que": "goteo_t",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "goteo_t",
+      "en": "palabra:días",
+      "como": "sacude"
+     },
+     {
+      "que": "tinaco_m",
+      "en": "palabra:gotea",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:techo",
+      "vista": [
+       198.3,
+       453.7,
+       3.105
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Tinaco",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco recién subido",
+    "evento": "empieza a gotear la salida",
+    "estado_despues": "goteo sobre la losa",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "tq_gotea",
+    "overlay": "¡GOTEA EL TECHO!",
+    "sfx": "goteo + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡GOTEA",
+    "EL TECHO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Abajo, en el cuarto, la mancha crece justo debajo.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "mancha_techo",
+      "en": "palabra:mancha",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:debajo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:debajo",
+      "vista": [
+       223.3,
+       884.6,
+       2.86
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:mancha",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "techo del cuarto limpio",
+    "evento": "aparece la mancha de agua",
+    "estado_despues": "mancha en el techo",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tq_mancha",
+    "overlay": "MANCHA ABAJO",
+    "sfx": "goteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Subes a revisar, y el tinaco está chueco, sin base pareja.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_mal",
+     "tinaco_m",
+     "sin_tapa",
+     "conexion_mal"
+    ],
+    "anim": [
+     {
+      "que": "nivel_b",
+      "en": "palabra:chueco",
+      "como": "brota"
+     },
+     {
+      "que": "base_mal",
+      "en": "palabra:pareja",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     248.3,
+     479.1,
+     3.105
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:revisar",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco en la azotea",
+    "evento": "el nivel muestra la base chueca",
+    "estado_despues": "base chueca a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "tq_chueco",
+    "overlay": "BASE CHUECA",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     371.5,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable es la salida: tubo pegado directo, sin llave ni unión.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_mal",
+     "tinaco_m",
+     "sin_tapa",
+     "conexion_mal"
+    ],
+    "anim": [
+     {
+      "que": "conexion_mal",
+      "en": "palabra:salida",
+      "como": "sacude"
+     },
+     {
+      "que": "goteo_t",
+      "en": "palabra:unión",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     148.3,
+     450.4,
+     2.862
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "TUBO RÍGIDO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pegado",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:salida",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.4,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "salida del tinaco",
+    "evento": "se señala el tubo pegado sin llave",
+    "estado_despues": "conexión rígida a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "tq_culpable",
+    "overlay": "TUBO RÍGIDO",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     282.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Lleno, se asienta, jala el tubo y la unión se abre.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_mal",
+     "tinaco_m",
+     "sin_tapa",
+     "conexion_mal",
+     "tubo_t"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "palabra:asienta",
+      "como": "sacude"
+     },
+     {
+      "que": "goteo_t",
+      "en": "palabra:abre",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:abre",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     365.0,
+     775.0,
+     1.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Lleno",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco vacío",
+    "evento": "al llenarse jala el tubo y se abre",
+    "estado_despues": "agua dentro de la losa",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "tq_jala",
+    "overlay": "SE ABRE",
+    "sfx": "crujido + goteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     756.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y sin tapa, le entra polvo, hojas y hasta mosquitos.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_mal",
+     "tinaco_m",
+     "sin_tapa",
+     "conexion_mal"
+    ],
+    "anim": [
+     {
+      "que": "sin_tapa",
+      "en": "palabra:tapa",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:mosquitos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     198.3,
+     493.0,
+     3.51
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tapa",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco destapado",
+    "evento": "le cae polvo y hojas",
+    "estado_despues": "agua sucia",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tq_tapa",
+    "overlay": "SIN TAPA",
+    "sfx": "zumbido",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     307.3,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: base nivelada, y salida con llave y unión.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "nivel_b",
+      "en": "palabra:nivelada",
+      "como": "brota"
+     },
+     {
+      "que": "conexion_ok",
+      "en": "palabra:unión",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:unión",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     273.3,
+     452.4,
+     2.97
+    ],
+    "camara": [
+     {
+      "en": "palabra:salida",
+      "vista": [
+       273.3,
+       452.4,
+       2.792
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "BASE Y LLAVE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:llave",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco sin conexión",
+    "evento": "aparecen la base nivelada y la llave",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "tq_regla",
+    "overlay": "BASE Y LLAVE",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     402.1,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Antes de subirlo, ubícalo sobre un muro, no a media losa.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "castillo_i",
+      "en": "palabra:muro",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:losa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     847.5,
+     1.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:ubícalo",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea vacía",
+    "evento": "se ve el muro con castillo debajo",
+    "estado_despues": "lugar elegido",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "tq_lugar",
+    "overlay": "SOBRE EL MURO",
+    "sfx": "whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     755.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Armas la base con block, y le pasas el nivel.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "base_t",
+      "en": "palabra:block",
+      "como": "brota"
+     },
+     {
+      "que": "nivel_b",
+      "en": "palabra:nivel",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     123.3,
+     478.7,
+     3.294
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Armas",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:nivel",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea sin base",
+    "evento": "se arma la base y se nivela",
+    "estado_despues": "base nivelada",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tq_base",
+    "overlay": "BASE NIVELADA",
+    "sfx": "golpe + burbuja",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     239.4,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Subes el tinaco vacío y lo centras en la base.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "nivel_b"
+    ],
+    "anim": [
+     {
+      "que": "nivel_b",
+      "en": "palabra:vacío",
+      "como": "oculta"
+     },
+     {
+      "que": "tinaco_m",
+      "en": "palabra:centras",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Subes",
+     "hacer": "cargar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "base sola",
+    "evento": "se sube y centra el tinaco",
+    "estado_despues": "tinaco en su base",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "tq_sube",
+    "overlay": "BIEN CENTRADO",
+    "sfx": "golpe sordo",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: el fondo del tinaco, dos metros arriba de la regadera.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "palabra:fondo",
+      "como": "sacude"
+     },
+     {
+      "que": "carga_t",
+      "en": "palabra:regadera",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     248.3,
+     479.1,
+     3.105
+    ],
+    "camara": [
+     {
+      "en": "palabra:dos",
+      "vista": [
+       248.3,
+       479.1,
+       3.478
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "2 m",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:dos",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco en su base",
+    "evento": "se marca la altura mínima",
+    "estado_despues": "2 m a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "tq_numero",
+    "overlay": "2 METROS",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     371.5,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "En la salida pones llave de paso y tuerca unión.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "tubo_t",
+      "en": "palabra:salida",
+      "como": "brota"
+     },
+     {
+      "que": "conexion_ok",
+      "en": "palabra:unión",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     148.3,
+     450.4,
+     2.862
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:llave",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "salida sin conectar",
+    "evento": "se pone llave de paso y tuerca unión",
+    "estado_despues": "conexión desarmable",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "corte_detalle",
+    "asset_id": "tq_llave",
+    "overlay": "LLAVE + UNIÓN",
+    "sfx": "click + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     282.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Si algo falla, cierras y desenroscas sin romper nada.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok"
+    ],
+    "anim": [
+     {
+      "que": "conexion_ok",
+      "en": "palabra:cierras",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:nada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     198.3,
+     493.0,
+     3.51
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cierras",
+     "hacer": "empujar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "conexión con llave",
+    "evento": "se cierra y desenrosca sin romper",
+    "estado_despues": "se arregla sin romper",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tq_desarma",
+    "overlay": "SIN ROMPER",
+    "sfx": "click",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     307.3,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Revisas el flotador, y le cierras la tapa con su rosca.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok"
+    ],
+    "anim": [
+     {
+      "que": "flotador",
+      "en": "palabra:flotador",
+      "como": "brota"
+     },
+     {
+      "que": "tinaco_m",
+      "en": "palabra:tapa",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     273.3,
+     452.4,
+     2.97
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:flotador",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.4,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:tapa",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco abierto",
+    "evento": "se revisa el flotador y se tapa",
+    "estado_despues": "tinaco tapado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tq_tapado",
+    "overlay": "CON SU TAPA",
+    "sfx": "rosca",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     402.1,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Lo llenas, se asienta parejo, y abajo el techo sigue seco.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok",
+     "castillo_i"
+    ],
+    "anim": [
+     {
+      "que": "carga_t",
+      "en": "palabra:asienta",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:seco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     315.0,
+     774.2,
+     1.272
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:llenas",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco vacío conectado",
+    "evento": "se llena y todo sigue seco",
+    "estado_despues": "techo seco",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "tq_seco",
+    "overlay": "TECHO SECO",
+    "sfx": "agua + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     684.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses de sol y lluvia, y la unión ni gotea.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "palabra:sol",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:gotea",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     123.3,
+     478.7,
+     3.294
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco instalado",
+    "evento": "pasan meses de uso",
+    "estado_despues": "la unión no gotea",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "tq_lapso",
+    "overlay": "NI UNA GOTA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     239.4,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve: llave de paso y tuerca unión.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EG_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:unión",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EG_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si lo pegas directo, para ahorrarte la llave...",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m"
+    ],
+    "anim": [
+     {
+      "que": "conexion_mal",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "tubo_t",
+      "en": "palabra:llave",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:llave",
+      "vista": [
+       198.3,
+       453.7,
+       2.97
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pegas",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco en su base",
+    "evento": "Blocky pega el tubo directo",
+    "estado_despues": "conexión rígida",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "tq_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: la unión se abre, y el agua se mete a la losa.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_mal"
+    ],
+    "anim": [
+     {
+      "que": "goteo_t",
+      "en": "palabra:abre",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:losa",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     365.0,
+     890.4,
+     1.56
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:abre",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "conexión rígida",
+    "evento": "se abre y el agua entra a la losa",
+    "estado_despues": "mancha en el techo",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "tq_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + goteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     -1.7,
+     300.0,
+     640.0,
+     1108.3
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     666.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y pagas romper, cambiar el tubo e impermeabilizar otra vez.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_mal",
+     "goteo_t"
+    ],
+    "anim": [
+     {
+      "que": "goteo_t",
+      "en": "palabra:romper",
+      "como": "oculta"
+     },
+     {
+      "que": "conexion_ok",
+      "en": "palabra:tubo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     348.3,
+     407.1,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea mojada",
+    "evento": "se paga todo otra vez",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "tq_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     573.3,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:vez",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: tinaco en su base, y el techo seco.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EG_despues2.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EG_antes2.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:tinaco",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "tinaco bien instalado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EG_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de subir tu tinaco y mándaselo a quien construye.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok"
+    ],
+    "anim": [
+     {
+      "que": "conexion_ok",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:construye",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     248.3,
+     479.1,
+     3.105
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tinaco terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "tinaco listo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tq_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     371.5,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿tu tinaco tiene llave de paso?",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "base_t",
+     "tinaco_m",
+     "tubo_t",
+     "conexion_ok"
+    ],
+    "anim": [
+     {
+      "que": "tinaco_m",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:paso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:llave",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TIENE LLAVE DE PASO?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el tinaco sigue seco",
+    "estado_despues": "tinaco seguro (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tq_bucle",
+    "overlay": "¿TIENE LLAVE?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "qué revisar antes de instalar un tinaco",
+  "problema": "a los tres días del tinaco nuevo gotea el techo",
+  "culpable": "la salida pegada directo, sin llave ni unión, sobre una base chueca",
+  "regla": "el tinaco va en base nivelada, con llave de paso y tuerca unión",
+  "numero": "el fondo del tinaco a 2 m sobre la salida más alta [VERIFICAR fabricante]",
+  "error": "pegar el tubo directo: al asentarse se abre la unión, el agua entra a la losa y se paga romper, cambiar e impermeabilizar",
+  "identidad": "quien va a subir un tinaco nuevo",
+  "cta": "guárdalo antes de subir tu tinaco · mándaselo a quien está construyendo · ¿tiene llave de paso?",
+  "primer_frame": "tinaco chueco y destapado goteando sobre la azotea"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el tinaco va en base nivelada, con llave de paso y tuerca unión",
+  "numero": "el fondo del tinaco a 2 m sobre la salida más alta [VERIFICAR fabricante]",
+  "numero_secundario": "tapa cerrada y flotador revisado",
+  "pasos": [
+   "base de block nivelada sobre un muro",
+   "llave de paso y tuerca unión en la salida",
+   "flotador y tapa antes de llenar"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

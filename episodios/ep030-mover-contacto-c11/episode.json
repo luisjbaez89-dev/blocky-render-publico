@@ -780,7 +780,16 @@
      913.3,
      3.172
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:completo",
+      "vista": [
+       148.3,
+       913.3,
+       3.426
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },
@@ -1068,7 +1077,16 @@
      905.1,
      2.53
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:conectas",
+      "vista": [
+       590.0,
+       905.1,
+       2.732
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },

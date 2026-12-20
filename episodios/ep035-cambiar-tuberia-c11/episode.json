@@ -1,0 +1,1882 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep035c11",
+ "slug": "cambiar-tuberia-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Cambiaste el lavabo y la humedad volvió",
+ "tema": "¿Qué revisar antes de cambiar la tubería de agua? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡VOLVIÓ LA",
+   "HUMEDAD!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PRUEBA ANTES",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/ET_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "lavabo",
+    "azulejo_t",
+    "mancha_m",
+    "rompe_t",
+    "tubo_v",
+    "fuga_t"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    473.3,
+    854.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Prueba hidrostática de tuberías antes de cubrirlas: se carga la línea y se verifica con manómetro que la presión no baje; duración y presión de prueba según norma y fabricante [VERIFICAR: se usa 1 hora como referencia conceptual].",
+  "El sarro (carbonato de calcio) reduce el diámetro útil de tuberías metálicas viejas en zonas de agua dura como Monterrey [VERIFICAR].",
+  "Trabajar con la llave de paso cerrada y la línea vacía.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "tubería",
+  "humedad",
+  "manómetro",
+  "llave de paso",
+  "sarro",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Cambiaste el lavabo y la humedad volvió",
+  "titulo_tt": "Antes de cambiar tu tubería, haz esta prueba",
+  "titulo_fb": "La tubería se prueba antes de cerrar el muro",
+  "descripcion": "Llave de paso cerrada, ruta del tubo con detector, tramo completo con uniones bien hechas y prueba de presión con manómetro antes de resanar.\n¿Ya te regresó la humedad?",
+  "comentario_fijado": "Si la humedad vuelve aunque cambiaste el mueble, la causa suele estar en la tubería del muro. Cierra la llave de paso, ubica la ruta, cambia el tramo completo y haz la prueba de presión con manómetro ANTES de cerrar el muro (duración según norma/fabricante [VERIFICAR]). 👇",
+  "hashtags": [
+   "#plomeria",
+   "#humedad",
+   "#tuberia",
+   "#casainfonavit",
+   "#remodelacion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Lavabo nuevo, y la humedad volvió a subir por el muro.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t"
+    ],
+    "anim": [
+     {
+      "que": "mancha_m",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_m",
+      "en": "palabra:humedad",
+      "como": "sacude"
+     },
+     {
+      "que": "mancha_m",
+      "en": "palabra:muro",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     356.7,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:muro",
+      "vista": [
+       356.7,
+       884.6,
+       2.99
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Lavabo",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "baño con lavabo nuevo",
+    "evento": "la humedad vuelve a subir",
+    "estado_despues": "mancha en el muro",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "tb_humedad",
+    "overlay": "¡VOLVIÓ LA HUMEDAD!",
+    "sfx": "goteo + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     506.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡VOLVIÓ LA",
+    "HUMEDAD!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la pintura ya se infla, abajo, junto al piso.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "mancha_m"
+    ],
+    "anim": [
+     {
+      "que": "mancha_m",
+      "en": "palabra:infla",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:piso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     406.7,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:abajo",
+      "vista": [
+       406.7,
+       913.0,
+       3.349
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pintura",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro manchado",
+    "evento": "la pintura se infla",
+    "estado_despues": "pintura inflada",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tb_infla",
+    "overlay": "SE INFLA",
+    "sfx": "burbuja",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     537.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Abres el muro, y el tubo viejo escurre por la unión.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "mancha_m"
+    ],
+    "anim": [
+     {
+      "que": "rompe_t",
+      "en": "palabra:Abres",
+      "como": "brota"
+     },
+     {
+      "que": "tubo_v",
+      "en": "palabra:tubo",
+      "como": "brota"
+     },
+     {
+      "que": "fuga_t",
+      "en": "palabra:unión",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     306.7,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Abres",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro cerrado",
+    "evento": "se abre y aparece la fuga",
+    "estado_despues": "fuga a la vista",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "tb_abre",
+    "overlay": "AHÍ ESTÁ",
+    "sfx": "golpe + goteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     448.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable no era el lavabo: era la tubería vieja del muro.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "mancha_m",
+     "rompe_t",
+     "tubo_v",
+     "fuga_t"
+    ],
+    "anim": [
+     {
+      "que": "tubo_v",
+      "en": "palabra:tubería",
+      "como": "sacude"
+     },
+     {
+      "que": "fuga_t",
+      "en": "palabra:muro",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     356.7,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL TUBO VIEJO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:vieja",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "fuga en el muro",
+    "evento": "se señala la tubería vieja",
+    "estado_despues": "culpable a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "tb_culpable",
+    "overlay": "EL TUBO VIEJO",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     472.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Por dentro está lleno de sarro, y casi no pasa agua.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "mancha_m",
+     "rompe_t",
+     "tubo_v",
+     "fuga_t"
+    ],
+    "anim": [
+     {
+      "que": "sarro_d",
+      "en": "palabra:sarro",
+      "como": "brota"
+     },
+     {
+      "que": "sarro_d",
+      "en": "palabra:agua",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     431.7,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:dentro",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.4,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "tubo viejo",
+    "evento": "corte del tubo lleno de sarro",
+    "estado_despues": "sarro a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "tb_sarro",
+    "overlay": "LLENO DE SARRO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     568.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Cambiaste lo de afuera, no la causa.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "mancha_m",
+     "rompe_t",
+     "tubo_v",
+     "fuga_t"
+    ],
+    "anim": [
+     {
+      "que": "lavabo",
+      "en": "palabra:afuera",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:causa",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:afuera",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "lavabo nuevo",
+    "evento": "se marca que la causa sigue adentro",
+    "estado_despues": "causa sin resolver",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tb_afuera",
+    "overlay": "SOLO LO DE AFUERA",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: la tubería nueva se prueba antes de cerrar el muro.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv"
+    ],
+    "anim": [
+     {
+      "que": "union_t",
+      "en": "palabra:nueva",
+      "como": "brota"
+     },
+     {
+      "que": "manometro",
+      "en": "palabra:prueba",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:muro",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:cerrar",
+      "vista": [
+       540.0,
+       872.7,
+       2.068
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "PRUEBA ANTES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:prueba",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubería nueva sin probar",
+    "evento": "aparece el manómetro",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "tb_regla",
+    "overlay": "PRUEBA ANTES",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Cierras la llave de paso y abres el lavabo para vaciar.",
+   "props": {
+    "estado": [
+     "tubo_v"
+    ],
+    "anim": [
+     {
+      "que": "llave_paso",
+      "en": "palabra:llave",
+      "como": "brota"
+     },
+     {
+      "que": "cerrada_t",
+      "en": "palabra:vaciar",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     806.7,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cierras",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "línea con agua",
+    "evento": "se cierra la llave de paso",
+    "estado_despues": "línea vacía",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tb_cierra",
+    "overlay": "LLAVE CERRADA",
+    "sfx": "clac",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     881.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Con un detector sigues por dónde va el tubo en el muro.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "llave_paso",
+     "cerrada_t"
+    ],
+    "anim": [
+     {
+      "que": "detector",
+      "en": "palabra:detector",
+      "como": "brota"
+     },
+     {
+      "que": "tubo_v",
+      "en": "palabra:tubo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     281.7,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:detector",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro cerrado",
+    "evento": "el detector marca la ruta del tubo",
+    "estado_despues": "ruta a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "tb_ruta",
+    "overlay": "LA RUTA",
+    "sfx": "bip x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     404.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Ranuras ese camino y sacas el tramo viejo completo.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "tubo_v",
+     "llave_paso"
+    ],
+    "anim": [
+     {
+      "que": "ranura_t",
+      "en": "palabra:Ranuras",
+      "como": "brota"
+     },
+     {
+      "que": "tubo_v",
+      "en": "palabra:viejo",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Ranuras",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro con tubo viejo",
+    "evento": "se ranura y se saca el tramo",
+    "estado_despues": "ranura vacía",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "tb_ranura",
+    "overlay": "TRAMO COMPLETO",
+    "sfx": "esmeril",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Ranuras",
+     "vol": 0.35
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Pones tubo nuevo, con sus uniones bien hechas.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "llave_paso"
+    ],
+    "anim": [
+     {
+      "que": "tubo_nv",
+      "en": "palabra:nuevo",
+      "como": "brota"
+     },
+     {
+      "que": "union_t",
+      "en": "palabra:uniones",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pones",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ranura vacía",
+    "evento": "se pone el tubo nuevo",
+    "estado_despues": "tubería nueva",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tb_nuevo",
+    "overlay": "TUBO NUEVO",
+    "sfx": "zip + click",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: una hora con el manómetro, sin que baje la aguja.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv",
+     "union_t",
+     "llave_paso"
+    ],
+    "anim": [
+     {
+      "que": "manometro",
+      "en": "palabra:hora",
+      "como": "brota"
+     },
+     {
+      "que": "manometro",
+      "en": "palabra:aguja",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     856.7,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:hora",
+      "vista": [
+       856.7,
+       913.0,
+       3.349
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "1 HORA",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:hora",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubería nueva",
+    "evento": "se carga la línea con el manómetro",
+    "estado_despues": "1 hora a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "tb_numero",
+    "overlay": "1 HORA",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     921.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Si la aguja baja, hay fuga, y la encuentras con el muro abierto.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv",
+     "union_t",
+     "llave_paso",
+     "manometro"
+    ],
+    "anim": [
+     {
+      "que": "manometro",
+      "en": "palabra:baja",
+      "como": "oculta"
+     },
+     {
+      "que": "manometro_baja",
+      "en": "palabra:baja",
+      "como": "brota"
+     },
+     {
+      "que": "union_t",
+      "en": "palabra:fuga",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     756.7,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:aguja",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "manómetro estable",
+    "evento": "la aguja baja: hay fuga",
+    "estado_despues": "fuga encontrada a tiempo",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "tb_baja",
+    "overlay": "SI BAJA: FUGA",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     827.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Aprietas la unión, repites, y la aguja ya no se mueve.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv",
+     "union_t",
+     "llave_paso",
+     "manometro_baja"
+    ],
+    "anim": [
+     {
+      "que": "union_t",
+      "en": "palabra:Aprietas",
+      "como": "sacude"
+     },
+     {
+      "que": "manometro_baja",
+      "en": "palabra:repites",
+      "como": "oculta"
+     },
+     {
+      "que": "manometro",
+      "en": "palabra:repites",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:mueve",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     806.7,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Aprietas",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "aguja bajando",
+    "evento": "se aprieta y se repite la prueba",
+    "estado_despues": "prueba aprobada",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "tb_ok",
+    "overlay": "NO BAJA",
+    "sfx": "llave + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     864.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Hasta entonces resanas, y vuelves a poner el azulejo.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv",
+     "union_t"
+    ],
+    "anim": [
+     {
+      "que": "resane_t",
+      "en": "palabra:resanas",
+      "como": "brota"
+     },
+     {
+      "que": "ranura_t",
+      "en": "palabra:resanas",
+      "como": "oculta"
+     },
+     {
+      "que": "azulejo_t",
+      "en": "palabra:azulejo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     923.1,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:resanas",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ranura abierta",
+    "evento": "se resana y se pone azulejo",
+    "estado_despues": "muro cerrado",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "tb_resane",
+    "overlay": "AHORA SÍ CIERRAS",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     629.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses, y el muro de abajo sigue seco.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "resane_t"
+    ],
+    "anim": [
+     {
+      "que": "lavabo",
+      "en": "palabra:meses",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:seco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     356.7,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:seco",
+      "vista": [
+       356.7,
+       884.6,
+       2.86
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro terminado",
+    "evento": "pasan meses de uso",
+    "estado_despues": "muro seco",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "tb_lapso",
+    "overlay": "SIGUE SECO",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     506.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la prueba: tubo nuevo y manómetro.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ET_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:prueba",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:manómetro",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_ET_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si cierras el muro sin probar, para terminar rápido...",
+   "props": {
+    "estado": [
+     "lavabo",
+     "ranura_t",
+     "tubo_nv",
+     "union_t"
+    ],
+    "anim": [
+     {
+      "que": "resane_t",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "azulejo_t",
+      "en": "palabra:rápido",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     406.7,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:rápido",
+      "vista": [
+       406.7,
+       913.0,
+       3.289
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cierras",
+     "hacer": "pintar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubería sin probar",
+    "evento": "Blocky cierra el muro sin probar",
+    "estado_despues": "muro cerrado a ciegas",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "zoom_in",
+    "asset_id": "tb_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     537.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: una unión floja gotea adentro, y la mancha regresa.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "resane_t"
+    ],
+    "anim": [
+     {
+      "que": "fuga_t",
+      "en": "palabra:gotea",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_m",
+      "en": "palabra:mancha",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     306.7,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gotea",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro recién cerrado",
+    "evento": "una unión gotea y vuelve la mancha",
+    "estado_despues": "mancha otra vez",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "tb_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + goteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     448.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y pagas romper azulejo nuevo, reparar y resanar otra vez.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "resane_t",
+     "mancha_m",
+     "fuga_t"
+    ],
+    "anim": [
+     {
+      "que": "rompe_t",
+      "en": "palabra:romper",
+      "como": "brota"
+     },
+     {
+      "que": "fuga_t",
+      "en": "palabra:reparar",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     615.0,
+     871.9,
+     2.42
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro manchado",
+    "evento": "se rompe el azulejo nuevo y se repara",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "tb_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     721.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:vez",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo baño, con el muro seco y tubo nuevo.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ET_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/ET_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:muro",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "baño con el muro seco",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_ET_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de cambiar tu tubería y mándaselo a quien está remodelando.",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "resane_t"
+    ],
+    "anim": [
+     {
+      "que": "lavabo",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:remodelando",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     356.7,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "baño terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "baño listo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tb_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     472.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿la humedad de tu muro ya regresó?",
+   "props": {
+    "estado": [
+     "lavabo",
+     "azulejo_t",
+     "resane_t"
+    ],
+    "anim": [
+     {
+      "que": "lavabo",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:regresó",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     356.7,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:humedad",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿YA TE REGRESÓ?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el muro sigue seco",
+    "estado_despues": "muro seco (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "tb_bucle",
+    "overlay": "¿YA REGRESÓ?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     173.3,
+     633.3,
+     473.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     506.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "qué revisar antes de cambiar la tubería de agua",
+  "problema": "cambiaste el lavabo y la humedad volvió a subir",
+  "culpable": "la tubería vieja dentro del muro, con sarro y una unión que escurre",
+  "regla": "la tubería nueva se prueba con presión antes de cerrar el muro",
+  "numero": "1 hora con el manómetro sin que baje la aguja [VERIFICAR norma/fabricante]",
+  "error": "cerrar el muro sin probar: una unión floja gotea adentro y se paga romper azulejo nuevo, reparar y resanar",
+  "identidad": "quien va a cambiar tubería en el baño o la cocina",
+  "cta": "guárdalo antes de cambiar tu tubería · mándaselo a quien está remodelando · ¿ya regresó?",
+  "primer_frame": "muro del baño con la mancha de humedad subiendo"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "la tubería nueva se prueba con presión antes de cerrar el muro",
+  "numero": "1 hora con el manómetro sin que baje la aguja [VERIFICAR norma/fabricante]",
+  "numero_secundario": "se cambia el tramo completo, no solo el mueble",
+  "pasos": [
+   "cerrar la llave de paso y ubicar la ruta del tubo",
+   "ranurar y cambiar el tramo completo con uniones bien hechas",
+   "prueba de presión antes de resanar"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

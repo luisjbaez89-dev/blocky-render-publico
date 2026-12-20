@@ -1463,7 +1463,7 @@ def _int_agua(P, props):
     flecha y grietas de la losa; conexiones, flotador y tapa; tubería del muro (rayos X), fuga, llave de paso, prueba de presión."""
     q = lambda i: f'{P}{i}'
     s = []
-    s.append(f'<g id="{q("vecino_alto")}" opacity="0">{_rect(-700, FY(6.5), 2500, FY(I_TECHO + 0.45) - FY(6.5) + 4, "#d6cfc2")}'
+    s.append(f'<g id="{q("vecino_alto")}" opacity="0">{_rect(-700, FY(6.5), 2500, FY(I_TECHO) - FY(6.5), "#d6cfc2")}'
              + "".join(f'<rect x="{x}" y="{FY(5.2):.0f}" width="150" height="110" fill="#64748b" stroke="{TINTA}" stroke-width="4"/>' for x in (-380, 210, 760, 1350))
              + f'{_rotulo(870, FY(4.6), "VECINO", TINTA, 26)}</g>')
     s.append(f'<g id="{q("castillo_i")}" opacity="0">{_rect(FX(0), FY(I_TECHO), 0.15 * FK, I_TECHO * FK, f"url(#{P}concreto)")}'
@@ -1512,36 +1512,37 @@ def _int_agua(P, props):
     lx, ly = FX(1.4), FY(0.85)
     s.append(f'<g id="{q("lavabo")}" opacity="0"><path d="M{lx - 90:.0f},{ly:.0f} h180 q-10,70 -90,70 q-80,0 -90,-70 Z" fill="#f8fafc" stroke="{TINTA}" stroke-width="5"/>'
              f'<path d="M{lx:.0f},{ly + 70:.0f} v{0.6 * FK:.0f}" stroke="#94a3b8" stroke-width="12"/><path d="M{lx - 10:.0f},{ly - 40:.0f} h40 v18" stroke="#94a3b8" stroke-width="10" fill="none"/></g>')
-    ruta = f'M{FX(5.85):.0f},{FY(0.45):.0f} H{lx:.0f} V{ly - 30:.0f}'
+    s.append(f'<g id="{q("azulejo_t")}" opacity="0"><rect x="{FX(0.55):.0f}" y="{FY(1.4):.0f}" width="{1.7 * FK:.0f}" height="{1.4 * FK:.0f}" fill="#dbeafe" opacity=".85"/>'
+             + "".join(f'<path d="M{FX(0.55):.0f},{FY(1.4) + 0.2 * FK * k:.0f} h{1.7 * FK:.0f}" stroke="#93c5fd" stroke-width="3"/>' for k in range(1, 7)) + '</g>')
+    XB, HA = FX(1.85), FY(2.3)                             # bajada (izq. de la ventana) y línea alta (sobre la puerta)
+    ruta = f'M{FX(5.85):.0f},{HA:.0f} H{XB:.0f} V{ly - 30:.0f} H{lx + 20:.0f}'
     s.append(f'<path id="{q("tubo_v")}" opacity="0" d="{ruta}" stroke="#78716c" stroke-width="12" fill="none" stroke-dasharray="20 10"/>')
     s.append(f'<path id="{q("tubo_nv")}" opacity="0" d="{ruta}" stroke="{VERDE}" stroke-width="14" fill="none" stroke-linejoin="round"/>')
     s.append(f'<g id="{q("ranura_t")}" opacity="0"><path d="{ruta}" stroke="#57534e" stroke-width="34" fill="none" stroke-linejoin="round"/>'
              f'<path d="{ruta}" stroke="{ROJO}" stroke-width="4" fill="none" stroke-dasharray="12 8"/></g>')
-    s.append(f'<g id="{q("union_t")}" opacity="0">' + "".join(f'<rect x="{FX(m) - 14:.0f}" y="{FY(0.45) - 14:.0f}" width="28" height="28" fill="{AMAR}" stroke="{TINTA}" stroke-width="3"/>'
-                                                            for m in (2.6, 4.2)) + '</g>')
-    fx_, fy_ = FX(3.4), FY(0.45)
+    s.append(f'<g id="{q("union_t")}" opacity="0">' + "".join(f'<rect x="{FX(m) - 14:.0f}" y="{HA - 14:.0f}" width="28" height="28" fill="{AMAR}" stroke="{TINTA}" stroke-width="3"/>'
+                                                            for m in (3.0, 4.0)) + '</g>')
+    fx_, fy_ = XB, FY(1.15)
     s.append(f'<g id="{q("fuga_t")}" opacity="0">' + "".join(f'<path d="M{fx_ + 8 * k - 12:.0f},{fy_ + 12 + 26 * k:.0f} q-7,12 0,17 q7,-5 0,-17" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>'
                                                            for k in range(4)) + f'<circle cx="{fx_:.0f}" cy="{fy_:.0f}" r="24" fill="none" stroke="{ROJO}" stroke-width="6"/></g>')
     s.append(f'<g id="{q("mancha_m")}" opacity="0"><path d="M{fx_ - 110:.0f},{Y_V:.0f} q20,-120 110,-150 q90,30 110,150 Z" fill="#78716c" opacity=".55"/></g>')
-    vx, vy = FX(5.55), FY(0.45)
+    vx, vy = FX(5.55), HA
     s.append(f'<g id="{q("llave_paso")}" opacity="0"><circle cx="{vx:.0f}" cy="{vy:.0f}" r="22" fill="#2563eb" stroke="{TINTA}" stroke-width="4"/>'
              f'<path d="M{vx:.0f},{vy - 22:.0f} v-34 h40" stroke="{TINTA}" stroke-width="8" fill="none"/>{_rotulo(vx - 20, vy - 74, "LLAVE DE PASO", "#2563eb", 22)}</g>')
     s.append(f'<g id="{q("cerrada_t")}" opacity="0"><path d="M{vx - 26:.0f},{vy - 26:.0f} l52,52 M{vx + 26:.0f},{vy - 26:.0f} l-52,52" stroke="{ROJO}" stroke-width="8"/>'
              f'{_rotulo(vx - 20, vy + 60, "CERRADA", ROJO, 22)}</g>')
     def mano(i, ang, col, txt):
-        mx, my = FX(4.6), FY(0.95)
-        return (f'<g id="{q(i)}" opacity="0"><path d="M{mx:.0f},{FY(0.45):.0f} V{my + 50:.0f}" stroke="#94a3b8" stroke-width="10"/>'
+        mx, my = FX(3.85), FY(1.75)
+        return (f'<g id="{q(i)}" opacity="0"><path d="M{mx:.0f},{HA:.0f} V{my - 50:.0f}" stroke="#94a3b8" stroke-width="10"/>'
                 f'<circle cx="{mx:.0f}" cy="{my:.0f}" r="50" fill="#f8fafc" stroke="{TINTA}" stroke-width="6"/>'
                 f'<path d="M{mx:.0f},{my:.0f} l{40 * __import__("math").cos(ang):.0f},{-40 * __import__("math").sin(ang):.0f}" stroke="{col}" stroke-width="7" stroke-linecap="round"/>'
                 f'{_rotulo(mx, my - 66, txt, col, 24)}</g>')
     s.append(mano("manometro", 1.2, VERDE, "NO BAJA"))
     s.append(mano("manometro_baja", 2.6, ROJO, "BAJA"))
     s.append(f'<g id="{q("resane_t")}" opacity="0"><path d="{ruta}" stroke="#e8dcc6" stroke-width="30" fill="none" stroke-linejoin="round"/></g>')
-    s.append(f'<g id="{q("azulejo_t")}" opacity="0"><rect x="{FX(0.55):.0f}" y="{FY(1.4):.0f}" width="{1.7 * FK:.0f}" height="{1.4 * FK:.0f}" fill="#dbeafe" opacity=".85"/>'
-             + "".join(f'<path d="M{FX(0.55):.0f},{FY(1.4) + 0.2 * FK * k:.0f} h{1.7 * FK:.0f}" stroke="#93c5fd" stroke-width="3"/>' for k in range(1, 7)) + '</g>')
-    s.append(f'<g id="{q("rompe_t")}" opacity="0"><path d="M{fx_ - 90:.0f},{FY(0.75):.0f} l60,-20 l70,14 l40,40 l-20,60 l-90,10 l-60,-40 Z" fill="#57534e" stroke="{ROJO}" stroke-width="6"/></g>')
-    s.append(f'<g id="{q("detector")}" opacity="0"><rect x="{FX(2.4):.0f}" y="{FY(0.95):.0f}" width="60" height="90" rx="10" fill="#facc15" stroke="{TINTA}" stroke-width="4"/>'
-             f'<circle cx="{FX(2.4) + 30:.0f}" cy="{FY(0.95) + 28:.0f}" r="12" fill="{VERDE}"/>{_rotulo(FX(2.4) + 30, FY(0.95) - 14, "DETECTOR", "#334155", 22)}</g>')
+    s.append(f'<g id="{q("rompe_t")}" opacity="0"><path d="M{fx_ - 90:.0f},{FY(1.35):.0f} l60,-20 l70,14 l40,40 l-20,60 l-90,10 l-60,-40 Z" fill="#57534e" stroke="{ROJO}" stroke-width="6"/></g>')
+    s.append(f'<g id="{q("detector")}" opacity="0"><rect x="{XB + 24:.0f}" y="{FY(1.7):.0f}" width="60" height="90" rx="10" fill="#facc15" stroke="{TINTA}" stroke-width="4"/>'
+             f'<circle cx="{XB + 54:.0f}" cy="{FY(1.7) + 28:.0f}" r="12" fill="{VERDE}"/>{_rotulo(XB + 54, FY(1.7) - 14, "DETECTOR", "#334155", 22)}</g>')
     sx, sy = FX(3.2), FY(1.75)
     s.append(f'<g id="{q("sarro_d")}" opacity="0"><circle cx="{sx:.0f}" cy="{sy:.0f}" r="130" fill="#f8fafc" stroke="{TINTA}" stroke-width="6"/>'
              f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="70" fill="#a16207" stroke="{TINTA}" stroke-width="5"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="26" fill="{CYAN}"/>'
