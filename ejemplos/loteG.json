@@ -1,0 +1,59 @@
+{
+ "comun": "",
+ "imagenes": [
+  {
+   "id": "EG_despues",
+   "solo": true,
+   "semilla": 3501,
+   "prompt": "Photorealistic photograph of the flat concrete rooftop of a small two-storey Mexican social-housing house in Monterrey, Nuevo León, seen from the rooftop itself, low parapet, white waterproofing, neighbouring house walls behind, clear daylight, sharp realistic materials. A black 1100-litre plastic water tank (tinaco) with its lid closed sits on a level, neat concrete-block base right at the edge over the wall line; its outlet has a blue ball valve and a union fitting, a clean white pipe goes down. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EG_antes",
+   "editar": "EG_despues",
+   "semilla": 3502,
+   "prompt": "make it badly installed: the tank sits tilted directly on the bare roof without a base, lid missing, the outlet pipe glued rigid with no valve, water dripping and a wet stain spreading on the roof."
+  },
+  {
+   "id": "EG_detalle",
+   "solo": true,
+   "semilla": 3503,
+   "prompt": "Close-up photorealistic photograph of the outlet of a black plastic rooftop water tank: a threaded fitting, a blue ball valve and a hexagonal union nut connecting a white pipe, dry and clean, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EH_despues",
+   "solo": true,
+   "semilla": 3504,
+   "prompt": "Photorealistic photograph of the flat concrete rooftop of a small two-storey Mexican social-housing house in Monterrey, Nuevo León, seen from the rooftop itself, low parapet, white waterproofing, neighbouring house walls behind, clear daylight, sharp realistic materials. A black plastic water tank on a low block base placed in the corner of the roof, right above where the walls and a concrete column meet, the roof slab around it flat and clean. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EH_antes",
+   "editar": "EH_despues",
+   "semilla": 3505,
+   "prompt": "move the black water tank to the middle of the roof slab, far from the walls, sitting on bricks, with a dark wet ring and a hairline crack on the roof surface beside it."
+  },
+  {
+   "id": "EH_detalle",
+   "solo": true,
+   "semilla": 3506,
+   "prompt": "Photorealistic interior photograph looking up at the plain white painted concrete ceiling of a small room in a Mexican house, a long hairline crack across the middle of the ceiling with a light brown water stain around it, daylight from a window. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "ET_despues",
+   "solo": true,
+   "semilla": 3507,
+   "prompt": "Photorealistic interior photograph of a small bathroom in a Mexican social-housing house in Monterrey, camera at standing height, a white wall-hung sink with a chrome faucet, light ceramic wall tiles behind it, clean dry wall and floor, soft daylight. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "ET_antes",
+   "editar": "ET_despues",
+   "semilla": 3508,
+   "prompt": "make the wall below the sink damp: a large dark water stain rising from the floor, bubbling peeling paint and a few loose tiles, a small puddle on the floor."
+  },
+  {
+   "id": "ET_detalle",
+   "solo": true,
+   "semilla": 3509,
+   "prompt": "Close-up photorealistic photograph of an open chase in a bathroom block wall during renovation: new white CPVC water pipes with fittings inside the chase and a round pressure-test gauge attached to the pipe, the needle steady, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}
