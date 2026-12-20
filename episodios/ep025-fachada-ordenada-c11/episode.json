@@ -627,7 +627,7 @@
   {
    "beat": "numero",
    "mundo": "fachada2d",
-   "texto": "Máximo tres materiales en toda la fachada: un muro, una franja y un zoclo.",
+   "texto": "Máximo tres materiales: un muro, una franja y un zoclo.",
    "props": {
     "estado": [
      "est_original",
@@ -652,7 +652,16 @@
      826.6,
      3.286
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:franja",
+      "vista": [
+       348.4,
+       826.6,
+       3.615
+      ]
+     }
+    ],
     "etiquetas": [
      {
       "texto": "MÁXIMO 3 MATERIALES",
@@ -1007,7 +1016,16 @@
      849.5,
      4.452
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:rectas",
+      "vista": [
+       531.7,
+       849.5,
+       4.897
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },
@@ -1272,7 +1290,7 @@
     "anim": [
      {
       "que": "mezcla_x",
-      "en": "palabra:agregando",
+      "en": "t:0.05",
       "como": "brota",
       "dur": 0.8
      }
@@ -1342,7 +1360,7 @@
   {
    "beat": "error",
    "mundo": "fachada2d",
-   "texto": "Error caro: pagas tres recubrimientos más, y se ve todavía más desordenada.",
+   "texto": "Error caro: pagas tres recubrimientos más, y se ve peor.",
    "props": {
     "estado": [
      "est_original",
@@ -1361,7 +1379,7 @@
      },
      {
       "que": "mezcla_x",
-      "en": "palabra:desordenada",
+      "en": "palabra:peor",
       "como": "sacude"
      }
     ],
@@ -1385,7 +1403,7 @@
    },
    "acciones": [
     {
-     "en": "palabra:desordenada",
+     "en": "palabra:peor",
      "hacer": "caerse",
      "dur": 1.0
     }

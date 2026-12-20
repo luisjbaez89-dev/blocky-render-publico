@@ -30,7 +30,9 @@ _AY = lambda h: 950 - 1000 / 7.5 * h
 # contenido fijo de cada mundo (rectángulos del mundo: x0, y0, x1, y1): casa y terreno; la calle (más allá de la guarnición) no cuenta
 MASAS = {"acceso2d": [(_AX(-3.2), _AY(3.45), _AX(0), _AY(0.15)), (-1200, _AY(0.15), _AX(6.4), 4000)],
          # fachada2d: la casa (6 × 3 m) y los muros de los vecinos; banqueta y calle cuentan como vacío
-         "fachada2d": [(40, 500, 1040, 1000), (-500, 467, 40, 1000), (1040, 450, 1640, 1000)]}
+         "fachada2d": [(40, 500, 1040, 1000), (-500, 467, 40, 1000), (1040, 450, 1640, 1000)],
+         # interior2d: el cuarto (losa a piso), las bardas del patio a los lados y el terreno bajo el firme
+         "interior2d": [(23, 500, 1057, 1040), (-600, 517, 40, 1000), (1040, 517, 1640, 1000), (-1200, 1000, 2280, 4000)]}
 SPW_EST, COLA_VOZ = 1 / 3.05, 0.22            # habla real del canal a +6 % (≈ 3.05 palabras/s) y cola de voz recortada
 
 

@@ -1178,7 +1178,154 @@ def _fach_c11(P, props):
     return s
 
 
-MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg}
+# ================================================================== mundo «interior2d» (lote D, 2026-12-20)
+# Cuarto en corte: el muro del fondo en alzado (ventana, puerta, contacto), los muros laterales y la losa en corte, y el piso con sus
+# capas dibujadas EXAGERADAS (esquema conceptual, no a escala). Usa las coordenadas de fachada2d (FX/FY, 6 m = 1000 px) para que los
+# encuadres y la rotación de c11_estilos sirvan igual. Piso terminado en h = 0 (y = 1000).
+I_VEN, I_PUE, I_TECHO = (2.0, 3.3, 1.05, 2.1), (4.35, 5.25, 2.1), 2.55
+I_CON = (0.85, 0.35)                                   # contacto: x, altura (m)
+TV, TA = 12, 5                                         # grosor dibujado: loseta 12 px, adhesivo 5 px (exagerado)
+Y_V = 1000                                             # cara superior del firme
+Y_N = Y_V - TA - TV                                    # cara superior de la loseta nueva sobre el firme
+Y_S = Y_V - TV - TA - TV                               # cara superior de la loseta nueva sobre la vieja
+INT_PIEZAS = ["piso_v", "v_flojas", "hueco_v", "grasa_v", "desnivel", "regla_i", "adh_s", "loseta_s", "s_rota", "s_hueca", "cota_alt",
+              "puerta_roza", "puerta_ok", "adh_n", "adh_puntos", "llana_i", "loseta_n", "tienda", "junta_p", "junta_ok", "zoclo_i", "calor_i",
+              "separadores", "boquilla_n", "boquilla_mal", "despega", "cubre_ok", "limpio_v", "golpes_i", "relleno_v", "junta_m", "agua_i"]
+OPCIONALES += INT_PIEZAS
+BARRIDO += ["adh_s", "loseta_s", "adh_n", "loseta_n", "boquilla_n", "limpio_v"]
+APOYADOS |= {"zoclo_i", "regla_i", "separadores", "cubre_ok"}
+
+
+def _losetas(y, x0=0.15, x1=5.85, col="#e7d3b0", junta="#8b7355", paso=0.5, alto=TV, extra=""):
+    n = int(round((x1 - x0) / paso))
+    return (f'<rect x="{FX(x0):.0f}" y="{y:.0f}" width="{(x1 - x0) * FK:.0f}" height="{alto}" fill="{col}" stroke="{TINTA}" stroke-width="3" {extra}/>'
+            + "".join(f'<path d="M{FX(x0 + paso * k):.0f},{y:.0f} v{alto}" stroke="{junta}" stroke-width="3"/>' for k in range(1, n)))
+
+
+def interior2d_svg(P, props):
+    q = lambda i: f'{P}{i}'
+    v0, v1, z0, z1 = I_VEN; p0, p1, hp = I_PUE
+    s = [f'<defs><linearGradient id="{P}cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3e8"/><stop offset="1" stop-color="#cdeafc"/></linearGradient>'
+         f'<pattern id="{P}block" patternUnits="userSpaceOnUse" width="67" height="67"><rect width="67" height="67" fill="#9ca3af"/>'
+         f'<path d="M0,0H67M0,33.5H67M0,0V33.5M33.5,33.5V67" stroke="#6b7280" stroke-width="4"/></pattern>'
+         f'<pattern id="{P}concreto" patternUnits="userSpaceOnUse" width="90" height="90"><rect width="90" height="90" fill="#a1a1aa"/>'
+         f'<circle cx="20" cy="22" r="4" fill="#8b8b93"/><circle cx="66" cy="60" r="3" fill="#8b8b93"/></pattern>'
+         f'<pattern id="{P}tierra" patternUnits="userSpaceOnUse" width="70" height="70"><rect width="70" height="70" fill="#8b6a45"/>'
+         f'<circle cx="16" cy="20" r="5" fill="#6f5233"/><circle cx="50" cy="48" r="4" fill="#6f5233"/></pattern>'
+         f'<pattern id="{P}llana" patternUnits="userSpaceOnUse" width="14" height="{TA}"><rect width="7" height="{TA}" fill="#9ca3af"/></pattern></defs>']
+    s.append(f'<rect x="-1200" y="-1200" width="3480" height="4320" fill="url(#{P}cielo)"/>')
+    # exterior a los lados: bardas del patio (no se tocan) · terreno
+    s.append(_rect(-600, FY(2.9), 640, 2.9 * FK, "#b5b0a8") + _rect(FX(6), FY(2.9), 640, 2.9 * FK, "#a8a29e"))
+    s.append(f'<rect x="-1200" y="{Y_V:.0f}" width="3480" height="3000" fill="url(#{P}tierra)"/>')
+    # losa y pretil en corte
+    s.append(_rect(FX(-0.1), FY(I_TECHO + 0.15), 6.2 * FK, 0.15 * FK, f"url(#{P}concreto)") + _rect(FX(-0.1), FY(I_TECHO + 0.45), 0.15 * FK, 0.3 * FK, "#d6d3d1")
+             + _rect(FX(5.95), FY(I_TECHO + 0.45), 0.15 * FK, 0.3 * FK, "#d6d3d1"))
+    # muro del fondo (alzado) con vanos
+    fondo = (f'M{FX(0.15):.0f},{FY(I_TECHO):.0f} H{FX(5.85):.0f} V{Y_V:.0f} H{FX(0.15):.0f} Z '
+             f'M{FX(v0):.0f},{FY(z1):.0f} H{FX(v1):.0f} V{FY(z0):.0f} H{FX(v0):.0f} Z M{FX(p0):.0f},{FY(hp):.0f} H{FX(p1):.0f} V{Y_V:.0f} H{FX(p0):.0f} Z')
+    s.append(f'<path d="{fondo}" fill-rule="evenodd" fill="#efe4d2"/>')
+    s.append(_rect(FX(v0), FY(z1), (v1 - v0) * FK, (z1 - z0) * FK, "#4f86a8", "style='stroke:#334155;stroke-width:10'")
+             + f'<path d="M{FX((v0 + v1) / 2):.0f},{FY(z1):.0f} V{FY(z0):.0f}" stroke="#334155" stroke-width="8"/>')
+    s.append(f'<g id="{q("puerta_i")}">{_rect(FX(p0), FY(hp), (p1 - p0) * FK, hp * FK - 6, "#a16207")}'
+             f'<circle cx="{FX(p0 + 0.12):.0f}" cy="{FY(1.0):.0f}" r="9" fill="{AMAR}" stroke="{TINTA}" stroke-width="3"/></g>')
+    cx, cy = FX(I_CON[0]), FY(I_CON[1])
+    s.append(f'<g id="{q("contacto_i")}"><rect x="{cx - 20:.0f}" y="{cy - 28:.0f}" width="40" height="56" rx="6" fill="#f8fafc" stroke="{TINTA}" stroke-width="4"/>'
+             f'<rect x="{cx - 7:.0f}" y="{cy - 16:.0f}" width="4" height="12" fill="{TINTA}"/><rect x="{cx + 3:.0f}" y="{cy - 16:.0f}" width="4" height="12" fill="{TINTA}"/></g>')
+    s.append(f'<path d="M{FX(3.0):.0f},{FY(I_TECHO):.0f} v40" stroke="{TINTA}" stroke-width="5"/><circle cx="{FX(3.0):.0f}" cy="{FY(I_TECHO) + 52:.0f}" r="16" fill="#fef9c3" stroke="{TINTA}" stroke-width="4"/>')
+    # muros laterales en corte
+    s.append(_rect(FX(0), FY(I_TECHO), 0.15 * FK, I_TECHO * FK + 2, f"url(#{P}block)") + _rect(FX(5.85), FY(I_TECHO), 0.15 * FK, I_TECHO * FK + 2, f"url(#{P}block)"))
+    # firme (siempre) en corte
+    s.append(_rect(FX(-0.1), Y_V, 6.2 * FK, 0.22 * FK, f"url(#{P}concreto)"))
+    s.extend(_int_piso(P, props))
+    return "".join(s)
+
+
+def _int_piso(P, props):
+    """Piso: loseta vieja, revisión (golpe, hueco, nivel, grasa), adhesivo, loseta nueva encima o sobre el firme, juntas, boquilla,
+    piso que se levanta como tienda de campaña, puerta que roza."""
+    q = lambda i: f'{P}{i}'
+    s = []
+    def clip(i, inner, op="0"):
+        return (f'<clipPath id="{P}c_{i}"><rect id="{P}cr_{i}" x="-600" y="-600" width="2400" height="2400"/></clipPath>'
+                f'<g id="{q(i)}" opacity="{op}" clip-path="url(#{P}c_{i})">{inner}</g>')
+    FL = (1.4, 2.35, 4.15)                                                     # losetas viejas flojas (x de inicio, paso 0.5)
+    s.append(f'<g id="{q("piso_v")}" opacity="0">{_losetas(Y_V - TV, col="#c9b48f", junta="#6b5a40")}</g>')
+    s.append(f'<g id="{q("v_flojas")}" opacity="0">' + "".join(
+        f'<rect id="{q(f"v_flojas_{k}")}" x="{FX(m):.0f}" y="{Y_V - TV:.0f}" width="{0.5 * FK:.0f}" height="{TV}" fill="#c9b48f" stroke="{ROJO}" stroke-width="5"/>'
+        for k, m in enumerate(FL)) + '</g>')
+    s.append(f'<g id="{q("relleno_v")}" opacity="0">' + "".join(
+        f'<rect x="{FX(m):.0f}" y="{Y_V - TV:.0f}" width="{0.5 * FK:.0f}" height="{TV}" fill="#a8a29e" stroke="{VERDE}" stroke-width="5"/>' for m in FL) + '</g>')
+    s.append(f'<g id="{q("hueco_v")}" opacity="0">' + "".join(
+        f'<circle cx="{FX(m + 0.25):.0f}" cy="{Y_V - 40:.0f}" r="34" fill="none" stroke="{ROJO}" stroke-width="6" stroke-dasharray="12 8"/>'
+        f'{_rotulo(FX(m + 0.25), Y_V - 86, "HUECO", ROJO, 26)}' for m in FL) + '</g>')
+    s.append(f'<g id="{q("golpes_i")}" opacity="0">' + "".join(
+        f'<path d="M{FX(m):.0f},{Y_V - 60:.0f} l-14,-22 M{FX(m):.0f},{Y_V - 60:.0f} l14,-22 M{FX(m):.0f},{Y_V - 64:.0f} v-26" stroke="{AMAR}" stroke-width="6" stroke-linecap="round"/>'
+        for m in (0.6, 1.65, 2.6, 3.6, 4.4, 5.3)) + '</g>')
+    s.append(f'<g id="{q("grasa_v")}" opacity="0">' + "".join(
+        f'<ellipse cx="{FX(m):.0f}" cy="{Y_V - TV - 2:.0f}" rx="{r}" ry="7" fill="#3f2a14" opacity=".75"/>' for m, r in ((0.9, 46), (2.1, 60), (3.4, 38), (4.8, 52))) + '</g>')
+    s.append(clip("limpio_v", f'<rect x="{FX(0.15):.0f}" y="{Y_V - TV - 4:.0f}" width="{5.7 * FK:.0f}" height="{TV + 4}" fill="#e7f5ff" opacity=".55"/>'))
+    s.append(f'<g id="{q("desnivel")}" opacity="0"><path d="M{FX(2.0):.0f},{Y_V - TV:.0f} Q{FX(2.75):.0f},{Y_V - TV + 16:.0f} {FX(3.5):.0f},{Y_V - TV:.0f} Z" fill="#1c1917"/>'
+             f'{_cota(FX(2.75) + 30, Y_V - TV - 6, FX(2.75) + 30, Y_V - TV + 12, "5 mm", FX(2.75) + 50, Y_V - TV - 30, ROJO, 30, "start")}</g>')
+    s.append(f'<g id="{q("regla_i")}" opacity="0"><rect x="{FX(1.6):.0f}" y="{Y_V - TV - 16:.0f}" width="{2.3 * FK:.0f}" height="14" rx="4" fill="#cbd5e1" stroke="{TINTA}" stroke-width="4"/>'
+             f'{_rotulo(FX(2.75), Y_V - TV - 28, "REGLA 2 M", "#334155", 24)}</g>')
+    # sobre la loseta vieja
+    s.append(clip("adh_s", f'<rect x="{FX(0.15):.0f}" y="{Y_V - TV - TA:.0f}" width="{5.7 * FK:.0f}" height="{TA}" fill="#9ca3af"/>'))
+    s.append(clip("loseta_s", _losetas(Y_S, col="#f5f5f4", junta="#a8a29e", paso=0.6)))
+    s.append(_grietas(P, "s_rota", [[(FX(m + 0.1), Y_S), (FX(m + 0.2), Y_S + 6), (FX(m + 0.3), Y_S + TV)] for m in FL], 5))
+    s.append(f'<g id="{q("s_hueca")}" opacity="0">' + "".join(
+        f'<circle cx="{FX(m + 0.25):.0f}" cy="{Y_S - 40:.0f}" r="34" fill="none" stroke="{ROJO}" stroke-width="6" stroke-dasharray="12 8"/>' for m in FL) + '</g>')
+    p0, p1, hp = I_PUE
+    s.append(f'<g id="{q("cota_alt")}" opacity="0">{_cota(FX(p0) - 30, Y_V, FX(p0) - 30, Y_S, "+1.5 CM", FX(p0) - 46, Y_S - 24, "#2563eb", 30, "end")}</g>')
+    s.append(f'<g id="{q("puerta_roza")}" opacity="0"><rect x="{FX(p0) - 6:.0f}" y="{Y_S - 8:.0f}" width="{(p1 - p0) * FK + 12:.0f}" height="20" fill="{ROJO}" opacity=".85"/>'
+             f'{_rotulo(FX((p0 + p1) / 2), Y_S - 22, "ROZA", ROJO, 30)}</g>')
+    s.append(f'<g id="{q("puerta_ok")}" opacity="0"><rect x="{FX(p0):.0f}" y="{Y_S - 26:.0f}" width="{(p1 - p0) * FK:.0f}" height="20" fill="#efe4d2"/>'
+             f'<path d="M{FX(p0):.0f},{Y_S - 26:.0f} H{FX(p1):.0f}" stroke="{VERDE}" stroke-width="6" stroke-dasharray="14 8"/></g>')
+    # directo sobre el firme
+    s.append(clip("adh_n", f'<rect x="{FX(0.15):.0f}" y="{Y_V - TA:.0f}" width="{5.7 * FK:.0f}" height="{TA}" fill="#9ca3af"/>'))
+    s.append(f'<g id="{q("adh_puntos")}" opacity="0">' + "".join(
+        f'<rect x="{FX(0.3 + 0.25 * k):.0f}" y="{Y_V - TA:.0f}" width="16" height="{TA}" fill="#9ca3af"/>' for k in range(23)) + '</g>')
+    s.append(f'<g id="{q("llana_i")}" opacity="0"><rect x="{FX(0.15):.0f}" y="{Y_V - TA:.0f}" width="{5.7 * FK:.0f}" height="{TA}" fill="url(#{P}llana)"/></g>')
+    s.append(clip("loseta_n", _losetas(Y_N, col="#f5f5f4", junta="#a8a29e", paso=0.6)))
+    s.append(f'<g id="{q("separadores")}" opacity="0">' + "".join(
+        f'<path d="M{FX(0.15 + 0.6 * k) - 7:.0f},{Y_N - 10:.0f} h14 M{FX(0.15 + 0.6 * k):.0f},{Y_N - 17:.0f} v14" stroke="#ec4899" stroke-width="5"/>' for k in range(1, 10)) + '</g>')
+    s.append(clip("boquilla_n", "".join(f'<rect x="{FX(0.15 + 0.6 * k) - 3:.0f}" y="{Y_N - 2:.0f}" width="7" height="{TV + 2}" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>'
+                                         for k in range(1, 10))))
+    s.append(f'<g id="{q("boquilla_mal")}" opacity="0">' + "".join(
+        f'<rect x="{FX(0.15 + 0.6 * k) - 5:.0f}" y="{Y_N - 1:.0f}" width="10" height="{TV}" fill="#1c1917"/><circle cx="{FX(0.15 + 0.6 * k) + 10:.0f}" cy="{Y_N - 5:.0f}" r="4" fill="#d6d3d1"/>'
+        for k in range(1, 10)) + '</g>')
+    # tienda de campaña: dos losetas se levantan en el centro (tapan su tramo plano)
+    m0, m1, mc = 2.55, 3.75, 3.15
+    s.append(f'<g id="{q("tienda")}" opacity="0"><rect x="{FX(m0):.0f}" y="{Y_N - 1:.0f}" width="{(m1 - m0) * FK:.0f}" height="{TV + 1}" fill="#efe4d2"/>'
+             f'<path d="M{FX(m0):.0f},{Y_N + TV:.0f} L{FX(mc):.0f},{Y_N - 70:.0f} L{FX(m1):.0f},{Y_N + TV:.0f} L{FX(m1) - 14:.0f},{Y_N + TV:.0f} L{FX(mc):.0f},{Y_N - 56:.0f} '
+             f'L{FX(m0) + 14:.0f},{Y_N + TV:.0f} Z" fill="#f5f5f4" stroke="{TINTA}" stroke-width="4"/>'
+             f'<path d="M{FX(mc):.0f},{Y_N - 70:.0f} v-26 M{FX(mc) - 30:.0f},{Y_N - 80:.0f} l-18,-14 M{FX(mc) + 30:.0f},{Y_N - 80:.0f} l18,-14" stroke="{ROJO}" stroke-width="6" stroke-linecap="round"/></g>')
+    s.append(f'<g id="{q("junta_p")}" opacity="0">' + "".join(
+        f'<rect x="{FX(m) - 7:.0f}" y="{Y_N - 4:.0f}" width="14" height="{TV + TA + 4}" fill="{ROJO}"/><path d="M{FX(m):.0f},{Y_N - 14:.0f} l{d * 26:.0f},-14" stroke="{ROJO}" stroke-width="6"/>'
+        for m, d in ((0.15, 1), (5.85, -1))) + f'{_rotulo(FX(0.6), Y_N - 40, "PEGADO", ROJO, 26)}</g>')
+    s.append(f'<g id="{q("junta_ok")}" opacity="0">' + "".join(
+        f'<rect x="{FX(m) + o:.0f}" y="{Y_N:.0f}" width="9" height="{TV + TA}" fill="#fde047" stroke="{TINTA}" stroke-width="2"/>' for m, o in ((0.15, 0), (5.85, -9)))
+             + f'{_cota(FX(0.15), Y_N - 30, FX(0.15) + 26, Y_N - 30, "", 0, 0, VERDE, 10)}{_rotulo(FX(0.55), Y_N - 40, "5 MM", VERDE, 26)}</g>')
+    s.append(f'<g id="{q("zoclo_i")}" opacity="0">' + "".join(_rect(FX(m), Y_N - 0.1 * FK, 0.5 * FK, 0.1 * FK, "#e7e5e4") for m in (0.15, 5.35)) + '</g>')
+    v0, v1, z0, z1 = I_VEN
+    s.append(f'<g id="{q("calor_i")}" opacity="0"><path d="M{FX(v0):.0f},{FY(z1):.0f} L{FX(v0 + 0.9):.0f},{Y_N:.0f} H{FX(v1 + 1.2):.0f} L{FX(v1):.0f},{FY(z0):.0f} Z" fill="#fde047" opacity=".35"/>'
+             + "".join(f'<path d="M{FX(2.3 + 0.5 * k):.0f},{Y_N - 30:.0f} q12,-14 0,-28 q-12,-14 0,-28" stroke="#f97316" stroke-width="6" fill="none" stroke-linecap="round"/>' for k in range(5)) + '</g>')
+    s.append(f'<g id="{q("junta_m")}" opacity="0"><rect x="{FX(3.15) - 5:.0f}" y="{Y_N:.0f}" width="10" height="{TV + TA}" fill="#fde047" stroke="{TINTA}" stroke-width="2"/>'
+             f'<path d="M{FX(3.15):.0f},{Y_N - 12:.0f} v-60" stroke="{VERDE}" stroke-width="5" stroke-dasharray="10 8"/>{_rotulo(FX(3.15), Y_N - 84, "JUNTA", VERDE, 26)}</g>')
+    s.append(f'<g id="{q("agua_i")}" opacity="0">' + "".join(
+        f'<path d="M{FX(0.15 + 0.6 * k):.0f},{Y_N - 46 + 12 * (k % 3):.0f} q-8,13 0,19 q8,-6 0,-19" fill="{CYAN}" stroke="#0369a1" stroke-width="2"/>' for k in range(1, 10))
+             + f'<rect x="{FX(0.3):.0f}" y="{Y_N - 4:.0f}" width="{5.4 * FK:.0f}" height="5" fill="{CYAN}" opacity=".7"/></g>')
+    # loseta despegada: se levanta y se ve su reverso limpio
+    s.append(f'<g id="{q("despega")}" opacity="0"><rect x="{FX(3.15):.0f}" y="{Y_N - 1:.0f}" width="{0.6 * FK:.0f}" height="{TV + TA + 1}" fill="#efe4d2"/>'
+             f'<g transform="rotate(-24 {FX(3.15):.0f} {Y_N + TV:.0f})"><rect x="{FX(3.15):.0f}" y="{Y_N:.0f}" width="{0.6 * FK:.0f}" height="{TV}" fill="#f5f5f4" stroke="{TINTA}" stroke-width="4"/>'
+             + "".join(f'<circle cx="{FX(3.2 + 0.12 * k):.0f}" cy="{Y_N + TV + 3:.0f}" r="4" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>' for k in range(4))
+             + f'</g>{_rotulo(FX(3.45), Y_N - 70, "SIN PEGAR", ROJO, 26)}</g>')
+    s.append(f'<g id="{q("cubre_ok")}" opacity="0"><rect x="{FX(3.15):.0f}" y="{Y_N - 60:.0f}" width="{0.6 * FK:.0f}" height="44" fill="#9ca3af" stroke="{TINTA}" stroke-width="4"/>'
+             + "".join(f'<path d="M{FX(3.15) + 6:.0f},{Y_N - 54 + 8 * k:.0f} h{0.6 * FK - 12:.0f}" stroke="#6b7280" stroke-width="3"/>' for k in range(5))
+             + f'{_rotulo(FX(3.45), Y_N - 72, "TODA CUBIERTA", VERDE, 24)}</g>')
+    return s
+
+
+MUNDOS = {"cochera2d": cochera2d_svg, "fachada2d": fachada2d_svg, "acceso2d": acceso2d_svg, "interior2d": interior2d_svg}
 
 
 # ======================================================================

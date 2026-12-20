@@ -574,7 +574,7 @@
   {
    "beat": "causa",
    "mundo": "acceso2d",
-   "texto": "Y el hueco de abajo sigue creciendo.",
+   "texto": "Y el hueco de abajo sigue creciendo, cada vez más.",
    "props": {
     "estado": [
      "barda_fondo",
@@ -754,7 +754,7 @@
   {
    "beat": "paso",
    "mundo": "acceso2d",
-   "texto": "Revisas: si pisas y se mueve, o suena hueco, hay que abrir.",
+   "texto": "Si pisas y se mueve, o suena hueco, hay que abrir.",
    "props": {
     "estado": [
      "barda_fondo",
@@ -874,7 +874,16 @@
      861.6,
      3.8
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:disco",
+      "vista": [
+       503.3,
+       869.5,
+       4.3
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000,
     "desnivel": 0.15,
@@ -1643,7 +1652,7 @@
   {
    "beat": "regancho",
    "mundo": "acceso2d",
-   "texto": "Pero si solo le echas cemento encima, para que no se vea...",
+   "texto": "Pero si solo le echas cemento encima, para taparla...",
    "props": {
     "estado": [
      "barda_fondo",
@@ -1664,7 +1673,7 @@
     ],
     "camara": [
      {
-      "en": "palabra:vea",
+      "en": "palabra:taparla",
       "vista": [
        450.0,
        898.4,
@@ -2112,6 +2121,16 @@
       "que": "escurre_b",
       "en": "palabra:grieta",
       "como": "brota"
+     },
+     {
+      "que": "junta_b",
+      "en": "palabra:andador",
+      "como": "sacude"
+     },
+     {
+      "que": "firme_b",
+      "en": "palabra:pisarla",
+      "como": "sacude"
      }
     ],
     "vista": [
