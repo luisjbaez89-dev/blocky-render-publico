@@ -1,0 +1,2236 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep026c11",
+ "slug": "banqueta-grieta-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "La grieta de tu andador se abre cada lluvia",
+ "tema": "¿Cómo reparar una banqueta agrietada dentro de tu propiedad? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE ABRE LA",
+   "GRIETA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "GRIETA REPARADA DESDE ABAJO",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EB_despues.png",
+  "escena2d": {
+   "mundo": "acceso2d",
+   "estado": [
+    "barda_fondo",
+    "grieta_b",
+    "reabre_b",
+    "hunde_b",
+    "vacio_b",
+    "agua_b",
+    "lluvia"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    496.7,
+    890.5,
+    3.8
+   ],
+   "desnivel": 0.15,
+   "puerta": false,
+   "rotulo": false,
+   "rotulos": false
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Firmes de concreto sobre terreno: base compactada por capas; un hueco por relleno lavado deja el firme sin apoyo (práctica común).",
+  "Espesor típico de firme peatonal/cochera ligera 8–12 cm y juntas de control a distancias del orden de 1.2–1.8 m en firmes delgados [VERIFICAR].",
+  "Reparar de junta a junta y sellar juntas; dar pendiente para que el agua no se encharque.",
+  "La reparación es dentro del predio; la banqueta pública no se modifica (RW-09).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "grieta",
+  "andador",
+  "firme",
+  "concreto",
+  "juntas",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "La grieta de tu andador se abre cada lluvia",
+  "titulo_tt": "La grieta que se abre: el problema está abajo",
+  "titulo_fb": "Una grieta se repara desde abajo",
+  "descripcion": "Corta el tramo de junta a junta, rellena por capas compactadas, cuela 10 cm con pendiente y juntas selladas.\n¿Tu grieta ya se mueve al pisarla?",
+  "comentario_fijado": "Si la grieta se mueve o suena hueco, abajo se lavó la tierra: no basta resanar. Corta el tramo de junta a junta, compacta por capas, cuela unos 10 cm con pendiente y deja juntas selladas [VERIFICAR]. Solo dentro de tu terreno. 👇",
+  "hashtags": [
+   "#grietas",
+   "#concreto",
+   "#cochera",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "acceso2d",
+   "texto": "Cada lluvia, la grieta de tu andador se abre un poco más.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "lluvia"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "agua_b",
+      "en": "t:0.2",
+      "como": "brota"
+     },
+     {
+      "que": "reabre_b",
+      "en": "palabra:abre",
+      "como": "dibuja",
+      "dur": 0.8
+     }
+    ],
+    "vista": [
+     496.7,
+     880.0,
+     4.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:abre",
+      "vista": [
+       496.7,
+       885.8,
+       5.2
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cada",
+     "hacer": "mojarse",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "andador con una grieta fina",
+    "evento": "la lluvia entra por la grieta y se abre más",
+    "estado_despues": "grieta abierta",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "zoom_in",
+    "asset_id": "and_grieta",
+    "overlay": "¡SE ABRE LA GRIETA!",
+    "sfx": "lluvia + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     590.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE ABRE LA",
+    "GRIETA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.22
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Un lado ya quedó más bajo: te tropiezas.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "reabre_b"
+    ],
+    "anim": [
+     {
+      "que": "hunde_b",
+      "en": "palabra:bajo",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:tropiezas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     503.3,
+     861.6,
+     3.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tropiezas",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "andador agrietado",
+    "evento": "un lado de la grieta se hunde",
+    "estado_despues": "escalón en el andador",
+    "presion": "lluvia",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "and_hunde",
+    "overlay": "SE HUNDIÓ",
+    "sfx": "golpe + oof",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     403.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "acceso2d",
+   "texto": "No es el concreto: abajo, el agua se llevó la tierra.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "reabre_b",
+     "hunde_b"
+    ],
+    "anim": [
+     {
+      "que": "vacio_b",
+      "en": "palabra:abajo",
+      "como": "brota"
+     },
+     {
+      "que": "agua_b",
+      "en": "palabra:agua",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     496.7,
+     917.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "HAY UN HUECO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tierra",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:abajo",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme visto desde arriba",
+    "evento": "rayos X: debajo hay un hueco que dejó el agua",
+    "estado_despues": "hueco bajo el firme a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "and_hueco",
+    "overlay": "HAY UN HUECO",
+    "sfx": "whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "rayos_x_recorrido",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     590.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Sin tierra firme, el concreto queda colgando y se quiebra.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "reabre_b",
+     "hunde_b",
+     "vacio_b"
+    ],
+    "anim": [
+     {
+      "que": "hunde_b",
+      "en": "palabra:colgando",
+      "como": "sacude"
+     },
+     {
+      "que": "grieta_b",
+      "en": "palabra:quiebra",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     503.3,
+     910.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:concreto",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme sobre el hueco",
+    "evento": "el firme sin apoyo se quiebra",
+    "estado_despues": "grieta más abierta",
+    "presion": "lluvia",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "and_cuelga",
+    "overlay": "SIN APOYO",
+    "sfx": "crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     563.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Le pones cemento encima, y con la siguiente lluvia se abre.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b"
+    ],
+    "anim": [
+     {
+      "que": "resane_b",
+      "en": "palabra:cemento",
+      "como": "aparece"
+     },
+     {
+      "que": "lluvia",
+      "en": "palabra:lluvia",
+      "como": "aparece"
+     },
+     {
+      "que": "reabre_b",
+      "en": "palabra:abre",
+      "como": "dibuja",
+      "dur": 0.6
+     }
+    ],
+    "vista": [
+     450.0,
+     895.4,
+     5.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false,
+    "lapso": {
+     "en": "palabra:siguiente",
+     "pasos": [
+      "1 LLUVIA",
+      "2 LLUVIAS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cemento",
+     "hacer": "pintar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "grieta",
+    "evento": "se resana encima y la lluvia la vuelve a abrir",
+    "estado_despues": "resane roto",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "and_resane",
+    "overlay": "¡OTRA VEZ!",
+    "sfx": "llana + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     403.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:lluvia",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:lluvia",
+     "vol": 0.18
+    }
+   ],
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "acceso2d",
+   "texto": "Y el hueco de abajo sigue creciendo.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b",
+     "resane_b",
+     "reabre_b",
+     "vacio_b"
+    ],
+    "anim": [
+     {
+      "que": "agua_b",
+      "en": "palabra:hueco",
+      "como": "brota"
+     },
+     {
+      "que": "vacio_b",
+      "en": "palabra:creciendo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     496.7,
+     917.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:hueco",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "hueco chico",
+    "evento": "el agua sigue lavando la tierra",
+    "estado_despues": "hueco más grande",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "and_crece",
+    "overlay": "CRECE",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "rayos_x_recorrido",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     570.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "La regla: una grieta se repara desde abajo, no desde arriba.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b",
+     "vacio_b"
+    ],
+    "anim": [
+     {
+      "que": "vacio_b",
+      "en": "palabra:abajo",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:arriba",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     476.7,
+     832.9,
+     3.4
+    ],
+    "camara": [
+     {
+      "en": "palabra:arriba",
+      "vista": [
+       476.7,
+       826.9,
+       3.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "DESDE ABAJO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:abajo",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "andador dañado",
+    "evento": "aparece la regla",
+    "estado_despues": "regla a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "and_regla",
+    "overlay": "DESDE ABAJO",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Revisas: si pisas y se mueve, o suena hueco, hay que abrir.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b"
+    ],
+    "anim": [
+     {
+      "que": "grieta_b",
+      "en": "palabra:mueve",
+      "como": "sacude"
+     },
+     {
+      "que": "hunde_b",
+      "en": "palabra:hueco",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     496.7,
+     880.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:pisas",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "grieta",
+    "evento": "Blocky pisa y el tramo se mueve",
+    "estado_despues": "tramo flojo confirmado",
+    "presion": "lluvia",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "and_revisa",
+    "overlay": "SE MUEVE",
+    "sfx": "toc toc",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "prueba_de_empuje",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     590.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Cortas el tramo con disco, de junta a junta, y lo quitas.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b"
+    ],
+    "anim": [
+     {
+      "que": "corte_b",
+      "en": "palabra:Cortas",
+      "como": "brota"
+     },
+     {
+      "que": "foso_b",
+      "en": "palabra:quitas",
+      "como": "aparece"
+     },
+     {
+      "que": "demuele_b",
+      "en": "palabra:quitas",
+      "como": "desprende",
+      "caida": 260
+     },
+     {
+      "que": "grieta_b",
+      "en": "palabra:quitas",
+      "como": "oculta"
+     },
+     {
+      "que": "hunde_b",
+      "en": "palabra:quitas",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     503.3,
+     861.6,
+     3.8
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Cortas",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tramo dañado",
+    "evento": "se corta y se quita el tramo",
+    "estado_despues": "tramo abierto hasta la tierra",
+    "presion": "lluvia",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "and_corte",
+    "overlay": "DE JUNTA A JUNTA",
+    "sfx": "disco + golpes",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:disco",
+     "vol": 0.35
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Rellenas el hueco por capas, y cada capa la compactas.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "corte_b",
+     "foso_b"
+    ],
+    "anim": [
+     {
+      "que": "compacta_b",
+      "en": "palabra:capas",
+      "como": "aparece"
+     },
+     {
+      "que": "pisada_b",
+      "en": "palabra:compactas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     503.3,
+     910.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:compactas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "foso abierto",
+    "evento": "se rellena por capas y se compacta con pisón",
+    "estado_despues": "relleno firme",
+    "presion": "lluvia",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "and_compacta",
+    "overlay": "POR CAPAS",
+    "sfx": "pisón x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "construccion_por_piezas",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     563.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "impact-2",
+     "en": "palabra:compactas",
+     "vol": 0.3
+    }
+   ],
+   "id": "s10"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Y cuelas el concreto nuevo: diez centímetros, bien nivelado.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "corte_b",
+     "foso_b",
+     "compacta_b"
+    ],
+    "anim": [
+     {
+      "que": "pisada_b",
+      "en": "palabra:cuelas",
+      "como": "oculta"
+     },
+     {
+      "que": "firme_b",
+      "en": "palabra:cuelas",
+      "como": "barrido",
+      "dur": 1.2
+     },
+     {
+      "que": "cota_bf",
+      "en": "palabra:diez",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     496.7,
+     880.0,
+     4.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:diez",
+      "vista": [
+       496.7,
+       885.8,
+       5.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "10 CM DE CONCRETO",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:diez",
+      "color": "#facc15",
+      "tam": 92
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuelas",
+     "hacer": "palear",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "relleno compactado",
+    "evento": "se cuela el firme nuevo",
+    "estado_despues": "firme nuevo de 10 cm",
+    "presion": "lluvia",
+    "blocky_accion": "palear",
+    "camara": "zoom_in",
+    "asset_id": "and_numero",
+    "overlay": "10 CM",
+    "sfx": "pala + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     590.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "numero",
+   "mundo": "acceso2d",
+   "texto": "Dejas juntas a no más de metro y medio, y las sellas.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "cota_bf"
+    ],
+    "anim": [
+     {
+      "que": "cota_bf",
+      "en": "palabra:Dejas",
+      "como": "oculta"
+     },
+     {
+      "que": "junta_b",
+      "en": "palabra:juntas",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:sellas",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     503.3,
+     861.6,
+     3.8
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "JUNTA ≤ 1.5 M",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:metro",
+      "color": "#ffffff",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:juntas",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "firme nuevo sin juntas",
+    "evento": "se cortan y sellan las juntas",
+    "estado_despues": "juntas selladas",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "and_juntas",
+    "overlay": "≤ 1.5 M",
+    "sfx": "zip + brocha",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "acceso2d",
+   "texto": "Y le das pendiente, para que el agua no se quede.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b"
+    ],
+    "anim": [
+     {
+      "que": "escurre_b",
+      "en": "palabra:pendiente",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     303.3,
+     870.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:pendiente",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "firme plano",
+    "evento": "se marca la pendiente y el agua corre",
+    "estado_despues": "agua que no se encharca",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "and_pend",
+    "overlay": "CON PENDIENTE",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Llueve fuerte: el agua corre encima y abajo la tierra sigue firme.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b",
+     "lluvia"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "palabra:Llueve",
+      "como": "aparece"
+     },
+     {
+      "que": "escurre_b",
+      "en": "palabra:corre",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:firme",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     496.7,
+     917.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Llueve",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme nuevo",
+    "evento": "llueve y la tierra de abajo no se mueve",
+    "estado_despues": "relleno firme bajo la lluvia",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "and_lluvia_ok",
+    "overlay": "SIGUE FIRME",
+    "sfx": "lluvia + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "lluvia_y_escurrimiento",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     570.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Llueve",
+     "vol": 0.18
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:Llueve",
+     "vol": 0.18
+    }
+   ],
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Pisas con todo, y no se mueve ni suena hueco.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b"
+    ],
+    "anim": [
+     {
+      "que": "firme_b",
+      "en": "palabra:Pisas",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:hueco",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     503.3,
+     910.0,
+     6.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pisas",
+     "hacer": "empujar",
+     "dir": "abajo",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "firme nuevo",
+    "evento": "Blocky pisa con fuerza",
+    "estado_despues": "no se mueve",
+    "presion": "lluvia",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "and_prueba",
+    "overlay": "NI SE MUEVE",
+    "sfx": "golpe + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "prueba_de_empuje",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     563.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "acceso2d",
+   "texto": "Pasan tres temporadas, y la junta trabaja sin abrirse.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "palabra:temporadas",
+      "como": "aparece"
+     },
+     {
+      "que": "junta_b",
+      "en": "palabra:junta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     476.7,
+     832.9,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 TEMPORADA",
+      "2 TEMPORADAS",
+      "3 TEMPORADAS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "andador reparado",
+    "evento": "pasan tres temporadas de lluvia",
+    "estado_despues": "sin grietas nuevas",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "and_lapso",
+    "overlay": "SIN ABRIRSE",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "time_lapse",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:temporadas",
+     "vol": 0.16
+    },
+    {
+     "id": "swell-short",
+     "en": "palabra:temporadas",
+     "vol": 0.18
+    }
+   ],
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un firme reparado con su junta sellada.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EB_detalle2.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.8,
+     "dur": 1.4
+    },
+    {
+     "en": "palabra:junta",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real del firme reparado",
+    "estado_despues": "foto de referencia",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EB_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "acceso2d",
+   "texto": "Pero si solo le echas cemento encima, para que no se vea...",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b"
+    ],
+    "anim": [
+     {
+      "que": "resane_b",
+      "en": "palabra:cemento",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     450.0,
+     895.4,
+     5.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:vea",
+      "vista": [
+       450.0,
+       898.4,
+       5.7
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:echas",
+     "hacer": "pintar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "grieta con hueco abajo",
+    "evento": "Blocky solo resana encima",
+    "estado_despues": "grieta tapada por fuera",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "zoom_in",
+    "asset_id": "and_mal",
+    "overlay": "PERO SI…",
+    "sfx": "llana + sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     403.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Error caro: el hueco crece, y se quiebra todo el andador.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b",
+     "resane_b"
+    ],
+    "anim": [
+     {
+      "que": "vacio_b",
+      "en": "palabra:hueco",
+      "como": "brota"
+     },
+     {
+      "que": "reabre_b",
+      "en": "palabra:quiebra",
+      "como": "dibuja",
+      "dur": 0.5
+     },
+     {
+      "que": "hunde_b",
+      "en": "palabra:andador",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     496.7,
+     917.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:quiebra",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "grieta resanada",
+    "evento": "el hueco crece y el andador se quiebra",
+    "estado_despues": "andador quebrado",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "and_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crujido",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "primitiva": "caida_y_rotura",
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     570.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "acceso2d",
+   "texto": "Y en vez de un tramo, demueles y cuelas todo otra vez.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "grieta_b",
+     "hunde_b",
+     "reabre_b",
+     "vacio_b"
+    ],
+    "anim": [
+     {
+      "que": "foso_b",
+      "en": "palabra:demueles",
+      "como": "aparece"
+     },
+     {
+      "que": "demuele_b",
+      "en": "palabra:demueles",
+      "como": "desprende",
+      "caida": 260
+     },
+     {
+      "que": "firme_b",
+      "en": "palabra:cuelas",
+      "como": "barrido",
+      "dur": 1.0
+     }
+    ],
+    "vista": [
+     476.7,
+     832.9,
+     3.4
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:demueles",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:demueles",
+     "hacer": "martillar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "andador quebrado",
+    "evento": "se demuele y se cuela todo",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "and_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     583.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:demueles",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:cuelas",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo andador, firme y sin grietas.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EB_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EB_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:andador",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "andador reparado",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EB_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Guárdalo antes de resanar y mándaselo a quien tiene cochera.",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b"
+    ],
+    "anim": [
+     {
+      "que": "escurre_b",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:cochera",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     303.3,
+     870.5,
+     4.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "andador terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "andador listo para guardar",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "and_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     383.3,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "acceso2d",
+   "texto": "Y tú, ¿la grieta de tu andador ya se mueve al pisarla?",
+   "props": {
+    "estado": [
+     "barda_fondo",
+     "compacta_b",
+     "firme_b",
+     "junta_b",
+     "lluvia"
+    ],
+    "anim": [
+     {
+      "que": "lluvia",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "escurre_b",
+      "en": "palabra:grieta",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     496.7,
+     880.0,
+     4.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "desnivel": 0.15,
+    "puerta": false,
+    "rotulo": false,
+    "rotulos": false
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "mojarse",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:grieta",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿YA SE MUEVE AL PISARLA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "llueve y el firme ya no se abre",
+    "estado_despues": "firme sano bajo la lluvia (bucle)",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "and_bucle",
+    "overlay": "¿YA SE MUEVE?",
+    "sfx": "lluvia + pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     356.7,
+     696.7,
+     650.0,
+     1030.0
+    ],
+    "masas": [
+     [
+      170.0,
+      630.0,
+      836.7,
+      930.0
+     ],
+     [
+      -176.7,
+      336.7,
+      636.7,
+      923.3
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     590.0,
+     930.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "t:0",
+     "vol": 0.18
+    },
+    {
+     "id": "swell-short",
+     "en": "t:0",
+     "vol": 0.18
+    }
+   ],
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "andador (banqueta interior) agrietado dentro del predio",
+  "problema": "la grieta se abre con cada lluvia y un lado se hunde",
+  "culpable": "el agua lavó la tierra de abajo: el concreto quedó colgando",
+  "regla": "una grieta se repara desde abajo, no desde arriba",
+  "numero": "firme de 10 cm sobre relleno compactado por capas [VERIFICAR]",
+  "error": "resanar encima: el hueco crece, se quiebra el andador completo y se demuele y cuela todo",
+  "identidad": "quien tiene cochera o andador con grietas",
+  "cta": "guárdalo antes de resanar · mándaselo a quien tiene cochera · ¿ya se mueve al pisarla?",
+  "primer_frame": "lluvia entrando por la grieta del andador mientras se abre"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "lluvia",
+  "primitivas": [
+   "lluvia_y_escurrimiento",
+   "rayos_x_recorrido",
+   "caida_y_rotura",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "una grieta se repara desde abajo, no desde arriba",
+  "numero": "firme de 10 cm sobre relleno compactado por capas [VERIFICAR]",
+  "numero_secundario": "juntas a no más de 1.5 m [VERIFICAR]",
+  "pasos": [
+   "cortar el tramo de junta a junta y quitarlo",
+   "rellenar por capas compactadas",
+   "colar 10 cm con pendiente y juntas selladas"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
