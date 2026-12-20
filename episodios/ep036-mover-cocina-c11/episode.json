@@ -1,0 +1,1890 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep036c11",
+ "slug": "mover-cocina-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Moviste la tarja y el agua no se va",
+ "tema": "¿Qué revisar antes de mover la cocina? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡EL AGUA",
+   "NO SE VA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "QUE CAIGA 2 %",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EC_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "mueble_n",
+    "estufa_n",
+    "manguera",
+    "desague_mal",
+    "bajada_d",
+    "agua_est",
+    "olor_c"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    306.7,
+    854.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Desagües horizontales: pendiente mínima de alrededor de 2 % hacia la bajada o registro [VERIFICAR reglamento de construcción local / NTC].",
+  "Instalación de gas: tubería rígida (cobre) con llave de paso junto al aparato; la ejecuta y prueba un instalador de gas certificado [VERIFICAR NOM-004-SEDG].",
+  "Campana con extracción al exterior para humo y grasa.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "cocina",
+  "desagüe",
+  "pendiente",
+  "gas",
+  "campana",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Moviste la tarja y el agua no se va",
+  "titulo_tt": "Antes de mover tu cocina, revisa esto",
+  "titulo_fb": "El desagüe necesita caer",
+  "descripcion": "Antes de mover la cocina: ubica el registro, mide el camino, el tubo cae 2 cm por metro; gas rígido con llave (lo conecta un gasero) y campana con salida.\n¿Tu tarja tarda en vaciarse?",
+  "comentario_fijado": "Si la tarja nueva se tapa o huele, revisa el tubo bajo el piso: debe caer ~2 cm por metro hacia la bajada [VERIFICAR]. Si no alcanza la caída, la tarja no puede ir tan lejos. El gas: tubo rígido con llave, conectado y probado por un gasero. 👇",
+  "hashtags": [
+   "#cocina",
+   "#plomeria",
+   "#remodelacion",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Moviste la tarja, y ahora el agua no se va.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d"
+    ],
+    "anim": [
+     {
+      "que": "agua_est",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "agua_est",
+      "en": "palabra:agua",
+      "como": "sacude"
+     },
+     {
+      "que": "olor_c",
+      "en": "palabra:va",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     415.0,
+     933.3,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:agua",
+      "vista": [
+       415.0,
+       933.3,
+       3.36
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Moviste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina recién movida",
+    "evento": "el agua se queda estancada",
+    "estado_despues": "tarja que no desagua",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "co_agua",
+    "overlay": "¡NO SE VA!",
+    "sfx": "gorgoteo + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     448.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡EL AGUA",
+    "NO SE VA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y a la semana, el fregadero huele a caño.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "agua_est"
+    ],
+    "anim": [
+     {
+      "que": "olor_c",
+      "en": "palabra:semana",
+      "como": "brota"
+     },
+     {
+      "que": "olor_c",
+      "en": "palabra:caño",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:caño",
+      "vista": [
+       223.3,
+       884.6,
+       2.86
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:huele",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tarja con agua",
+    "evento": "sube el olor a caño",
+    "estado_despues": "cocina que huele",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "co_olor",
+    "overlay": "HUELE A CAÑO",
+    "sfx": "mosca",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Destapas con alambre, y a los días otra vez.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "olor_c"
+    ],
+    "anim": [
+     {
+      "que": "agua_est",
+      "en": "palabra:Destapas",
+      "como": "oculta"
+     },
+     {
+      "que": "agua_est",
+      "en": "palabra:días",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     465.0,
+     953.6,
+     3.45
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Destapas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubo tapado",
+    "evento": "se destapa y se vuelve a tapar",
+    "estado_despues": "otra vez tapado",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "co_destapa",
+    "overlay": "OTRA VEZ",
+    "sfx": "raspado",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     494.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable va bajo el piso: el tubo sube en vez de bajar.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "agua_est"
+    ],
+    "anim": [
+     {
+      "que": "desague_mal",
+      "en": "palabra:piso",
+      "como": "sacude"
+     },
+     {
+      "que": "agua_est",
+      "en": "palabra:bajar",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     365.0,
+     929.2,
+     3.18
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL TUBO SUBE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:sube",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "piso de la cocina",
+    "evento": "rayos X: el tubo va de subida",
+    "estado_despues": "contrapendiente a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "co_culpable",
+    "overlay": "EL TUBO SUBE",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     396.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "El agua no sube sola: se queda en el tubo y se pudre.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "agua_est"
+    ],
+    "anim": [
+     {
+      "que": "agua_est",
+      "en": "palabra:queda",
+      "como": "sacude"
+     },
+     {
+      "que": "olor_c",
+      "en": "palabra:pudre",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     415.0,
+     964.1,
+     3.9
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:agua",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubo con contrapendiente",
+    "evento": "el agua se estanca",
+    "estado_despues": "agua podrida",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "co_pudre",
+    "overlay": "SE ESTANCA",
+    "sfx": "gorgoteo",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     440.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la estufa quedó con una manguera larga por el piso.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d"
+    ],
+    "anim": [
+     {
+      "que": "manguera",
+      "en": "palabra:manguera",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:piso",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:estufa",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "estufa movida",
+    "evento": "se ve la manguera de gas por el piso",
+    "estado_despues": "manguera expuesta",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "co_manguera",
+    "overlay": "MANGUERA AL PISO",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: antes de mover la cocina, revisa por dónde sale el agua.",
+   "props": {
+    "estado": [
+     "mueble_v",
+     "estufa_v",
+     "gas_v",
+     "desague_v",
+     "bajada_d"
+    ],
+    "anim": [
+     {
+      "que": "bajada_d",
+      "en": "palabra:revisa",
+      "como": "sacude"
+     },
+     {
+      "que": "registro_c",
+      "en": "palabra:agua",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:sale",
+      "vista": [
+       540.0,
+       872.7,
+       2.068
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "¿POR DÓNDE SALE?",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:sale",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina original",
+    "evento": "aparecen la bajada y el registro",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_out",
+    "asset_id": "co_regla",
+    "overlay": "¿POR DÓNDE SALE?",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Ubicas el registro y mides el camino hasta la tarja.",
+   "props": {
+    "estado": [
+     "bajada_d",
+     "mueble_n"
+    ],
+    "anim": [
+     {
+      "que": "registro_c",
+      "en": "palabra:registro",
+      "como": "brota"
+     },
+     {
+      "que": "mueble_n",
+      "en": "palabra:tarja",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     930.3,
+     3.3
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:mides",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.7,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina nueva sin desagüe",
+    "evento": "se ubica el registro y la distancia",
+    "estado_despues": "camino medido",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "co_mide",
+    "overlay": "MIDE EL CAMINO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     520.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Ranuras el piso en línea recta, del mueble a la bajada.",
+   "props": {
+    "estado": [
+     "bajada_d",
+     "mueble_n",
+     "registro_c"
+    ],
+    "anim": [
+     {
+      "que": "ranura_p",
+      "en": "palabra:Ranuras",
+      "como": "brota"
+     },
+     {
+      "que": "registro_c",
+      "en": "palabra:bajada",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     340.0,
+     952.2,
+     3.66
+    ],
+    "camara": [
+     {
+      "en": "palabra:recta",
+      "vista": [
+       340.0,
+       952.2,
+       3.953
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Ranuras",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso cerrado",
+    "evento": "se abre la ranura",
+    "estado_despues": "ranura hasta la bajada",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "co_ranura",
+    "overlay": "LÍNEA RECTA",
+    "sfx": "esmeril",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     367.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Ranuras",
+     "vol": 0.35
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: el tubo cae dos centímetros por cada metro.",
+   "props": {
+    "estado": [
+     "bajada_d",
+     "mueble_n",
+     "registro_c",
+     "ranura_p"
+    ],
+    "anim": [
+     {
+      "que": "desague_n",
+      "en": "palabra:tubo",
+      "como": "brota"
+     },
+     {
+      "que": "pend_ok",
+      "en": "palabra:dos",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     415.0,
+     933.3,
+     3.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:metro",
+      "vista": [
+       415.0,
+       933.3,
+       3.3
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "2 cm / m",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:dos",
+      "color": "#facc15",
+      "tam": 96
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ranura vacía",
+    "evento": "se pone el tubo con caída",
+    "estado_despues": "2 % a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "co_numero",
+    "overlay": "2 CM POR METRO",
+    "sfx": "ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     448.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Sin esa caída, la tarja no puede ir tan lejos.",
+   "props": {
+    "estado": [
+     "bajada_d",
+     "mueble_n",
+     "registro_c",
+     "ranura_p",
+     "desague_n",
+     "pend_ok"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:caída",
+      "como": "aparece"
+     },
+     {
+      "que": "mueble_n",
+      "en": "palabra:lejos",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     465.0,
+     953.6,
+     3.45
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:caída",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubo con caída",
+    "evento": "se marca el límite de distancia",
+    "estado_despues": "límite claro",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "co_limite",
+    "overlay": "HASTA DONDE CAIGA",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     494.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El gas va en tubo rígido, con su llave junto a la estufa.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n"
+    ],
+    "anim": [
+     {
+      "que": "gas_n",
+      "en": "palabra:rígido",
+      "como": "brota"
+     },
+     {
+      "que": "llave_g",
+      "en": "palabra:llave",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "estufa sin gas",
+    "evento": "aparece el tubo rígido y la llave",
+    "estado_despues": "gas bien instalado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "co_gas",
+    "overlay": "TUBO RÍGIDO",
+    "sfx": "click",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Esa conexión la hace un gasero, y prueba que no haya fuga.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "gas_n",
+     "llave_g"
+    ],
+    "anim": [
+     {
+      "que": "llave_g",
+      "en": "palabra:gasero",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:fuga",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gasero",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "gas conectado",
+    "evento": "el gasero prueba que no hay fuga",
+    "estado_despues": "sin fuga",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "co_gasero",
+    "overlay": "LO HACE UN GASERO",
+    "sfx": "burbuja + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     306.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Arriba de la estufa, campana con salida afuera.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "gas_n",
+     "llave_g"
+    ],
+    "anim": [
+     {
+      "que": "campana",
+      "en": "palabra:campana",
+      "como": "brota"
+     },
+     {
+      "que": "campana",
+      "en": "palabra:afuera",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     298.3,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Arriba",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "estufa sin campana",
+    "evento": "se pone la campana con salida",
+    "estado_despues": "humo con salida",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "co_campana",
+    "overlay": "SALIDA AFUERA",
+    "sfx": "whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     396.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Abres la llave, y el agua se va sola, sin olor.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "desague_n",
+     "bajada_d",
+     "registro_c",
+     "gas_n",
+     "llave_g",
+     "campana",
+     "pend_ok"
+    ],
+    "anim": [
+     {
+      "que": "desague_n",
+      "en": "palabra:agua",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:olor",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     365.0,
+     929.2,
+     3.18
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Abres",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tarja nueva",
+    "evento": "se abre la llave y el agua corre",
+    "estado_despues": "desagüe funcionando",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "co_ok",
+    "overlay": "SE VA SOLA",
+    "sfx": "agua + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     396.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses, y la tarja sigue sin taparse.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "desague_n",
+     "bajada_d",
+     "registro_c",
+     "gas_n",
+     "llave_g",
+     "campana"
+    ],
+    "anim": [
+     {
+      "que": "mueble_n",
+      "en": "palabra:meses",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:taparse",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     148.3,
+     913.3,
+     3.172
+    ],
+    "camara": [
+     {
+      "en": "palabra:tarja",
+      "vista": [
+       148.3,
+       913.3,
+       3.489
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina terminada",
+    "evento": "pasan meses de uso",
+    "estado_despues": "tarja sin taparse",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "co_lapso",
+    "overlay": "NI SE TAPA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     237.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un desagüe nuevo, cayendo hacia la bajada.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EC_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:cayendo",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EC_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si la mueves sin revisar, para estrenar más rápido...",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "bajada_d"
+    ],
+    "anim": [
+     {
+      "que": "desague_mal",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "manguera",
+      "en": "palabra:rápido",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     415.0,
+     964.1,
+     3.9
+    ],
+    "camara": [
+     {
+      "en": "palabra:rápido",
+      "vista": [
+       415.0,
+       964.1,
+       4.29
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:mueves",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina sin desagüe",
+    "evento": "Blocky la conecta sin revisar",
+    "estado_despues": "tubo de subida",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "co_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     440.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: hay que romper el piso nuevo para cambiar el tubo.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "agua_est"
+    ],
+    "anim": [
+     {
+      "que": "ranura_p",
+      "en": "palabra:romper",
+      "como": "brota"
+     },
+     {
+      "que": "desague_mal",
+      "en": "palabra:tubo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     930.3,
+     3.3
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:romper",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso nuevo",
+    "evento": "se rompe el piso para rehacer el tubo",
+    "estado_despues": "piso roto",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "co_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     520.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y pagas piso, plomero y otra vez el mueble.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "manguera",
+     "desague_mal",
+     "bajada_d",
+     "ranura_p"
+    ],
+    "anim": [
+     {
+      "que": "mueble_n",
+      "en": "palabra:pagas",
+      "como": "sacude"
+     },
+     {
+      "que": "firme_r",
+      "en": "palabra:plomero",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "piso roto",
+    "evento": "se paga todo otra vez",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "co_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:mueble",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: cocina en su lugar nuevo, y el agua corre.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EC_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EC_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cocina",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "cocina movida bien",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EC_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de mover tu cocina y mándaselo a quien remodela.",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "desague_n",
+     "bajada_d",
+     "registro_c",
+     "gas_n",
+     "llave_g",
+     "campana"
+    ],
+    "anim": [
+     {
+      "que": "campana",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:remodela",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cocina terminada",
+    "evento": "aparece el CTA",
+    "estado_despues": "cocina lista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "co_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿tu tarja tarda en vaciarse?",
+   "props": {
+    "estado": [
+     "mueble_n",
+     "estufa_n",
+     "desague_n",
+     "bajada_d",
+     "registro_c",
+     "gas_n",
+     "llave_g",
+     "campana",
+     "pend_ok"
+    ],
+    "anim": [
+     {
+      "que": "desague_n",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:vaciarse",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     933.3,
+     3.0
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:tarja",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TU TARJA TARDA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el agua corre",
+    "estado_despues": "desagüe sano (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "co_bucle",
+    "overlay": "¿TARDA EN VACIARSE?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     833.3,
+     556.7,
+     1050.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     448.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "qué revisar antes de mover la cocina",
+  "problema": "moviste la tarja y el agua no se va, huele a caño",
+  "culpable": "el tubo nuevo del desagüe va de subida (contrapendiente)",
+  "regla": "antes de mover la cocina, revisa por dónde sale el agua",
+  "numero": "el desagüe cae 2 cm por cada metro (2 %) [VERIFICAR reglamento]",
+  "error": "moverla sin revisar: romper el piso nuevo para rehacer el tubo y pagar piso, plomero y mueble otra vez",
+  "identidad": "quien quiere cambiar la cocina de lugar",
+  "cta": "guárdalo antes de mover tu cocina · mándaselo a quien está remodelando · ¿tu tarja tarda?",
+  "primer_frame": "tarja nueva con el agua estancada"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "antes de mover la cocina, revisa por dónde sale el agua",
+  "numero": "el desagüe cae 2 cm por cada metro (2 %) [VERIFICAR reglamento]",
+  "numero_secundario": "gas en tubo rígido con llave, lo conecta y prueba un gasero",
+  "pasos": [
+   "ubicar el registro y medir el camino",
+   "ranura recta con el tubo cayendo 2 %",
+   "gas rígido con llave y campana con salida"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

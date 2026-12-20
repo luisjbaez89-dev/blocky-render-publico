@@ -1242,6 +1242,7 @@ def interior2d_svg(P, props):
     s.extend(_int_vent(P, props))
     s.extend(_int_elec(P, props))
     s.extend(agua[1:])
+    s.extend(_int_h(P, props))
     return f'<g id="{P}w2" transform="{_tr(props.get("vista", [540, 640, 1]), props.get("centro_y", 640))}">' + "".join(s) + "</g>"
 
 
@@ -1547,6 +1548,139 @@ def _int_agua(P, props):
     s.append(f'<g id="{q("sarro_d")}" opacity="0"><circle cx="{sx:.0f}" cy="{sy:.0f}" r="130" fill="#f8fafc" stroke="{TINTA}" stroke-width="6"/>'
              f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="70" fill="#a16207" stroke="{TINTA}" stroke-width="5"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="26" fill="{CYAN}"/>'
              f'{_rotulo(sx, sy + 110, "SARRO", ROJO, 26)}</g>')
+    return s
+
+
+INT_H = ["muro_liso",
+         # cocina
+         "mueble_v", "estufa_v", "mueble_n", "estufa_n", "bajada_d", "registro_c", "desague_v", "desague_n", "desague_mal", "agua_est", "olor_c",
+         "ranura_p", "firme_r", "pend_ok", "gas_v", "gas_n", "manguera", "llave_g", "campana", "grasa_c",
+         # calentador
+         "cal_in", "sin_chim", "hollin", "co_nube", "detector_co", "cal_out", "chim_out", "humo_out", "cota_chim", "tubo_c", "tubo_f", "gas_out",
+         "llave_c", "alivio", "cilindro",
+         # escalera
+         "esc_ok", "hueco_ok", "esc_mal", "hueco_mal", "golpe_e", "cota_h", "cota_hm", "cota_l", "paso_d", "cinta_e", "trazo_e", "barandal"]
+OPCIONALES += INT_H
+APOYADOS |= {"mueble_v", "mueble_n", "estufa_v", "estufa_n", "cilindro", "esc_ok", "esc_mal"}
+ESC_P, ESC_H, ESC_X0 = 0.18, 0.28, 0.2                  # peralte y huella (escalera bien) · arranque
+ESC_PM, ESC_HM, ESC_XM = 0.27, 0.22, 2.0                # escalera mal: peralte alto, huella corta
+
+
+def _escalon(x0, p, h, n, fill, P):
+    """Perfil en corte de una escalera de n peraltes que arranca en x0 (m) desde el piso."""
+    d = f"M{FX(x0):.0f},{Y_V:.0f}"
+    for k in range(n):
+        d += f" V{FY(p * (k + 1)):.0f} H{FX(x0 + h * (k + 1)):.0f}"
+    xe = x0 + h * n
+    d += f" V{Y_V:.0f} Z"
+    huellas = "".join(f'<path d="M{FX(x0 + h * k):.0f},{FY(p * (k + 1)) + 3:.0f} H{FX(x0 + h * (k + 1)):.0f}" stroke="#e7e5e4" stroke-width="8"/>' for k in range(n))
+    return f'<path d="{d}" fill="{fill}" stroke="{TINTA}" stroke-width="5"/>' + huellas, xe
+
+
+def _int_h(P, props):
+    """Lote H: mover la cocina (desagüe con pendiente, gas, campana) · calentador de gas (adentro vs patio, chimenea, CO) ·
+    escalera en corte (peralte, huella, altura libre bajo la losa). Esquema conceptual."""
+    q = lambda i: f'{P}{i}'
+    s = []
+    g = lambda i, body: s.append(f'<g id="{q(i)}" opacity="0">{body}</g>')
+    g("muro_liso", _rect(FX(0.15), FY(I_TECHO), 5.7 * FK, I_TECHO * FK, "#efe4d2"))
+    # ---------------- cocina
+    def mueble(x0, x1, tarja):
+        b = _rect(FX(x0), FY(0.9), (x1 - x0) * FK, 0.9 * FK, "#f8fafc", f"style='stroke:{TINTA};stroke-width:5'")
+        b += _rect(FX(x0) - 8, FY(0.95), (x1 - x0) * FK + 16, 0.06 * FK, "#a8a29e", f"style='stroke:{TINTA};stroke-width:4'")
+        b += "".join(f'<path d="M{FX(m):.0f},{FY(0.82):.0f} V{FY(0.08):.0f}" stroke="#cbd5e1" stroke-width="4"/>' for m in [x0 + (x1 - x0) * k / 3 for k in (1, 2)])
+        b += f'<path d="M{FX(tarja) - 60:.0f},{FY(0.95):.0f} q60,40 120,0" fill="#94a3b8" stroke="{TINTA}" stroke-width="4"/>'
+        b += f'<path d="M{FX(tarja) + 20:.0f},{FY(0.95):.0f} v-40 h-34 v14" stroke="#94a3b8" stroke-width="8" fill="none"/>'
+        return b
+    def estufa(x0):
+        return (_rect(FX(x0), FY(0.92), 0.6 * FK, 0.92 * FK, "#e5e7eb", f"style='stroke:{TINTA};stroke-width:5'")
+                + _rect(FX(x0) + 14, FY(0.6), 0.6 * FK - 28, 0.4 * FK, "#1f2937")
+                + "".join(f'<ellipse cx="{FX(x0 + 0.15 + 0.3 * k):.0f}" cy="{FY(0.94):.0f}" rx="22" ry="6" fill="{TINTA}"/>' for k in (0, 1)))
+    g("mueble_v", mueble(2.0, 3.4, 2.7))
+    g("estufa_v", estufa(3.5))
+    g("mueble_n", mueble(0.9, 2.0, 1.4))
+    g("estufa_n", estufa(0.25))
+    yb = Y_V + 0.11 * FK
+    g("bajada_d", f'<path d="M{FX(2.95):.0f},{yb:.0f} V{Y_V + 0.9 * FK:.0f}" stroke="#57534e" stroke-width="22"/>{_rotulo(FX(2.95) + 70, Y_V + 0.6 * FK, "BAJADA", "#fde68a", 22)}')
+    g("registro_c", _rect(FX(2.8), Y_V - 6, 0.3 * FK, 10, "#57534e") + _rotulo(FX(2.95), Y_V - 22, "REGISTRO", "#334155", 20))
+    g("desague_v", f'<path d="M{FX(2.7):.0f},{FY(0.85):.0f} V{yb - 6:.0f} H{FX(2.95):.0f}" stroke="#78716c" stroke-width="14" fill="none"/>')
+    g("ranura_p", _rect(FX(1.3), Y_V, 1.75 * FK, 0.2 * FK, "#3f3f46"))
+    g("desague_n", f'<path d="M{FX(1.4):.0f},{FY(0.85):.0f} V{Y_V + 6:.0f} L{FX(2.95):.0f},{yb + 6:.0f}" stroke="{VERDE}" stroke-width="14" fill="none" stroke-linejoin="round"/>')
+    g("desague_mal", f'<path d="M{FX(1.4):.0f},{FY(0.85):.0f} V{yb + 14:.0f} L{FX(2.95):.0f},{Y_V + 4:.0f}" stroke="{ROJO}" stroke-width="14" fill="none" stroke-linejoin="round"/>'
+                     f'{_rotulo(FX(2.15), Y_V + 0.42 * FK, "SUBE", ROJO, 24)}')
+    g("agua_est", f'<path d="M{FX(1.42):.0f},{yb + 8:.0f} L{FX(2.0):.0f},{yb + 2:.0f}" stroke="{CYAN}" stroke-width="9"/><circle cx="{FX(1.9):.0f}" cy="{yb - 4:.0f}" r="5" fill="{CYAN}"/>')
+    g("olor_c", "".join(f'<path d="M{FX(1.3) + 34 * k:.0f},{FY(1.1):.0f} q-16,-30 0,-60 q16,-30 0,-60" stroke="#84cc16" stroke-width="7" fill="none"/>' for k in range(3)))
+    g("pend_ok", f'<path d="M{FX(1.6):.0f},{Y_V + 0.38 * FK:.0f} L{FX(2.7):.0f},{Y_V + 0.46 * FK:.0f}" stroke="{VERDE}" stroke-width="7" marker-end=""/>'
+                 f'<path d="M{FX(2.7) - 20:.0f},{Y_V + 0.46 * FK - 16:.0f} l20,16 l-22,12" stroke="{VERDE}" stroke-width="7" fill="none"/>{_rotulo(FX(2.15), Y_V + 0.62 * FK, "CAE 2 %", VERDE, 26)}')
+    g("firme_r", _rect(FX(1.3), Y_V, 1.75 * FK, 0.12 * FK, "#d4d4d8"))
+    g("gas_v", f'<path d="M{FX(5.85):.0f},{FY(0.7):.0f} H{FX(3.8):.0f} V{FY(0.6):.0f}" stroke="{AMAR}" stroke-width="10" fill="none"/>')
+    g("gas_n", f'<path d="M{FX(5.85):.0f},{FY(2.35):.0f} H{FX(0.55):.0f} V{FY(1.0):.0f}" stroke="#b45309" stroke-width="10" fill="none" stroke-linejoin="round"/>'
+               f'{_rotulo(FX(3.6), FY(2.35) - 20, "TUBO RÍGIDO", "#b45309", 22)}')
+    g("manguera", f'<path d="M{FX(3.8):.0f},{FY(0.6):.0f} C{FX(3.6):.0f},{Y_V:.0f} {FX(1.0):.0f},{Y_V + 4:.0f} {FX(0.55):.0f},{FY(0.6):.0f}" stroke="{AMAR}" stroke-width="9" fill="none"/>'
+                  f'{_rotulo(FX(2.2), Y_V - 20, "MANGUERA", ROJO, 22)}')
+    g("llave_g", f'<circle cx="{FX(0.55):.0f}" cy="{FY(1.1):.0f}" r="15" fill="{AMAR}" stroke="{TINTA}" stroke-width="4"/><path d="M{FX(0.55) - 24:.0f},{FY(1.1):.0f} h48" stroke="{TINTA}" stroke-width="6"/>')
+    g("campana", f'<path d="M{FX(0.2):.0f},{FY(1.62):.0f} H{FX(0.9):.0f} L{FX(0.75):.0f},{FY(1.85):.0f} H{FX(0.35):.0f} Z" fill="#cbd5e1" stroke="{TINTA}" stroke-width="5"/>'
+                 f'<path d="M{FX(0.55):.0f},{FY(1.85):.0f} V{FY(2.3):.0f} H{FX(-0.35):.0f}" stroke="#94a3b8" stroke-width="22" fill="none"/>'
+                 + "".join(f'<path d="M{FX(-0.4) - 20 * k:.0f},{FY(2.3) - 10 - 14 * k:.0f} q-12,-14 0,-28" stroke="#cbd5e1" stroke-width="6" fill="none"/>' for k in range(3)))
+    g("grasa_c", f'<ellipse cx="{FX(0.55):.0f}" cy="{FY(1.45):.0f}" rx="70" ry="45" fill="#78350f" opacity=".45"/>')
+    # ---------------- calentador
+    def caja(x0, h0):
+        return (_rect(FX(x0), FY(h0 + 0.7), 0.42 * FK, 0.7 * FK, "#f8fafc", f"style='stroke:{TINTA};stroke-width:5'")
+                + f'<circle cx="{FX(x0 + 0.21):.0f}" cy="{FY(h0 + 0.25):.0f}" r="12" fill="#f97316"/>')
+    g("cal_in", caja(5.35, 1.2) + _rotulo(FX(5.56), FY(1.05), "CALENTADOR", "#334155", 20))
+    g("sin_chim", f'<path d="M{FX(5.56):.0f},{FY(1.9):.0f} V{FY(2.25):.0f}" stroke="{ROJO}" stroke-width="10" stroke-dasharray="12 8"/>'
+                  f'<path d="M{FX(5.56) - 22:.0f},{FY(2.3) - 22:.0f} l44,44 M{FX(5.56) + 22:.0f},{FY(2.3) - 22:.0f} l-44,44" stroke="{ROJO}" stroke-width="8"/>')
+    g("hollin", f'<path d="M{FX(5.3):.0f},{FY(1.95):.0f} q40,-80 10,-70 q50,-20 60,30 q40,-10 30,60 Z" fill="#1c1917" opacity=".55"/>')
+    g("co_nube", f'<rect x="{FX(0.15):.0f}" y="{FY(I_TECHO):.0f}" width="{5.7 * FK:.0f}" height="{0.9 * FK:.0f}" fill="#57534e" opacity=".45"/>'
+                 f'{_rotulo(FX(2.7), FY(2.15), "MONÓXIDO", ROJO, 34)}')
+    g("detector_co", f'<circle cx="{FX(4.0):.0f}" cy="{FY(2.2):.0f}" r="26" fill="#f8fafc" stroke="{TINTA}" stroke-width="4"/><circle cx="{FX(4.0):.0f}" cy="{FY(2.2):.0f}" r="10" fill="{ROJO}"/>'
+                     f'{_rotulo(FX(4.0), FY(2.2) + 52, "DETECTOR CO", ROJO, 20)}')
+    g("cal_out", caja(6.02, 1.2) + _rotulo(FX(6.23), FY(1.05), "PATIO", VERDE, 20))
+    g("chim_out", f'<path d="M{FX(6.23):.0f},{FY(1.9):.0f} V{FY(3.35):.0f}" stroke="#a1a1aa" stroke-width="20"/>'
+                  f'<path d="M{FX(6.23) - 34:.0f},{FY(3.35):.0f} h68 l-34,-26 Z" fill="#71717a" stroke="{TINTA}" stroke-width="4"/>')
+    g("humo_out", "".join(f'<path d="M{FX(6.23) + 16 * k:.0f},{FY(3.5) - 30 * k:.0f} q-16,-24 0,-48" stroke="#d4d4d8" stroke-width="8" fill="none"/>' for k in range(3)))
+    g("cota_chim", f'<path d="M{FX(6.55):.0f},{FY(2.9):.0f} V{FY(3.35):.0f}" stroke="{VERDE}" stroke-width="5"/>'
+                   f'<path d="M{FX(6.55) - 14:.0f},{FY(2.9):.0f} h28 M{FX(6.55) - 14:.0f},{FY(3.35):.0f} h28" stroke="{VERDE}" stroke-width="5"/>{_rotulo(FX(6.9), FY(3.15), "SOBRE LA BARDA", VERDE, 20)}')
+    g("tubo_c", f'<path d="M{FX(6.12):.0f},{FY(1.2):.0f} V{FY(1.0):.0f} H{FX(5.7):.0f}" stroke="{ROJO}" stroke-width="10" fill="none"/>')
+    g("tubo_f", f'<path d="M{FX(6.34):.0f},{FY(1.2):.0f} V{FY(0.85):.0f} H{FX(5.7):.0f}" stroke="#2563eb" stroke-width="10" fill="none"/>')
+    g("gas_out", f'<path d="M{FX(7.65):.0f},{FY(0.7):.0f} H{FX(6.23):.0f} V{FY(1.2):.0f}" stroke="#b45309" stroke-width="10" fill="none"/>')
+    g("llave_c", f'<circle cx="{FX(6.8):.0f}" cy="{FY(0.7):.0f}" r="15" fill="{AMAR}" stroke="{TINTA}" stroke-width="4"/><path d="M{FX(6.8):.0f},{FY(0.7) - 15:.0f} v-26" stroke="{TINTA}" stroke-width="6"/>')
+    g("alivio", f'<rect x="{FX(6.44):.0f}" y="{FY(1.75):.0f}" width="22" height="30" fill="{ROJO}" stroke="{TINTA}" stroke-width="3"/>{_rotulo(FX(6.44) + 60, FY(1.75) - 12, "ALIVIO", ROJO, 18)}')
+    g("cilindro", f'<rect x="{FX(7.5):.0f}" y="{FY(1.3):.0f}" width="{0.38 * FK:.0f}" height="{1.3 * FK:.0f}" rx="24" fill="#d4d4d8" stroke="{TINTA}" stroke-width="5"/>'
+                  f'<path d="M{FX(7.69):.0f},{FY(1.3):.0f} v-20 h-30" stroke="{TINTA}" stroke-width="6" fill="none"/>')
+    # ---------------- escalera (corte)
+    n_ok = round(I_TECHO / ESC_P + 0.83)                  # 15 peraltes hasta el piso de arriba (2.70 m)
+    ok, xe = _escalon(ESC_X0, ESC_P, ESC_H, n_ok, f"url(#{P}concreto)", P)
+    g("esc_ok", ok)
+    x_h = ESC_X0 + ESC_H * ((I_TECHO - 2.0) / ESC_P)       # donde la altura libre ya es 2.00 m
+    g("hueco_ok", _rect(FX(x_h), FY(I_TECHO + 0.15) - 2, (xe - x_h) * FK, 0.15 * FK + 4, "#d6cfc2"))
+    mal, xm = _escalon(ESC_XM, ESC_PM, ESC_HM, 10, f"url(#{P}concreto)", P)
+    g("esc_mal", mal)
+    g("hueco_mal", _rect(FX(3.2), FY(I_TECHO + 0.15) - 2, (xm - 3.2) * FK, 0.15 * FK + 4, "#d6cfc2"))
+    hm = (3.2 - ESC_XM) / ESC_HM * ESC_PM
+    g("golpe_e", f'<path d="M{FX(3.2):.0f},{FY(I_TECHO) + 4:.0f} l12,30 l30,-6 l-20,24 l18,28 l-32,-10 l-14,30 l-6,-32 l-32,-8 l30,-14 Z" fill="{AMAR}" stroke="{ROJO}" stroke-width="5"/>'
+                 f'<path d="M{FX(3.3):.0f},{FY(hm):.0f} V{FY(I_TECHO):.0f}" stroke="{ROJO}" stroke-width="5" stroke-dasharray="12 8"/>'
+                 f'{_rotulo(FX(3.75), FY((hm + I_TECHO) / 2), f"{I_TECHO - hm:.1f} m", ROJO, 34)}')
+    hk = (x_h + 0.05 - ESC_X0) // ESC_H * ESC_P + ESC_P
+    g("cota_h", f'<path d="M{FX(x_h + 0.05):.0f},{FY(hk):.0f} V{FY(I_TECHO):.0f}" stroke="{VERDE}" stroke-width="6"/>'
+                f'<path d="M{FX(x_h + 0.05) - 16:.0f},{FY(hk):.0f} h32 M{FX(x_h + 0.05) - 16:.0f},{FY(I_TECHO):.0f} h32" stroke="{VERDE}" stroke-width="6"/>'
+                f'{_rotulo(FX(x_h + 0.6), FY((hk + I_TECHO) / 2), "2.00 m", VERDE, 34)}')
+    g("cota_hm", _rotulo(FX(2.45), FY(2.2), "SIN ALTURA", ROJO, 30))
+    g("cota_l", f'<path d="M{FX(ESC_X0):.0f},{Y_V + 0.55 * FK:.0f} H{FX(xe):.0f}" stroke="{VERDE}" stroke-width="6"/>'
+                f'<path d="M{FX(ESC_X0):.0f},{Y_V + 0.45 * FK:.0f} v32 M{FX(xe):.0f},{Y_V + 0.45 * FK:.0f} v32" stroke="{VERDE}" stroke-width="6"/>'
+                f'{_rotulo(FX((ESC_X0 + xe) / 2), Y_V + 0.82 * FK, f"≈ {xe - ESC_X0:.1f} m DE LARGO", "#fde68a", 28)}')
+    k5 = 4
+    px0, py0 = FX(ESC_X0 + ESC_H * k5), FY(ESC_P * (k5 + 1))
+    g("paso_d", f'<path d="M{px0 - 10:.0f},{py0 + ESC_P * FK:.0f} V{py0:.0f}" stroke="{AMAR}" stroke-width="7"/>'
+                f'<path d="M{px0:.0f},{py0 - 12:.0f} H{px0 + ESC_H * FK:.0f}" stroke="{CYAN}" stroke-width="7"/>'
+                f'{_rotulo(px0 - 62, py0 + ESC_P * FK / 2 + 8, "18", AMAR, 30)}{_rotulo(px0 + ESC_H * FK / 2, py0 - 30, "28", CYAN, 30)}')
+    g("cinta_e", f'<rect x="{FX(0.45):.0f}" y="{FY(I_TECHO + 0.15):.0f}" width="22" height="{(I_TECHO + 0.15) * FK:.0f}" fill="#facc15" stroke="{TINTA}" stroke-width="3"/>'
+                 + "".join(f'<path d="M{FX(0.45):.0f},{FY(0.25 * k):.0f} h14" stroke="{TINTA}" stroke-width="3"/>' for k in range(1, 11))
+                 + _rotulo(FX(0.95), FY(1.9), "2.70 m", TINTA, 34))
+    g("trazo_e", "".join(f'<path d="M{FX(ESC_X0 + ESC_H * k):.0f},{FY(ESC_P * (k + 1)) - 2:.0f} h{ESC_H * FK:.0f}" stroke="#f8fafc" stroke-width="4" stroke-dasharray="10 8"/>'
+                         for k in range(n_ok)))
+    g("barandal", f'<path d="M{FX(ESC_X0 + 0.15):.0f},{FY(0.18 + 0.9):.0f} L{FX(xe - 0.15):.0f},{FY(ESC_P * n_ok + 0.9 - 0.1):.0f}" stroke="{TINTA}" stroke-width="9"/>'
+                  + "".join(f'<path d="M{FX(ESC_X0 + 0.15 + k * 0.7):.0f},{FY(ESC_P * (k * 0.7 / ESC_H + 1)):.0f} v{-0.9 * FK:.0f}" stroke="{TINTA}" stroke-width="6"/>' for k in range(6)))
     return s
 
 

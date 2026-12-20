@@ -1,0 +1,2024 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep038c11",
+ "slug": "escalera-espacio-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Escalera nueva y te pegas en la cabeza",
+ "tema": "¿Cómo calcular el espacio de una escalera? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡TE PEGAS EN",
+   "LA CABEZA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "CALCÚLALA ANTES",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/ES_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "vecino_alto",
+    "muro_liso",
+    "esc_mal",
+    "hueco_mal",
+    "golpe_e",
+    "cota_hm"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    473.3,
+    800.0,
+    1.9
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Dimensiones de escalones en vivienda: peralte máximo ≈ 18 cm y huella mínima ≈ 25–28 cm; regla de comodidad 2 peraltes + 1 huella ≈ 61–64 cm [VERIFICAR Reglamento de Construcción / NTC aplicables en Nuevo León].",
+  "Altura libre mínima sobre la escalera ≈ 2.00 m medida en vertical desde la nariz del escalón [VERIFICAR].",
+  "Ejemplo conceptual: 2.70 m ÷ 0.18 = 15 peraltes; 15 × 0.28 ≈ 4.2 m de largo en planta. El diseño final lo revisa quien diseña la estructura.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "escalera",
+  "peralte",
+  "huella",
+  "losa",
+  "segundo piso",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Escalera nueva y te pegas en la cabeza",
+  "titulo_tt": "Calcula tu escalera ANTES de colar",
+  "titulo_fb": "La escalera se calcula desde la altura",
+  "descripcion": "Mide de piso a piso, divide entre 18 cm de peralte, multiplica por 28 cm de huella y deja el hueco de losa con 2 m libres antes de colar.\n¿Te pegas en tu escalera?",
+  "comentario_fijado": "Para calcular una escalera: altura piso a piso ÷ 18 cm = número de escalones; escalones × 28 cm = largo que ocupa; y el hueco de la losa con 2 m libres sobre cada escalón [VERIFICAR reglamento]. Todo antes de colar la losa. 👇",
+  "hashtags": [
+   "#escalera",
+   "#segundopiso",
+   "#construccion",
+   "#casainfonavit",
+   "#autoconstruccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Hicieron la escalera, y arriba te pegas en la cabeza con la losa.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal"
+    ],
+    "anim": [
+     {
+      "que": "golpe_e",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "golpe_e",
+      "en": "palabra:cabeza",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     431.7,
+     811.4,
+     1.75
+    ],
+    "camara": [
+     {
+      "en": "palabra:losa",
+      "vista": [
+       431.7,
+       811.4,
+       1.925
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Hicieron",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera terminada",
+    "evento": "Blocky se pega con la losa",
+    "estado_despues": "golpe en la cabeza",
+    "presion": "obra_manana",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "es_golpe",
+    "overlay": "¡TE PEGAS!",
+    "sfx": "golpe + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡TE PEGAS EN",
+    "LA CABEZA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y los escalones son tan altos que subes con las manos.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal",
+     "golpe_e"
+    ],
+    "anim": [
+     {
+      "que": "esc_mal",
+      "en": "palabra:altos",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:manos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     481.7,
+     855.8,
+     2.012
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:subes",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera empinada",
+    "evento": "se ve lo alto de cada escalón",
+    "estado_despues": "escalones muy altos",
+    "presion": "obra_manana",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "es_altos",
+    "overlay": "MUY ALTOS",
+    "sfx": "esfuerzo",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     677.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable: nadie calculó el espacio antes de colar la losa.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal"
+    ],
+    "anim": [
+     {
+      "que": "hueco_mal",
+      "en": "palabra:espacio",
+      "como": "sacude"
+     },
+     {
+      "que": "cota_hm",
+      "en": "palabra:losa",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     381.7,
+     808.6,
+     1.855
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "NADIE LA CALCULÓ",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:calculó",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera empinada",
+    "evento": "se marca que no hay altura",
+    "estado_despues": "culpable a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "es_culpable",
+    "overlay": "NADIE LA CALCULÓ",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     593.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Para que cupiera, hicieron pocos escalones, muy altos y muy cortos.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal",
+     "cota_hm"
+    ],
+    "anim": [
+     {
+      "que": "esc_mal",
+      "en": "palabra:pocos",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:cortos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     431.7,
+     881.3,
+     2.275
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pocos",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera empinada",
+    "evento": "se cuentan los escalones",
+    "estado_despues": "pocos escalones",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_pocos",
+    "overlay": "POCOS Y ALTOS",
+    "sfx": "tick x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     604.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y el hueco de la losa quedó chico: no da la altura.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal"
+    ],
+    "anim": [
+     {
+      "que": "hueco_mal",
+      "en": "palabra:hueco",
+      "como": "sacude"
+     },
+     {
+      "que": "golpe_e",
+      "en": "palabra:altura",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     506.7,
+     813.0,
+     1.925
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:hueco",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "hueco de la losa",
+    "evento": "se mide la altura bajo la losa",
+    "estado_despues": "altura insuficiente",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_hueco",
+    "overlay": "HUECO CHICO",
+    "sfx": "golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     711.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: la escalera se calcula desde la altura, antes de colar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso"
+    ],
+    "anim": [
+     {
+      "que": "cinta_e",
+      "en": "palabra:altura",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:colar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     356.7,
+     857.1,
+     2.135
+    ],
+    "camara": [
+     {
+      "en": "palabra:calcula",
+      "vista": [
+       356.7,
+       857.1,
+       2.007
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "DESDE LA ALTURA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:altura",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto sin escalera",
+    "evento": "aparece la cinta de piso a piso",
+    "estado_despues": "regla a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "zoom_out",
+    "asset_id": "es_regla",
+    "overlay": "DESDE LA ALTURA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     541.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Mides de piso a piso: aquí, dos metros setenta.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "cinta_e"
+    ],
+    "anim": [
+     {
+      "que": "cinta_e",
+      "en": "palabra:Mides",
+      "como": "sacude"
+     },
+     {
+      "que": "cinta_e",
+      "en": "palabra:setenta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     431.7,
+     811.4,
+     1.75
+    ],
+    "camara": [
+     {
+      "en": "palabra:setenta",
+      "vista": [
+       431.7,
+       811.4,
+       1.89
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Mides",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.7,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cinta en el muro",
+    "evento": "se mide de piso a piso",
+    "estado_despues": "2.70 m medidos",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_mide",
+    "overlay": "PISO A PISO",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: escalón de dieciocho de alto y veintiocho de pisada.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok"
+    ],
+    "anim": [
+     {
+      "que": "paso_d",
+      "en": "palabra:dieciocho",
+      "como": "brota"
+     },
+     {
+      "que": "paso_d",
+      "en": "palabra:veintiocho",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     373.3,
+     923.9,
+     3.68
+    ],
+    "camara": [
+     {
+      "en": "palabra:veintiocho",
+      "vista": [
+       373.3,
+       923.9,
+       4.048
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "18 cm",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:dieciocho",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "escalón",
+    "evento": "se marca peralte y huella",
+    "estado_despues": "18 × 28 a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "es_numero",
+    "overlay": "18 Y 28",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     190.0,
+     633.3,
+     473.3,
+     1000.0
+    ]
+   },
+   "block": {
+    "ancla": [
+     460.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Divides: doscientos setenta entre dieciocho da quince escalones.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "cinta_e"
+    ],
+    "anim": [
+     {
+      "que": "trazo_e",
+      "en": "palabra:Divides",
+      "como": "brota"
+     },
+     {
+      "que": "trazo_e",
+      "en": "palabra:quince",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     381.7,
+     808.6,
+     1.855
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Divides",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro limpio",
+    "evento": "se trazan los quince escalones",
+    "estado_despues": "trazo en el muro",
+    "presion": "obra_manana",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "es_divide",
+    "overlay": "15 ESCALONES",
+    "sfx": "tiza",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     593.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y quince pisadas de veintiocho piden más de cuatro metros de largo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "cinta_e",
+     "trazo_e"
+    ],
+    "anim": [
+     {
+      "que": "cota_l",
+      "en": "palabra:cuatro",
+      "como": "brota"
+     },
+     {
+      "que": "cota_l",
+      "en": "palabra:largo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     431.7,
+     881.3,
+     2.275
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pisadas",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "trazo en el muro",
+    "evento": "se mide el largo que ocupa",
+    "estado_despues": "largo a la vista",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_largo",
+    "overlay": "MÁS DE 4 M",
+    "sfx": "zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     604.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Arriba, el hueco de la losa empieza donde te cabe la cabeza.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "trazo_e",
+     "cota_l"
+    ],
+    "anim": [
+     {
+      "que": "hueco_ok",
+      "en": "palabra:hueco",
+      "como": "brota"
+     },
+     {
+      "que": "cota_h",
+      "en": "palabra:cabeza",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     506.7,
+     813.0,
+     1.925
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Arriba",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa cerrada",
+    "evento": "se marca el hueco con altura libre",
+    "estado_despues": "hueco del tamaño correcto",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_hueco_ok",
+    "overlay": "HUECO A LA MEDIDA",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     711.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Dos metros libres sobre cada escalón, medidos en vertical.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "trazo_e",
+     "hueco_ok",
+     "cota_h"
+    ],
+    "anim": [
+     {
+      "que": "cota_h",
+      "en": "palabra:metros",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:vertical",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     356.7,
+     857.1,
+     2.135
+    ],
+    "camara": [
+     {
+      "en": "palabra:vertical",
+      "vista": [
+       356.7,
+       857.1,
+       2.306
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:libres",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "hueco marcado",
+    "evento": "se verifica la altura libre",
+    "estado_despues": "2.00 m libres",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "es_libre",
+    "overlay": "2 M LIBRES",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     541.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Con eso se cuela, y cada escalón sale igual.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "trazo_e",
+     "hueco_ok"
+    ],
+    "anim": [
+     {
+      "que": "esc_ok",
+      "en": "palabra:cuela",
+      "como": "brota"
+     },
+     {
+      "que": "trazo_e",
+      "en": "palabra:igual",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     431.7,
+     811.4,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuela",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "trazo y hueco",
+    "evento": "se cuela la escalera",
+    "estado_despues": "escalera pareja",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "es_cuela",
+    "overlay": "TODOS IGUALES",
+    "sfx": "concreto",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Subes sin agacharte, y el pie cabe completo en cada pisada.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok",
+     "hueco_ok"
+    ],
+    "anim": [
+     {
+      "que": "cota_h",
+      "en": "palabra:agacharte",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:pisada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     481.7,
+     855.8,
+     2.012
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Subes",
+     "hacer": "cargar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera nueva",
+    "evento": "Blocky sube sin agacharse",
+    "estado_despues": "escalera cómoda",
+    "presion": "obra_manana",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "es_ok",
+    "overlay": "SIN AGACHARTE",
+    "sfx": "pasos + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     677.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y le pones barandal, para bajar de noche sin miedo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok",
+     "hueco_ok"
+    ],
+    "anim": [
+     {
+      "que": "barandal",
+      "en": "palabra:barandal",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:miedo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     381.7,
+     808.6,
+     1.855
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:barandal",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera sin barandal",
+    "evento": "se pone el barandal",
+    "estado_despues": "escalera segura",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "es_barandal",
+    "overlay": "CON BARANDAL",
+    "sfx": "click",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     593.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan años, y nadie se ha pegado en la cabeza.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok",
+     "hueco_ok",
+     "barandal"
+    ],
+    "anim": [
+     {
+      "que": "esc_ok",
+      "en": "palabra:años",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:cabeza",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     431.7,
+     881.3,
+     2.275
+    ],
+    "camara": [
+     {
+      "en": "palabra:nadie",
+      "vista": [
+       431.7,
+       881.3,
+       2.457
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 AÑO",
+      "5 AÑOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera terminada",
+    "evento": "pasan años de uso",
+    "estado_despues": "nadie se pega",
+    "presion": "obra_manana",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "es_lapso",
+    "overlay": "NI UN GOLPE",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     604.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve: cimbra de escalones parejos, medidos antes de colar.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ES_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:cimbra",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:medidos",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "obra_manana",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_ES_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s17"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si colas la losa primero, y luego ves dónde cabe...",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso"
+    ],
+    "anim": [
+     {
+      "que": "esc_mal",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "hueco_mal",
+      "en": "palabra:cabe",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     506.7,
+     813.0,
+     1.925
+    ],
+    "camara": [
+     {
+      "en": "palabra:cabe",
+      "vista": [
+       506.7,
+       813.0,
+       2.118
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:colas",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa colada",
+    "evento": "Blocky acomoda la escalera después",
+    "estado_despues": "escalera forzada",
+    "presion": "obra_manana",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "es_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     711.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: hay que romper losa o rehacer toda la escalera.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal"
+    ],
+    "anim": [
+     {
+      "que": "golpe_e",
+      "en": "palabra:romper",
+      "como": "brota"
+     },
+     {
+      "que": "esc_mal",
+      "en": "palabra:escalera",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     356.7,
+     857.1,
+     2.135
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:romper",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera forzada",
+    "evento": "hay que romper o rehacer",
+    "estado_despues": "escalera inservible",
+    "presion": "obra_manana",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "es_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     541.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y pagas demolición, cimbra y concreto otra vez.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_mal",
+     "hueco_mal",
+     "golpe_e"
+    ],
+    "anim": [
+     {
+      "que": "esc_mal",
+      "en": "palabra:demolición",
+      "como": "oculta"
+     },
+     {
+      "que": "golpe_e",
+      "en": "palabra:demolición",
+      "como": "oculta"
+     },
+     {
+      "que": "trazo_e",
+      "en": "palabra:concreto",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     431.7,
+     811.4,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera mala",
+    "evento": "se demuele y se paga otra vez",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "obra_manana",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "es_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:vez",
+     "vol": 0.33
+    }
+   ],
+   "id": "s20"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: escalones parejos y espacio para la cabeza.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/ES_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/ES_antes2.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:escalones",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "escalera cómoda",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_ES_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de colar tu losa y mándaselo a quien construye arriba.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok",
+     "hueco_ok",
+     "barandal"
+    ],
+    "anim": [
+     {
+      "que": "barandal",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:arriba",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     481.7,
+     855.8,
+     2.012
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "escalera terminada",
+    "evento": "aparece el CTA",
+    "estado_despues": "escalera lista",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "es_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     677.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿te pegas en tu escalera?",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "muro_liso",
+     "esc_ok",
+     "hueco_ok",
+     "barandal",
+     "cota_h"
+    ],
+    "anim": [
+     {
+      "que": "cota_h",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:escalera",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     431.7,
+     811.4,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:escalera",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TE PEGAS EN LA TUYA?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "la escalera tiene altura",
+    "estado_despues": "escalera cómoda (bucle)",
+    "presion": "obra_manana",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "es_bucle",
+    "overlay": "¿TE PEGAS?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     73.3,
+     525.0,
+     773.3,
+     1000.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s23"
+  }
+ ],
+ "ficha_c": {
+  "tema": "cómo calcular el espacio de una escalera",
+  "problema": "en la escalera nueva te pegas en la cabeza con la losa y los escalones son altísimos",
+  "culpable": "nadie calculó el espacio antes de colar la losa",
+  "regla": "la escalera se calcula desde la altura de piso a piso, antes de colar la losa",
+  "numero": "escalón de 18 cm de alto y 28 cm de pisada [VERIFICAR reglamento local]",
+  "error": "colar la losa primero y acomodar la escalera después: romper losa o rehacer la escalera",
+  "identidad": "quien va a construir un segundo piso",
+  "cta": "guárdalo antes de colar tu losa · mándaselo a quien construye arriba · ¿te pegas en la tuya?",
+  "primer_frame": "Blocky golpeándose con el borde de la losa en una escalera empinada"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "obra_manana",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "la escalera se calcula desde la altura de piso a piso, antes de colar la losa",
+  "numero": "escalón de 18 cm de alto y 28 cm de pisada [VERIFICAR reglamento local]",
+  "numero_secundario": "2.00 m libres sobre cada escalón [VERIFICAR]",
+  "pasos": [
+   "medir de piso a piso y dividir entre el peralte",
+   "largo = escalones × huella",
+   "hueco de losa con altura libre antes de colar"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

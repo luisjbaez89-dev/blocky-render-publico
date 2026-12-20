@@ -1,0 +1,1850 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep037c11",
+ "slug": "calentador-agua-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Calentador en el baño y te mareaste en la regadera",
+ "tema": "¿Qué considerar antes de instalar un calentador de agua? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡TE MAREASTE",
+   "EN LA REGADERA!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "AFUERA Y CON CHIMENEA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EW_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "cal_in",
+    "sin_chim",
+    "co_nube",
+    "hollin"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    773.3,
+    854.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Los calentadores de gas producen monóxido de carbono; deben instalarse en lugar ventilado y con ducto de evacuación al exterior [VERIFICAR NOM-003-SECRE / instructivo del fabricante].",
+  "Altura del remate del ducto sobre techo o barda ≈ 60 cm como referencia conceptual [VERIFICAR fabricante/normativa].",
+  "Instalación de gas por instalador certificado; prueba de hermeticidad con agua jabonosa; válvula de alivio de presión y temperatura. Detector de CO recomendado.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "calentador",
+  "gas",
+  "monóxido",
+  "chimenea",
+  "seguridad",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Calentador en el baño y te mareaste en la regadera",
+  "titulo_tt": "Tu calentador NO va adentro",
+  "titulo_fb": "El calentador de gas va afuera y con chimenea",
+  "descripcion": "Lugar ventilado del patio, chimenea recta al exterior (~60 cm sobre la barda), gas rígido con llave conectado por un gasero, válvula de alivio y detector de monóxido.\n¿Dónde está tu calentador?",
+  "comentario_fijado": "Un calentador de gas sin chimenea en un cuarto cerrado llena el cuarto de monóxido, que no se ve ni huele. Va afuera, en lugar ventilado, con chimenea al exterior [VERIFICAR norma/fabricante], conectado por un gasero, y un detector de CO adentro. 👇",
+  "hashtags": [
+   "#calentador",
+   "#gas",
+   "#seguridad",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Pusiste el calentador dentro del baño, y te mareaste en la regadera.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim"
+    ],
+    "anim": [
+     {
+      "que": "co_nube",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "cal_in",
+      "en": "palabra:mareaste",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     848.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:regadera",
+      "vista": [
+       848.3,
+       884.6,
+       2.912
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pusiste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador dentro del baño",
+    "evento": "se llena de gas el cuarto",
+    "estado_despues": "cuarto con monóxido",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "ca_mareo",
+    "overlay": "¡TE MAREASTE!",
+    "sfx": "gasp + zumbido",
+    "payoff_parcial": false,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     715.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡TE MAREASTE",
+    "EN LA REGADERA!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y arriba del calentador apareció una mancha negra.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim",
+     "co_nube"
+    ],
+    "anim": [
+     {
+      "que": "hollin",
+      "en": "palabra:mancha",
+      "como": "brota"
+     },
+     {
+      "que": "hollin",
+      "en": "palabra:negra",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     898.3,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:negra",
+      "vista": [
+       898.3,
+       913.0,
+       3.289
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:arriba",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared limpia",
+    "evento": "aparece el hollín",
+    "estado_despues": "mancha negra",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "ca_hollin",
+    "overlay": "MANCHA NEGRA",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     782.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable es el humo: no tiene chimenea ni por dónde salir.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim",
+     "co_nube",
+     "hollin"
+    ],
+    "anim": [
+     {
+      "que": "sin_chim",
+      "en": "palabra:chimenea",
+      "como": "sacude"
+     },
+     {
+      "que": "co_nube",
+      "en": "palabra:salir",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     798.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIN CHIMENEA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:chimenea",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "calentador",
+    "evento": "se señala que no tiene chimenea",
+    "estado_despues": "sin salida de humo",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "ca_culpable",
+    "overlay": "SIN CHIMENEA",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     672.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Ese gas no huele ni se ve, y se junta en el cuarto.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim",
+     "co_nube",
+     "hollin"
+    ],
+    "anim": [
+     {
+      "que": "tache",
+      "en": "palabra:ve",
+      "como": "aparece"
+     },
+     {
+      "que": "co_nube",
+      "en": "palabra:junta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gas",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con gas",
+    "evento": "el gas se acumula",
+    "estado_despues": "cuarto lleno",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ca_junta",
+    "overlay": "NO SE VE",
+    "sfx": "zumbido",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Se llama monóxido, y en un cuarto cerrado es peligroso.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim",
+     "co_nube",
+     "hollin"
+    ],
+    "anim": [
+     {
+      "que": "detector_co",
+      "en": "palabra:monóxido",
+      "como": "brota"
+     },
+     {
+      "que": "detector_co",
+      "en": "palabra:peligroso",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:monóxido",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con gas",
+    "evento": "suena el detector",
+    "estado_despues": "peligro a la vista",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "ca_co",
+    "overlay": "MONÓXIDO",
+    "sfx": "alarma",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el calentador de gas va afuera, con chimenea al exterior.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "cal_out",
+      "en": "palabra:afuera",
+      "como": "brota"
+     },
+     {
+      "que": "chim_out",
+      "en": "palabra:chimenea",
+      "como": "brota"
+     },
+     {
+      "que": "humo_out",
+      "en": "palabra:exterior",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1115.0,
+     850.0,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:exterior",
+      "vista": [
+       1115.0,
+       850.0,
+       2.068
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "AFUERA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:afuera",
+      "color": "#22c55e",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "patio sin calentador",
+    "evento": "aparece el calentador afuera con chimenea",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "ca_regla",
+    "overlay": "AFUERA Y CON CHIMENEA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1190.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Buscas un lugar ventilado en el patio, cerca del baño.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "cilindro",
+      "en": "palabra:patio",
+      "como": "brota"
+     },
+     {
+      "que": "tubo_c",
+      "en": "palabra:baño",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1165.0,
+     885.4,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Buscas",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "patio vacío",
+    "evento": "se elige el lugar",
+    "estado_despues": "lugar ventilado",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ca_lugar",
+    "overlay": "VENTILADO",
+    "sfx": "whoosh",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1230.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Lo cuelgas en el muro, y la chimenea sube recta.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cilindro",
+     "tubo_c"
+    ],
+    "anim": [
+     {
+      "que": "cal_out",
+      "en": "palabra:cuelgas",
+      "como": "brota"
+     },
+     {
+      "que": "chim_out",
+      "en": "palabra:chimenea",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1065.0,
+     847.8,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cuelgas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro del patio",
+    "evento": "se cuelga y sube la chimenea",
+    "estado_despues": "calentador colgado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_cuelga",
+    "overlay": "CHIMENEA RECTA",
+    "sfx": "golpe + zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     1135.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: la chimenea sale sesenta centímetros arriba de la barda.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cilindro",
+     "tubo_c",
+     "cal_out",
+     "chim_out"
+    ],
+    "anim": [
+     {
+      "que": "cota_chim",
+      "en": "palabra:sesenta",
+      "como": "brota"
+     },
+     {
+      "que": "humo_out",
+      "en": "palabra:barda",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1115.0,
+     800.0,
+     2.0
+    ],
+    "camara": [
+     {
+      "en": "palabra:barda",
+      "vista": [
+       1115.0,
+       800.0,
+       2.2
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "60 cm",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:sesenta",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.7,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "chimenea",
+    "evento": "se marca la altura sobre la barda",
+    "estado_despues": "60 cm a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "ca_numero",
+    "overlay": "60 CM ARRIBA",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1198.3,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El gas llega en tubo rígido, con llave junto al calentador.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cilindro",
+     "tubo_c",
+     "cal_out",
+     "chim_out"
+    ],
+    "anim": [
+     {
+      "que": "gas_out",
+      "en": "palabra:rígido",
+      "como": "brota"
+     },
+     {
+      "que": "llave_c",
+      "en": "palabra:llave",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1115.0,
+     905.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador sin gas",
+    "evento": "se conecta el gas con llave",
+    "estado_despues": "gas con llave",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_gas",
+    "overlay": "LLAVE DE GAS",
+    "sfx": "click",
+    "payoff_parcial": true,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     1172.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Esa conexión la hace un gasero, y la prueba con agua y jabón.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cilindro",
+     "tubo_c",
+     "cal_out",
+     "chim_out",
+     "gas_out",
+     "llave_c"
+    ],
+    "anim": [
+     {
+      "que": "llave_c",
+      "en": "palabra:gasero",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:jabón",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     1190.0,
+     851.2,
+     2.42
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:gasero",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "gas conectado",
+    "evento": "el gasero prueba con agua y jabón",
+    "estado_despues": "sin fuga",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "ca_gasero",
+    "overlay": "LO HACE UN GASERO",
+    "sfx": "burbuja + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1258.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Entra la fría, sale la caliente, y lleva válvula de alivio.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cilindro",
+     "tubo_c",
+     "cal_out",
+     "chim_out",
+     "gas_out",
+     "llave_c"
+    ],
+    "anim": [
+     {
+      "que": "tubo_f",
+      "en": "palabra:fría",
+      "como": "brota"
+     },
+     {
+      "que": "alivio",
+      "en": "palabra:alivio",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     1040.0,
+     886.4,
+     2.684
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Entra",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador con gas",
+    "evento": "se conectan agua y válvula de alivio",
+    "estado_despues": "calentador completo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_agua",
+    "overlay": "VÁLVULA DE ALIVIO",
+    "sfx": "click x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1101.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y adentro, un detector de monóxido, por si algo falla.",
+   "props": {
+    "estado": [
+     "tubo_c",
+     "tubo_f"
+    ],
+    "anim": [
+     {
+      "que": "detector_co",
+      "en": "palabra:detector",
+      "como": "brota"
+     },
+     {
+      "que": "detector_co",
+      "en": "palabra:falla",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:adentro",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto sin detector",
+    "evento": "se pone el detector",
+    "estado_despues": "cuarto protegido",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_detector",
+    "overlay": "DETECTOR",
+    "sfx": "bip",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Prendes el agua caliente, y el humo sale por arriba, afuera.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cal_out",
+     "chim_out",
+     "gas_out",
+     "llave_c",
+     "tubo_c",
+     "tubo_f",
+     "alivio",
+     "cilindro"
+    ],
+    "anim": [
+     {
+      "que": "humo_out",
+      "en": "palabra:humo",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:afuera",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     1115.0,
+     850.0,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Prendes",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador apagado",
+    "evento": "se prende y el humo sale afuera",
+    "estado_despues": "humo afuera",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ca_ok",
+    "overlay": "EL HUMO SALE",
+    "sfx": "flama + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     1190.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses de regaderazos, y la pared sigue limpia.",
+   "props": {
+    "estado": [
+     "tubo_c",
+     "tubo_f",
+     "detector_co"
+    ],
+    "anim": [
+     {
+      "que": "tubo_c",
+      "en": "palabra:regaderazos",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:limpia",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     848.3,
+     929.0,
+     3.38
+    ],
+    "camara": [
+     {
+      "en": "palabra:pared",
+      "vista": [
+       848.3,
+       929.0,
+       3.718
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con agua caliente",
+    "evento": "pasan meses",
+    "estado_despues": "pared limpia",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ca_lapso",
+    "overlay": "PARED LIMPIA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     745.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la chimenea y la llave de gas de un calentador.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EW_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:chimenea",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:llave",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EW_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si lo metes al baño, para no ver el calentador...",
+   "props": {
+    "estado": [
+     "tubo_c",
+     "tubo_f"
+    ],
+    "anim": [
+     {
+      "que": "cal_in",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "sin_chim",
+      "en": "palabra:ver",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     923.3,
+     884.6,
+     2.86
+    ],
+    "camara": [
+     {
+      "en": "palabra:calentador",
+      "vista": [
+       923.3,
+       884.6,
+       3.146
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:metes",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto",
+    "evento": "Blocky mete el calentador al baño",
+    "estado_despues": "calentador sin chimenea",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "ca_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     802.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: el monóxido llena el cuarto, y eso no se arregla después.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim"
+    ],
+    "anim": [
+     {
+      "que": "co_nube",
+      "en": "palabra:llena",
+      "como": "brota"
+     },
+     {
+      "que": "hollin",
+      "en": "palabra:cuarto",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     923.1,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:llena",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador adentro",
+    "evento": "el monóxido llena el cuarto",
+    "estado_despues": "cuarto peligroso",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "ca_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + alarma",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     629.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y terminas pagando sacarlo, chimenea nueva y pintura.",
+   "props": {
+    "estado": [
+     "cal_in",
+     "sin_chim",
+     "co_nube",
+     "hollin"
+    ],
+    "anim": [
+     {
+      "que": "cal_in",
+      "en": "palabra:sacarlo",
+      "como": "oculta"
+     },
+     {
+      "que": "sin_chim",
+      "en": "palabra:sacarlo",
+      "como": "oculta"
+     },
+     {
+      "que": "hollin",
+      "en": "palabra:pintura",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     615.0,
+     871.9,
+     2.42
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagando",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagando",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con hollín",
+    "evento": "se paga sacarlo y pintar",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "ca_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     721.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagando",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:pintura",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el calentador en el patio, con su chimenea afuera.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EW_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EW_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:calentador",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "calentador en el patio",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EW_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de instalar tu calentador y mándaselo a quien vive contigo.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "cal_out",
+     "chim_out",
+     "gas_out",
+     "llave_c",
+     "tubo_c",
+     "tubo_f",
+     "alivio",
+     "cilindro",
+     "humo_out"
+    ],
+    "anim": [
+     {
+      "que": "cal_out",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:contigo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     1165.0,
+     885.4,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "calentador terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "calentador seguro",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     923.3,
+     433.3,
+     1323.3,
+     1016.7
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     1230.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿dónde está tu calentador?",
+   "props": {
+    "estado": [
+     "tubo_c",
+     "tubo_f",
+     "detector_co"
+    ],
+    "anim": [
+     {
+      "que": "detector_co",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:calentador",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     848.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:calentador",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿DÓNDE ESTÁ EL TUYO?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el cuarto sigue limpio",
+    "estado_despues": "cuarto seguro (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ca_bucle",
+    "overlay": "¿DÓNDE ESTÁ?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     673.3,
+     575.0,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     715.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "qué considerar antes de instalar un calentador de agua",
+  "problema": "con el calentador dentro del baño te mareaste en la regadera",
+  "culpable": "un calentador de gas sin chimenea en un cuarto cerrado: monóxido",
+  "regla": "el calentador de gas va afuera, con chimenea al exterior",
+  "numero": "la chimenea termina ~60 cm arriba de la barda o techo [VERIFICAR NOM/fabricante]",
+  "error": "meterlo al baño: el monóxido llena el cuarto (riesgo para la vida); se paga sacarlo, chimenea y pintura",
+  "identidad": "quien va a instalar o cambiar su calentador",
+  "cta": "guárdalo antes de instalar tu calentador · mándaselo a quien vive contigo · ¿dónde está el tuyo?",
+  "primer_frame": "calentador sin chimenea en el baño y el cuarto llenándose de gas"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el calentador de gas va afuera, con chimenea al exterior",
+  "numero": "la chimenea termina ~60 cm arriba de la barda o techo [VERIFICAR NOM/fabricante]",
+  "numero_secundario": "detector de monóxido adentro",
+  "pasos": [
+   "lugar ventilado del patio, cerca del baño",
+   "chimenea recta al exterior",
+   "gas rígido con llave (gasero) y válvula de alivio"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
