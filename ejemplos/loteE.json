@@ -1,0 +1,59 @@
+{
+ "comun": "",
+ "imagenes": [
+  {
+   "id": "EL_despues",
+   "solo": true,
+   "semilla": 3301,
+   "prompt": "Photorealistic interior photograph of an empty small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height looking toward the back wall and the floor, the floor fills the lower half of the frame, a white door on the right and a window on the back wall, plain light walls, soft daylight, sharp, realistic materials. The floor is new large light grey porcelain tiles, perfectly flat, with thin even grout joints, the white door closes cleanly above the new floor. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EL_antes",
+   "editar": "EL_despues",
+   "semilla": 3302,
+   "prompt": "make the floor old and failing: worn beige 30 cm ceramic tiles with dirty dark grout, several cracked tiles, one tile loose and raised at a corner, greasy dark stains near the wall."
+  },
+  {
+   "id": "EL_detalle",
+   "solo": true,
+   "semilla": 3303,
+   "prompt": "Close-up photorealistic photograph of an old beige ceramic tile floor being checked before renovation: a long aluminum straight edge lying across the tiles showing a small gap under it, a hammer with a wooden handle resting on the tiles, two tiles marked with blue tape where they sound hollow, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EP_despues",
+   "solo": true,
+   "semilla": 3304,
+   "prompt": "Photorealistic interior photograph of an empty small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height looking toward the back wall and the floor, the floor fills the lower half of the frame, a white door on the right and a window on the back wall, plain light walls, soft daylight, sharp, realistic materials. The floor is flat white-beige ceramic tiles with even grout joints and a matching ceramic baseboard along every wall, everything flat and tidy, sunlight entering through the window onto the floor. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EP_antes",
+   "editar": "EP_despues",
+   "semilla": 3305,
+   "prompt": "make the floor tiles tented: in the middle of the room a line of tiles is pushed up into a peak like a tent, the raised tiles cracked along the ridge, broken grout around them."
+  },
+  {
+   "id": "EP_detalle",
+   "solo": true,
+   "semilla": 3306,
+   "prompt": "Close-up photorealistic photograph of the joint between a newly tiled ceramic floor and a plastered wall before the baseboard is installed: a clear even gap of about five millimeters between the last tile and the wall, plastic tile spacers in the grout lines, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EQ_despues",
+   "solo": true,
+   "semilla": 3307,
+   "prompt": "Photorealistic interior photograph of an empty small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height looking toward the back wall and the floor, the floor fills the lower half of the frame, a white door on the right and a window on the back wall, plain light walls, soft daylight, sharp, realistic materials. The floor is light grey ceramic tiles with neat, full, light grey grout joints, clean and slightly shiny after mopping. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EQ_antes",
+   "editar": "EQ_despues",
+   "semilla": 3308,
+   "prompt": "make the floor damaged: the grout joints cracked, dirty and dark, several tiles loose, one tile lifted up showing a clean back with almost no adhesive under it."
+  },
+  {
+   "id": "EQ_detalle",
+   "solo": true,
+   "semilla": 3309,
+   "prompt": "Close-up photorealistic photograph of grout being applied to a light grey ceramic tile floor with a rubber grout float held diagonally, joints full and even, a damp sponge and a bucket of water next to it, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}
