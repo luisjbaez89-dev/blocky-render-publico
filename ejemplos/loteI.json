@@ -1,0 +1,41 @@
+{
+ "comun": "",
+ "imagenes": [
+  {
+   "id": "EN_despues",
+   "solo": true,
+   "semilla": 3701,
+   "prompt": "Photorealistic interior photograph of a small room in a Mexican social-housing house in Monterrey, Nuevo León, camera at standing height, plain light walls, soft daylight, sharp realistic materials. A freshly finished ceramic tile floor, perfectly level with straight even grout lines, clean baseboards, the room empty and tidy. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EN_antes",
+   "editar": "EN_despues",
+   "semilla": 3702,
+   "prompt": "make it an abandoned half-finished job: only part of the floor tiled with crooked uneven tiles, loose tiles, bags of cement and rubble left in a corner, dust everywhere."
+  },
+  {
+   "id": "EN_detalle",
+   "solo": true,
+   "semilla": 3703,
+   "prompt": "Close-up photorealistic photograph of a printed construction quote sheet lying on a wooden table next to a tape measure and a pencil, the sheet shows a neat table of items and blank signature lines, shallow depth of field so no text is readable, daylight. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EZ_despues",
+   "solo": true,
+   "semilla": 3704,
+   "prompt": "Photorealistic high-angle photograph looking down at the flat concrete rooftop of a small Mexican social-housing house in Monterrey, camera pointed downward, no sky in the frame, neighbouring house walls fill the background, daylight. The whole roof is covered with a thick, smooth, bright white elastomeric waterproofing coat with reinforcing mesh visible at the corners and edges, clean and uniform. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EZ_antes",
+   "editar": "EZ_despues",
+   "semilla": 3705,
+   "prompt": "make the waterproofing old and cheap: thin, cracked and peeling in patches, grey concrete showing through, a dark puddle stain in the middle."
+  },
+  {
+   "id": "EZ_detalle",
+   "solo": true,
+   "semilla": 3706,
+   "prompt": "Close-up photorealistic photograph of a roller applying a thick white elastomeric waterproofing coat over a polyester reinforcing mesh on a concrete roof, wet glossy texture, daylight, no sky. No people, no text, no letters, no logos, no watermark."
+  }
+ ]
+}
