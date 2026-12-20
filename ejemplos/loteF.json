@@ -54,6 +54,12 @@
    "solo": true,
    "semilla": 3409,
    "prompt": "Close-up photorealistic photograph of a small high ventilation opening with aluminum louvers installed near the ceiling of a plastered interior wall of a Mexican house, daylight coming through the louvers. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EE_detalle2",
+   "solo": true,
+   "semilla": 3416,
+   "prompt": "Close-up photorealistic photograph of a residential electrical load center (breaker panel) mounted on a light interior wall with its grey metal door open, showing one neat row of six black plug-in circuit breakers with small white handwritten labels on a strip next to each breaker, tidy wiring hidden behind the cover, daylight. No people, no logos, no watermark."
   }
  ]
 }
