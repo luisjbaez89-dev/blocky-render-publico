@@ -1,0 +1,1727 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep039c11",
+ "slug": "contratar-albanil-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Le pagaste todo al albañil y dejó de venir",
+ "tema": "¿Qué preguntar antes de contratar albañil? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡DEJÓ DE",
+   "VENIR!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "TODO POR ESCRITO",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EN_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "sacos",
+    "anticipo_mal",
+    "servilleta"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    523.3,
+    856.5,
+    2.3
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Buenas prácticas de contratación: referencias de obras terminadas, presupuesto desglosado por partidas (material, mano de obra, tiempos, qué incluye y qué no) firmado por ambas partes, y pagos ligados a avance verificable.",
+  "El anticipo de alrededor de 30 % es una referencia de práctica común, no una norma [VERIFICAR]. Para obras grandes conviene un contrato formal (PROFECO ofrece información para consumidores) [VERIFICAR].",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "albañil",
+  "presupuesto",
+  "anticipo",
+  "contrato",
+  "remodelación",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Le pagaste todo al albañil y dejó de venir",
+  "titulo_tt": "Antes de contratar albañil, pide esto",
+  "titulo_fb": "Con el albañil, todo por escrito",
+  "descripcion": "Ve una obra que ya terminó, pide presupuesto por partidas firmado por los dos, anticipo de no más del 30 % y el resto por avance con calendario.\n¿Te dio presupuesto por escrito?",
+  "comentario_fijado": "Antes de contratar: obra terminada que puedas ver, presupuesto por partidas (qué incluye y qué no) firmado, anticipo ≤ 30 % [VERIFICAR, es práctica común] y el resto contra avance terminado. 👇",
+  "hashtags": [
+   "#albañil",
+   "#presupuesto",
+   "#construccion",
+   "#casainfonavit",
+   "#remodelacion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Le pagaste todo al albañil, y a la semana dejó de venir.",
+   "props": {
+    "estado": [
+     "sacos"
+    ],
+    "anim": [
+     {
+      "que": "anticipo_mal",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "sacos",
+      "en": "palabra:semana",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [
+     {
+      "en": "palabra:semana",
+      "vista": [
+       540.0,
+       872.7,
+       2.464
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagaste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto en obra",
+    "evento": "aparece el pago completo y nadie vuelve",
+    "estado_despues": "obra abandonada",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "al_gancho",
+    "overlay": "¡DEJÓ DE VENIR!",
+    "sfx": "sting + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡DEJÓ DE",
+    "VENIR!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "La obra quedó a medias, con los sacos tirados en el cuarto.",
+   "props": {
+    "estado": [
+     "sacos",
+     "anticipo_mal"
+    ],
+    "anim": [
+     {
+      "que": "sacos",
+      "en": "palabra:medias",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:cuarto",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:obra",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto en obra",
+    "evento": "se ven los sacos abandonados",
+    "estado_despues": "obra a medias",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "al_medias",
+    "overlay": "A MEDIAS",
+    "sfx": "golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y lo único que tienes es una servilleta con un número.",
+   "props": {
+    "estado": [
+     "sacos",
+     "anticipo_mal"
+    ],
+    "anim": [
+     {
+      "que": "servilleta",
+      "en": "palabra:servilleta",
+      "como": "brota"
+     },
+     {
+      "que": "servilleta",
+      "en": "palabra:número",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     665.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:único",
+     "hacer": "sostener",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro vacío",
+    "evento": "aparece la servilleta",
+    "estado_despues": "trato de palabra",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_servilleta",
+    "overlay": "UNA SERVILLETA",
+    "sfx": "papel",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     831.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable no fue la obra: fue el trato sin papeles.",
+   "props": {
+    "estado": [
+     "sacos",
+     "anticipo_mal",
+     "servilleta"
+    ],
+    "anim": [
+     {
+      "que": "servilleta",
+      "en": "palabra:trato",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:papeles",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIN PAPELES",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:papeles",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "obra abandonada",
+    "evento": "se señala el trato sin papeles",
+    "estado_despues": "culpable a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "al_culpable",
+    "overlay": "SIN PAPELES",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Sin nada escrito, no hay qué reclamar ni cuánto falta por hacer.",
+   "props": {
+    "estado": [
+     "sacos",
+     "anticipo_mal",
+     "servilleta"
+    ],
+    "anim": [
+     {
+      "que": "anticipo_mal",
+      "en": "palabra:escrito",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:falta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:escrito",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pago completo",
+    "evento": "no hay forma de reclamar",
+    "estado_despues": "sin respaldo",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_reclamo",
+    "overlay": "¿QUÉ RECLAMAS?",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: antes de contratar, todo por escrito.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "presupuesto",
+      "en": "palabra:regla",
+      "como": "brota"
+     },
+     {
+      "que": "firma",
+      "en": "palabra:escrito",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     715.0,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:escrito",
+      "vista": [
+       715.0,
+       913.0,
+       2.811
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "POR ESCRITO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:escrito",
+      "color": "#22c55e",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro limpio",
+    "evento": "aparece el presupuesto firmado",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "al_regla",
+    "overlay": "TODO POR ESCRITO",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     859.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Primero pides ver una obra que ya haya terminado.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "foto_obra",
+      "en": "palabra:obra",
+      "como": "brota"
+     },
+     {
+      "que": "foto_obra",
+      "en": "palabra:terminado",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro vacío",
+    "evento": "aparece la foto de una obra anterior",
+    "estado_despues": "obra anterior",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "al_obra",
+    "overlay": "OBRA ANTERIOR",
+    "sfx": "click",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y si puedes, le preguntas al dueño cómo le fue con él.",
+   "props": {
+    "estado": [
+     "foto_obra"
+    ],
+    "anim": [
+     {
+      "que": "foto_obra",
+      "en": "palabra:dueño",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:fue",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:dueño",
+      "vista": [
+       273.3,
+       913.0,
+       3.229
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:preguntas",
+     "hacer": "sostener",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "foto de obra",
+    "evento": "se confirma con el dueño",
+    "estado_despues": "referencia verificada",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_dueno",
+    "overlay": "PREGUNTA AL DUEÑO",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Luego pides presupuesto por partidas: material, mano de obra y tiempos.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "presupuesto",
+      "en": "palabra:presupuesto",
+      "como": "brota"
+     },
+     {
+      "que": "chk_p",
+      "en": "palabra:material",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     615.0,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:presupuesto",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro vacío",
+    "evento": "aparece el presupuesto desglosado",
+    "estado_despues": "presupuesto por partidas",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "al_partidas",
+    "overlay": "POR PARTIDAS",
+    "sfx": "papel + tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     772.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Que diga qué incluye y qué no, y lo firman los dos.",
+   "props": {
+    "estado": [
+     "presupuesto",
+     "chk_p"
+    ],
+    "anim": [
+     {
+      "que": "chk_p",
+      "en": "palabra:incluye",
+      "como": "sacude"
+     },
+     {
+      "que": "firma",
+      "en": "palabra:firman",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     665.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:firman",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "presupuesto sin firma",
+    "evento": "se firma el presupuesto",
+    "estado_despues": "trato firmado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "al_firma",
+    "overlay": "LO FIRMAN LOS DOS",
+    "sfx": "pluma + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     793.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: de anticipo, no más del treinta por ciento.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "calendario"
+    ],
+    "anim": [
+     {
+      "que": "anticipo",
+      "en": "palabra:anticipo",
+      "como": "brota"
+     },
+     {
+      "que": "anticipo",
+      "en": "palabra:treinta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     356.7,
+     817.4,
+     2.3
+    ],
+    "camara": [
+     {
+      "en": "palabra:treinta",
+      "vista": [
+       356.7,
+       817.4,
+       2.53
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "30 %",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:treinta",
+      "color": "#facc15",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro sin pagos",
+    "evento": "aparece la barra de pagos",
+    "estado_despues": "30 % a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "al_numero",
+    "overlay": "30 % DE ANTICIPO",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     90.0,
+     591.7,
+     606.7,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     540.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El resto se paga por avance, contra trabajo ya terminado.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "anticipo"
+    ],
+    "anim": [
+     {
+      "que": "anticipo",
+      "en": "palabra:avance",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:terminado",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     406.7,
+     856.3,
+     2.645
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:resto",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "barra de pagos",
+    "evento": "se marca el pago por avance",
+    "estado_despues": "pagos por avance",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_avance",
+    "overlay": "PAGO POR AVANCE",
+    "sfx": "tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     90.0,
+     591.7,
+     606.7,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     566.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y pones fechas: un calendario de qué se hace cada semana.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "anticipo"
+    ],
+    "anim": [
+     {
+      "que": "calendario",
+      "en": "palabra:calendario",
+      "como": "brota"
+     },
+     {
+      "que": "calendario",
+      "en": "palabra:semana",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:fechas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro sin fechas",
+    "evento": "aparece el calendario",
+    "estado_despues": "obra con fechas",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "al_calendario",
+    "overlay": "CON FECHAS",
+    "sfx": "click",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Así, cada pago tiene algo que puedes ver y medir.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "presupuesto",
+     "chk_p",
+     "firma",
+     "anticipo",
+     "calendario"
+    ],
+    "anim": [
+     {
+      "que": "sacos",
+      "en": "palabra:pago",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:medir",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pago",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "trato completo",
+    "evento": "la obra arranca con todo por escrito",
+    "estado_despues": "obra con respaldo",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_ok",
+    "overlay": "VER Y MEDIR",
+    "sfx": "ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan semanas, y la obra avanza al ritmo de los pagos.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "presupuesto",
+     "chk_p",
+     "firma",
+     "anticipo",
+     "calendario",
+     "sacos"
+    ],
+    "anim": [
+     {
+      "que": "anticipo",
+      "en": "palabra:semanas",
+      "como": "sacude"
+     },
+     {
+      "que": "sacos",
+      "en": "palabra:avanza",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     540.0,
+     923.1,
+     2.86
+    ],
+    "camara": [
+     {
+      "en": "palabra:ritmo",
+      "vista": [
+       540.0,
+       923.1,
+       3.089
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "SEMANA 1",
+      "SEMANA 4"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "obra en curso",
+    "evento": "pasan semanas de avance",
+    "estado_despues": "obra avanzando",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "al_lapso",
+    "overlay": "AVANZA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     629.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un presupuesto por partidas, con lugar para firmar.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EN_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:partidas",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:firmar",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EN_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si contratas al más barato, de palabra y sin preguntar...",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "servilleta",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "servilleta",
+      "en": "palabra:palabra",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     740.0,
+     884.6,
+     2.86
+    ],
+    "camara": [
+     {
+      "en": "palabra:preguntar",
+      "vista": [
+       740.0,
+       884.6,
+       3.146
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:contratas",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro limpio",
+    "evento": "Blocky acepta un trato de palabra",
+    "estado_despues": "trato sin papeles",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "al_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     891.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: pagas por adelantado una obra que nadie termina.",
+   "props": {
+    "estado": [
+     "sacos"
+    ],
+    "anim": [
+     {
+      "que": "anticipo_mal",
+      "en": "palabra:adelantado",
+      "como": "brota"
+     },
+     {
+      "que": "sacos",
+      "en": "palabra:termina",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     615.0,
+     871.9,
+     2.42
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "obra",
+    "evento": "se paga todo y nadie vuelve",
+    "estado_despues": "obra sin terminar",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "al_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     721.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y luego pagas otra vez a otro albañil para rehacerla.",
+   "props": {
+    "estado": [
+     "sacos",
+     "anticipo_mal"
+    ],
+    "anim": [
+     {
+      "que": "anticipo_mal",
+      "en": "palabra:otra",
+      "como": "sacude"
+     },
+     {
+      "que": "sacos",
+      "en": "palabra:rehacerla",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "obra abandonada",
+    "evento": "se paga otra vez",
+    "estado_despues": "obra pagada dos veces",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "al_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:albañil",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la obra terminada, y cada pago con su avance.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EN_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EN_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:obra",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "obra terminada",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EN_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de contratar y mándaselo a quien va a construir.",
+   "props": {
+    "estado": [
+     "foto_obra",
+     "presupuesto",
+     "chk_p",
+     "firma",
+     "anticipo",
+     "calendario"
+    ],
+    "anim": [
+     {
+      "que": "firma",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:construir",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "trato firmado",
+    "evento": "aparece el CTA",
+    "estado_despues": "trato listo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "al_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     590.0,
+     633.3,
+     773.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     726.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿le pediste presupuesto por escrito a tu albañil?",
+   "props": {
+    "estado": [
+     "anticipo"
+    ],
+    "anim": [
+     {
+      "que": "anticipo",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:albañil",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:presupuesto",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TE LO DIO POR ESCRITO?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el cuarto con pagos en orden",
+    "estado_despues": "trato sano (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "al_bucle",
+    "overlay": "¿POR ESCRITO?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "qué preguntar antes de contratar albañil",
+  "problema": "le pagaste todo y a la semana dejó de venir",
+  "culpable": "un trato de palabra, sin presupuesto ni pagos por avance",
+  "regla": "antes de contratar, todo por escrito",
+  "numero": "anticipo de no más del 30 % [VERIFICAR: práctica común, no norma]",
+  "error": "pagar por adelantado al más barato sin preguntar: la obra se queda y hay que pagar a otro para rehacerla",
+  "identidad": "quien va a contratar a alguien para construir o remodelar",
+  "cta": "guárdalo antes de contratar · mándaselo a quien va a construir · ¿te lo dio por escrito?",
+  "primer_frame": "cuarto en obra abandonado y la barra de pago 100 % por adelantado"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "antes de contratar, todo por escrito",
+  "numero": "anticipo de no más del 30 % [VERIFICAR: práctica común, no norma]",
+  "numero_secundario": "el resto por avance terminado, con calendario",
+  "pasos": [
+   "ver una obra terminada y preguntar al dueño",
+   "presupuesto por partidas firmado por los dos",
+   "anticipo ≤ 30 %, pagos por avance y calendario"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

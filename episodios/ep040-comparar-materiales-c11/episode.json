@@ -1,0 +1,1849 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep040c11",
+ "slug": "comparar-materiales-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Impermeabilizaste hace 2 años y ya gotea",
+ "tema": "¿Cómo comparar materiales sin elegir solo por precio? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡GOTEA",
+   "OTRA VEZ!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "PRECIO ÷ AÑOS",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EZ_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "mancha_techo",
+    "gotera_i"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    256.7,
+    875.0,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Los impermeabilizantes acrílicos/elastoméricos se venden por años de duración declarados por el fabricante (p. ej. 3, 5, 10 años) [VERIFICAR ficha técnica de cada producto].",
+  "Ejemplo numérico conceptual: si el de 10 años cuesta el doble que el de 3, por año cuesta 2/10 = 0.20 contra 1/3 ≈ 0.33 del precio base.",
+  "La duración depende de la preparación (limpieza, sellado de grietas, malla de refuerzo) y del número de manos indicado por el fabricante.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "materiales",
+  "impermeabilizante",
+  "precio",
+  "durabilidad",
+  "goteras",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Impermeabilizaste hace 2 años y ya gotea",
+  "titulo_tt": "No compares solo el precio",
+  "titulo_fb": "Divide el precio entre los años que dura",
+  "descripcion": "Lee la ficha técnica, divide el precio entre los años que dura y revisa qué preparación pide. Ejemplo: uno de 3 años contra uno de 10.\n¿Cuánto te duró tu último impermeabilizante?",
+  "comentario_fijado": "Para comparar materiales: precio ÷ años que dura. Si el de 10 años cuesta el doble que el de 3, por año sale más barato. Los años salen de la ficha técnica de cada fabricante [VERIFICAR]. 👇",
+  "hashtags": [
+   "#impermeabilizante",
+   "#goteras",
+   "#azotea",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Impermeabilizaste hace dos años, y ya gotea otra vez en tu cuarto.",
+   "props": {
+    "estado": [
+     "mancha_techo"
+    ],
+    "anim": [
+     {
+      "que": "gotera_i",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:gotea",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:gotea",
+      "vista": [
+       223.3,
+       884.6,
+       2.912
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Impermeabilizaste",
+     "hacer": "mojarse",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto seco",
+    "evento": "empieza a gotear del techo",
+    "estado_despues": "gotera adentro",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "zoom_in",
+    "asset_id": "im_gancho",
+    "overlay": "¡GOTEA OTRA VEZ!",
+    "sfx": "gota + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡GOTEA",
+    "OTRA VEZ!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Escogiste el más barato de la tienda, y salió caro.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_b",
+      "en": "palabra:barato",
+      "como": "brota"
+     },
+     {
+      "que": "etq_b",
+      "en": "palabra:caro",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     348.3,
+     407.1,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Escogiste",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea",
+    "evento": "aparece la etiqueta del barato",
+    "estado_despues": "compra por precio",
+    "presion": "lluvia",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "im_barato",
+    "overlay": "EL MÁS BARATO",
+    "sfx": "kaching",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     573.3,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Arriba, la capa delgada ya se cuarteó con el sol.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "imp_grietas",
+      "en": "palabra:capa",
+      "como": "brota"
+     },
+     {
+      "que": "imp_grietas",
+      "en": "palabra:sol",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     198.3,
+     453.7,
+     2.7
+    ],
+    "camara": [
+     {
+      "en": "palabra:sol",
+      "vista": [
+       198.3,
+       453.7,
+       2.916
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Arriba",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "capa delgada",
+    "evento": "se cuartea la capa",
+    "estado_despues": "capa agrietada",
+    "presion": "lluvia",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "im_grietas",
+    "overlay": "SE CUARTEÓ",
+    "sfx": "crack",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     340.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El culpable: comparaste el precio, no los años que dura.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b",
+     "imp_grietas",
+     "etq_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_c",
+      "en": "palabra:precio",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:dura",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     398.3,
+     445.6,
+     2.012
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SOLO EL PRECIO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:precio",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:culpable",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "azotea agrietada",
+    "evento": "aparecen las dos etiquetas",
+    "estado_despues": "culpable a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "im_culpable",
+    "overlay": "SOLO EL PRECIO",
+    "sfx": "whoosh + error",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     594.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Con las lluvias, el agua entra por cada una de las grietas.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b",
+     "imp_grietas"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_i",
+      "en": "palabra:lluvias",
+      "como": "brota"
+     },
+     {
+      "que": "imp_grietas",
+      "en": "palabra:grietas",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     248.3,
+     479.1,
+     3.105
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:lluvias",
+     "hacer": "mojarse",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea agrietada",
+    "evento": "llueve y el agua entra",
+    "estado_despues": "agua entrando",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "im_lluvia",
+    "overlay": "ENTRA POR LAS GRIETAS",
+    "sfx": "lluvia",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     371.5,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y baja por la losa hasta tu techo, gota a gota.",
+   "props": {
+    "estado": [
+     "mancha_techo"
+    ],
+    "anim": [
+     {
+      "que": "gotera_i",
+      "en": "palabra:baja",
+      "como": "brota"
+     },
+     {
+      "que": "mancha_techo",
+      "en": "palabra:gota",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:baja",
+     "hacer": "mojarse",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "techo del cuarto",
+    "evento": "el agua gotea adentro",
+    "estado_despues": "gotera",
+    "presion": "lluvia",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "im_gota",
+    "overlay": "GOTA A GOTA",
+    "sfx": "gota x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: divide el precio entre los años que dura.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_b",
+      "en": "palabra:precio",
+      "como": "brota"
+     },
+     {
+      "que": "etq_c",
+      "en": "palabra:años",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     298.3,
+     401.7,
+     1.855
+    ],
+    "camara": [
+     {
+      "en": "palabra:dura",
+      "vista": [
+       298.3,
+       401.7,
+       1.744
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "PRECIO ÷ AÑOS",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:divide",
+      "color": "#22c55e",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea",
+    "evento": "se comparan las dos etiquetas",
+    "estado_despues": "regla a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "zoom_out",
+    "asset_id": "im_regla",
+    "overlay": "PRECIO ÷ AÑOS",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     510.6,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Primero lees la ficha técnica: cuántos años promete cada uno.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b",
+     "etq_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_c",
+      "en": "palabra:ficha",
+      "como": "brota"
+     },
+     {
+      "que": "etq_c",
+      "en": "palabra:promete",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     453.7,
+     2.7
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Primero",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.5,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea",
+    "evento": "se lee la ficha técnica",
+    "estado_despues": "años prometidos",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "im_ficha",
+    "overlay": "LEE LA FICHA",
+    "sfx": "papel",
+    "payoff_parcial": false,
+    "sujeto": [
+     423.3,
+     291.7,
+     656.7,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     681.7,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "El número: uno de tres años contra uno de diez.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_b",
+      "en": "palabra:tres",
+      "como": "brota"
+     },
+     {
+      "que": "etq_c",
+      "en": "palabra:diez",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     348.3,
+     466.5,
+     2.275
+    ],
+    "camara": [
+     {
+      "en": "palabra:diez",
+      "vista": [
+       348.3,
+       466.5,
+       2.502
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "3 vs 10",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:tres",
+      "color": "#facc15",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "dos etiquetas",
+    "evento": "se marcan 3 y 10 años",
+    "estado_despues": "3 vs 10 a la vista",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "im_numero",
+    "overlay": "3 CONTRA 10 AÑOS",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     521.4,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "El de diez cuesta el doble, y aun así por año sale más barato.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b",
+     "etq_b",
+     "etq_c"
+    ],
+    "anim": [
+     {
+      "que": "etq_c",
+      "en": "palabra:doble",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:barato",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     423.3,
+     404.5,
+     1.925
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:doble",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "dos etiquetas",
+    "evento": "se ve que por año el bueno sale menos",
+    "estado_despues": "comparación por año",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_anual",
+    "overlay": "POR AÑO SALE MENOS",
+    "sfx": "kaching + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     627.9,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Luego revisas qué pide: limpiar, sellar grietas y poner malla.",
+   "props": {
+    "estado": [
+     "vecino_alto"
+    ],
+    "anim": [
+     {
+      "que": "malla_c",
+      "en": "palabra:malla",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:limpiar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     479.1,
+     3.105
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:revisas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa limpia",
+    "evento": "se pone la malla",
+    "estado_despues": "superficie preparada",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_malla",
+    "overlay": "MALLA",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     423.3,
+     291.7,
+     656.7,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     713.2,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "La malla va en grietas y esquinas, y encima van dos manos gruesas.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "malla_c"
+    ],
+    "anim": [
+     {
+      "que": "imp_c",
+      "en": "palabra:manos",
+      "como": "brota"
+     },
+     {
+      "que": "malla_c",
+      "en": "palabra:esquinas",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     450.4,
+     2.862
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:malla",
+     "hacer": "pintar",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "malla puesta",
+    "evento": "se aplica la capa gruesa",
+    "estado_despues": "capa gruesa",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "im_capa",
+    "overlay": "DOS MANOS",
+    "sfx": "rodillo",
+    "payoff_parcial": false,
+    "sujeto": [
+     423.3,
+     291.7,
+     656.7,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     623.6,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Llueve fuerte, y el agua escurre por encima sin entrar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_c",
+     "malla_c"
+    ],
+    "anim": [
+     {
+      "que": "lluvia_i",
+      "en": "palabra:Llueve",
+      "como": "brota"
+     },
+     {
+      "que": "imp_c",
+      "en": "palabra:escurre",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     273.3,
+     444.6,
+     2.135
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Llueve",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea nueva",
+    "evento": "llueve sobre la capa gruesa",
+    "estado_despues": "agua escurriendo",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_ok",
+    "overlay": "NO ENTRA",
+    "sfx": "lluvia + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     457.8,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Y adentro, el techo de tu cuarto sigue seco y sin manchas.",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "palabra:seco",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:manchas",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:seco",
+      "vista": [
+       173.3,
+       882.1,
+       2.976
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:adentro",
+     "hacer": "sostener",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "techo del cuarto",
+    "evento": "el techo sigue seco",
+    "estado_despues": "cuarto seco",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_seco",
+    "overlay": "SIGUE SECO",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan años, y no has vuelto a subir a parchar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_c",
+     "malla_c"
+    ],
+    "anim": [
+     {
+      "que": "imp_c",
+      "en": "palabra:años",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:parchar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     348.3,
+     407.1,
+     1.75
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 AÑO",
+      "5 AÑOS"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea terminada",
+    "evento": "pasan años",
+    "estado_despues": "azotea sana",
+    "presion": "lluvia",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_lapso",
+    "overlay": "NI UN PARCHE",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     573.3,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve la malla con la capa gruesa encima.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EZ_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:malla",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:gruesa",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "lluvia",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EZ_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si eliges solo por el precio de la etiqueta...",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "etq_b",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "etq_b",
+      "en": "palabra:etiqueta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     398.3,
+     445.6,
+     2.012
+    ],
+    "camara": [
+     {
+      "en": "palabra:etiqueta",
+      "vista": [
+       398.3,
+       445.6,
+       2.213
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:eliges",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea",
+    "evento": "Blocky toma el barato",
+    "estado_despues": "compra por precio",
+    "presion": "lluvia",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "im_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     594.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: compras el barato tres veces en diez años.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_b"
+    ],
+    "anim": [
+     {
+      "que": "imp_grietas",
+      "en": "palabra:barato",
+      "como": "brota"
+     },
+     {
+      "que": "lluvia_i",
+      "en": "palabra:años",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     148.3,
+     450.4,
+     2.862
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:compras",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "capa delgada",
+    "evento": "se vuelve a cuartear",
+    "estado_despues": "capa rota otra vez",
+    "presion": "lluvia",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "im_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + crack",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     265.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     282.0,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y además, cada temporada pagas la pintura del techo manchado.",
+   "props": {
+    "estado": [
+     "mancha_techo",
+     "gotera_i"
+    ],
+    "anim": [
+     {
+      "que": "mancha_techo",
+      "en": "palabra:temporada",
+      "como": "sacude"
+     },
+     {
+      "que": "gotera_i",
+      "en": "palabra:manchado",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagas",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagas",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "techo manchado",
+    "evento": "se paga pintura otra vez",
+    "estado_despues": "gasto repetido",
+    "presion": "lluvia",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "im_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     306.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagas",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:techo",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la azotea con capa gruesa, y el cuarto sin goteras.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EZ_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EZ_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:azotea",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "azotea impermeable",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EZ_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de comprar y mándaselo a quien va a impermeabilizar.",
+   "props": {
+    "estado": [
+     "vecino_alto",
+     "imp_c",
+     "malla_c"
+    ],
+    "anim": [
+     {
+      "que": "imp_c",
+      "en": "t:0.1",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:impermeabilizar",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     298.3,
+     401.7,
+     1.855
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea terminada",
+    "evento": "aparece el CTA",
+    "estado_despues": "azotea lista",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     31.7,
+     291.7,
+     640.0,
+     550.0
+    ],
+    "masas": [
+     [
+      -700.0,
+      -83.3,
+      1800.0,
+      500.0
+     ]
+    ]
+   },
+   "block": {
+    "ancla": [
+     510.6,
+     550.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿cuántos años te duró tu último impermeabilizante?",
+   "props": {
+    "estado": [],
+    "anim": [
+     {
+      "que": "palomita",
+      "en": "t:0.0",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:duró",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:años",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTO TE DURÓ?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el techo seco",
+    "estado_despues": "cuarto seco (bucle)",
+    "presion": "lluvia",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_bucle",
+    "overlay": "¿CUÁNTOS AÑOS?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "comparar materiales sin elegir solo por precio (ejemplo: impermeabilizante)",
+  "problema": "impermeabilizaste hace dos años y ya gotea otra vez",
+  "culpable": "se comparó el precio de la etiqueta, no los años que dura",
+  "regla": "compara el precio entre los años que dura, no solo el precio",
+  "numero": "uno de 3 años contra uno de 10 años [VERIFICAR ficha técnica del fabricante]",
+  "error": "comprar el barato tres veces en diez años y pintar el techo manchado cada temporada",
+  "identidad": "quien va a comprar material para su casa",
+  "cta": "guárdalo antes de comprar · mándaselo a quien va a impermeabilizar · ¿cuánto te duró?",
+  "primer_frame": "gotera cayendo del techo del cuarto"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "lluvia",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "compara el precio entre los años que dura, no solo el precio",
+  "numero": "uno de 3 años contra uno de 10 años [VERIFICAR ficha técnica del fabricante]",
+  "numero_secundario": "el de 10 cuesta el doble y por año sale más barato (ejemplo)",
+  "pasos": [
+   "leer la ficha técnica: años de garantía",
+   "dividir precio entre años",
+   "revisar qué preparación pide (limpiar, sellar, malla, dos manos)"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
