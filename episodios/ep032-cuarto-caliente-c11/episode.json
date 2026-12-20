@@ -1683,17 +1683,14 @@
    "texto": "Y tú, ¿a cuántos grados está tu cuarto a medianoche?",
    "props": {
     "estado": [
-     "ventila_a",
      "techo_blanco",
-     "toldo",
-     "ventana_ab",
      "termo_bajo"
     ],
     "anim": [
      {
-      "que": "flujo_a",
+      "que": "termo_bajo",
       "en": "t:0.0",
-      "como": "brota"
+      "como": "sacude"
      },
      {
       "que": "termo_bajo",

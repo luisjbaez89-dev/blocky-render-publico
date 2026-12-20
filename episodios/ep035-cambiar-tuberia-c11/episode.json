@@ -481,7 +481,7 @@
   {
    "beat": "causa",
    "mundo": "interior2d",
-   "texto": "Cambiaste lo de afuera, no la causa.",
+   "texto": "Cambiaste lo de afuera, pero no la causa.",
    "props": {
     "estado": [
      "lavabo",
