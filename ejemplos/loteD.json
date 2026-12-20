@@ -52,6 +52,24 @@
    "solo": true,
    "semilla": 3209,
    "prompt": "Close-up photorealistic photograph of a repaired concrete walkway slab inside a house patio: a new rectangular section of fresh light grey concrete between two straight saw-cut joints filled with dark flexible sealant, edges clean and level with the old concrete, no sky visible. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "EA_antes2",
+   "editar": "EA_despues",
+   "semilla": 3212,
+   "prompt": "make the wall plaster failing: several large pieces of plaster fallen off the wall showing grey concrete blocks underneath, a long crack along the joint between the block wall and a concrete column, dirty dusty patches on the wall. The sidewalk stays perfectly clean and empty: no debris, no rubble, nothing on the ground."
+  },
+  {
+   "id": "EO_antes2",
+   "editar": "EO_despues",
+   "semilla": 3215,
+   "prompt": "make the facade cluttered and disordered: random patches of stone cladding, red brick tiles and a wooden panel mixed together on the wall, part of the parapet painted purple, loose electrical cables hanging across the wall, crooked hand-painted signs, mismatched lamps at different heights, dark water streaks on the wall below the parapet. The sidewalk stays clean, dry and untouched: no water, no puddles."
+  },
+  {
+   "id": "EB_detalle2",
+   "solo": true,
+   "semilla": 3219,
+   "prompt": "Close-up photorealistic photograph looking down at a concrete walkway inside a house patio where one full-width section of the slab was replaced: the new section is fresh, slightly lighter grey broom-finished concrete, bordered on both sides by straight saw-cut control joints filled with dark grey flexible sealant, the older weathered concrete continues beyond each joint, all perfectly level, no sky visible. No people, no text, no letters, no logos, no watermark."
   }
  ]
 }
