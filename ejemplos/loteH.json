@@ -54,6 +54,12 @@
    "solo": true,
    "semilla": 3609,
    "prompt": "Close-up photorealistic photograph of a concrete staircase under construction: plywood formwork for even steps, a measuring tape held vertically on one step showing the step height, chalk marks on the wall for each step, daylight. No people, no text, no letters, no logos, no watermark."
+  },
+  {
+   "id": "ES_antes2",
+   "solo": true,
+   "semilla": 3611,
+   "prompt": "Photorealistic interior photograph of a small Mexican social-housing house in Monterrey, camera at standing height, plain white walls, terracotta tiled floor, soft daylight. A badly built straight concrete staircase along a white wall: very steep, with very tall and short uneven steps, no handrail, and the edge of the concrete ceiling slab hanging very low right over the middle of the stairs so a person climbing would hit their head. No people, no text, no letters, no logos, no watermark."
   }
  ]
 }
