@@ -938,7 +938,16 @@
      884.6,
      2.6
     ],
-    "camara": [],
+    "camara": [
+     {
+      "en": "palabra:nada",
+      "vista": [
+       223.3,
+       884.6,
+       2.86
+      ]
+     }
+    ],
     "etiquetas": [],
     "centro_y": 1000
    },
@@ -1167,6 +1176,11 @@
       "en": "palabra:Adhesivo",
       "como": "barrido",
       "dur": 1.0
+     },
+     {
+      "que": "relleno_v",
+      "en": "palabra:pieza",
+      "como": "sacude"
      },
      {
       "que": "loseta_s",

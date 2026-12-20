@@ -1,0 +1,1796 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "-3%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep032c11",
+ "slug": "cuarto-caliente-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "A medianoche tu cuarto sigue a 38 grados",
+ "tema": "¿Cómo mejorar la ventilación de un cuarto que se calienta mucho? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡38° A",
+   "MEDIANOCHE!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "CUARTO QUE RESPIRA",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EF_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "aire_cal",
+    "termo_alto",
+    "atrapado",
+    "sol_techo"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    406.7,
+    818.2,
+    2.2
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "Ventilación cruzada y efecto chimenea: el aire caliente sube; una salida alta opuesta a la entrada permite que escape (principio de diseño bioclimático).",
+  "Recubrimientos reflejantes (impermeabilizante blanco/elastomérico) reducen la temperatura de la losa; la reducción interior depende del clima y la casa [VERIFICAR cifra].",
+  "Sombra en ventanas (toldo, volado, malla) reduce la ganancia solar.",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "ventilación",
+  "calor",
+  "techo",
+  "impermeable",
+  "salida alta",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "A medianoche tu cuarto sigue a 38 grados",
+  "titulo_tt": "El cuarto que no se enfría: es el techo",
+  "titulo_fb": "El aire caliente sube: dale salida arriba",
+  "descripcion": "Salida alta del lado contrario a la ventana, impermeable blanco en la azotea y sombra en la ventana.\n¿A cuántos grados está tu cuarto a medianoche?",
+  "comentario_fijado": "Si tu cuarto no se enfría de noche, el calor baja de la losa: abre una salida alta del lado contrario a la ventana para que cruce el aire, pinta la azotea con impermeable blanco y ponle sombra a la ventana. La baja de temperatura depende de cada casa [VERIFICAR]. 👇",
+  "hashtags": [
+   "#calor",
+   "#ventilacion",
+   "#monterrey",
+   "#casainfonavit",
+   "#construccion",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "A medianoche tu cuarto sigue a treinta y ocho grados.",
+   "props": {
+    "estado": [
+     "aire_cal"
+    ],
+    "anim": [
+     {
+      "que": "termo_alto",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "atrapado",
+      "en": "palabra:sigue",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:grados",
+      "vista": [
+       490.0,
+       884.6,
+       2.99
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "38°",
+      "x": 540,
+      "y": 560,
+      "en": "palabra:treinta",
+      "color": "#ef4444",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:medianoche",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto de noche",
+    "evento": "el termómetro marca 38°",
+    "estado_despues": "cuarto caliente",
+    "presion": "meses",
+    "blocky_accion": "mojarse",
+    "camara": "zoom_in",
+    "asset_id": "vt_38",
+    "overlay": "¡38° A MEDIANOCHE!",
+    "sfx": "tick + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡38° A",
+    "MEDIANOCHE!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Abres la ventana, y el calor no se va.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "termo_alto",
+     "atrapado"
+    ],
+    "anim": [
+     {
+      "que": "ventana_ab",
+      "en": "palabra:Abres",
+      "como": "aparece"
+     },
+     {
+      "que": "atrapado",
+      "en": "palabra:va",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Abres",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ventana cerrada",
+    "evento": "se abre la ventana y el calor sigue",
+    "estado_despues": "calor atrapado",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "vt_ventana",
+    "overlay": "NO SE VA",
+    "sfx": "ventana + error",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El calor no entra por la ventana: baja del techo.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab"
+    ],
+    "anim": [
+     {
+      "que": "sol_techo",
+      "en": "palabra:techo",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:ventana",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "BAJA DEL TECHO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:techo",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:techo",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con ventana abierta",
+    "evento": "rayos X: el calor baja por la losa",
+    "estado_despues": "el techo es el culpable",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "vt_culpable",
+    "overlay": "BAJA DEL TECHO",
+    "sfx": "whoosh + swell",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "El sol calienta la losa todo el día, y de noche la suelta.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab",
+     "sol_techo"
+    ],
+    "anim": [
+     {
+      "que": "sol_techo",
+      "en": "palabra:calienta",
+      "como": "sacude"
+     },
+     {
+      "que": "aire_cal",
+      "en": "palabra:suelta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:noche",
+      "vista": [
+       440.0,
+       882.1,
+       3.032
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:día",
+     "pasos": [
+      "MEDIODÍA",
+      "NOCHE"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:sol",
+     "hacer": "sostener",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "losa al sol",
+    "evento": "la losa guarda calor y lo suelta de noche",
+    "estado_despues": "aire caliente abajo",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "vt_losa",
+    "overlay": "DE NOCHE LA SUELTA",
+    "sfx": "tick + swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y el aire caliente sube, y se queda atrapado arriba.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab"
+    ],
+    "anim": [
+     {
+      "que": "aire_cal",
+      "en": "palabra:sube",
+      "como": "sacude"
+     },
+     {
+      "que": "atrapado",
+      "en": "palabra:atrapado",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sube",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto",
+    "evento": "el aire caliente sube y gira arriba",
+    "estado_despues": "aire atrapado",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "vt_atrapado",
+    "overlay": "ATRAPADO ARRIBA",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Con una sola ventana, no tiene por dónde salir.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab",
+     "atrapado"
+    ],
+    "anim": [
+     {
+      "que": "atrapado",
+      "en": "palabra:ventana",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:salir",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:salir",
+     "hacer": "empujar",
+     "dir": "izquierda",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro sin salida",
+    "evento": "el aire choca con el muro",
+    "estado_despues": "sin salida",
+    "presion": "meses",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "vt_sin_salida",
+    "overlay": "SIN SALIDA",
+    "sfx": "golpe",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el aire caliente sube, así que necesita salir por arriba.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab"
+    ],
+    "anim": [
+     {
+      "que": "ventila_a",
+      "en": "palabra:arriba",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:arriba",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:arriba",
+      "vista": [
+       273.3,
+       913.0,
+       2.811
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "SALE POR ARRIBA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:sube",
+      "color": "#22c55e",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro sin salida",
+    "evento": "aparece la salida alta",
+    "estado_despues": "regla a la vista",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "vt_regla",
+    "overlay": "SALE POR ARRIBA",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Abres una salida alta, del lado contrario a la ventana.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab"
+    ],
+    "anim": [
+     {
+      "que": "ventila_a",
+      "en": "palabra:salida",
+      "como": "aparece"
+     },
+     {
+      "que": "ventila_a",
+      "en": "palabra:contrario",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:salida",
+     "hacer": "martillar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro",
+    "evento": "se abre la ventila alta",
+    "estado_despues": "salida alta",
+    "presion": "meses",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "vt_ventila",
+    "overlay": "SALIDA ALTA",
+    "sfx": "golpes",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Entra fresco por la ventana, cruza el cuarto y sale caliente por arriba.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "ventana_ab",
+     "ventila_a"
+    ],
+    "anim": [
+     {
+      "que": "flujo_a",
+      "en": "palabra:cruza",
+      "como": "brota"
+     },
+     {
+      "que": "aire_cal",
+      "en": "palabra:sale",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Entra",
+     "hacer": "mojarse",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto con salida alta",
+    "evento": "el aire cruza y sale por arriba",
+    "estado_despues": "aire en movimiento",
+    "presion": "meses",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "vt_cruza",
+    "overlay": "EL AIRE CRUZA",
+    "sfx": "viento",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "viento_y_balanceo"
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "swell-short",
+     "en": "palabra:cruza",
+     "vol": 0.25
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Pintas la azotea con impermeable blanco, que rebota el sol.",
+   "props": {
+    "estado": [
+     "ventana_ab",
+     "ventila_a",
+     "sol_techo"
+    ],
+    "anim": [
+     {
+      "que": "techo_blanco",
+      "en": "palabra:blanco",
+      "como": "aparece"
+     },
+     {
+      "que": "sol_techo",
+      "en": "palabra:rebota",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     540.0,
+     923.1,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pintas",
+     "hacer": "pintar",
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "azotea gris al sol",
+    "evento": "se pinta de blanco y el sol rebota",
+    "estado_despues": "techo reflejante",
+    "presion": "meses",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "vt_blanco",
+    "overlay": "TECHO BLANCO",
+    "sfx": "brocha + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     629.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Le pones sombra a la ventana: el sol ya no entra directo.",
+   "props": {
+    "estado": [
+     "ventana_ab",
+     "ventila_a",
+     "techo_blanco"
+    ],
+    "anim": [
+     {
+      "que": "toldo",
+      "en": "palabra:sombra",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:directo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:sombra",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ventana al sol",
+    "evento": "se coloca un toldo",
+    "estado_despues": "ventana a la sombra",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "vt_toldo",
+    "overlay": "CON SOMBRA",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Y el número: con techo blanco y salida alta, baja unos siete grados.",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "termo_alto"
+    ],
+    "anim": [
+     {
+      "que": "termo_alto",
+      "en": "palabra:techo",
+      "como": "oculta"
+     },
+     {
+      "que": "termo_bajo",
+      "en": "palabra:techo",
+      "como": "brota"
+     },
+     {
+      "que": "termo_bajo",
+      "en": "palabra:siete",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     223.3,
+     929.0,
+     3.38
+    ],
+    "camara": [
+     {
+      "en": "palabra:siete",
+      "vista": [
+       223.3,
+       929.0,
+       3.786
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "≈ 7° MENOS",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:siete",
+      "color": "#facc15",
+      "tam": 96
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:número",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "termómetro en 38°",
+    "evento": "baja el termómetro",
+    "estado_despues": "≈ 7 grados menos",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "vt_numero",
+    "overlay": "≈ 7° MENOS",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     306.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "En la noche, la losa ya casi no suelta calor.",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "termo_bajo"
+    ],
+    "anim": [
+     {
+      "que": "flujo_a",
+      "en": "palabra:noche",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:calor",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     565.0,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:noche",
+     "hacer": "sostener",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto de noche",
+    "evento": "el calor ya no baja",
+    "estado_despues": "cuarto fresco",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "vt_noche",
+    "overlay": "YA NO SUELTA",
+    "sfx": "tick",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     678.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Medianoche: el termómetro marca treinta y uno, y duermes.",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "flujo_a"
+    ],
+    "anim": [
+     {
+      "que": "termo_bajo",
+      "en": "palabra:termómetro",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:duermes",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     298.3,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "31°",
+      "x": 540,
+      "y": 560,
+      "en": "palabra:treinta",
+      "color": "#2563eb",
+      "tam": 120
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Medianoche",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto fresco",
+    "evento": "el termómetro marca 31°",
+    "estado_despues": "a dormir",
+    "presion": "meses",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "vt_31",
+    "overlay": "31° Y A DORMIR",
+    "sfx": "ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     396.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasa todo el verano, y el cuarto sigue respirando.",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "termo_bajo"
+    ],
+    "anim": [
+     {
+      "que": "flujo_a",
+      "en": "palabra:verano",
+      "como": "brota"
+     },
+     {
+      "que": "ventila_a",
+      "en": "palabra:respirando",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     615.0,
+     871.9,
+     2.42
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasa",
+     "pasos": [
+      "JUNIO",
+      "AGOSTO"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasa",
+     "hacer": "mojarse",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto ventilado",
+    "evento": "pasa el verano",
+    "estado_despues": "sigue fresco",
+    "presion": "meses",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "vt_verano",
+    "overlay": "SIGUE RESPIRANDO",
+    "sfx": "viento + tick",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     721.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve una salida alta para que escape el aire caliente.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EF_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:escape",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.4,
+     "dur": 0.9
+    },
+    {
+     "en": "palabra:caliente",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "meses",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EF_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si solo pones un minisplit, sin arreglar el techo...",
+   "props": {
+    "estado": [
+     "aire_cal"
+    ],
+    "anim": [
+     {
+      "que": "minisplit",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "sol_techo",
+      "en": "palabra:techo",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     806.7,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:techo",
+      "vista": [
+       806.7,
+       884.6,
+       2.86
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pones",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto caliente",
+    "evento": "se instala solo un minisplit",
+    "estado_despues": "techo igual de caliente",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "vt_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     681.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: trabaja todo el día contra la losa caliente.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "minisplit",
+     "sol_techo"
+    ],
+    "anim": [
+     {
+      "que": "minisplit",
+      "en": "palabra:trabaja",
+      "como": "sacude"
+     },
+     {
+      "que": "aire_cal",
+      "en": "palabra:losa",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:caliente",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     465.0,
+     905.0,
+     2.684
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:trabaja",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "minisplit prendido",
+    "evento": "pelea contra la losa caliente",
+    "estado_despues": "no alcanza",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "vt_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     560.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y cada recibo de luz llega más alto, todo el verano.",
+   "props": {
+    "estado": [
+     "aire_cal",
+     "minisplit"
+    ],
+    "anim": [
+     {
+      "que": "recibo",
+      "en": "palabra:recibo",
+      "como": "aparece"
+     },
+     {
+      "que": "recibo",
+      "en": "palabra:alto",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     856.7,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:luz",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:recibo",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "minisplit",
+    "evento": "llegan recibos altos",
+    "estado_despues": "recibo caro",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "vt_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     748.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:recibo",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:verano",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma casa, con techo blanco y salida alta.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EF_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EF_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:casa",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "cuarto fresco",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EF_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes del verano y mándaselo a quien no puede dormir de calor.",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "termo_bajo"
+    ],
+    "anim": [
+     {
+      "que": "flujo_a",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:calor",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     415.0,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cuarto fresco",
+    "evento": "aparece el CTA",
+    "estado_despues": "cuarto listo",
+    "presion": "meses",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "vt_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     517.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿a cuántos grados está tu cuarto a medianoche?",
+   "props": {
+    "estado": [
+     "ventila_a",
+     "techo_blanco",
+     "toldo",
+     "ventana_ab",
+     "termo_bajo"
+    ],
+    "anim": [
+     {
+      "que": "flujo_a",
+      "en": "t:0.0",
+      "como": "brota"
+     },
+     {
+      "que": "termo_bajo",
+      "en": "palabra:grados",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:medianoche",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "mojarse",
+     "dur": 1.6
+    },
+    {
+     "en": "palabra:cuántos",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿A CUÁNTOS GRADOS?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el cuarto sigue fresco",
+    "estado_despues": "cuarto fresco (bucle)",
+    "presion": "meses",
+    "blocky_accion": "mojarse",
+    "camara": "fijo",
+    "asset_id": "vt_bucle",
+    "overlay": "¿CUÁNTOS GRADOS?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "mejorar la ventilación de un cuarto que se calienta mucho",
+  "problema": "a medianoche el cuarto sigue a 38°",
+  "culpable": "la losa guarda el sol y lo suelta de noche; el aire caliente se queda atrapado arriba",
+  "regla": "el aire caliente sube: necesita salir por arriba",
+  "numero": "≈ 7 °C menos con techo blanco y salida alta [VERIFICAR]",
+  "error": "poner solo un minisplit sin arreglar el techo: pelea contra la losa y cada recibo de luz llega más alto",
+  "identidad": "quien no puede dormir de calor",
+  "cta": "guárdalo antes del verano · mándaselo a quien no puede dormir de calor · ¿a cuántos grados?",
+  "primer_frame": "termómetro en 38° a medianoche con el aire caliente atrapado bajo la losa"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "meses",
+  "primitivas": [
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "viento_y_balanceo",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el aire caliente sube: necesita salir por arriba",
+  "numero": "≈ 7 °C menos con techo blanco y salida alta [VERIFICAR]",
+  "numero_secundario": "38° → 31° (ejemplo)",
+  "pasos": [
+   "salida alta del lado contrario a la ventana",
+   "impermeable blanco en la azotea",
+   "sombra en la ventana"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

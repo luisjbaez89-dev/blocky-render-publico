@@ -1,0 +1,1763 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep031c11",
+ "slug": "instalacion-improvisada-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "La extensión detrás del refri se derritió",
+ "tema": "¿Por qué no conviene improvisar una instalación eléctrica? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡SE DERRITIÓ",
+   "LA EXTENSIÓN!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "INSTALACIÓN EN ORDEN",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EE_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "refri",
+    "extension",
+    "multi",
+    "calor_e",
+    "quemado",
+    "humo_e",
+    "chispa"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    256.7,
+    854.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "NOM-001-SEDE-2012: protección contra sobrecorriente acorde a la ampacidad del conductor, puesta a tierra, circuitos derivados separados [VERIFICAR artículos].",
+  "Calibre 12 AWG con interruptor de 20 A, típico en circuitos de contactos de vivienda [VERIFICAR]; extensiones y multicontactos son de uso temporal.",
+  "La ejecución la hace un electricista; aquí solo se explica qué revisar (seguridad).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "instalación eléctrica",
+  "extensión",
+  "calibre",
+  "pastilla",
+  "tierra física",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "La extensión detrás del refri se derritió",
+  "titulo_tt": "Instalación improvisada: así empieza el fuego",
+  "titulo_fb": "El cable aguanta su calibre, no lo que le conectes",
+  "descripcion": "Un circuito por zona, pastilla del tamaño del cable, todo en tubo y cajas y tierra física. Lo revisa un electricista.\n¿Cuántas cosas tienes en una sola extensión?",
+  "comentario_fijado": "Una extensión no es una instalación: cada zona lleva su circuito, el cable del calibre correcto (12 para contactos) con su pastilla (20 A), todo en tubo y cajas y con tierra física [VERIFICAR NOM-001-SEDE]. Que lo revise un electricista. 👇",
+  "hashtags": [
+   "#electricidad",
+   "#seguridad",
+   "#instalacionelectrica",
+   "#casainfonavit",
+   "#hogar",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "La extensión detrás del refri se derritió, y la pared quedó negra.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi"
+    ],
+    "anim": [
+     {
+      "que": "calor_e",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "quemado",
+      "en": "palabra:negra",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:pared",
+      "vista": [
+       223.3,
+       884.6,
+       2.99
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:extensión",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "refri conectado a una extensión",
+    "evento": "la extensión se derrite y quema la pared",
+    "estado_despues": "pared negra",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "im_derrite",
+    "overlay": "¡SE DERRITIÓ!",
+    "sfx": "chisporroteo + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡SE DERRITIÓ",
+    "LA EXTENSIÓN!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Ahí conectabas el refri, el micro y la licuadora.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi",
+     "quemado"
+    ],
+    "anim": [
+     {
+      "que": "multi",
+      "en": "palabra:refri",
+      "como": "sacude"
+     },
+     {
+      "que": "calor_e",
+      "en": "palabra:licuadora",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:conectabas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "multicontacto",
+    "evento": "se conectan tres aparatos",
+    "estado_despues": "multicontacto cargado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_carga",
+    "overlay": "TODO JUNTO",
+    "sfx": "click x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "No falló el aparato: falló un cable delgado cargando todo.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi",
+     "calor_e"
+    ],
+    "anim": [
+     {
+      "que": "calibre_d",
+      "en": "palabra:delgado",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:todo",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "CABLE DELGADO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:delgado",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:delgado",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "extensión",
+    "evento": "se muestra el cable delgado",
+    "estado_despues": "culpable a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "im_culpable",
+    "overlay": "CABLE DELGADO",
+    "sfx": "whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Entre más le conectas, más corriente pasa, y más se calienta.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi"
+    ],
+    "anim": [
+     {
+      "que": "calor_e",
+      "en": "palabra:corriente",
+      "como": "brota"
+     },
+     {
+      "que": "calor_e",
+      "en": "palabra:calienta",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:conectas",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "extensión fría",
+    "evento": "pasa más corriente y se calienta",
+    "estado_despues": "extensión al rojo",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_calor",
+    "overlay": "SE CALIENTA",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y como no tenía tierra, cualquier falla buscaba salida por ti.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi",
+     "calor_e"
+    ],
+    "anim": [
+     {
+      "que": "chispa",
+      "en": "palabra:tierra",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:ti",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "SIN TIERRA",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tierra",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:falla",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto sin tierra",
+    "evento": "una chispa busca salida",
+    "estado_despues": "riesgo de descarga",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "im_tierra",
+    "overlay": "SIN TIERRA",
+    "sfx": "chispa",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     306.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la pastilla era más grande que el cable: nunca se botó.",
+   "props": {
+    "estado": [
+     "centro"
+    ],
+    "anim": [
+     {
+      "que": "centro",
+      "en": "palabra:pastilla",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:botó",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     806.7,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pastilla",
+     "hacer": "empujar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "centro de carga",
+    "evento": "la pastilla no se bota",
+    "estado_despues": "pastilla equivocada",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "im_pastilla",
+    "overlay": "NUNCA SE BOTÓ",
+    "sfx": "error",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     681.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: el cable aguanta su calibre, no lo que le conectes.",
+   "props": {
+    "estado": [
+     "centro"
+    ],
+    "anim": [
+     {
+      "que": "calibre_d",
+      "en": "palabra:calibre",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:conectes",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:conectes",
+      "vista": [
+       540.0,
+       913.0,
+       2.811
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "AGUANTA SU CALIBRE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:calibre",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cable",
+    "evento": "aparece la regla",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "im_regla",
+    "overlay": "AGUANTA SU CALIBRE",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Cada zona lleva su circuito: contactos, luces y cocina por separado.",
+   "props": {
+    "estado": [
+     "centro"
+    ],
+    "anim": [
+     {
+      "que": "circuitos",
+      "en": "palabra:circuito",
+      "como": "brota"
+     },
+     {
+      "que": "circuitos",
+      "en": "palabra:separado",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:circuito",
+     "hacer": "medir",
+     "dir": "arriba",
+     "largo": 0.6,
+     "dur": 2.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "un solo cable para todo",
+    "evento": "aparecen tres circuitos separados",
+    "estado_despues": "circuitos separados",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "im_circuitos",
+    "overlay": "POR SEPARADO",
+    "sfx": "zip x3",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Y el número: contactos en calibre doce, con pastilla de veinte.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos"
+    ],
+    "anim": [
+     {
+      "que": "calibre_d",
+      "en": "palabra:calibre",
+      "como": "brota"
+     },
+     {
+      "que": "centro",
+      "en": "palabra:veinte",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:doce",
+      "vista": [
+       440.0,
+       882.1,
+       3.087
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "CALIBRE 12",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:doce",
+      "color": "#facc15",
+      "tam": 96
+     },
+     {
+      "texto": "PASTILLA 20 A",
+      "x": 540,
+      "y": 560,
+      "en": "palabra:veinte",
+      "color": "#ffffff",
+      "tam": 64
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:calibre",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "circuito de contactos",
+    "evento": "se muestran calibre y pastilla",
+    "estado_despues": "calibre 12 con 20 A",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "im_numero",
+    "overlay": "CALIBRE 12 · 20 A",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "La pastilla es del tamaño del cable, para que se bote antes.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos"
+    ],
+    "anim": [
+     {
+      "que": "pastilla_off",
+      "en": "palabra:bote",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     856.7,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pastilla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pastilla grande",
+    "evento": "se pone la pastilla correcta y se bota a tiempo",
+    "estado_despues": "protección correcta",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_bota",
+    "overlay": "SE BOTA ANTES",
+    "sfx": "clac",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     748.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Todo va dentro de tubo y cajas, nada suelto en la pared.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "extension"
+    ],
+    "anim": [
+     {
+      "que": "poli_x",
+      "en": "palabra:tubo",
+      "como": "brota"
+     },
+     {
+      "que": "extension",
+      "en": "palabra:suelto",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     298.3,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tubo",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cable suelto",
+    "evento": "todo entra en tubo y cajas",
+    "estado_despues": "nada suelto",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_tubo",
+    "overlay": "EN TUBO Y CAJAS",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     396.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y la tierra física baja hasta una varilla en el suelo.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "poli_x"
+    ],
+    "anim": [
+     {
+      "que": "tierra",
+      "en": "palabra:tierra",
+      "como": "brota"
+     },
+     {
+      "que": "tierra",
+      "en": "palabra:varilla",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     148.3,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tierra",
+     "hacer": "palear",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto sin tierra",
+    "evento": "se conecta la tierra física",
+    "estado_despues": "tierra a la varilla",
+    "presion": "costo",
+    "blocky_accion": "palear",
+    "camara": "fijo",
+    "asset_id": "im_varilla",
+    "overlay": "TIERRA FÍSICA",
+    "sfx": "pala + click",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     237.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Y esto lo revisa un electricista, no el que pega block.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "tierra",
+     "poli_x"
+    ],
+    "anim": [
+     {
+      "que": "probador",
+      "en": "palabra:revisa",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:block",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:electricista",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "instalación nueva",
+    "evento": "el electricista la revisa",
+    "estado_despues": "instalación revisada",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "fijo",
+    "asset_id": "im_electricista",
+    "overlay": "ELECTRICISTA",
+    "sfx": "bip + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Conectas todo junto, y el cable sigue frío.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "tierra",
+     "poli_x",
+     "refri",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "caja_n",
+      "en": "palabra:Conectas",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:frío",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Conectas",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "refri conectado al contacto nuevo",
+    "evento": "todo conectado y frío",
+    "estado_despues": "cable frío",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_frio",
+    "overlay": "SIGUE FRÍO",
+    "sfx": "ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Y si algo falla, la pastilla se bota antes de que se caliente.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "tierra",
+     "poli_x",
+     "refri",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "chispa",
+      "en": "palabra:falla",
+      "como": "brota"
+     },
+     {
+      "que": "pastilla_off",
+      "en": "palabra:bota",
+      "como": "brota"
+     },
+     {
+      "que": "chispa",
+      "en": "palabra:caliente",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     756.7,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:falla",
+     "hacer": "sostener",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "falla en un aparato",
+    "evento": "la pastilla se bota a tiempo",
+    "estado_despues": "todo protegido",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "im_protege",
+    "overlay": "SE BOTÓ A TIEMPO",
+    "sfx": "clac + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     640.0,
+     633.3,
+     1015.0,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     638.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un centro de carga con circuitos separados.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EE_detalle2.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:circuitos",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EE_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si sigues colgando extensiones para no gastar...",
+   "props": {
+    "estado": [
+     "refri"
+    ],
+    "anim": [
+     {
+      "que": "extension",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "multi",
+      "en": "palabra:extensiones",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [
+     {
+      "en": "palabra:gastar",
+      "vista": [
+       273.3,
+       913.0,
+       3.289
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:colgando",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "refri",
+    "evento": "se cuelgan más extensiones",
+    "estado_despues": "multicontacto cargado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_in",
+    "asset_id": "im_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: un cortocircuito, y el fuego empieza en la pared.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi",
+     "calor_e"
+    ],
+    "anim": [
+     {
+      "que": "chispa",
+      "en": "palabra:cortocircuito",
+      "como": "brota"
+     },
+     {
+      "que": "quemado",
+      "en": "palabra:fuego",
+      "como": "brota"
+     },
+     {
+      "que": "humo_e",
+      "en": "palabra:pared",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:cortocircuito",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "extensión caliente",
+    "evento": "un cortocircuito prende la pared",
+    "estado_despues": "pared quemada",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "im_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + chispa",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Pierdes el refri, la pared, y rehaces toda la instalación.",
+   "props": {
+    "estado": [
+     "refri",
+     "extension",
+     "multi",
+     "quemado",
+     "humo_e"
+    ],
+    "anim": [
+     {
+      "que": "refri",
+      "en": "palabra:refri",
+      "como": "sacude"
+     },
+     {
+      "que": "humo_e",
+      "en": "palabra:rehaces",
+      "como": "oculta"
+     },
+     {
+      "que": "poli_x",
+      "en": "palabra:instalación",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pierdes",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pierdes",
+     "hacer": "martillar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "pared quemada",
+    "evento": "se pierde el refri y se rehace todo",
+    "estado_despues": "instalación nueva con daño",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "im_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:Pierdes",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:instalación",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: la misma cocina, con su instalación en orden.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EE_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EE_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:cocina",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "instalación en orden",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EE_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de conectar otra extensión y mándaselo a quien vive con multicontactos.",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "tierra",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "probador",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:multicontactos",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     565.0,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "instalación terminada",
+    "evento": "aparece el CTA",
+    "estado_despues": "instalación lista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     678.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿cuántas cosas tienes conectadas en una sola extensión?",
+   "props": {
+    "estado": [
+     "centro",
+     "circuitos",
+     "tierra",
+     "refri",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "caja_n",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "refri",
+      "en": "palabra:cosas",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:extensión",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:cuántas",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿CUÁNTAS COSAS TIENES?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el refri conectado bien",
+    "estado_despues": "instalación segura (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "im_bucle",
+    "overlay": "¿CUÁNTAS?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "por qué no conviene improvisar una instalación eléctrica",
+  "problema": "la extensión detrás del refri se derrite y quema la pared",
+  "culpable": "un cable delgado cargando todo, sin tierra y con una pastilla que nunca se bota",
+  "regla": "el cable aguanta su calibre, no lo que le conectes",
+  "numero": "contactos en calibre 12 con pastilla de 20 A [VERIFICAR NOM-001-SEDE]",
+  "error": "seguir colgando extensiones: cortocircuito, fuego en la pared, se pierde el refri y se rehace toda la instalación",
+  "identidad": "quien vive con multicontactos y extensiones",
+  "cta": "guárdalo antes de conectar otra extensión · mándaselo a quien vive con multicontactos · ¿cuántas cosas?",
+  "primer_frame": "la extensión detrás del refri se derrite y ennegrece la pared"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "el cable aguanta su calibre, no lo que le conectes",
+  "numero": "contactos en calibre 12 con pastilla de 20 A [VERIFICAR NOM-001-SEDE]",
+  "numero_secundario": "circuitos separados con tierra física",
+  "pasos": [
+   "un circuito por zona (contactos, luces, cocina)",
+   "pastilla del tamaño del cable",
+   "todo en tubo y cajas, con tierra física"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}

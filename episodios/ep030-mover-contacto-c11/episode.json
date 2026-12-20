@@ -1,0 +1,1757 @@
+{
+ "voz": {
+  "motor": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "tono": "+12Hz",
+  "estilo": "plana"
+ },
+ "energia": 3,
+ "musica": {
+  "pista": "comical",
+  "volumen": 0.07
+ },
+ "subs_top": 1440,
+ "id": "ep030c11",
+ "slug": "mover-contacto-c11",
+ "formato_viral": "error_comun",
+ "emocion": "ansiedad_solucion",
+ "titulo": "Moviste el contacto con extensión y huele a quemado",
+ "tema": "¿Qué revisar antes de mover un contacto eléctrico? · Fórmula C1.1 «eventos»",
+ "portada": {
+  "modo": "escena2d",
+  "lineas": [
+   "¡HUELE A",
+   "QUEMADO!"
+  ],
+  "resalta": [
+   0
+  ],
+  "sello": "CONTACTO CON SU TUBO",
+  "reaccion": "sorprendido",
+  "despues": "ASSETS/escenarios/EJEMPLOS/EK_despues.png",
+  "escena2d": {
+   "mundo": "interior2d",
+   "estado": [
+    "extension",
+    "caja_n",
+    "calor_e",
+    "humo_e",
+    "empalme",
+    "chispa"
+   ],
+   "centro_y": 1000,
+   "vista": [
+    240.0,
+    854.2,
+    2.4
+   ]
+  },
+  "block": {
+   "x": 300,
+   "y": 1960,
+   "escala": 1.25,
+   "cara": "asustado"
+  }
+ },
+ "fuentes": [
+  "NOM-001-SEDE-2012 (instalaciones eléctricas): empalmes solo dentro de cajas, conductores en canalización, puesta a tierra; calibre 12 AWG típico para circuitos de contactos de 20 A [VERIFICAR].",
+  "Trabajar sin tensión: bajar el interruptor y comprobar ausencia de voltaje con probador.",
+  "La ejecución la hace un electricista; aquí solo se explica qué revisar (seguridad).",
+  "Solución conceptual con fines educativos: lo estructural lo revisa y firma un profesional, con licencia de construcción.",
+  "Solo se interviene del límite de propiedad hacia adentro (RW-09, D-0028): banqueta, calle y vecinos no se tocan."
+ ],
+ "palabras_clave": [
+  "contacto",
+  "electricidad",
+  "extensión",
+  "poliducto",
+  "calibre",
+  "Infonavit"
+ ],
+ "publicacion": {
+  "titulo": "Moviste el contacto con extensión y huele a quemado",
+  "titulo_tt": "Mover un contacto: no con extensión",
+  "titulo_fb": "Un contacto se mueve con su tubo",
+  "descripcion": "Pastilla abajo y comprobar, ranura y poliducto con el cable completo (sin empalmes en el muro), calibre 12 y tierra física. Mejor con electricista.\n¿Tienes uno así?",
+  "comentario_fijado": "Para mover un contacto: se baja la pastilla y se comprueba sin corriente, se ranura el muro, se mete poliducto con el cable completo (los empalmes solo dentro de cajas), calibre 12 para contactos y tierra física [VERIFICAR NOM-001-SEDE]. Que lo haga un electricista. 👇",
+  "hashtags": [
+   "#electricidad",
+   "#contacto",
+   "#remodelacion",
+   "#casainfonavit",
+   "#seguridad",
+   "#nuevoleon"
+  ],
+  "ia": "Escena 2D animada y Blocky (personaje animado). Las casas de ejemplo (antes y después) son imágenes generadas con IA: activar la etiqueta de IA en TikTok y YouTube."
+ },
+ "ganchos": [],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "mundo": "interior2d",
+   "texto": "Moviste el contacto con una extensión, y a la semana olía a quemado.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "calor_e",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "humo_e",
+      "en": "palabra:quemado",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [
+     {
+      "en": "palabra:semana",
+      "vista": [
+       223.3,
+       884.6,
+       2.99
+      ]
+     }
+    ],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Moviste",
+     "hacer": "caerse",
+     "dur": 1.2
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto movido con extensión",
+    "evento": "la extensión se calienta y huele a quemado",
+    "estado_despues": "humo junto al contacto",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "zoom_in",
+    "asset_id": "ct_humo",
+    "overlay": "¡HUELE A QUEMADO!",
+    "sfx": "chisporroteo + gasp",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "gancho_texto": [
+    "¡HUELE A",
+    "QUEMADO!"
+   ],
+   "gancho_y": 230,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s01"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Lo tocas, y el cable de la pared está caliente.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n",
+     "humo_e"
+    ],
+    "anim": [
+     {
+      "que": "calor_e",
+      "en": "palabra:cable",
+      "como": "brota"
+     },
+     {
+      "que": "calor_e",
+      "en": "palabra:caliente",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "ESTÁ CALIENTE",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:caliente",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tocas",
+     "hacer": "empujar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "extensión en la pared",
+    "evento": "el cable está caliente",
+    "estado_despues": "cable al rojo",
+    "presion": "costo",
+    "blocky_accion": "empujar",
+    "camara": "fijo",
+    "asset_id": "ct_caliente",
+    "overlay": "ESTÁ CALIENTE",
+    "sfx": "swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s02"
+  },
+  {
+   "beat": "culpable",
+   "mundo": "interior2d",
+   "texto": "El problema no es el contacto: es el empalme con cinta escondido.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n",
+     "calor_e"
+    ],
+    "anim": [
+     {
+      "que": "empalme",
+      "en": "palabra:empalme",
+      "como": "brota"
+     },
+     {
+      "que": "chispa",
+      "en": "palabra:escondido",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL EMPALME",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:empalme",
+      "color": "#ef4444",
+      "tam": 56
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:empalme",
+     "hacer": "medir",
+     "dir": "abajo",
+     "largo": 0.4,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "extensión",
+    "evento": "rayos X: hay un empalme con cinta",
+    "estado_despues": "empalme a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "ct_culpable",
+    "overlay": "EL EMPALME",
+    "sfx": "whoosh + chispa",
+    "payoff_parcial": true,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "rayos_x_recorrido"
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s03"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Cada empalme flojo se calienta, y con el tiempo se quema.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n",
+     "empalme"
+    ],
+    "anim": [
+     {
+      "que": "chispa",
+      "en": "palabra:calienta",
+      "como": "brota"
+     },
+     {
+      "que": "quemado",
+      "en": "palabra:quema",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:empalme",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "empalme flojo",
+    "evento": "el empalme se calienta y quema el muro",
+    "estado_despues": "mancha negra",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ct_quema",
+    "overlay": "SE QUEMA",
+    "sfx": "chispa + swell",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s04"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Y la extensión es delgada: no aguanta lo que le conectas.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "calibre_d",
+      "en": "palabra:delgada",
+      "como": "brota"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:aguanta",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     540.0,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:delgada",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "extensión",
+    "evento": "se compara el grosor del cable",
+    "estado_despues": "cable delgado a la vista",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "ct_delgada",
+    "overlay": "MUY DELGADA",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     648.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s05"
+  },
+  {
+   "beat": "causa",
+   "mundo": "interior2d",
+   "texto": "Ese cable suelto en el muro se jala, se pisa y se pela.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "extension",
+      "en": "palabra:jala",
+      "como": "sacude"
+     },
+     {
+      "que": "tache",
+      "en": "palabra:pela",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     929.0,
+     3.38
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:jala",
+     "hacer": "cargar",
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "cable suelto",
+    "evento": "el cable se jala y se pela",
+    "estado_despues": "cable dañado",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "fijo",
+    "asset_id": "ct_pela",
+    "overlay": "SE PELA",
+    "sfx": "jalón + error",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     306.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s06"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "La regla: un contacto se mueve con su tubo, nunca con una extensión.",
+   "props": {
+    "estado": [
+     "poli_x"
+    ],
+    "anim": [
+     {
+      "que": "tubo_n",
+      "en": "palabra:tubo",
+      "como": "brota"
+     },
+     {
+      "que": "caja_n",
+      "en": "palabra:tubo",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:extensión",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     440.0,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:extensión",
+      "vista": [
+       440.0,
+       882.1,
+       2.591
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "CON SU TUBO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:tubo",
+      "color": "#22c55e",
+      "tam": 52
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:regla",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro",
+    "evento": "aparecen el tubo y la caja nueva",
+    "estado_despues": "regla a la vista",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "zoom_out",
+    "asset_id": "ct_regla",
+    "overlay": "CON SU TUBO",
+    "sfx": "pop + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     557.9,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s07"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Bajas la pastilla y compruebas con el probador que no hay corriente.",
+   "props": {
+    "estado": [
+     "centro"
+    ],
+    "anim": [
+     {
+      "que": "pastilla_off",
+      "en": "palabra:pastilla",
+      "como": "brota"
+     },
+     {
+      "que": "probador",
+      "en": "palabra:probador",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     540.0,
+     872.7,
+     2.2
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Bajas",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:probador",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "instalación con corriente",
+    "evento": "se baja la pastilla y se prueba",
+    "estado_despues": "sin corriente",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_pastilla",
+    "overlay": "SIN CORRIENTE",
+    "sfx": "clac + bip",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     656.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s08"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Ranuras el muro del contacto viejo hasta el lugar nuevo.",
+   "props": {
+    "estado": [
+     "centro",
+     "pastilla_off"
+    ],
+    "anim": [
+     {
+      "que": "ranura",
+      "en": "palabra:Ranuras",
+      "como": "brota"
+     },
+     {
+      "que": "ranura",
+      "en": "palabra:nuevo",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     298.3,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Ranuras",
+     "hacer": "martillar",
+     "dur": 2.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro liso",
+    "evento": "se abre la ranura",
+    "estado_despues": "ranura hasta el lugar nuevo",
+    "presion": "costo",
+    "blocky_accion": "martillar",
+    "camara": "fijo",
+    "asset_id": "ct_ranura",
+    "overlay": "SE RANURA",
+    "sfx": "esmeril",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     396.8,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "wood-sanding",
+     "en": "palabra:Ranuras",
+     "vol": 0.35
+    }
+   ],
+   "id": "s09"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Metes poliducto, y el cable va completo, sin empalmes adentro.",
+   "props": {
+    "estado": [
+     "ranura"
+    ],
+    "anim": [
+     {
+      "que": "tubo_n",
+      "en": "palabra:poliducto",
+      "como": "aparece"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:adentro",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     148.3,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:poliducto",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "detalle",
+    "estado_antes": "ranura vacía",
+    "evento": "se mete el poliducto con el cable completo",
+    "estado_despues": "tubo dentro del muro",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_tubo",
+    "overlay": "SIN EMPALMES",
+    "sfx": "zip",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     237.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s10"
+  },
+  {
+   "beat": "numero",
+   "mundo": "interior2d",
+   "texto": "Y el número: para contactos, cable calibre doce.",
+   "props": {
+    "estado": [
+     "ranura",
+     "tubo_n"
+    ],
+    "anim": [
+     {
+      "que": "calibre_d",
+      "en": "palabra:contactos",
+      "como": "brota"
+     },
+     {
+      "que": "calibre_d",
+      "en": "palabra:doce",
+      "como": "sacude"
+     }
+    ],
+    "vista": [
+     490.0,
+     929.0,
+     3.38
+    ],
+    "camara": [
+     {
+      "en": "palabra:doce",
+      "vista": [
+       490.0,
+       929.0,
+       3.786
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "CALIBRE 12",
+      "x": 540,
+      "y": 420,
+      "en": "palabra:doce",
+      "color": "#facc15",
+      "tam": 96
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:calibre",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "tubo con cable",
+    "evento": "se muestra el calibre correcto",
+    "estado_despues": "calibre 12",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "zoom_in",
+    "asset_id": "ct_numero",
+    "overlay": "CALIBRE 12",
+    "sfx": "ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     586.2,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s11"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Fase, neutro y tierra, cada uno en su lugar en la caja nueva.",
+   "props": {
+    "estado": [
+     "ranura",
+     "tubo_n"
+    ],
+    "anim": [
+     {
+      "que": "tierra",
+      "en": "palabra:tierra",
+      "como": "brota"
+     },
+     {
+      "que": "caja_n",
+      "en": "palabra:caja",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Fase",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "caja vacía",
+    "evento": "se conecta con tierra física",
+    "estado_despues": "contacto nuevo conectado",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_tierra",
+    "overlay": "CON TIERRA",
+    "sfx": "click",
+    "payoff_parcial": true,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ],
+    "primitiva": "construccion_por_piezas"
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s12"
+  },
+  {
+   "beat": "paso",
+   "mundo": "interior2d",
+   "texto": "Resanas la ranura, y por fuera solo se ve el contacto.",
+   "props": {
+    "estado": [
+     "ranura",
+     "tubo_n",
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "resane_r",
+      "en": "palabra:Resanas",
+      "como": "brota"
+     },
+     {
+      "que": "ranura",
+      "en": "palabra:fuera",
+      "como": "oculta"
+     },
+     {
+      "que": "tubo_n",
+      "en": "palabra:fuera",
+      "como": "oculta"
+     }
+    ],
+    "vista": [
+     273.3,
+     913.0,
+     2.99
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Resanas",
+     "hacer": "pintar",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "ranura abierta",
+    "evento": "se resana",
+    "estado_despues": "muro liso con contacto",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "ct_resane",
+    "overlay": "SE RESANA",
+    "sfx": "llana",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     367.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s13"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Subes la pastilla, conectas, y el cable sigue frío.",
+   "props": {
+    "estado": [
+     "centro",
+     "pastilla_off",
+     "caja_n",
+     "resane_r"
+    ],
+    "anim": [
+     {
+      "que": "pastilla_off",
+      "en": "palabra:Subes",
+      "como": "oculta"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:frío",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     590.0,
+     905.1,
+     2.53
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Subes",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto nuevo",
+    "evento": "se sube la pastilla y todo sigue frío",
+    "estado_despues": "contacto funcionando",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_ok",
+    "overlay": "SIGUE FRÍO",
+    "sfx": "clac + ding",
+    "payoff_parcial": true,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ],
+    "primitiva": "prueba_de_empuje"
+   },
+   "block": {
+    "ancla": [
+     691.4,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s14"
+  },
+  {
+   "beat": "minipayoff",
+   "mundo": "interior2d",
+   "texto": "Pasan meses conectando la plancha, y no se calienta nada.",
+   "props": {
+    "estado": [
+     "centro",
+     "caja_n",
+     "resane_r"
+    ],
+    "anim": [
+     {
+      "que": "caja_n",
+      "en": "palabra:plancha",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:nada",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     565.0,
+     884.6,
+     2.86
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000,
+    "lapso": {
+     "en": "palabra:Pasan",
+     "pasos": [
+      "1 MES",
+      "6 MESES"
+     ]
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:Pasan",
+     "hacer": "sostener",
+     "dur": 2.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto nuevo",
+    "evento": "pasan meses de uso",
+    "estado_despues": "nada se calienta",
+    "presion": "costo",
+    "blocky_accion": "sostener",
+    "camara": "fijo",
+    "asset_id": "ct_lapso",
+    "overlay": "NADA SE CALIENTA",
+    "sfx": "tick + ding",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "time_lapse"
+   },
+   "block": {
+    "ancla": [
+     678.6,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s15"
+  },
+  {
+   "beat": "prueba",
+   "mundo": "foto",
+   "texto": "Así se ve un contacto movido con su tubo y su caja.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EK_detalle.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.12,
+     1.3
+    ],
+    "paneo_px": 0
+   },
+   "acciones": [
+    {
+     "en": "palabra:Así",
+     "hacer": "medir",
+     "dir": "izquierda",
+     "largo": 0.6,
+     "dur": 1.2
+    },
+    {
+     "en": "palabra:tubo",
+     "hacer": "medir",
+     "dir": "derecha",
+     "largo": 0.5,
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "dibujo",
+    "evento": "corte a la foto real de cómo se ve bien hecho",
+    "estado_despues": "foto de referencia",
+    "presion": "costo",
+    "blocky_accion": "medir",
+    "camara": "corte_detalle",
+    "asset_id": "foto_EK_detalle",
+    "overlay": "",
+    "sfx": "whoosh + zip",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "sujeto_pct": [
+     0.9,
+     0.7
+    ],
+    "vacio_pct": 0.05
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s16"
+  },
+  {
+   "beat": "regancho",
+   "mundo": "interior2d",
+   "texto": "Pero si lo jalas con extensión, para ahorrarte la ranura...",
+   "props": {
+    "estado": [
+     "caja_n"
+    ],
+    "anim": [
+     {
+      "que": "extension",
+      "en": "t:0.05",
+      "como": "brota"
+     },
+     {
+      "que": "empalme",
+      "en": "palabra:extensión",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     173.3,
+     882.1,
+     2.756
+    ],
+    "camara": [
+     {
+      "en": "palabra:ranura",
+      "vista": [
+       173.3,
+       882.1,
+       3.032
+      ]
+     }
+    ],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Pero",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:jalas",
+     "hacer": "cargar",
+     "dur": 1.4
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro",
+    "evento": "Blocky jala el contacto con una extensión",
+    "estado_despues": "extensión con empalme",
+    "presion": "costo",
+    "blocky_accion": "cargar",
+    "camara": "zoom_in",
+    "asset_id": "ct_mal",
+    "overlay": "PERO SI…",
+    "sfx": "sting",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     275.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "pausa": 0.55,
+   "id": "s17"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Error caro: el empalme se quema, y se te quema el muro.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n",
+     "empalme",
+     "calor_e"
+    ],
+    "anim": [
+     {
+      "que": "chispa",
+      "en": "palabra:empalme",
+      "como": "brota"
+     },
+     {
+      "que": "quemado",
+      "en": "palabra:quema",
+      "como": "brota"
+     },
+     {
+      "que": "humo_e",
+      "en": "palabra:muro",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     415.0,
+     913.3,
+     3.172
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "EL ERROR CARO",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:Error",
+      "color": "#ef4444",
+      "tam": 60
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:quema",
+     "hacer": "caerse",
+     "dur": 1.0
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "empalme caliente",
+    "evento": "se quema el empalme y el muro",
+    "estado_despues": "muro quemado",
+    "presion": "costo",
+    "blocky_accion": "caerse",
+    "camara": "fijo",
+    "asset_id": "ct_error",
+    "overlay": "EL ERROR CARO",
+    "sfx": "sting + chispa",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ],
+    "primitiva": "caida_y_rotura"
+   },
+   "block": {
+    "ancla": [
+     517.5,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "golpe": true,
+   "sfx": [
+    {
+     "id": "dark-sting",
+     "en": "t:0",
+     "vol": 0.4
+    }
+   ],
+   "id": "s18"
+  },
+  {
+   "beat": "error",
+   "mundo": "interior2d",
+   "texto": "Y terminas pagando electricista, resane y pintura, pero ya con daño.",
+   "props": {
+    "estado": [
+     "extension",
+     "caja_n",
+     "quemado",
+     "humo_e"
+    ],
+    "anim": [
+     {
+      "que": "humo_e",
+      "en": "palabra:electricista",
+      "como": "oculta"
+     },
+     {
+      "que": "resane_r",
+      "en": "palabra:resane",
+      "como": "brota"
+     }
+    ],
+    "vista": [
+     490.0,
+     869.2,
+     2.332
+    ],
+    "camara": [],
+    "etiquetas": [
+     {
+      "texto": "$ $ $",
+      "x": 540,
+      "y": 330,
+      "en": "palabra:pagando",
+      "color": "#22c55e",
+      "tam": 110
+     }
+    ],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:pagando",
+     "hacer": "pintar",
+     "dur": 1.8
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "muro quemado",
+    "evento": "se paga todo y con daño",
+    "estado_despues": "obra hecha dos veces",
+    "presion": "costo",
+    "blocky_accion": "pintar",
+    "camara": "fijo",
+    "asset_id": "ct_costo",
+    "overlay": "$$$",
+    "sfx": "kaching x2",
+    "payoff_parcial": false,
+    "sujeto": [
+     206.7,
+     583.3,
+     873.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     600.1,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "sfx": [
+    {
+     "id": "kaching-1",
+     "en": "palabra:pagando",
+     "vol": 0.33
+    },
+    {
+     "id": "kaching-1",
+     "en": "palabra:pintura",
+     "vol": 0.33
+    }
+   ],
+   "id": "s19"
+  },
+  {
+   "beat": "payoff",
+   "mundo": "foto",
+   "texto": "Así quedó: el mismo cuarto, con el contacto donde lo querías.",
+   "props": {
+    "imagen": "ASSETS/escenarios/EJEMPLOS/EK_despues.png",
+    "img_w": 1024,
+    "img_h": 1024,
+    "foco_x": 0.5,
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "paneo_px": 0,
+    "destello": {
+     "imagen": "ASSETS/escenarios/EJEMPLOS/EK_antes.png",
+     "en": "t:0.0",
+     "dur": 0.8
+    }
+   },
+   "acciones": [
+    {
+     "en": "palabra:contacto",
+     "hacer": "colocar"
+    }
+   ],
+   "sb": {
+    "tipo_plano": "foto_real",
+    "estado_antes": "foto del antes",
+    "evento": "destello antes/después en el mismo encuadre",
+    "estado_despues": "contacto en su lugar",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "foto_EK_payoff",
+    "overlay": "",
+    "sfx": "flash + whoosh",
+    "payoff_parcial": true,
+    "sujeto": [
+     273.3,
+     850.0,
+     573.3,
+     1025.0
+    ],
+    "primitiva": "antes_despues_mismo_encuadre",
+    "sujeto_pct": [
+     1.0,
+     0.7
+    ],
+    "vacio_pct": 0.1
+   },
+   "block": {
+    "ancla": [
+     820,
+     1330
+    ],
+    "alto_pct": 22
+   },
+   "id": "s20"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Guárdalo antes de mover un contacto y mándaselo a quien está remodelando.",
+   "props": {
+    "estado": [
+     "centro",
+     "caja_n",
+     "resane_r"
+    ],
+    "anim": [
+     {
+      "que": "probador",
+      "en": "t:0.1",
+      "como": "brota"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:remodelando",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     490.0,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:Guárdalo",
+     "hacer": "cta",
+     "tipo": "guardar",
+     "texto": "GUÁRDALO",
+     "y": 1120,
+     "hasta": "palabra:mándaselo"
+    },
+    {
+     "en": "palabra:mándaselo",
+     "hacer": "cta",
+     "tipo": "compartir",
+     "texto": "MÁNDASELO",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "contacto terminado",
+    "evento": "aparece el CTA",
+    "estado_despues": "contacto listo",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_cta",
+    "overlay": "GUÁRDALO",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     306.7,
+     633.3,
+     673.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     615.0,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s21"
+  },
+  {
+   "beat": "cierre",
+   "mundo": "interior2d",
+   "texto": "Y tú, ¿tienes algún contacto movido con extensión?",
+   "props": {
+    "estado": [
+     "caja_n",
+     "resane_r"
+    ],
+    "anim": [
+     {
+      "que": "caja_n",
+      "en": "t:0.0",
+      "como": "sacude"
+     },
+     {
+      "que": "palomita",
+      "en": "palabra:extensión",
+      "como": "aparece"
+     }
+    ],
+    "vista": [
+     223.3,
+     884.6,
+     2.6
+    ],
+    "camara": [],
+    "etiquetas": [],
+    "centro_y": 1000
+   },
+   "acciones": [
+    {
+     "en": "palabra:tú",
+     "hacer": "colocar"
+    },
+    {
+     "en": "palabra:contacto",
+     "hacer": "cta",
+     "tipo": "comentar",
+     "texto": "¿TIENES UNO ASÍ?",
+     "y": 1120
+    }
+   ],
+   "sb": {
+    "tipo_plano": "medio",
+    "estado_antes": "mismo encuadre del inicio",
+    "evento": "el contacto sigue frío",
+    "estado_despues": "contacto seguro (bucle)",
+    "presion": "costo",
+    "blocky_accion": "colocar",
+    "camara": "fijo",
+    "asset_id": "ct_bucle",
+    "overlay": "¿TIENES UNO?",
+    "sfx": "pop",
+    "payoff_parcial": false,
+    "sujeto": [
+     65.0,
+     633.3,
+     373.3,
+     1016.7
+    ]
+   },
+   "block": {
+    "ancla": [
+     331.7,
+     1000.0
+    ],
+    "alto_pct": 26
+   },
+   "id": "s22"
+  }
+ ],
+ "ficha_c": {
+  "tema": "mover un contacto eléctrico: qué revisar antes",
+  "problema": "el contacto movido con extensión huele a quemado",
+  "culpable": "un empalme con cinta escondido y una extensión delgada",
+  "regla": "un contacto se mueve con su tubo, nunca con una extensión",
+  "numero": "contactos en cable calibre 12 [VERIFICAR NOM-001-SEDE]",
+  "error": "moverlo con extensión: el empalme se quema, daña el muro y se paga electricista, resane y pintura con daño",
+  "identidad": "quien quiere cambiar un contacto de lugar",
+  "cta": "guárdalo antes de mover un contacto · mándaselo a quien está remodelando · ¿tienes uno así?",
+  "primer_frame": "humo saliendo junto al contacto movido con extensión"
+ },
+ "reganchos_c": [],
+ "fuera_c": [],
+ "c11": {
+  "lead": 0.08,
+  "cola": 0.05,
+  "cola_final": 1.2,
+  "presion": "costo",
+  "primitivas": [
+   "caida_y_rotura",
+   "rayos_x_recorrido",
+   "time_lapse",
+   "construccion_por_piezas",
+   "prueba_de_empuje",
+   "antes_despues_mismo_encuadre"
+  ],
+  "regla": "un contacto se mueve con su tubo, nunca con una extensión",
+  "numero": "contactos en cable calibre 12 [VERIFICAR NOM-001-SEDE]",
+  "numero_secundario": "cable completo, sin empalmes dentro del muro",
+  "pasos": [
+   "bajar la pastilla y comprobar sin corriente",
+   "ranura y poliducto con cable completo",
+   "fase, neutro y tierra en caja nueva"
+  ]
+ },
+ "formato_c": "C1.1 eventos"
+}
