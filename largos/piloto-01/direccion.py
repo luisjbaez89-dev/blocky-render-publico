@@ -157,9 +157,9 @@ def cap02(D, en, S):
     toma(D, "casa", 0, e(1), (1250, 330, 1.05), (1180, 330, 1.25))
     # 1 · el impermeabilizante y el charco
     a = e(1, "Cerca de la bajada"); toma(D, "casa", e(1), a, (1200, 330, 1.7), (1080, 345, 1.8))
-    toma(D, "casa", a, e(2), (740, 410, 2.5), (720, 420, 2.9), 3)
+    toma(D, "casa", a, e(2), (740, 410, 2.5), (720, 420, 2.9), 3); D.va("#azo-lup,#azo-ton", a, .8)
     # 2 · la sospecha
-    toma(D, "casa", e(2), e(3), (1080, 640, .98), (1000, 700, 1.1)); brazo(D, "aton", "bi", e(2), 60); brazo(D, "aton", "bi", e(2) + 3, 0)
+    D.sale("#azo-lup,#azo-ton", e(2) + .3, .9); D.va("#azo-lup,#azo-ton", e(3), 1.0); D.sale("#azo-lup,#azo-ton", e(6) - 1.4, .5); toma(D, "casa", e(2), e(3), (1080, 560, .98), (1050, 540, 1.04)); brazo(D, "aton", "bi", e(2), 60); brazo(D, "aton", "bi", e(2) + 3, 0)
     # 3 · cómo se vería una gotera, y por qué no coincide
     a = e(3, "Mancha el techo"); toma(D, "casa", e(3), e(3, "La mancha de Lupita"), (1450, 640, 1.35), (1600, 640, 1.6)); D.sale("#c-gotera", a, 1.6)
     b = e(3, "La mancha de Lupita"); D.va("#c-gotera", b, 1.2); toma(D, "casa", b, e(4), (1010, 770, 1.7), (960, 770, 1.95), 3); D.sale("#c-seco", e(3, "y del techo"), 1.0)
@@ -231,7 +231,7 @@ def cap04(D, en, S):
     # 3 · el cable como tubo
     toma(D, "electrico", e(3), e(4), (960, 540, .96), (960, 600, 1.08)); D.a("#e-f1", e(3) - .5, 12, "none", x=720); D.a("#e-f2", e(3) - .5, 12, "none", x=720); D.sale("#e-rojo", e(3, "Uno delgado"), 3)
     # 4 · la pastilla
-    toma(D, "electrico", e(4), e(5), (3160, 540, .95), (3160, 540, 1.12), 3); t = e(4, "se bota para"); D.a("#pastilla", t, .16, "power2.in", x=66); D.son("clic", t + .1, .35); D.sale("#e-salta", t, .5)
+    toma(D, "electrico", e(4), e(5), (3160, 540, 1.0), (3160, 540, 1.12), 1.6); t = e(4, "se bota para"); D.a("#pastilla", t, .16, "power2.in", x=66); D.son("clic", t + .1, .35); D.sale("#e-salta", t, .5)
     t = e(4, "puso una más grande"); D.va("#e-salta", t - .8, .5); D.sale("#e-grande", t, .9)
     a = e(5, "Lo que sigue"); toma(D, "electrico", e(5), a, (3160, 560, 1.12), (3160, 560, 1.18)); toma(D, "pared", a, e(6), (900, 640, 1.05), (1100, 700, 1.2)); D.pon("#pr-lup,#calor", a - 1, opacity=0)
     # 6 · agua y electricidad
