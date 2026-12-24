@@ -1,0 +1,17 @@
+name: largo-portada
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  portada:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat && python3 tools/largo_portada.py pt
+      - run: |
+          cd pt && npx --yes hyperframes@0.10.36 snapshot --at 1.2 --no-end -o "$GITHUB_WORKSPACE/s"; cd ..; ls -R s
+          F=$(find s -name '*.png' | head -1); mkdir -p out; ffmpeg -loglevel error -y -i "$F" -vf scale=1280:720 -q:v 2 out/portada.jpg; ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: portada, path: out }
