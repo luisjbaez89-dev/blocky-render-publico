@@ -1,0 +1,43 @@
+name: largo-render (tramo de un video largo)
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Carpeta en largos/", required: true }
+      capitulos: { description: "Capítulos separados por coma (0,1)", required: true }
+      voz_run: { description: "Corrida de largo-voz de donde se toma la voz", required: true }
+      musica: { description: "Pista de música para la apertura", required: false, default: "silent-descent" }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ID: ${{ inputs.id }}
+      CAPS: ${{ inputs.capitulos }}
+      VOZ_RUN: ${{ inputs.voz_run }}
+      MUS: ${{ inputs.musica }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat && pip install -q numpy pillow
+      - run: gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
+      - run: python tools/mixkit.py biblioteca
+      - run: python tools/largo_build.py "largos/$ID" "$CAPS"
+      - name: Render mudo
+        run: |
+          mkdir -p out
+          cd "largos/$ID"/proyecto-*/
+          npx --yes hyperframes@0.10.29 render -o "$GITHUB_WORKSPACE/out/mudo.mp4" -q delivery
+      - name: Mezcla (voz + ambiente de cuarto + música solo en la apertura) y unión
+        run: python tools/largo_mezcla.py "largos/$ID" "$CAPS" out/mudo.mp4 "biblioteca/music/$MUS.mp3" out/muestra.mp4
+      - run: rm out/mudo.mp4 && ls -la out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: largo-tramo, path: out, retention-days: 14 }
