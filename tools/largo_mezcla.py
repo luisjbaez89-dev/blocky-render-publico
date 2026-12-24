@@ -16,7 +16,7 @@ if con:
     mez += "[mus]"; k = 3
 else:
     fc += "[llave]anullsink;"; print("sin música:", mus)
-fc += f"{mez}amix=inputs={k}:duration=first:normalize=0,alimiter=limit=0.84[a]"
+fc += f"{mez}amix=inputs={k}:duration=first:normalize=0,alimiter=limit=0.84:level=disabled[a]"
 subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *ent, "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
                 "-maxrate", "6000k", "-bufsize", "12000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{T:.3f}", "-movflags", "+faststart", out], check=True)
 print("OK", out, f"{T:.1f} s")
