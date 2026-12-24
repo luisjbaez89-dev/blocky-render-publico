@@ -26,7 +26,7 @@ jobs:
   capitulo:
     needs: lista
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix: { caps: "${{ fromJson(needs.lista.outputs.g) }}" }
@@ -37,7 +37,14 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat && pip install -q pillow numpy
+      - name: Paquetes (con límite de tiempo y reintento)
+        timeout-minutes: 12
+        run: |
+          for i in 1 2 3; do
+            sudo timeout -k 10 200 sh -c 'apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-montserrat' && break
+            echo "reintento $i"; sleep 5; sudo dpkg --configure -a || true
+          done
+          ffmpeg -version | head -1; pip install -q pillow numpy
       - run: gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
       - run: python tools/largo_build.py "largos/$ID" "$CAPS"
       - run: |
@@ -58,7 +65,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
+      - name: Paquetes (con límite de tiempo y reintento)
+        timeout-minutes: 12
+        run: |
+          for i in 1 2 3; do
+            sudo timeout -k 10 200 sh -c 'apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg' && break
+            echo "reintento $i"; sleep 5; sudo dpkg --configure -a || true
+          done
+          ffmpeg -version | head -1; pip install -q numpy
       - run: |
           gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
           mkdir -p tramos nuevo out; if [ -n "$PREVIO" ]; then gh run download "$PREVIO" -p 'tramo-*' -D tramos; fi
