@@ -135,7 +135,7 @@ def etiqueta(i, x, y, txt, sub=""):
             + T(x, y + 42, txt, 31, TIN, 'text-anchor="middle"') + (T(x, y + 75, sub, 22, "#7a6a58", 'text-anchor="middle"', w=600) if sub else "") + "</g>")
 
 
-def casa():
+def casa(mas=""):
     s = []
     for i, g in (("cielo-dia", "dia"), ("cielo-tarde", "tarde"), ("cielo-noche", "noc")):
         s.append(f'<g id="{i}" {"" if i == "cielo-dia" else "opacity=%s0%s" % (chr(34), chr(34))}>{R(-2600, -1500, 8400, 2540, f"url(#{g})")}'
@@ -154,7 +154,7 @@ def casa():
     s.append(P("M250,952 H440 V976 Q340,984 250,952 Z", "#7fa3b0", 'opacity=".75" id="charco"'))
     s.append(R(300, 640, 70, 150, "#f2f2ee", 'rx="12"') + R(316, 742, 38, 26, "#4a5560") + C(335, 700, 9, "#c7c3ba") + L("M318,790 V860 M352,790 V860", "#b87333", 6))       # calentador
     s.append(R(60, 800, 130, 150, "#eceae4", 'rx="8"') + C(125, 884, 42, "#8fa2ac", 'stroke="#c9c5bb" stroke-width="8"') + R(74, 812, 102, 16, "#cfcbc0"))
-    s.append(P("M-46,556 L452,520 V534 L-46,570 Z", "#93a1a8") + L(" ".join(f"M{x},{556-(x+46)*.072:.0f} v13" for x in range(-30, 450, 26)), "#76858d", 3))
+    s.append('<g id="lamina">' + P("M-46,556 L452,520 V534 L-46,570 Z", "#93a1a8") + L(" ".join(f"M{x},{556-(x+46)*.072:.0f} v13" for x in range(-30, 450, 26)), "#76858d", 3) + "</g>")
     # ---- baño · sala-comedor · cocina · recámara
     s.append(cuarto(470, 810, "url(#azul)", "#bcd1d0", "#b7c4c2", d=70))
     s.append(P("M560,936 v-52 q0,-16 16,-16 h44 q16,0 16,16 v10 q-4,30 -26,34 v8 Z", "#f7f6f2") + R(556, 800, 40, 74, "#f7f6f2", 'rx="7"') + L("M700,926 V610 q0,-26 -26,-26 h-10", "#9aa4a6", 8) + P("M640,584 h36 l8,16 h-52 Z", "#9aa4a6"))
@@ -185,6 +185,7 @@ def casa():
     # tinaco a media losa
     s.append(R(2676, 440, 150, 18, "#8f8a82") + P("M2672,440 V286 Q2676,250 2716,240 H2786 Q2826,250 2830,286 V440 Z", "#c9a27a") + R(2716, 222, 70, 20, "#a8815c", 'rx="6"') + L("M2674,320 H2828 M2674,366 H2828 M2674,410 H2828", "#ad8860", 5) + L("M2672,424 H2600 V458", "#b87333", 7))
     s.append(P("M2690,430 V292 q6,-26 26,-34 l-4,172 Z", "#fff", 'opacity=".18"'))
+    s.append(mas)
     # rótulos de cuartos y sospechosos
     for i, x, t in [("r-sala", 1340, "Sala y comedor"), ("r-cocina", 2140, "Cocina"), ("r-rec", 2750, "Recámaras"), ("r-bano", 640, "Baño"), ("r-patio", 215, "Patio")]:
         s.append(etiqueta(i, x, 1050, t))
@@ -195,7 +196,7 @@ def casa():
     return "".join(s)
 
 
-def pared():
+def pared(mas=""):
     s = [R(-200, -200, 2320, 1100, "url(#muroF)")]
     s.append("".join(E((k * 397) % 1920, (k * 211) % 820, 60 + k % 5 * 18, 26, "#fff", 'opacity=".05"') for k in range(26)))
     s.append(P("M-200,880 H2120 V1300 H-200 Z", "#b98f68") + L(" ".join(f"M{960+(k-8)*170},880 L{960+(k-8)*330},1300" for k in range(17)) + " M-200,940 H2120 M-200,1040 H2120", "#00000026", 4))
@@ -216,6 +217,7 @@ def pared():
         s.append(f'<g id="{i}" opacity="0">{R(890, 440, 240, 74, "#fbf6ea", 'rx="14"')}{T(1010, 491, t, 38, TIN, 'text-anchor="middle"')}</g>')
     rod = L("M57,-100 V-34", "#8a8f94", 6) + R(30, -36, 54, 26, "#f3efe4", 'rx="8" stroke="#c9bfa8" stroke-width="2"')
     s.append(f'<g id="g-pintor" opacity="0">{persona("pin", 330, 985, 2.05, extra=rod, **TONO)}</g>')
+    s.append(mas)
     s.append(R(-200, -200, 2320, 1500, "url(#luzP)", 'id="noche-pared" opacity="0"') + f'<ellipse id="halo-pared" cx="560" cy="420" rx="420" ry="340" fill="url(#halo)" opacity="0"/>')
     return "".join(s)
 

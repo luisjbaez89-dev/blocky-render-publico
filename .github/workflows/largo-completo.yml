@@ -1,0 +1,76 @@
+name: largo-completo (capítulos en paralelo + unión)
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Carpeta en largos/", required: true }
+      grupos: { description: "Grupos de capítulos separados por espacio", required: true, default: "0,1 2 3 4 5 6 7 8 9 10" }
+      voz_run: { description: "Corrida de largo-voz", required: true }
+      previo: { description: "Corrida anterior de donde tomar los capítulos que no se rehacen (opcional)", required: false, default: "" }
+      musica: { description: "Pista de apertura y cierre", required: false, default: "silent-descent" }
+permissions:
+  contents: read
+  actions: read
+env:
+  ID: ${{ inputs.id }}
+  VOZ_RUN: ${{ inputs.voz_run }}
+  GH_TOKEN: ${{ github.token }}
+  PYTHONUTF8: "1"
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { g: "${{ steps.l.outputs.g }}" }
+    steps:
+      - id: l
+        env: { G: "${{ inputs.grupos }}" }
+        run: echo "g=$(printf '%s\n' $G | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  capitulo:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { caps: "${{ fromJson(needs.lista.outputs.g) }}" }
+    env: { CAPS: "${{ matrix.caps }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat && pip install -q pillow numpy
+      - run: gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
+      - run: python tools/largo_build.py "largos/$ID" "$CAPS"
+      - run: |
+          mkdir -p out; P=$(ls -d "largos/$ID"/proyecto-*/ | head -1); K=$(basename "$P" | sed 's/proyecto-//')
+          echo "K=$K" >> "$GITHUB_ENV"; cp "largos/$ID/sonidos-$K.json" out/
+          cd "$P" && npx --yes hyperframes@0.10.29 render -o "$GITHUB_WORKSPACE/out/crudo.mp4" -q delivery
+      - run: |
+          ffmpeg -hide_banner -loglevel error -y -i out/crudo.mp4 -an -c:v libx264 -preset medium -crf 20 -maxrate 6000k -bufsize 12000k -r 30 -g 60 -pix_fmt yuv420p -video_track_timescale 30000 "out/mudo-$K.mp4"
+          rm out/crudo.mp4; ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: "tramo-${{ env.K }}", path: out, retention-days: 14 }
+  union:
+    needs: capitulo
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { PREVIO: "${{ inputs.previo }}", MUS: "${{ inputs.musica }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
+      - run: |
+          gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
+          mkdir -p tramos nuevo out; if [ -n "$PREVIO" ]; then gh run download "$PREVIO" -p 'tramo-*' -D tramos; fi
+          gh run download "$GITHUB_RUN_ID" -p 'tramo-*' -D nuevo; cp -r nuevo/. tramos/; ls -R tramos | head -60
+      - run: python tools/mixkit.py biblioteca
+      - run: python tools/largo_final.py "largos/$ID" tramos "biblioteca/music/$MUS.mp3" out/completo.mp4
+      - name: Revisión automática
+        run: |
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,duration -of csv=p=0 out/completo.mp4
+          ffmpeg -hide_banner -nostats -i out/completo.mp4 -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|LRA:|Peak:" | tail -3
+          ffmpeg -hide_banner -nostats -i out/completo.mp4 -an -vf "scale=320:-1,blackdetect=d=1.5:pix_th=0.10,freezedetect=n=0.0004:d=8" -f null - 2>&1 | grep -E "black_start|freeze_(start|dur)" || echo "sin tramos negros ni congelados"
+          ffmpeg -hide_banner -loglevel error -y -i out/completo.mp4 -vf "fps=1/12,scale=384:-1,tile=5x26" -frames:v 1 -q:v 4 out/hoja.jpg
+          ffmpeg -hide_banner -loglevel error -y -i out/completo.mp4 -vf scale=640:-2 -c:v libx264 -preset fast -crf 30 -r 15 -c:a aac -b:a 64k -movflags +faststart out/completo-ligero.mp4; ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: largo-completo, path: out, retention-days: 14 }

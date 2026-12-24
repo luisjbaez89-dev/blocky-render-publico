@@ -4,14 +4,18 @@ Ritmo largo: la imagen cambia cuando cambia la idea; la cámara camina despacio;
 import importlib.util, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import largo_set as S
+import largo_set2 as S2
 
 d, caps = sys.argv[1], [int(x) for x in sys.argv[2].split(",")]
 norm = lambda w: re.sub(r"[^a-z0-9ñ ]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn"))
+spec = importlib.util.spec_from_file_location("direccion", os.path.join(d, "direccion.py"))
+m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 PAR, off = {}, 0.0
 for c in caps:
     v = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8"))
     for p in v["parrafos"]:
         PAR[(c, p["i"])] = {"t0": p["t0"] + off, "fin": p["fin"] + off, "pal": [[norm(a), b + off, e + off] for a, b, e in p["palabras"]]}
+    v["duracion"] += getattr(m, "COLA", {}).get(c, 0)
     PAR[(c, "fin")] = {"t0": off + v["duracion"], "fin": off + v["duracion"], "pal": []}
     off += v["duracion"]
 TOTAL = round(off, 3)
@@ -32,7 +36,7 @@ def en(c, i, frase=None, mas=0.0):
 
 class Dir:
     """Dirección: acumula instrucciones GSAP."""
-    def __init__(s): s.js, s.set, s.cams = [], None, {}
+    def __init__(s): s.js, s.set, s.usa, s.notas, s.sfx = [], None, set(), [], []
 
     def a(s, sel, t, dur, ease="sine.inOut", **p):
         s.js.append(f'tl.to("{sel}",{json.dumps(dict(p, duration=round(dur, 3), ease=ease))},{t:.3f});')
@@ -41,6 +45,9 @@ class Dir:
 
     def ver(s, nombre, t, dur=1.4):
         """Fundido a otro escenario (el nuevo entra encima)."""
+        s.usa.add(nombre)
+        if s.set == nombre:                       # mismo escenario, otro encuadre: la cámara camina
+            return
         if s.set is None:
             s.pon("#" + nombre, 0, opacity=1)
         else:
@@ -56,33 +63,52 @@ class Dir:
     def corte(s, t, cx, cy, z):
         s.pon(f"#{s.set}-w", t, x=round(960 - cx * z, 2), y=round(540 - cy * z, 2), scale=z)
 
+    def abre(s, nombre, cx, cy, z):
+        """Inicio de capítulo: entra desde oscuro."""
+        s.ver(nombre, 0); s.corte(0, cx, cy, z)
+        s.js.append('tl.to("#negro",{opacity:0,duration:1.0,ease:"sine.out"},0.05);')
+
+    def cierra(s, fin):
+        s.js.append(f'tl.to("#negro",{{opacity:1,duration:.9,ease:"sine.in"}},{fin-1.0:.3f});')
+
+    def nota(s, t, txt, dur=5.0, lado="izq"):
+        """Una frase corta escrita en un papelito, abajo."""
+        i = f"nota{len(s.notas)}"; s.notas.append((i, txt, lado))
+        s.a("#" + i, t, .7, "sine.out", opacity=1, y=-14); s.a("#" + i, t + dur, .7, opacity=0)
+
+    def son(s, nombre, t, vol=.5): s.sfx.append([nombre, round(t, 3), vol])
+
     def sale(s, sel, t, dur=0.8): s.a(sel, t, dur, opacity=1)
 
     def va(s, sel, t, dur=0.8): s.a(sel, t, dur, opacity=0)
 
 
-D = Dir()
-spec = importlib.util.spec_from_file_location("direccion", os.path.join(d, "direccion.py"))
-m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+D = Dir(); D.usa_prev = set()
 for c in caps:
     getattr(m, f"cap{c:02d}")(D, en, S)
 prj = os.path.join(d, "proyecto-" + "-".join(f"{c:02d}" for c in caps)); os.makedirs(os.path.join(prj, "assets"), exist_ok=True)
 raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 shutil.copy(os.path.join(raiz, "pipeline", "marca", "kuxmal-marca.png"), os.path.join(prj, "assets", "marca.png"))
 BL = open(os.path.join(raiz, "pipeline", "lib", "block.js"), encoding="utf-8").read()
-sets = {"casa": S.casa(), "pared": S.pared(), "libreta": S.libreta()}
+mk = {"casa": lambda: S.casa(S2.casa_mas()), "pared": lambda: S.pared(S2.pared_mas()), "libreta": S.libreta, **S2.SETS}
+sets = {k: f() for k, f in mk.items() if k in D.usa}
+json.dump(D.sfx, open(os.path.join(d, "sonidos-" + "-".join(f"{c:02d}" for c in caps) + ".json"), "w"))
+notas = "".join(f'<div id="{i}" class="nota {l}">{t}</div>' for i, t, l in D.notas)
+ids = set(re.findall(r'id="([^"]+)"', "".join(sets.values()) + notas)) | {f"{k}-w" for k in sets} | set(sets) | {"negro"}
+falta = sorted({x for j in D.js for x in re.findall(r"#([A-Za-z][\w-]*)", j.split("{")[0])} - ids)
+if falta: raise SystemExit("ids que no existen: " + ", ".join(falta))
 capas = "".join(f'<div id="{k}" class="set"><svg viewBox="0 0 1920 1080" width="1920" height="1080"><g id="{k}-w">{v}</g></svg></div>' for k, v in sets.items())
 html = f"""<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>*{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:1920px;height:1080px;overflow:hidden;background:#0c1222}}
 .set{{position:absolute;inset:0;opacity:0}}.set svg{{display:block}}#negro{{position:absolute;inset:0;background:#0c1222;z-index:9000}}
-#marca{{position:absolute;right:56px;top:44px;width:190px;opacity:.55;z-index:9001}}</style></head><body>
+#marca{{position:absolute;right:56px;top:44px;width:190px;opacity:.55;z-index:9001}}.nota{{position:absolute;bottom:64px;opacity:0;z-index:8000;background:#fbf6ea;color:#33302c;border-radius:12px;padding:20px 34px;font:italic 600 44px 'EB Garamond',serif;box-shadow:0 10px 30px #0004}}.izq{{left:80px}}.der{{right:80px}}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1920" data-height="1080">
 <div id="escena" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="1" data-layout-allow-overflow style="position:absolute;inset:0;overflow:hidden">
-{S.DEFS.replace('<defs>', '<svg width="0" height="0" style="position:absolute"><defs>') + '</svg>'}{capas}<div id="negro"></div></div>
+{S.DEFS.replace('<defs>', '<svg width="0" height="0" style="position:absolute"><defs>') + '</svg>'}{capas}{notas}<div id="negro"></div></div>
 <img id="marca" class="clip" src="assets/marca.png" data-start="0" data-duration="{TOTAL}" data-track-index="9">
 </div><script>{BL}
-const tl=gsap.timeline({{paused:true}});gsap.set("#casa-w,#pared-w,#libreta-w",{{svgOrigin:"0 0"}});
+const tl=gsap.timeline({{paused:true}});gsap.set("{",".join("#"+k+"-w" for k in sets)}",{{svgOrigin:"0 0"}});
 {chr(10).join(D.js)}
 window.__timelines=window.__timelines||{{}};window.__timelines["main"]=tl;</script></body></html>"""
 open(os.path.join(prj, "index.html"), "w", encoding="utf-8", newline="\n").write(html)
