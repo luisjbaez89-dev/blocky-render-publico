@@ -38,7 +38,16 @@ for f in mudos:
     s = f.replace("mudo-", "sonidos-").replace(".mp4", ".json")
     fx += [(n_, t0 + t, vol) for n_, t, vol in (json.load(open(s)) if os.path.exists(s) else [])]; t0 += D
 V = np.concatenate(voz); N = len(V); X = np.zeros(N, np.float32)
+def tension(dur):
+    """Colchón grave y lento para las escenas de miedo: entra y sale sin que se note."""
+    n = int(dur * SR); t = np.arange(n) / SR; x = sum(a * np.sin(2 * np.pi * f * t + p) for f, a, p in ((55, 1, 0), (55.4, .9, 1), (82.5, .5, 2), (110.7, .28, .5), (116.6, .16, 0))) * (.7 + .3 * np.sin(2 * np.pi * t / 7.3))
+    e = min(int(4 * SR), n // 2); g = np.ones(n); g[:e] = np.linspace(0, 1, e) ** 2; g[-e:] *= np.linspace(1, 0, e) ** 1.5
+    return (x / np.abs(x).max() * g).astype(np.float32)
+
+
 for n_, t, vol in fx:
+    if n_ == "tension":                                                       # aquí «vol» es la duración
+        s = tension(vol) * 10 ** (-27 / 20); i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]; continue
     s = son(n_) * vol * .32; i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]
 def guarda(x, f):
     with wave.open(f, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())

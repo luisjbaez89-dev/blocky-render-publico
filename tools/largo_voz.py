@@ -17,10 +17,10 @@ def dur(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
 
 
-async def decir(txt, out):
+async def decir(txt, out, vel=None):
     for intento in range(5):
         try:
-            c = edge_tts.Communicate(txt, N["voz"], rate=N["velocidad"], boundary="WordBoundary")
+            c = edge_tts.Communicate(txt, N["voz"], rate=vel or N["velocidad"], boundary="WordBoundary")
             pal = []
             with open(out, "wb") as f:
                 async for x in c.stream():
@@ -47,15 +47,16 @@ async def main():
         P = [x if isinstance(x, dict) else {"t": x, "pausa": None} for x in c["parrafos"]]
         sem = asyncio.Semaphore(5)
         async def uno(i, x):
-            async with sem: return await decir(x["t"], os.path.join(T, f"{c['n']:02d}-{i:02d}.mp3"))
+            async with sem: return await decir(x["t"], os.path.join(T, f"{c['n']:02d}-{i:02d}.mp3"), x.get("vel"))
         voces = await asyncio.gather(*[uno(i, x) for i, x in enumerate(P)])      # párrafos en paralelo, de cinco en cinco
         for i, x in enumerate(P):
             p = x["t"]
             f = os.path.join(T, f"{c['n']:02d}-{i:02d}.mp3"); w = f[:-3] + "wav"
-            pal = voces[i]
-            fin = pal[-1][2] + 0.18                         # sin el silencio que edge deja al final
+            pal = voces[i]; q0 = max(0.0, pal[0][1] - .06) if x.get('vel') else 0.0      # sin el silencio inicial de cada archivo
+            pal = [[a, b - q0, e - q0] for a, b, e in pal]
+            fin = pal[-1][2] + (0.10 if q0 else 0.18)                         # sin el silencio que edge deja al final
             pausa = x["pausa"] if x["pausa"] is not None else N["pausa"] + (0.5 if p.rstrip().endswith("?") and len(p) < 120 else 0)
-            ff("-i", f, "-af", f"atrim=0:{fin:.3f},apad=pad_dur={pausa:.3f}", "-ar", str(SR), "-ac", "1", w)
+            ff("-i", f, "-af", f"atrim={q0:.3f}:{q0+fin:.3f},asetpts=PTS-STARTPTS,apad=pad_dur={pausa:.3f}", "-ar", str(SR), "-ac", "1", w)
             info.append({"i": i, "t0": round(t, 3), "fin": round(t + fin, 3), "texto": p, "palabras": [[a, round(t + b, 3), round(t + e, 3)] for a, b, e in pal]})
             # subtítulos: por trozos del texto original (con puntuación), repartidos por número de letras
             toks, grupos, g = p.split(), [], []
