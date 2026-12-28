@@ -5,6 +5,7 @@ import importlib.util, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import largo_set as S
 import largo_set2 as S2
+import largo_set3 as S3
 
 d, caps = sys.argv[1], [int(x) for x in sys.argv[2].split(",")]
 norm = lambda w: re.sub(r"[^a-z0-9ñ ]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn"))
@@ -90,7 +91,7 @@ prj = os.path.join(d, "proyecto-" + "-".join(f"{c:02d}" for c in caps)); os.make
 raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 shutil.copy(os.path.join(raiz, "pipeline", "marca", "kuxmal-marca.png"), os.path.join(prj, "assets", "marca.png"))
 BL = open(os.path.join(raiz, "pipeline", "lib", "block.js"), encoding="utf-8").read()
-mk = {"casa": lambda: S.casa(S2.casa_mas()), "pared": lambda: S.pared(S2.pared_mas()), "libreta": S.libreta, **S2.SETS}
+mk = {"casa": lambda: S.casa(S2.casa_mas()), "pared": lambda: S.pared(S2.pared_mas()), "libreta": S.libreta, **S2.SETS, **S3.SETS3}
 sets = {k: f() for k, f in mk.items() if k in D.usa}
 json.dump(D.sfx, open(os.path.join(d, "sonidos-" + "-".join(f"{c:02d}" for c in caps) + ".json"), "w"))
 notas = "".join(f'<div id="{i}" class="nota {l}">{t}</div>' for i, t, l in D.notas)

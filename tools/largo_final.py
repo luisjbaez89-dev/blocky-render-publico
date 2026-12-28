@@ -18,6 +18,9 @@ def son(n):
     if n == "seco": x = .7 * s(2350, 130) + .4 * s(3900, 190) + .25 * ru * np.exp(-t * 420)
     elif n == "hueco": x = .9 * s(215, 17) + .5 * s(355, 24) + .25 * s(1500, 110) + .15 * ru * np.exp(-t * 300)
     elif n == "gota": f = 780 + 900 * np.clip(t / .05, 0, 1); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 34) * np.clip(t / .004, 0, 1)
+    elif n == "tic":                                                           # gota dentro del muro, con un eco corto
+        f = 1150 + 500 * np.clip(t / .03, 0, 1); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 55) * np.clip(t / .002, 0, 1) + .35 * s(2600, 160)
+        for q, v in ((.085, .32), (.17, .16), (.26, .08)): x = x + v * np.pad(x, (int(q * SR), 0))[:t.size]
     elif n == "clic": x = .6 * s(1700, 170) + .5 * s(620, 90) + .3 * ru * np.exp(-t * 500)
     else: x = .8 * s(140, 26) + .3 * ru * np.exp(-t * 90)                     # golpe apagado de martillo
     return (x / np.abs(x).max()).astype(np.float32)
@@ -48,8 +51,9 @@ if os.path.exists(mus):
     def pon(a, z, ent, sal):
         n = int((z - a) * SR); x = np.tile(m, n // len(m) + 1)[:n].copy(); g = np.ones(n); e, s_ = int(ent * SR), int(sal * SR); g[:e] = np.linspace(0, 1, e); g[-s_:] *= np.linspace(1, 0, s_); i = int(a * SR); M[i:i + n] += (x * g)[:N - i]
     ini = {c: a for a, _, c in marcas}; T = N / SR
-    pon(0, ini.get(1, 60), 2.5, 7); pon(ini[10], T, 5, 5)
-    fin_voz = T - 16; g = np.ones(N, np.float32); i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6; M *= g      # sube apenas cuando ya no se habla
+    pon(0, ini.get(1, 60), 2.5, 7); fin_voz = T
+    if 10 in ini: pon(ini[10], T, 5, 5); fin_voz = T - 16
+    g = np.ones(N, np.float32); i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6; M *= g      # sube apenas cuando ya no se habla
 else: print("sin música")
 Y = V + X + amb.astype(np.float32) + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)
 guarda(Y, "/tmp/mezcla.wav")
