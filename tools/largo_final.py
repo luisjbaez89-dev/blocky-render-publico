@@ -60,9 +60,10 @@ if os.path.exists(mus):
     def pon(a, z, ent, sal):
         n = int((z - a) * SR); x = np.tile(m, n // len(m) + 1)[:n].copy(); g = np.ones(n); e, s_ = int(ent * SR), int(sal * SR); g[:e] = np.linspace(0, 1, e); g[-s_:] *= np.linspace(1, 0, s_); i = int(a * SR); M[i:i + n] += (x * g)[:N - i]
     ini = {c: a for a, _, c in marcas}; T = N / SR
-    pon(0, ini.get(1, 60), 2.5, 7); fin_voz = T
-    if 10 in ini: pon(ini[10], T, 5, 5); fin_voz = T - 16
-    g = np.ones(N, np.float32); i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6; M *= g      # sube apenas cuando ya no se habla
+    pon(0, ini.get(1, 60), 2.5, 7); g = np.ones(N, np.float32)
+    if 10 in ini:                                                             # cierre del video completo; una muestra no lo lleva
+        pon(ini[10], T, 5, 5); fin_voz = T - 16; i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6
+    M *= g                                                                    # sube apenas cuando ya no se habla
 else: print("sin música")
 Y = V + X + amb.astype(np.float32) + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)
 guarda(Y, "/tmp/mezcla.wav")

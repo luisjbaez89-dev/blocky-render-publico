@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       id: { description: "Carpeta en largos/", required: true }
-      grupos: { description: "Grupos de capítulos separados por espacio", required: true, default: "0,1 2 3 4 5 6 7 8 9 10" }
+      grupos: { description: "Grupos de capítulos separados por espacio; «solo-union» rehace la mezcla con lo de previo", required: true, default: "0,1 2 3 4 5 6 7 8 9 10" }
       voz_run: { description: "Corrida de largo-voz", required: true }
       previo: { description: "Corrida anterior de donde tomar los capítulos que no se rehacen (opcional)", required: false, default: "" }
       musica: { description: "Pista de apertura y cierre", required: false, default: "silent-descent" }
@@ -25,6 +25,7 @@ jobs:
         run: echo "g=$(printf '%s\n' $G | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
   capitulo:
     needs: lista
+    if: inputs.grupos != 'solo-union'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     strategy:
@@ -58,6 +59,7 @@ jobs:
         with: { name: "tramo-${{ env.K }}", path: out, retention-days: 14 }
   union:
     needs: capitulo
+    if: ${{ !cancelled() && (needs.capitulo.result == 'success' || inputs.grupos == 'solo-union') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env: { PREVIO: "${{ inputs.previo }}", MUS: "${{ inputs.musica }}" }
@@ -76,7 +78,7 @@ jobs:
       - run: |
           gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
           mkdir -p tramos nuevo out; if [ -n "$PREVIO" ]; then gh run download "$PREVIO" -p 'tramo-*' -D tramos; fi
-          gh run download "$GITHUB_RUN_ID" -p 'tramo-*' -D nuevo; cp -r nuevo/. tramos/; ls -R tramos | head -60
+          if [ "${{ inputs.grupos == 'solo-union' }}" != true ]; then gh run download "$GITHUB_RUN_ID" -p 'tramo-*' -D nuevo; fi; cp -r nuevo/. tramos/; ls -R tramos | head -60
       - run: python tools/mixkit.py biblioteca
       - run: python tools/largo_final.py "largos/$ID" tramos "biblioteca/music/$MUS.mp3" out/completo.mp4
       - name: Revisión automática
