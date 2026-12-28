@@ -44,11 +44,17 @@ async def main():
     t_abs, caps, srt, piezas = 0.0, [], [], []
     for c in N["capitulos"]:
         t, lista, info = 0.8 if c["n"] == 0 else 1.2, [], []
-        for i, p in enumerate(c["parrafos"]):
+        P = [x if isinstance(x, dict) else {"t": x, "pausa": None} for x in c["parrafos"]]
+        sem = asyncio.Semaphore(5)
+        async def uno(i, x):
+            async with sem: return await decir(x["t"], os.path.join(T, f"{c['n']:02d}-{i:02d}.mp3"))
+        voces = await asyncio.gather(*[uno(i, x) for i, x in enumerate(P)])      # párrafos en paralelo, de cinco en cinco
+        for i, x in enumerate(P):
+            p = x["t"]
             f = os.path.join(T, f"{c['n']:02d}-{i:02d}.mp3"); w = f[:-3] + "wav"
-            pal = await decir(p, f)
+            pal = voces[i]
             fin = pal[-1][2] + 0.18                         # sin el silencio que edge deja al final
-            pausa = N["pausa"] + (0.5 if p.rstrip().endswith("?") and len(p) < 120 else 0)
+            pausa = x["pausa"] if x["pausa"] is not None else N["pausa"] + (0.5 if p.rstrip().endswith("?") and len(p) < 120 else 0)
             ff("-i", f, "-af", f"atrim=0:{fin:.3f},apad=pad_dur={pausa:.3f}", "-ar", str(SR), "-ac", "1", w)
             info.append({"i": i, "t0": round(t, 3), "fin": round(t + fin, 3), "texto": p, "palabras": [[a, round(t + b, 3), round(t + e, 3)] for a, b, e in pal]})
             # subtítulos: por trozos del texto original (con puntuación), repartidos por número de letras

@@ -1,0 +1,2325 @@
+{
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "-6%",
+ "pausa": 0.6,
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "Volvió",
+   "parrafos": [
+    {
+     "t": "Por fin tenían su casita.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No era grande. Tampoco era nueva. Tenía algunos detalles que reparar, pintura que ya había perdido su color y un patio que necesitaba mucho trabajo. Pero era suya.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita y Toño habían pasado años ahorrando para comprarla. Y ahora, por primera vez, podían empezar a construir la vida que tanto habían imaginado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita soñaba con poner un piso color arena. Toño quería abrir la cocina para que se conectara con la sala. Sofi, su hija de diez años, quería una pared completa para pintar un mural. Y Nico, el más pequeño, de seis años, tenía un sueño mucho más sencillo: poner una casa de campaña en la sala y dormir ahí los cuatro.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Esa noche habían decidido cumplirlo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sacaron las cobijas, acomodaron las almohadas y apagaron las luces. Los cuatro estaban en el suelo, riéndose, cuando Nico encendió su lámpara y empezó a alumbrar las paredes.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Entonces dejó de reírse.",
+     "pausa": 0.5
+    },
+    {
+     "t": "En la pared, justo donde terminaba el piso, había aparecido otra vez.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una mancha oscura.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La pintura estaba inflada y se desprendía en pequeños pedazos. Tenía dos huequitos arriba y uno abajo. Parecía una cara.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La habían raspado y pintado tres veces desde que llegaron a vivir ahí.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Las tres veces había vuelto.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico se acercó un poquito, levantó la lámpara y llamó a su papá.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Papá...",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño se asomó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Qué pasó?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Está respirando.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Los cuatro se quedaron mirando la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y entonces, desde el otro lado de la pintura, escucharon algo.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tic.",
+     "pausa": 1.5
+    },
+    {
+     "t": "Tic.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Esa noche nadie durmió en la sala.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y lo que todavía no sabían era que aquella mancha llevaba años intentando decirles algo.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "titulo": "Aquí hay algo",
+   "parrafos": [
+    {
+     "t": "Yo soy Blocky, un block de concreto con casco. Y hoy te voy a contar la historia de una familia que compró una casa usada y descubrió que había algo viviendo dentro de sus paredes.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Bueno... algo que parecía estar vivo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Porque en construcción hay una cosa que debes recordar: una casa no sabe hablar, pero sí sabe avisar cuando algo está mal.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El problema es que muchas veces no entendemos sus señales.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Todo empezó el domingo siguiente, durante la comida familiar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño les contó a sus parientes lo de la mancha. Les explicó que primero la había raspado, después había comprado pintura nueva y finalmente había cubierto la zona con un panel de madera para no volver a verla.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero el panel empezó a oler.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cuando lo retiraron, la mancha estaba ahí. Más grande que antes.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El tío Beto dijo que seguramente era una filtración de la azotea.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La abuela comentó que tanta humedad podía terminar afectando la salud de los niños.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y la tía Queta, que llevaba un rato escuchando en silencio, dejó la cuchara sobre la mesa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Eso no es humedad. Esta casa está embrujada.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño se rio.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nadie más lo hizo.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Entonces intervino doña Chela, la vecina de enfrente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Les contó que el dueño anterior, don Evaristo, también tenía problemas con esa misma pared. La pintaba constantemente. Un año de amarillo, otro de azul, después de verde.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y un día, sin dar demasiadas explicaciones, vendió la casa y se fue.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Yo siempre pensé que era porque no podía con esa humedad, dijo doña Chela. Pero nunca me explicó nada.",
+     "pausa": 0.45
+    },
+    {
+     "t": "A partir de ahí empezaron a recordar otras cosas extrañas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "En las noches se escuchaban pasos en el techo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La puerta del baño se atoraba sin razón.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La luz de la sala parpadeaba.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cerca de la mancha hacía frío, incluso cuando afuera hacía mucho calor.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y había un olor a tierra mojada que aparecía de repente, aunque no hubiera llovido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero lo que más preocupó a Lupita fue lo que dijo Sofi.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A veces, cuando me baño, siento que hay alguien conmigo. Me empieza a doler la cabeza y me da mucho sueño.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Esa noche los cuatro durmieron juntos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sofi, sin embargo, no podía dejar de pensar en lo que había escuchado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sacó su cuaderno y dibujó un fantasma por cada cosa que habían contado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Uno para los pasos.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro para la puerta.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro para la luz.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro para el frío.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro para el olor.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro para lo que sentía en el baño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y uno más, sin cara, para el que hacía tic detrás de la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A la mañana siguiente enseñó los dibujos a sus papás.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si hay algo en esta casa, vamos a descubrir qué es. Uno por uno.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño sonrió.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Y cómo piensas atraparlos?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Sofi levantó su cuaderno.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Con pistas.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Porque una cosa era tener miedo de una casa y otra muy distinta era investigar por qué estaba haciendo esas cosas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y así empezó la búsqueda.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Los pasos en el techo",
+   "parrafos": [
+    {
+     "t": "La primera noche de investigación hubo viento.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Eran casi las once cuando los cuatro escucharon algo encima de sus cabezas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Parecía que alguien caminaba sobre la azotea.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Los pasos avanzaban lentamente, llegaban hasta una esquina y después regresaban arrastrando algo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico se tapó hasta la nariz.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño quiso salir a revisar, pero Lupita lo detuvo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Mañana. Ahorita no te vas a subir ahí.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Esperaron hasta que salió el sol.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Entonces Toño y Lupita subieron a la azotea, mientras los niños observaban desde abajo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No encontraron a nadie.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Lo que sí encontraron fue un impermeabilizante viejo, con varias partes despegadas. Algunas tiras estaban levantadas y se movían con el viento.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una ráfaga llegó justo cuando Toño estaba observando una de ellas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La tira se levantó y golpeó la superficie.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Ese era el fantasma.",
+     "pausa": 0.5
+    },
+    {
+     "t": "No eran pasos. Era el impermeabilizante golpeando la losa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño soltó el aire, aliviado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero entonces descubrió algo más.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cerca de la bajada del agua había una marca circular de tierra seca. Parecía el lugar donde antes se había formado un charco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El tío Beto podía tener razón. Una entrada de agua por la azotea podía terminar mojando una pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Bajaron para revisar el interior.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero Sofi encontró algo extraño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La mancha estaba abajo, muy cerca del piso. La parte superior de la pared no mostraba señales visibles de humedad.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si el agua entra por arriba, ¿por qué no está mojada primero la parte de arriba? preguntó.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño no supo qué contestar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Además, Lupita recordó que la mancha había aparecido y crecido durante periodos en los que prácticamente no había llovido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La azotea tenía un problema real y necesitaba reparación, pero las pistas no bastaban para culparla de aquella mancha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sofi tachó el primer fantasma.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y escribió debajo:",
+     "pausa": 0.35
+    },
+    {
+     "t": "El agua no siempre viene de la lluvia.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También había algo importante que debían atender. Si el impermeabilizante seguía despegándose, el agua podría entrar por otros puntos y provocar daños en la losa. Por eso Toño decidió pedir una revisión de la azotea.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero la mancha seguía ahí.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y el tic todavía no tenía explicación.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "La puerta que no quería abrir",
+   "parrafos": [
+    {
+     "t": "Dos noches después, Nico fue al baño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Todo estaba tranquilo. Se lavó las manos, se miró al espejo y salió.",
+     "pausa": 0.6
+    },
+    {
+     "t": "O al menos intentó salir.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La puerta no abrió.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Primero jaló suavemente.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Volvió a intentarlo con las dos manos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Era como si alguien estuviera sujetándola desde el otro lado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "¡Mamá!",
+     "pausa": 0.45
+    },
+    {
+     "t": "Lupita corrió desde la sala. Intentó abrir y tuvo que empujar con fuerza para liberar la puerta.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico salió inmediatamente y se abrazó a ella.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Había alguien deteniéndola, dijo.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Al día siguiente, Toño contó lo sucedido a un compadre que trabajaba en construcción.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El hombre escuchó y le dijo algo que lo preocupó.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cuando una casa presenta movimientos, las puertas pueden empezar a atorarse. Hay que revisar si existen grietas.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Así que buscaron con cuidado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Revisaron las esquinas de puertas y ventanas, observaron las paredes con una lámpara colocada de lado y buscaron grietas que pudieran indicar movimientos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Encontraron algunas fisuras pequeñas en el acabado, pero ninguna que por sí sola demostrara un problema estructural.",
+     "pausa": 0.6
+    },
+    {
+     "t": "De todas maneras, contrataron a una ingeniera estructurista para revisar la vivienda.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ella inspeccionó la casa y no encontró señales suficientes para concluir que existiera un hundimiento. También les advirtió que debían revisar el soporte del tinaco y asegurarse de que estuviera colocado sobre una estructura adecuada para su peso.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero la puerta seguía atorándose.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Entonces Sofi tuvo una idea.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Le pidió a Nico que volviera al baño durante el día. Esta vez no tenía que cerrar la puerta. Solamente observarla.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico se agachó y descubrió que la parte superior pasaba sin problemas, pero abajo la puerta rozaba el piso.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La madera estaba hinchada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cuando la madera absorbe humedad, puede aumentar de volumen y deformarse. Por eso una puerta que antes abría perfectamente puede empezar a rozar o atorarse.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No había nadie sujetándola.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La puerta estaba absorbiendo agua.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero entonces apareció otra pregunta.",
+     "pausa": 0.6
+    },
+    {
+     "t": "¿De dónde venía esa humedad?",
+     "pausa": 0.95
+    },
+    {
+     "t": "Sofi salió del baño y caminó hacia la sala.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Miró la pared que compartían los dos espacios.",
+     "pausa": 0.6
+    },
+    {
+     "t": "De un lado estaba el baño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Del otro, exactamente ahí, la mancha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Papá... ¿y si el agua está pasando por dentro de esta pared?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño se quedó observando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "No tenían pruebas todavía, pero por primera vez dos problemas diferentes parecían estar relacionados.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La puerta hinchada y la mancha podían tener un mismo origen.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Mientras investigaban, descubrieron otro olor desagradable en el baño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ese sí desapareció fácilmente.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Una coladera del piso, que casi no utilizaban, tenía seco el sello de agua que normalmente impide que los gases del drenaje regresen al interior.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Le echaron agua, ventilaron el lugar y el olor desapareció.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero cuando Nico volvió a la sala, hizo una cara extraña.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Aquí todavía huele a tierra mojada.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Sofi miró su cuaderno.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El olor del drenaje ya estaba resuelto.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El otro no.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y estaba justo donde seguía apareciendo la mancha.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "El fantasma que no se ve",
+   "parrafos": [
+    {
+     "t": "Todavía faltaba descubrir qué le sucedía a Sofi en el baño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cada vez que se bañaba, sentía dolor de cabeza, mareo y mucho sueño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Al principio pensaron que podía ser el vapor del agua caliente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero Lupita confesó que a ella también le sucedía.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A veces entraba al baño y sentía que necesitaba salir inmediatamente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No había ruido.",
+     "pausa": 0.5
+    },
+    {
+     "t": "No había manchas nuevas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "No había nada que pudieran señalar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Hasta que una tarde Toño entró al patio y percibió un olor extraño, parecido al de algo quemándose.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La familia había techado el patio al poco tiempo de llegar. Después, para evitar que entrara el frío, instalaron una puerta y cerraron una abertura que antes permitía la ventilación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y en ese mismo patio estaba el calentador de gas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño se quedó mirando el aparato.",
+     "pausa": 0.6
+    },
+    {
+     "t": "De pronto recordó que desde que habían cerrado el espacio, el calentador permanecía funcionando en un lugar mucho menos ventilado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Esto ya no era un misterio para investigar durante la noche.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Era una emergencia potencial.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El calentador podía estar produciendo gases de combustión peligrosos, entre ellos monóxido de carbono.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y aquí hay algo que debes recordar: el monóxido de carbono no tiene color ni olor. No puedes reconocerlo por el olfato. El olor a quemado que percibió Toño podía proceder de otros productos de combustión, pero no era una señal confiable para detectar el monóxido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Este gas puede provocar dolor de cabeza, mareo, náusea, confusión y somnolencia. En concentraciones peligrosas puede causar la muerte.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No se quedaron a revisar nada. Todos salieron inmediatamente al aire libre.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Desde afuera llamaron al 911.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No regresaron a la vivienda hasta recibir indicaciones de que era seguro hacerlo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Después, un técnico calificado revisó la instalación, la ventilación y la salida de gases del calentador. El aparato no volvió a utilizarse hasta quedar corregido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También instalaron un detector de monóxido de carbono adecuado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A los cuatro los revisó un médico. Los niños estaban bien, pero Lupita no podía dejar de pensar en lo que había pasado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La tía Queta tenía razón en algo: había un peligro en aquella casa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nada más que no era un fantasma.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y estaba escondido en un lugar donde nadie había pensado buscarlo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La familia entendió que no todos los síntomas tenían que proceder de la misma causa. Una casa puede tener varios problemas al mismo tiempo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero quedaba una pregunta.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Qué estaba provocando la mancha?",
+     "pausa": 0.95
+    },
+    {
+     "t": "Para investigar si el agua del patio podía estar afectando aquella pared, decidieron hacer una prueba sencilla.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Durante varios días evitaron lavar en esa zona y mantuvieron el piso seco. Sofi dibujó con lápiz el contorno de la mancha y escribió la fecha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Doce de febrero.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Si el agua venía del patio, al mantenerlo seco deberían notar algún cambio.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico revisaba la marca todas las mañanas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Un día.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Dos días.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Tres días.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Hasta que una mañana llamó a todos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "¡Se movió!",
+     "pausa": 0.45
+    },
+    {
+     "t": "La mancha había rebasado la línea de lápiz.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El patio estaba seco.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y la mancha seguía creciendo.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "El frío y la luz",
+   "parrafos": [
+    {
+     "t": "Esa noche, mientras cenaban, la luz de la sala parpadeó.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una vez.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Dos veces.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y después se apagó durante unos segundos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cuando regresó, Toño juró que la cara de la mancha parecía diferente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita se acercó a la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No necesitó tocarla para notar que algo no estaba bien.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La zona cercana a la mancha se sentía mucho más fría que el resto de la habitación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La tía Queta había dicho que los espíritus traían frío.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero Sofi no estaba convencida.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Fue por un vaso de agua, mojó un poquito su brazo y sopló sobre la piel.",
+     "pausa": 0.6
+    },
+    {
+     "t": "¿Qué sientes, Nico?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Frío.",
+     "pausa": 0.45
+    },
+    {
+     "t": "¿Y por qué?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Nico se quedó pensando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El agua, al evaporarse, utiliza calor del lugar donde está. Por eso sentimos frío cuando salimos de una alberca y el agua de nuestra piel empieza a secarse.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La humedad en una pared también puede producir cambios de temperatura en su superficie.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No era una prueba definitiva del origen de la filtración, pero sí otra pista.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La pared estaba mojada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y el agua seguía llegando.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Entonces Sofi encontró algo más.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cerca de la mancha había un polvito blanco, parecido a la sal.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Doña Chela lo llamaba salitre.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y aunque ese nombre se usa de manera cotidiana para distintos depósitos blanquecinos, podía tratarse de sales que el agua había transportado desde el interior del muro y dejado en la superficie al evaporarse.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Era otra señal de humedad.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero todavía no les decía de dónde venía.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Quedaba el fantasma de la luz.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño revisó desde cierta distancia el contacto que utilizaban para conectar la televisión. Recordó que varias veces había sentido la clavija caliente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Había un multicontacto, una extensión y un calefactor conectados al mismo circuito.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Además, descubrieron que alguien había instalado una pastilla de mayor capacidad para evitar que se disparara.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Eso era peligroso.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Una protección eléctrica sobredimensionada puede permitir que los cables se calienten más de lo que deberían antes de que la pastilla interrumpa la corriente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La familia se mantuvo alejada de la instalación. No intentaron desmontar el contacto ni tocar los cables. Un electricista revisó el circuito, los conductores y las protecciones, y corrigió la instalación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La luz dejó de parpadear.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sofi tachó otro fantasma.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Pero cuando miró su cuaderno, notó algo interesante.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Los pasos tenían una explicación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La puerta tenía una explicación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El olor del drenaje tenía otra.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El peligro del baño también.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y la luz, aunque era un problema diferente, ya estaba atendida.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sin embargo, seguían pendientes dos cosas: el olor a tierra mojada y la mancha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El frío y las sales indicaban que había humedad.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero no explicaban quién la estaba provocando.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico miró la pared.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Y si es el fantasma de don Evaristo?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Nadie contestó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Porque entonces recordaron algo que había dicho doña Chela.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Evaristo llevaba años pintando exactamente ese mismo lugar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y si había pintado tantas veces, seguramente había visto algo que ellos todavía no habían descubierto.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "Los colores de don Evaristo",
+   "parrafos": [
+    {
+     "t": "Toño tomó una espátula.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Se acercó a la mancha y comenzó a retirar cuidadosamente la pintura que ya estaba desprendida.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Debajo del blanco apareció un beige.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Era la pintura que él mismo había colocado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Debajo del beige apareció un verde.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Después un azul.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y más abajo, un amarillo y un rosa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cinco colores diferentes.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cinco capas de pintura.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cinco intentos de ocultar el mismo problema.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita se quedó mirando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Entonces don Evaristo sabía que esto pasaba.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño no contestó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "De pronto, la historia del antiguo dueño dejó de parecer una simple anécdota.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Había vivido con aquella mancha durante años. La había cubierto una y otra vez, hasta que decidió vender la casa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y ahora la familia estaba enfrentando exactamente lo mismo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita se sentó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Y si nosotros tampoco podemos arreglarla?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño intentó tranquilizarla, pero tampoco sabía qué decir.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Habían comprado la casa para empezar una nueva vida. No para gastar todos sus ahorros reparando problemas que ni siquiera conocían.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Mientras hablaban, una moneda se le cayó a Toño de la mano.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Rodó por el piso y llegó hasta la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cuando la levantó, notó algo extraño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Golpeó suavemente una loseta del centro de la sala.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Toc.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El sonido era firme.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Después golpeó una que estaba justo al pie de la mancha.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tum.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El sonido era diferente.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Como un pequeño tambor.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Probó con otra.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tum.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y con otra más.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cinco losetas seguidas sonaban huecas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No significaba que hubiera un túnel debajo de la casa, como imaginó Nico, pero sí podía indicar que el recubrimiento se había despegado de su base.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La humedad prolongada podía estar contribuyendo al deterioro del adhesivo o del sistema de colocación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ahora el problema no parecía limitarse a la pintura.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También había daños en el piso.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sofi puso su cuaderno sobre una silla y comenzó a leer las pistas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Moja la pared. Hincha la puerta. Enfría. Deja polvito blanco. Puede estar afectando el piso. Huele a tierra mojada. Y sigue pasando aunque no llueva.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Miró a sus papás.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Todo está cerca del baño y de la sala.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Toño se quedó pensando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Qué tenemos en una casa que lleva agua por dentro de las paredes?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Sofi levantó la cabeza.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¡Las tuberías!",
+     "pausa": 0.45
+    },
+    {
+     "t": "Todos voltearon hacia la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y entonces escucharon otra vez:",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tic.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Por primera vez, la familia tenía un sospechoso.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero necesitaban comprobarlo.",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "titulo": "La noche de la trampa",
+   "parrafos": [
+    {
+     "t": "Toño llamó a Don Chuy, un plomero que trabajaba en la zona.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Le explicó lo de la mancha, la puerta, el olor y las losetas que sonaban huecas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy escuchó con atención.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Puede ser una fuga, pero no vamos a romper la pared nada más porque sí. Primero hay que investigar.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Le explicó que una fuga pequeña puede pasar desapercibida durante mucho tiempo. A veces no forma un charco visible porque el agua se absorbe en los materiales o se evapora poco a poco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También le preguntó cómo recibía agua la casa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño le explicó que tenían un tinaco en la parte superior, desde donde se distribuía el agua a los baños y a la cocina.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy propuso una prueba de observación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Primero había que asegurarse de que el tinaco estuviera lleno. Después, cerrar la alimentación de entrada y evitar que alguien utilizara agua durante el periodo de prueba.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También había que descartar que el sanitario estuviera perdiendo agua silenciosamente y comprobar que no hubiera otras salidas abiertas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La prueba no iba a identificar por sí sola el lugar de la fuga, pero podía demostrar que el sistema estaba perdiendo agua sin que nadie la utilizara.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Así que esa tarde prepararon todo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño marcó el nivel del agua del tinaco con una cinta colocada como referencia.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sofi anotó la hora.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nico preguntó si tenían que quedarse despiertos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No necesariamente, respondió Toño. Pero mañana vamos a revisar si cambió el nivel.",
+     "pausa": 0.45
+    },
+    {
+     "t": "La familia cerró la alimentación de entrada y dejó aisladas las salidas de consumo para evitar utilizar agua durante la prueba.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También verificaron que el sanitario no estuviera descargando agua por su cuenta.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Esa noche decidieron dormir en la sala.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Frente a la mancha.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Con las luces apagadas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Las once.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Las doce.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El viento movió algo en el techo.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Pas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Ya sabían que era el impermeabilizante.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero eso no evitó que Nico se acercara un poquito más a su mamá.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La una.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La calle quedó en silencio.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El refrigerador dejó de hacer ruido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y entonces lo escucharon.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tic.",
+     "pausa": 2.0
+    },
+    {
+     "t": "Tic.",
+     "pausa": 2.0
+    },
+    {
+     "t": "Tic.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Lupita abrió los ojos.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Toño dejó de respirar por un instante.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico tomó su lámpara.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Se acercó lentamente a la pared y puso la oreja cerca de la mancha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Escuchó durante varios segundos.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Después volteó hacia sus papás.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No está enojado.",
+     "pausa": 0.45
+    },
+    {
+     "t": "¿Entonces qué está haciendo? preguntó Sofi.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Nico respondió:",
+     "pausa": 0.35
+    },
+    {
+     "t": "Está goteando.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Nadie dijo nada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Porque esa explicación tenía sentido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y a la mañana siguiente tendrían que comprobarlo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "En cuanto salió el sol, Toño subió a revisar el tinaco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El nivel del agua estaba por debajo de la marca.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No había sido una diferencia enorme, pero sí suficiente para justificar una revisión profesional.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Repitieron la prueba para descartar errores de observación y asegurarse de que no hubiera consumos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El nivel volvió a bajar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ya no era solamente una sospecha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El sistema estaba perdiendo agua.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero todavía faltaba encontrar el punto exacto.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Podía ser una conexión del tinaco, una tubería de distribución, una válvula o alguna otra unión.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy les explicó que era importante revisar por tramos, sin abrir toda la pared innecesariamente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La mancha tenía un culpable probable.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y estaba escondido.",
+     "pausa": 0.5
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "Adentro de la pared",
+   "parrafos": [
+    {
+     "t": "Don Chuy regresó al día siguiente con sus herramientas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Llevaba un equipo para localizar indicios de fugas en instalaciones ocultas y escuchar el movimiento del agua en las tuberías.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Primero revisó las conexiones visibles.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Después comprobó el recorrido de la instalación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Fue avanzando desde el baño hasta la sala.",
+     "pausa": 0.6
+    },
+    {
+     "t": "En algunos puntos no encontró nada extraño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "En otros, el equipo registraba sonidos que podían corresponder al funcionamiento normal de la instalación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Hasta que llegó a la pared de la mancha.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Se quedó quieto.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Volvió a escuchar.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Después movió el equipo unos centímetros.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y volvió a escuchar.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nico, que observaba desde la puerta, señaló un punto un poquito más arriba de la zona dañada.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ahí.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Don Chuy lo miró.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Por qué dices que ahí?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Porque ahí hace tic.",
+     "pausa": 0.45
+    },
+    {
+     "t": "El plomero colocó nuevamente el equipo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Escuchó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y esta vez pareció encontrar algo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Marcó una pequeña cruz con gis.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Vamos a revisar aquí primero.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Antes de abrir, cerró el suministro de agua correspondiente y verificó que la instalación estuviera aislada.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño retiró los muebles cercanos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita llevó a los niños unos pasos atrás.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy comenzó a retirar cuidadosamente el acabado dañado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Un golpe.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Se desprendió la pintura blanca.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Debajo apareció el verde.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Otro golpe.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cayó un pedazo de recubrimiento.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El azul.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Después el amarillo.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y el rosa.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La historia de don Evaristo estaba apareciendo frente a ellos, capa por capa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Finalmente quedó al descubierto una pequeña sección del muro.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Había un hueco oscuro.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Del tamaño de un libro.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Salió un aire fresco, acompañado por aquel olor a tierra mojada que llevaban meses intentando explicar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nadie quiso acercarse demasiado.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nico levantó su lámpara.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Al fondo del hueco, algo brilló.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Era redondo.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Pequeño.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Parecía un ojo.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Los estaba mirando.",
+     "pausa": 3.0
+    },
+    {
+     "t": "Entonces el brillo se hizo más grande.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La superficie tembló.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y cayó.",
+     "pausa": 1.1
+    },
+    {
+     "t": "Tic.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Era una gota.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Una gota de agua colgada de una unión vieja de la tubería.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cayó una.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y detrás de ella comenzó a formarse otra. El agua ya estaba cerrada, pero el tubo todavía guardaba un poco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy alumbró el punto exacto.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La unión tenía deteriorado su sello y estaba dejando escapar agua poco a poco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No era una ruptura enorme.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No había un chorro.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Solamente una filtración pequeña, constante y escondida.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una gota después de otra.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Día tras día.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Mes tras mes.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Año tras año.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Ese era el culpable.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Una unión defectuosa en la tubería de agua.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El agua había estado mojando lentamente el interior del muro. Los materiales absorbían parte de esa humedad y la transportaban hacia otras zonas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La pintura se inflaba y se desprendía.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Las sales quedaban en la superficie cuando el agua se evaporaba.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La madera de la puerta del baño absorbía humedad y se hinchaba.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La pared se sentía fría por las condiciones de humedad y evaporación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y el piso cercano había sufrido deterioro, hasta que algunas losetas comenzaron a sonar huecas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Todo estaba conectado.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La mancha no era el problema.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Era la víctima.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y la tubería era la culpable.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lupita se sentó en el suelo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Primero comenzó a reírse.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Después Toño.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Luego Sofi.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Se reían porque, después de tantos días imaginando fantasmas, acababan de descubrir algo que estaba frente a ellos desde hacía años.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico, sin embargo, seguía mirando el tubo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pobrecito, dijo. Llevaba mucho tiempo avisando.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Y por primera vez, nadie se rio de él.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "Los fantasmas que sí había",
+   "parrafos": [
+    {
+     "t": "Don Chuy explicó que no bastaba con apretar aquella unión.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Por la antigüedad de la instalación, era conveniente sustituir el tramo deteriorado y revisar las conexiones cercanas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Así que realizó la reparación, utilizando materiales compatibles con la tubería y adecuados para la instalación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Después hizo una prueba de presión en el tramo reparado, siguiendo el procedimiento correspondiente al sistema.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La presión se mantuvo estable durante el tiempo de comprobación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No se observaron nuevas pérdidas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero todavía no podían cerrar la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Don Chuy se lo explicó a Toño.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Mire, el problema de la fuga ya está atendido. Pero el muro sigue mojado. Si lo tapa y lo pinta ahorita, puede volver a tener problemas.",
+     "pausa": 0.45
+    },
+    {
+     "t": "La humedad que permanece dentro de los materiales necesita tiempo para disminuir.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y ese tiempo puede variar según la cantidad de agua acumulada, los materiales y la ventilación.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Primero había que asegurarse de que no existieran más fugas. Después permitir el secado, retirar los materiales que estuvieran dañados y reparar el acabado cuando las condiciones fueran adecuadas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La pintura nueva tendría que esperar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño miró la pared.",
+     "pausa": 0.5
+    },
+    {
+     "t": "¿Entonces todavía falta?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Sí. Pero ahora ya sabemos qué estamos reparando.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Mientras tanto, Sofi puso su cuaderno sobre la mesa.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Tenía todos los fantasmas dibujados.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Los pasos.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La puerta.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El olor.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El frío.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La luz.",
+     "pausa": 0.5
+    },
+    {
+     "t": "El del baño.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y el que hacía tic.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Los fue señalando uno por uno.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El fantasma de los pasos era el impermeabilizante despegado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El de la puerta era la madera hinchada por la humedad.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El olor del drenaje era una coladera cuyo sello de agua se había secado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El del baño había sido el peligroso monóxido de carbono.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El frío y el polvito blanco eran pistas relacionadas con la humedad.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y el de la luz era una instalación eléctrica que necesitaba atención urgente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ninguno era sobrenatural.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Pero todos eran reales.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Toño se quedó pensando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Entonces, ¿qué arreglamos primero?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Lupita respondió:",
+     "pausa": 0.35
+    },
+    {
+     "t": "Lo que puede hacernos daño.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Y tenía razón.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Primero atendieron el peligro del calentador y la instalación eléctrica.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Después resolvieron la filtración.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La azotea todavía necesitaba reparación. El tinaco debía permanecer sobre un soporte adecuado y el patio necesitaba corregir el problema de acumulación de agua.",
+     "pausa": 0.6
+    },
+    {
+     "t": "También tendrían que revisar el piso y los acabados afectados.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Los sueños de la familia tendrían que esperar un poco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El piso color arena no se compraría ese mes.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La cocina seguiría cerrada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y Sofi todavía no tendría su mural.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero ahora sabían que estaban protegiendo algo mucho más importante.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Su casa.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Porque una reparación puede esperar cuando es solamente estética. Pero una fuga, un problema eléctrico o una instalación de gas peligrosa no deben dejarse para después.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La casa no necesita que le pongas una pintura más cara.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Necesita que descubras por qué se está dañando.",
+     "pausa": 0.6
+    },
+    {
+     "t": "El domingo siguiente regresó toda la familia a comer.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La tía Queta entró despacito, mirando las esquinas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "¿Y el fantasma?",
+     "pausa": 0.45
+    },
+    {
+     "t": "Nico desapareció un momento y regresó con un frasco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Adentro estaba un pedacito del tubo viejo que Don Chuy había retirado.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Lo levantó orgulloso.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Aquí está, tía. Ya lo atrapamos.",
+     "pausa": 0.45
+    },
+    {
+     "t": "La tía Queta se quedó mirando el frasco.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y esta vez sí se rio.",
+     "pausa": 0.6
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "titulo": "Silencio",
+   "parrafos": [
+    {
+     "t": "Pasaron varias semanas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La fuga estaba reparada y el muro había tenido tiempo suficiente para secarse, después de comprobar que ya no había pérdidas y de revisar los materiales afectados.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Cuando llegó el momento, repararon el acabado y finalmente pintaron.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Fue la última vez que tuvieron que hacerlo por aquella filtración.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La raya de lápiz que Sofi había dibujado el doce de febrero seguía en la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Toño quiso borrarla.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Pero Sofi no lo dejó.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Con un pincel convirtió aquella línea en el contorno de una montaña.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pintó un cielo lleno de estrellas, una casa pequeña y una ventana.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y en esa ventana dibujó un fantasma.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero no uno que diera miedo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Uno que estaba saludando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "La azotea también recibió su reparación. Revisaron el soporte del tinaco y corrigieron los problemas del patio.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No hicieron todo de golpe. Algunas cosas tuvieron que esperar a que la familia reuniera dinero.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero ahora tenían un plan.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y eso ya era diferente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una noche, por fin, pudieron cumplir el sueño de Nico.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pusieron la casa de campaña en la sala.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Sacaron las cobijas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Acomodaron las almohadas.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y los cuatro se acostaron juntos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "La luz se apagó.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Nico se acercó a la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pegó la oreja.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Esperó.",
+     "pausa": 3.0
+    },
+    {
+     "t": "Nada.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Sonrió.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Se acomodó dentro de su cobija y cerró los ojos.",
+     "pausa": 2.0
+    },
+    {
+     "t": "Toc.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Los cuatro abrieron los ojos.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Nico levantó la cabeza.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y entonces escucharon mi voz.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Perdón. Ese fui yo. Me estaba acomodando.",
+     "pausa": 0.45
+    },
+    {
+     "t": "Porque hasta los blocks necesitamos descansar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero antes de irme, quiero dejarte algo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si tienes una mancha que siempre vuelve, no la tapes por tercera, cuarta o quinta vez sin investigar primero de dónde viene.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una mancha puede ser la señal de una filtración, de humedad que sube desde el suelo, de agua que entra desde el exterior o de una instalación que está perdiendo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y cada una necesita una solución diferente.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Observa dónde aparece, desde cuándo está ahí, si crece después de llover, si hay tuberías cerca y si aparecen otros síntomas.",
+     "pausa": 0.6
+    },
+    {
+     "t": "No rompas paredes ni manipules instalaciones eléctricas o de gas sin saber lo que estás haciendo.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si sospechas de una fuga, busca a un plomero.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si hay problemas estructurales, solicita una revisión profesional.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Si sospechas de monóxido de carbono, sal de inmediato al aire libre y llama al 911 desde afuera.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y si escuchas algo extraño en tu casa, no pienses automáticamente que es un fantasma.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A veces las paredes hacen ruido.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A veces el piso se levanta.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A veces aparece un olor que no debería estar ahí.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Una casa no sabe hablar.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pero hace ruidos, huele, se mancha y se deteriora para avisarnos que algo necesita atención.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Por eso, la próxima vez que veas una mancha que vuelve, no te preguntes solamente cómo taparla.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Pregúntate qué la está provocando.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Porque en esta historia el culpable no estaba debajo de la cama.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Estaba detrás de la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Y llevaba años avisando.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Cuéntame en los comentarios: ¿qué ruido extraño, mancha u olor has encontrado alguna vez en tu casa?",
+     "pausa": 0.95
+    },
+    {
+     "t": "A lo mejor el siguiente misterio de Blocky Constructor empieza con algo que tú descubriste.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Yo me quedo aquí, sosteniendo la pared.",
+     "pausa": 0.6
+    },
+    {
+     "t": "Buenas noches.",
+     "pausa": 0.5
+    },
+    {
+     "t": "Y si vuelves a escuchar un tic...",
+     "pausa": 0.6
+    },
+    {
+     "t": "Ya sabes a quién hablarle.",
+     "pausa": 0.6
+    },
+    {
+     "t": "A un plomero.",
+     "pausa": 0.5
+    }
+   ]
+  }
+ ]
+}
