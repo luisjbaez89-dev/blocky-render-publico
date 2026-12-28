@@ -39,6 +39,8 @@ def fachada():
     s.append("".join(P(f"M{x},850 q-8,-40 -22,-52 M{x},850 q2,-46 6,-66 M{x},850 q12,-34 26,-44", "none", 'stroke="#6c8250" stroke-width="7" stroke-linecap="round"') for x in (380, 690, 960, 1300)))
     s.append(g("fa-vende", R(1384, 660, 12, 200, "#6d4a2f") + R(1290, 620, 200, 100, "#fbf6ea", 'rx="8" stroke="#b2443c" stroke-width="8"') + T(1390, 684, "SE VENDE", 34, "#b2443c", 'text-anchor="middle"')))
     s.append(g("fa-fam", persona("fton", 1080, 930, .95, **TONO) + persona("flup", 930, 930, .92, **LUPITA) + nino("fsof", 800, 934, 1.0, **SOFI) + nino("fnic", 690, 936, .86, **NICO), 1))
+    s.append(g("fa-azo", persona("fazt", 860, 392, .7, **TONO) + persona("fazl", 720, 392, .68, **LUPITA)))
+    s.append(g("fa-911", R(1130, 560, 190, 110, "#fbf6ea", 'rx="22" stroke="#b2443c" stroke-width="7"') + T(1225, 636, "911", 64, "#b2443c", 'text-anchor="middle"')))
     s.append(g("fa-eva", persona("feva", 600, 934, .93, **EVAR) + R(640, 850, 74, 84, "#6d4a2f", 'rx="10"') + L("M660,850 q17,-24 34,0", "#4b3220", 6)))
     s.append(g("fa-osc", R(-900, -600, 3720, 2200, "#0a1026", 'opacity=".55"') + "".join(R(x + 12, 572, 176, 136, "#ffd98c", 'opacity=".9"') for x in (460,)) + E(560, 660, 260, 190, "url(#halo)", 'opacity=".5"')))
     return "".join(s)
@@ -66,6 +68,7 @@ def noche():
     s.append(P("M150,170 H560 L548,190 H162 Z", "#7d5231") + P("M150,180 q40,170 -6,330 h70 q26,-170 20,-330 Z M560,180 q-40,170 6,330 h-70 q-26,-170 -20,-330 Z", "#8a5f78"))
     s.append(f'<g id="n-mancha" transform="translate(1420 724)"><g id="n-respira">{mancha(1.05)}{escamas("n-")}<g id="n-cara">{cara()}</g></g></g>')
     s.append(g("n-blocky", S_BLOCKY))
+    s.append(g("n-reloj", C(960, 300, 104, "#7d5231") + C(960, 300, 88, "#fbf6ea") + "".join(L("M960,222 v13", TIN, 5, f'transform="rotate({a} 960 300)"') for a in range(0, 360, 30)) + f'<g id="n-hora">{L("M960,300 V254", TIN, 10)}</g><g id="n-min">{L("M960,300 V232", TIN, 6)}</g>' + C(960, 300, 8, ROJO)))
     # cobijas, almohadas y la familia (de la cintura para arriba, tras las cobijas)
     fam = [persona("nlup", 560, 1030, 1.22, sentado=True, **LUPITA), persona("nton", 330, 1030, 1.25, sentado=True, **TONO), nino("nsof", 770, 1034, 1.36, sentado=True, **SOFI)]
     s.append(g("n-fam", "".join(fam) + g("n-nic1", nino("nnic", 950, 1036, 1.2, sentado=True, extra=LINT, **NICO), 1) + P("M150,1080 Q170,880 420,900 Q640,868 840,908 Q1040,888 1090,1080 V1300 H150 Z", "#6f86a8") + "".join(L(f"M{x},1080 q{20},-90 {60},-150", "#5a7092", 6) for x in (260, 470, 690, 880)) + P("M150,1080 Q170,1010 420,1024 Q700,990 1090,1080 V1300 H150 Z", "#c98a5a", 'opacity=".9"'), 1))
@@ -93,6 +96,8 @@ def comida():
     s.append(pl((655, 905, 1125, 1310)) + g("cu-par3", pl((150, 400, 1535, 1785)), 1))
     s.append(E(770, 900, 150, 34, "#8a5b36") + E(770, 890, 124, 24, "#d9a05c") + E(1220, 905, 110, 30, "#4d6f7d") + E(1220, 897, 90, 20, "#7fa35c"))
     s.append(f'<g id="cu-cuchara">{L("M1700,756 l70,34", "#9aa2a8", 9)}{E(1690, 750, 20, 12, "#aab2b8")}</g>')
+    s.append(g("cu-noche", R(736, 126, 368, 218, "#1b2746") + C(1040, 180, 26, "#f4ecd2") + L("M920,126 V344", "#f7f3ea", 9)))
+    s.append(g("cu-frasco", R(1390, 560, 96, 130, "#e6f2f4", 'rx="14" opacity=".85" stroke="#9fb6bc" stroke-width="5"') + R(1396, 540, 84, 26, "#b9573c", 'rx="6"') + R(1422, 596, 30, 84, "#8a7a5c") + R(1414, 624, 46, 28, "#74664c", 'rx="5"')))
     s.append(R(-400, -300, 2720, 1800, "#1a1233", 'id="cu-osc" opacity="0"'))
     return "".join(s)
 
@@ -141,6 +146,10 @@ def cuaderno():
     s = [R(-900, -400, 3800, 2000, "url(#mesaG)"), "".join(L(f"M-900,{y} Q700,{y+26} 2900,{y-14}", "#00000018", 5) for y in range(-340, 1560, 74))]
     s.append('<g transform="rotate(1.6 760 560)">' + R(276, 36, 960, 1120, "#00000040", 'rx="16"') + R(260, 20, 960, 1120, "#fbf7ea", 'rx="16"') + "".join(L(f"M280,{y} H1200", "#a9c3d6", 2.5, 'opacity=".55"') for y in range(120, 1140, 70)))
     s += [fantasma(f"fz{k}", x, y, t, k) for k, (t, x, y) in enumerate(FANT)]
+    s += [g(f"tx{k}", L(f"M{x-92},{y+70} L{x+92},{y-74}", "#b2443c", 11) + L(f"M{x-88},{y-66} L{x+90},{y+78}", "#b2443c", 11)) for k, (t, x, y) in enumerate(FANT)]
+    it = 'font-style="italic"'
+    s.append(g("cd-n1", T(700, 920, "El agua no siempre", 50, "#a8433f", it, fam="EB Garamond") + T(700, 978, "viene de la lluvia", 50, "#a8433f", it, fam="EB Garamond")))
+    s.append(g("cd-n2", T(940, 786, "drenaje ✓", 42, "#4d7a6b", it, fam="EB Garamond")) + g("cd-n3", T(940, 834, "tierra ¿?", 42, "#a8433f", it, fam="EB Garamond")))
     s.append("".join(C(260, 80 + k * 76, 11, "#5b4632") for k in range(14)) + "</g>")
     s.append("".join(f'<g transform="translate({1380+k*70} {300+k*40}) rotate({18+k*9})">{R(-12, 0, 24, 230, c, "rx=" + chr(34) + "4" + chr(34))}{P("M-12,0 L0,-34 L12,0 Z", "#ecd2a6")}{P("M-5,-20 L0,-34 L5,-20 Z", c)}</g>' for k, c in enumerate(("#5fa9c4", "#e8a93b", "#b2443c", "#7c8a52"))))
     s.append(R(-900, -400, 3800, 2000, "#0a1026", 'id="cd-osc" opacity="0"'))

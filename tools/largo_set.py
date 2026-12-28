@@ -72,7 +72,8 @@ def persona(i, x, y, e, piel, pelo, ropa, pant, mujer, sentado=False, extra=""):
           P("M-40,-292 Q-42,-338 2,-338 Q44,-336 40,-292 Q30,-316 -4,-314 Q-30,-314 -40,-292 Z", pelo),
           f'<g id="{i}-ojos">{E(-14,-286,4.2,5.6,TIN)}{E(14,-286,4.2,5.6,TIN)}</g>',
           L("M-21,-300 q7,-5 14,-1", pelo, 4), L("M7,-301 q7,-4 14,1", pelo, 4),
-          L("M-4,-276 q4,5 8,0", "#00000055", 3), L("M-10,-263 q10,6 20,0", "#8c4a3c", 3.6, f'id="{i}-boca"')]
+          L("M-4,-276 q4,5 8,0", "#00000055", 3), L("M-10,-263 q10,6 20,0", "#8c4a3c", 3.6, f'id="{i}-boca"'),
+          f'<g id="{i}-susto" opacity="0">{E(-14,-286,8.5,10,"#fff")}{E(14,-286,8.5,10,"#fff")}{C(-14,-286,3.8,TIN)}{C(14,-286,3.8,TIN)}{E(0,-261,6.5,8,"#5a2620")}</g>']
     if not mujer:
         s.append(P("M-15,-267 q15,-9 30,0 q-15,-3 -30,0 Z", pelo))
     s += ["</g>", f'<g id="{i}-bd"><path d="M44,-212 Q68,-168 58,-120" stroke="{ropa}" stroke-width="25" fill="none" stroke-linecap="round"/>{C(57,-108,13,piel)}{extra}</g>', "</g></g>"]
