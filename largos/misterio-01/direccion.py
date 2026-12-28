@@ -16,6 +16,9 @@ def luz(D, t, x, y, dur=1.6): D.a("#n-luz", t, dur, x=x, y=y)
 def tic(D, t, vol=.9): D.son("tic", t, vol)
 
 
+def tension(D, a, b): D.son("tension", a, round(b - a, 2))   # colchón grave: «vol» lleva la duración
+
+
 def cap00(D, en, S):
     e = lambda i, f=None, m=0.0: en(0, i, f, m); fin = en(0, "fin")
     usa(D, "fachada", "suenos", "noche")
@@ -55,6 +58,7 @@ def cap00(D, en, S):
     while r < e(21) - 3: D.js.append(f'tl.to("#n-respira",{{scale:1.035,transformOrigin:"50% 100%",duration:1.6,ease:"sine.inOut"}},{r:.3f}).to("#n-respira",{{scale:1,duration:1.6,ease:"sine.inOut"}},{r+1.6:.3f});'); r += 3.2
     toma(D, "noche", e(18), e(21), (1390, 715, 2.2), (1420, 722, 3.0), 2.0)
     tic(D, e(19) - .55); tic(D, e(20) - .55)
+    tension(D, e(6) - .6, fin - .5)
     # nadie durmió ahí: cobijas solas, la lámpara se apaga despacio
     t = e(21); D.va("#n-fam,#n-nic2", t - .3, 1.2); toma(D, "noche", t, fin, (1100, 690, 1.12), (1180, 700, 1.3)); luz(D, t, 1350, 690, 2.5); D.a("#n-luz", e(22, "llevaba años"), 2.4, scale=.62, transformOrigin="50% 50%"); tic(D, fin - 1.5, .5); D.cierra(fin)
 
@@ -74,7 +78,7 @@ def cap01(D, en, S):
     toma(D, "pared", e(5), e(8), (980, 580, 1.05), (1010, 640, 1.3)); D.pon("#g-pintor", e(5) - 1, opacity=1, x=60); D.pon("#mano-r", e(5) - 1, opacity=0); brazo(D, "pin", "bd", e(5, "la había raspado") - .4, -66, .5)
     for k in range(4): brazo(D, "pin", "bd", e(5, "la había raspado") + k * .5, -88 if k % 2 else -60, .45)
     a = e(5, "pintura nueva"); D.js.append(f'tl.set("#mano-r",{{scaleX:0,opacity:1,transformOrigin:"0% 50%"}},{a-.3:.3f});tl.to("#mano-r",{{scaleX:1,duration:1.8,ease:"sine.inOut"}},{a-.1:.3f});'); D.a("#g-pintor", a - .1, 1.8, x=330); D.va("#g-pintor", a + 1.9, .6)
-    D.sale("#panel", e(5, "un panel de madera"), 1.0); D.sale("#panel-olor", e(6, "empezó"), .9)
+    D.sale("#panel", e(5, "un panel de madera"), 1.0); D.sale("#panel-olor", e(6) - .1, .7)
     q = e(7); D.pon("#mano-r", q - .1, opacity=0); D.a("#panel", q, 1.0, opacity=0); D.pon("#g-mancha", q - .1, scale=1.0); D.js.append(f'tl.set("#g-mancha",{{transformOrigin:"50% 100%"}},{q-.1:.3f});tl.to("#g-mancha",{{scale:1.35,duration:2.4,ease:"sine.inOut"}},{e(7,"Más grande")-.3:.3f});')
     # opiniones: la cámara recorre la mesa
     toma(D, "comida", e(8), e(9), (330, 600, 1.7), (300, 600, 1.8)); brazo(D, "ctob", "bd", e(8) + .5, -150, .7); brazo(D, "ctob", "bd", e(8) + 3.2, 0, .7)
@@ -97,12 +101,13 @@ def cap01(D, en, S):
     for p, a, b in rec[1:]: D.corte(e(a) - .25, 960 + p * 2200, 540, 1.0); D.cam(e(a) - .24, e(b) - e(a) - .05, 960 + p * 2200, 560, 1.12)
     # cada recuerdo entra desde negro, no de golpe
     for p, a, b in rec[1:]: D.js.append(f'tl.to("#negro",{{opacity:1,duration:.24,ease:"none"}},{e(a)-.5:.3f});tl.to("#negro",{{opacity:0,duration:.5,ease:"none"}},{e(a)-.24:.3f});')
-    for z in range(7): D.sale(f"#hu{z}", e(19) + .3 + z * .42, .25); D.son("golpe", e(19) + .3 + z * .42, .22)
+    for z in range(7): D.sale(f"#hu{z}", e(19) + .1 + z * .34, .25); D.son("golpe", e(19) + .1 + z * .34, .22)
     for z in range(6): D.a("#re-perilla", e(20) + .6 + z * .18, .09, x=5 if z % 2 else -5)
     D.son("hueco", e(20) + .7, .22)
     for z, o in ((.5, .15), (.68, 1), (1.1, .1), (1.22, .9), (1.5, .3), (1.75, 1)): D.a("#re-luz,#re-foco", e(21) + z, .06, "none", opacity=o)
     for z in range(5): D.sale(f"#fr{z}", e(22) + .5 + z * .35, .9); D.a(f"#fr{z}", e(22) + .5, 4.6, x=70)
     for z in range(5): D.sale(f"#ol{z}", e(23) + .4 + z * .35, 1.0); D.a(f"#ol{z}", e(23) + .4, 5.0, y=-46)
+    tension(D, e(18) - .5, e(26) + 1.5)
     # Sofi
     D.a("#cu-osc", e(24) - 1.4, .1, opacity=.35); toma(D, "comida", e(24), e(25), (1060, 600, 1.7), (1100, 600, 1.95))
     D.ver("recuerdos", e(25) - .4, 1.2); D.corte(e(25) - .42, 960 + 5 * 2200, 540, 1.0); D.cam(e(25) - .4, e(26) - e(25) + .2, 960 + 5 * 2200, 500, 1.2)
