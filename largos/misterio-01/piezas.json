@@ -308,5 +308,60 @@
    "POR OTRA"
   ],
   "portada": "5@113.8"
+ },
+ {
+  "id": "short-7-azotea",
+  "tipo": "short",
+  "n": 7,
+  "titulo": "Los pasos en la azotea",
+  "gancho": [
+   "ARRIBA NO",
+   "HABÍA NADIE"
+  ],
+  "portada": "2@50"
+ },
+ {
+  "id": "short-8-coladera",
+  "tipo": "short",
+  "n": 8,
+  "titulo": "El baño que huele a drenaje",
+  "gancho": [
+   "TU BAÑO",
+   "TIENE SED"
+  ],
+  "portada": "3@167"
+ },
+ {
+  "id": "short-9-polvito",
+  "tipo": "short",
+  "n": 9,
+  "titulo": "El frío y el polvito blanco",
+  "gancho": [
+   "ESO BLANCO",
+   "NO ES MUGRE"
+  ],
+  "portada": "5@72"
+ },
+ {
+  "id": "short-10-casa-usada",
+  "tipo": "short",
+  "n": 10,
+  "titulo": "Antes de comprar una casa usada",
+  "gancho": [
+   "ANTES DE",
+   "COMPRARLA"
+  ],
+  "portada": "0@2.5"
+ },
+ {
+  "id": "short-11-secado",
+  "tipo": "short",
+  "n": 11,
+  "titulo": "La pared sigue mojada por dentro",
+  "gancho": [
+   "SECA AFUERA,",
+   "MOJADA ADENTRO"
+  ],
+  "portada": "9@40"
  }
 ]

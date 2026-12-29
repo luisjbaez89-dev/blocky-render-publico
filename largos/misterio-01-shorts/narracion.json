@@ -620,6 +620,486 @@
      "vel": "-4%"
     }
    ]
+  },
+  {
+   "n": 7,
+   "titulo": "Los pasos en la azotea",
+   "parrafos": [
+    {
+     "t": "Pasos en el techo, a las once de la noche. Y arriba no había nadie.",
+     "v": "2@16.6",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "La familia esperó a que saliera el sol para subir.",
+     "v": "2@33.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Lo que caminaba era el impermeabilizante. Estaba despegado, y el viento lo golpeaba contra la losa.",
+     "v": "2@54",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "No era un fantasma. Era un aviso.",
+     "v": "2@65",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Porque por donde se mete el viento, también se puede meter el agua.",
+     "v": "2@131",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "En tu azotea, busca cuatro señales.",
+     "v": "2@43",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Una: tiras levantadas, o globos en el impermeabilizante.",
+     "v": "2@47",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Dos: grietas, sobre todo en las orillas y alrededor de los tubos.",
+     "v": "2@111.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Tres: círculos de tierra seca. Ahí se hace un charco cada vez que llueve.",
+     "v": "2@76",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y cuatro: hojas o basura tapando la bajada del agua.",
+     "v": "2@79",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Revísala antes de las lluvias, de día y con la losa seca.",
+     "v": "2@134",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si no tienes un acceso seguro, no te subas. Y nunca con viento, ni de noche.",
+     "v": "2@26.2",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Tómale fotos a lo que veas, y enséñaselas a quien la vaya a reparar.",
+     "v": "2@138",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y no pongas un parche encima de algo suelto. Se vuelve a despegar.",
+     "v": "2@59",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "¿Y la mancha de la sala venía de la azotea? Sofi encontró una pista que decía que no.",
+     "v": "2@93",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@78.4",
+     "pausa": 0.6,
+     "vel": "-4%"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "El baño que huele a drenaje",
+   "parrafos": [
+    {
+     "t": "Tu baño está limpio, y aun así huele a drenaje. Quizá le falta agua.",
+     "v": "3@156.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Suena raro, pero así funciona.",
+     "v": "3@160.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Debajo de la coladera hay un tubo con una curva. Ahí se queda un poquito de agua.",
+     "v": "3@162.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Esa agua es un tapón. Deja pasar lo que cae, pero no deja subir el olor.",
+     "v": "3@169.8",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si nadie usa esa coladera en semanas, el agua se evapora. Y el olor encuentra la puerta abierta.",
+     "v": "3@161",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "En esta casa pasó justo eso, en una coladera que casi no usaban.",
+     "v": "3@92",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Le echaron agua, ventilaron, y el olor se fue.",
+     "v": "3@170.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Haz la prueba hoy. Busca la coladera que menos usas.",
+     "v": "3@1.6",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Échale una cubeta de agua, despacio, y abre la ventana.",
+     "v": "3@95.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si el olor se va, ya lo encontraste. Échale agua cada cierto tiempo.",
+     "v": "3@169.8",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si regresa en un día o dos, el agua se está yendo, o esa coladera no tiene curva. Ahí sí, llama a un plomero.",
+     "v": "3@161.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Ojo: si lo que huele es a gas, es otra cosa. No prendas ni apagues nada. Sal, y pide ayuda desde afuera.",
+     "v": "4@95.7",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Pero en esta casa había otro olor. A tierra mojada. Y ese no salía del baño.",
+     "v": "3@176",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Salía de la pared.",
+     "v": "3@187",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@78.4",
+     "pausa": 0.6,
+     "vel": "-4%"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "El frío y el polvito blanco",
+   "parrafos": [
+    {
+     "t": "Junto a la mancha hacía frío. La tía dijo que eran espíritus.",
+     "v": "5@23",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Sofi no le creyó, y fue por un vaso de agua.",
+     "v": "5@31.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Mójate el brazo y sóplale. ¿Qué sientes? Frío.",
+     "v": "5@35.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "El agua, al evaporarse, se lleva calor. De tu piel, y también de una pared mojada.",
+     "v": "5@43",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y en la pared había otra huella: un polvito blanco.",
+     "v": "5@67.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Mucha gente le dice salitre. Son sales.",
+     "v": "5@71",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "El agua las arrastra desde adentro del muro. Cuando se evapora, la sal se queda en la superficie.",
+     "v": "5@77",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Por eso, si lo limpias y regresa, no es mugre. Es que sigue llegando agua.",
+     "v": "5@57.7",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Haz la prueba. Cepíllalo en seco, con cubrebocas, y tómale una foto.",
+     "v": "5@63",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Apunta la fecha, y vuelve a mirar en unos días.",
+     "v": "4@164.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "¿Volvió? Entonces no compres pintura todavía.",
+     "v": "6@36",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Primero pregunta de dónde viene el agua. ¿Llovió? ¿Hay un baño del otro lado? ¿Pasa un tubo por ahí?",
+     "v": "3@134",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Ojo: el frío y el polvito te dicen que hay humedad. No te dicen de dónde viene.",
+     "v": "5@58",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "En esta casa juntaron siete pistas. Y todas estaban cerca de la misma pared.",
+     "v": "6@128",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@78.4",
+     "pausa": 0.6,
+     "vel": "-4%"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "titulo": "Antes de comprar una casa usada",
+   "parrafos": [
+    {
+     "t": "Antes de comprar una casa usada, acércate a las paredes.",
+     "v": "0@1",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Esta familia gastó sus ahorros, y la mancha ya vivía ahí.",
+     "v": "6@50",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "El dueño anterior la tapó con pintura, una y otra vez. Después vendió.",
+     "v": "6@38",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Cuando visites una casa, fíjate en esto.",
+     "v": "10@167.2",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Las paredes, de ladito, con la luz del celular. Si ves un parche, pregunta qué hay debajo.",
+     "v": "3@54",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "El piso junto al baño. Golpea las losetas, y oye si alguna suena hueca.",
+     "v": "6@76",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Las puertas. Si una roza de abajo, mira si la madera está inflada.",
+     "v": "3@107.8",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Las llaves. Ábrelas, ciérralas, y busca humedad debajo del lavabo.",
+     "v": "8@61",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y usa la nariz. El olor a tierra mojada no sale en las fotos del anuncio.",
+     "v": "3@176",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si puedes, visítala dos veces. Una de ellas, después de que llueva.",
+     "v": "9@163.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y pregunta directo: ¿esta pared ha tenido humedad? Pide que te contesten por escrito.",
+     "v": "6@28",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Antes de firmar, paga una visita de alguien que sepa. Suele salir más barata que la sorpresa.",
+     "v": "3@41",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Una mancha no siempre es razón para no comprar. Pero siempre es razón para preguntar.",
+     "v": "6@17.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "¿Y qué había detrás de esta? La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@78.4",
+     "pausa": 0.6,
+     "vel": "-4%"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "titulo": "La pared sigue mojada por dentro",
+   "parrafos": [
+    {
+     "t": "El plomero ya arregló la fuga. ¿Ya puedes pintar? Todavía no.",
+     "v": "9@34",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "El tubo quedó bien, pero la pared sigue mojada por dentro.",
+     "v": "9@46",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si la pintas así, la pintura se puede volver a inflar. Y vas a creer que la fuga regresó.",
+     "v": "9@61",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Este es el orden.",
+     "v": "9@73",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Uno: confirma que ya no se pierda agua. El plomero puede probar la tubería a presión.",
+     "v": "9@19",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Dos: deja la pared destapada, y ventila el cuarto.",
+     "v": "9@50.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Tres: quita lo que quedó suelto. Pintura inflada, o yeso que se deshace.",
+     "v": "6@3",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Cuatro: espera. No hay un número de días que sirva para todas las paredes.",
+     "v": "10@2",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Depende de cuánta agua había, del material, y del aire que corre.",
+     "v": "9@49",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Una pista casera: pega un plástico con cinta por las cuatro orillas, y míralo al día siguiente.",
+     "v": "9@60",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Si amanece con gotitas, todavía hay humedad. Si no, es buena señal, pero no una garantía.",
+     "v": "10@5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Cinco: repara el acabado. Y entonces sí, pinta.",
+     "v": "10@13.5",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "En esta casa esperaron varias semanas.",
+     "v": "10@21",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "Y donde estaba la mancha, Sofi pintó un mural.",
+     "v": "10@30",
+     "pausa": 0.35,
+     "vel": "-4%"
+    },
+    {
+     "t": "¿Qué había dentro de esa pared? La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@78.4",
+     "pausa": 0.6,
+     "vel": "-4%"
+    }
+   ]
   }
  ]
 }
