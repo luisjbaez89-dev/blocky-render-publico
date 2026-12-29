@@ -1,4 +1,5 @@
-"""Une los capítulos mudos y mezcla: voz + ambiente de cuarto + sonidos puntuales + música al abrir y al cerrar.
+"""Une los capítulos mudos y mezcla: voz + sonidos puntuales + música al abrir y al cerrar.
+Sin ruido de cuarto ni colchón grave bajo la voz: el usuario los oyó como ruido y vibración (2026-12-28).
 Uso: python tools/largo_final.py largos/<id> <carpeta con mudo-XX.mp4 y sonidos-XX.json> musica.mp3 salida.mp4"""
 import glob, json, os, re, subprocess, sys, wave
 import numpy as np
@@ -28,22 +29,14 @@ for f in mudos:
     s = f.replace("mudo-", "sonidos-").replace(".mp4", ".json")
     fx += [(n_, t0 + t, vol) for n_, t, vol in (json.load(open(s)) if os.path.exists(s) else [])]; t0 += D
 V = np.concatenate(voz); N = len(V); X = np.zeros(N, np.float32)
-def tension(dur):
-    """Colchón grave y lento para las escenas de miedo: entra y sale sin que se note."""
-    n = int(dur * SR); t = np.arange(n) / SR; x = sum(a * np.sin(2 * np.pi * f * t + p) for f, a, p in ((55, 1, 0), (55.4, .9, 1), (82.5, .5, 2), (110.7, .28, .5), (116.6, .16, 0))) * (.7 + .3 * np.sin(2 * np.pi * t / 7.3))
-    e = min(int(4 * SR), n // 2); g = np.ones(n); g[:e] = np.linspace(0, 1, e) ** 2; g[-e:] *= np.linspace(1, 0, e) ** 1.5
-    return (x / np.abs(x).max() * g).astype(np.float32)
-
 
 for n_, t, vol in fx:
-    if n_ == "tension":                                                       # aquí «vol» es la duración
+    if n_ == "tension": continue
         s = tension(vol) * 10 ** (-27 / 20); i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]; continue
     s = son(n_) * vol * .32; i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]
 def guarda(x, f):
     with wave.open(f, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 guarda(V, "/tmp/v0.wav"); ff("-i", "/tmp/v0.wav", "-af", "loudnorm=I=-16.5:TP=-2.5:LRA=9", "-ar", str(SR), "-ac", "1", "/tmp/v1.wav"); V = np.pad(lee("/tmp/v1.wav"), (0, SR))[:N]
-b = np.cumsum(np.random.default_rng(7).normal(size=N).astype(np.float32)); k = 800; cs = np.cumsum(np.insert(b, 0, 0)); lento = np.convolve(b, np.ones(k, np.float32) / k, "same") if N < 1e6 else (np.pad(cs, (k // 2, k - k // 2), "edge")[k:k + N] - np.pad(cs, (k // 2, k - k // 2), "edge")[:N]) / k
-amb = b - lento; amb = amb / (np.sqrt(np.mean(amb ** 2)) + 1e-9) * 10 ** (-52 / 20)
 M = np.zeros(N, np.float32)
 if os.path.exists(mus):
     m = lee(mus); m = m / np.sqrt(np.mean(m ** 2)) * 10 ** (-37 / 20)
@@ -55,7 +48,7 @@ if os.path.exists(mus):
         pon(ini[10], T, 5, 5); fin_voz = T - 16; i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6
     M *= g                                                                    # sube apenas cuando ya no se habla
 else: print("sin música")
-Y = V + X + amb.astype(np.float32) + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)
+Y = V + X + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)
 guarda(Y, "/tmp/mezcla.wav")
 open("/tmp/l.txt", "w").write("".join(f"file '{os.path.abspath(f)}'\n" for f in mudos))
 ff("-f", "concat", "-safe", "0", "-i", "/tmp/l.txt", "-i", "/tmp/mezcla.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", out)

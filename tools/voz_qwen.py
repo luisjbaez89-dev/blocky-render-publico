@@ -64,8 +64,10 @@ def alinea(toks, x):
     return igual, oido, T
 
 
+fc = os.path.join(d, "cortes.json"); CORTE = (json.load(open(fc, encoding="utf-8")) if os.path.exists(fc) else {}).get(str(cap), [1, 0])      # párrafos que no se graban; los demás conservan su número
 tramos, g = [], []
 for i, x in enumerate(P):                                # tramos de hasta ~230 letras
+    if CORTE[0] <= i <= CORTE[1]: continue
     if g and sum(len(P[k]["t"]) for k in g) + len(x["t"]) > 230: tramos.append(g); g = []
     g.append(i)
 tramos.append(g)

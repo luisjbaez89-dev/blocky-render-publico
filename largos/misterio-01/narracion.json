@@ -1,6 +1,6 @@
 {
- "voz": "es-MX-JorgeNeural",
- "velocidad": "-6%",
+ "voz": "misterio (tools/voz_qwen.py)",
+ "silencio_max": 0.9,
  "pausa": 0.6,
  "capitulos": [
   {
