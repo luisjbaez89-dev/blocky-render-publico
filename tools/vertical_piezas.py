@@ -96,7 +96,7 @@ HIST = ["La historia completa:", "LA MANCHA QUE SIEMPRE VOLVÍA"]
 
 
 # ------------------------------------------------------------------ qué tramos y qué audio
-tmp = "/tmp/pz"; os.makedirs(tmp, exist_ok=True); seg, ev = [], []
+tmp = "/tmp/pz"; os.makedirs(tmp, exist_ok=True); seg, ev, LEN = [], [], {}      # LEN: segundos de imagen original cuando una toma corta se muestra más lento
 if z["tipo"] in ("completo", "parte"):
     a, b = z["tramos"][0][0], z["tramos"][1][0]; seg = [(INI[a], INI[b + 1])]
     for c in range(a, b + 1): ev += [(x + INI[c] - INI[a], y + INI[c] - INI[a], s) for x, y, s in frases(CAP[c])]
@@ -113,7 +113,7 @@ else:
     ds = d.rstrip("/") + "-shorts"; v = voz(ds, z["n"]); g = next(c for c in json.load(open(os.path.join(ds, "narracion.json"), encoding="utf-8"))["capitulos"] if c["n"] == z["n"]); P = v["parrafos"]
     q0 = P[0]["t0"] - .12; fin = P[-1]["fin"] + 1.1; D = fin - q0
     for i, (p, x) in enumerate(zip(P, g["parrafos"])):
-        c, s = x["v"].split("@"); a = p["t0"] if i else q0; b = P[i + 1]["t0"] if i + 1 < len(P) else fin; seg.append((INI[int(c)] + float(s), INI[int(c)] + float(s) + b - a))
+        c, s = x["v"].split("@"); a = p["t0"] if i else q0; b = P[i + 1]["t0"] if i + 1 < len(P) else fin; seg.append((INI[int(c)] + float(s), INI[int(c)] + float(s) + b - a)); LEN[i] = x.get("estira", 1)
     ev = subs([(a - q0, b - q0, s) for a, b, s in frases(v)]) + gancho(z["gancho"]) + cierre(D, HIST)
 ass(ev, f"{tmp}/s.ass")
 print(pid, f"{D:.2f} s · {len(seg)} tramos")
@@ -127,7 +127,7 @@ else:
     def lee(f, *fl):
         ff("-i", f, *fl, "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", f"{tmp}/x.wav")
         with wave.open(f"{tmp}/x.wav") as w: return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-    n = int(D * SR); V = lee(os.path.join(ds, "voz", f"cap{z['n']:02d}.wav"), "-af", f"atrim={q0:.3f}:{fin:.3f},asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-2:LRA=9"); Y = np.pad(V, (0, max(0, n - len(V))))[:n].copy()
+    n = int(D * SR); V = lee(os.path.join(ds, "voz", f"cap{z['n']:02d}.wav"), "-af", f"atrim={q0:.3f}:{fin:.3f},asetpts=PTS-STARTPTS,loudnorm=I=-14.8:TP=-2:LRA=9"); Y = np.pad(V, (0, max(0, n - len(V))))[:n].copy()
     if mus and os.path.exists(mus):
         mu = lee(mus); mu = mu / np.sqrt(np.mean(mu ** 2)) * 10 ** (-35 / 20); mu = np.tile(mu, n // len(mu) + 1)[:n]; e = int(1.2 * SR); g_ = np.ones(n); g_[:e] = np.linspace(.3, 1, e); g_[-e:] = np.linspace(1, 0, e); Y += (mu * g_).astype(np.float32)
     else: print("sin música")
@@ -142,7 +142,7 @@ else:
     ent = []; fc = ""; ac = 0.0; hechos = 0
     for k, (a, b) in enumerate(seg):
         ac += b - a; c = round(ac * 30) - hechos; hechos += c                      # sin acumular redondeos
-        ent += ["-ss", f"{a:.3f}", "-t", f"{b-a+.2:.3f}", "-i", base]; fc += f"[{k}:v]fps=30,trim=end_frame={c},setpts=PTS-STARTPTS,setsar=1[v{k}];"
+        ent += ["-ss", f"{a:.3f}", "-t", f"{b-a+.2:.3f}", "-i", base]; fc += f"[{k}:v]{f"setpts=(PTS-STARTPTS)*{LEN[k]}," if LEN.get(k, 1) != 1 else ""}fps=30,trim=end_frame={c},setpts=PTS-STARTPTS,setsar=1[v{k}];"
     fc += "".join(f"[v{k}]" for k in range(len(seg))) + f"concat=n={len(seg)}:v=1:a=0[vv];"; pre = "[vv]"
 fc += f"{pre}ass={tmp}/s.ass" + (f",fade=t=out:st={D-.35:.3f}:d=0.35" if z["tipo"] in ("clip", "short") else "") + "[v]"
 crf, tope = ("21", "3500k") if z["tipo"] == "completo" else ("20", "5000k")
