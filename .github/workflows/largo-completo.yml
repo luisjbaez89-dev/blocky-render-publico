@@ -7,6 +7,7 @@ on:
       voz_run: { description: "Corrida de largo-voz", required: true }
       previo: { description: "Corrida anterior de donde tomar los capítulos que no se rehacen (opcional)", required: false, default: "" }
       musica: { description: "Pista de apertura y cierre", required: false, default: "silent-descent" }
+      vertical: { description: "9:16 (sin subtítulos; se ponen en vertical-piezas)", type: boolean, default: false }
 permissions:
   contents: read
   actions: read
@@ -15,6 +16,7 @@ env:
   VOZ_RUN: ${{ inputs.voz_run }}
   GH_TOKEN: ${{ github.token }}
   PYTHONUTF8: "1"
+  VERTICAL: ${{ inputs.vertical && '1' || '0' }}
 jobs:
   lista:
     runs-on: ubuntu-latest
@@ -49,7 +51,7 @@ jobs:
       - run: gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
       - run: python tools/largo_build.py "largos/$ID" "$CAPS"
       - run: |
-          mkdir -p out; P=$(ls -d "largos/$ID"/proyecto-*/ | head -1); K=$(basename "$P" | sed 's/proyecto-//')
+          mkdir -p out; P=$(ls -d "largos/$ID"/*proyecto-*/ | head -1); K=$(basename "$P" | sed 's/v*proyecto-//')
           echo "K=$K" >> "$GITHUB_ENV"; cp "largos/$ID/sonidos-$K.json" out/
           cd "$P" && npx --yes hyperframes@0.10.29 render -o "$GITHUB_WORKSPACE/out/crudo.mp4" -q delivery
       - run: |
