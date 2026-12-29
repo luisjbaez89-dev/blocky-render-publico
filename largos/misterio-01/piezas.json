@@ -3,7 +3,7 @@
   "id": "completo",
   "tipo": "completo",
   "titulo": "La mancha que siempre volvía",
-  "portada": "0@81.4",
+  "portada": "0@77",
   "gancho": [
    "ESTÁ",
    "RESPIRANDO"
@@ -26,7 +26,7 @@
   "tipo": "parte",
   "titulo": "PARTE 1 DE 5",
   "sigue": 2,
-  "portada": "0@81.4",
+  "portada": "0@77",
   "gancho": [
    "PARTE",
    "1"
@@ -49,7 +49,7 @@
   "tipo": "parte",
   "titulo": "PARTE 2 DE 5",
   "sigue": 3,
-  "portada": "3@22",
+  "portada": "3@20.2",
   "gancho": [
    "PARTE",
    "2"
@@ -72,7 +72,7 @@
   "tipo": "parte",
   "titulo": "PARTE 3 DE 5",
   "sigue": 4,
-  "portada": "7@150.5",
+  "portada": "7@146.2",
   "gancho": [
    "PARTE",
    "3"
@@ -95,7 +95,7 @@
   "tipo": "parte",
   "titulo": "PARTE 4 DE 5",
   "sigue": 5,
-  "portada": "8@119.5",
+  "portada": "8@120.8",
   "gancho": [
    "PARTE",
    "4"
@@ -118,7 +118,7 @@
   "tipo": "parte",
   "titulo": "PARTE 5 DE 5",
   "sigue": 0,
-  "portada": "10@86",
+  "portada": "10@87.9",
   "gancho": [
    "PARTE",
    "5"
@@ -144,12 +144,12 @@
    "LA PARED",
    "LOS MIRABA"
   ],
-  "portada": "0@82.4",
+  "portada": "0@77.8",
   "tramos": [
    [
     0,
-    51.6,
-    136.6
+    50.1,
+    127.3
    ]
   ]
  },
@@ -161,12 +161,12 @@
    "ALGUIEN DIJO",
    "EMBRUJADA"
   ],
-  "portada": "1@43.9",
+  "portada": "1@42",
   "tramos": [
    [
     1,
     0.8,
-    76.8
+    72.4
    ]
   ]
  },
@@ -178,12 +178,12 @@
    "PASOS EN",
    "EL TECHO"
   ],
-  "portada": "2@15",
+  "portada": "2@14.9",
   "tramos": [
    [
     2,
     1.0,
-    72.0
+    72.2
    ]
   ]
  },
@@ -195,17 +195,17 @@
    "¿QUIÉN LA",
    "DETENÍA?"
   ],
-  "portada": "3@22",
+  "portada": "3@20.2",
   "tramos": [
    [
     3,
     1.0,
-    37.5
+    36.0
    ],
    [
     3,
-    90.6,
-    125.3
+    89.7,
+    124.5
    ]
   ]
  },
@@ -217,12 +217,12 @@
    "LA UNA DE LA",
    "MADRUGADA"
   ],
-  "portada": "7@150.5",
+  "portada": "7@146.2",
   "tramos": [
    [
     7,
-    98.8,
-    168.6
+    97.5,
+    163.6
    ]
   ]
  },
@@ -234,12 +234,12 @@
    "HABÍA UN",
    "OJO"
   ],
-  "portada": "8@119.5",
+  "portada": "8@120.8",
   "tramos": [
    [
     8,
-    61.0,
-    123.4
+    60.5,
+    124.4
    ]
   ]
  },
@@ -252,7 +252,7 @@
    "NO ES EL",
    "MARCO"
   ],
-  "portada": "3@126"
+  "portada": "3@125.2"
  },
  {
   "id": "short-2-tinaco",
@@ -263,7 +263,7 @@
    "EL AGUA BAJÓ",
    "SOLA"
   ],
-  "portada": "7@177.5"
+  "portada": "7@172.7"
  },
  {
   "id": "short-3-monoxido",
@@ -274,7 +274,7 @@
    "SI TE PASA",
    "AL BAÑARTE"
   ],
-  "portada": "4@89.5"
+  "portada": "4@86.6"
  },
  {
   "id": "short-4-culpables",
@@ -285,7 +285,7 @@
    "NO LA PINTES",
    "TODAVÍA"
   ],
-  "portada": "6@21"
+  "portada": "6@21.6"
  },
  {
   "id": "short-5-piso",
@@ -296,7 +296,7 @@
    "TU PISO",
    "TE AVISA"
   ],
-  "portada": "6@88.8"
+  "portada": "6@91.1"
  },
  {
   "id": "short-6-pastilla",
@@ -307,7 +307,7 @@
    "NO LA CAMBIES",
    "POR OTRA"
   ],
-  "portada": "5@113.8"
+  "portada": "5@113.4"
  },
  {
   "id": "short-7-azotea",
@@ -318,7 +318,7 @@
    "ARRIBA NO",
    "HABÍA NADIE"
   ],
-  "portada": "2@50"
+  "portada": "2@49.5"
  },
  {
   "id": "short-8-coladera",
@@ -329,7 +329,7 @@
    "TU BAÑO",
    "TIENE SED"
   ],
-  "portada": "3@164"
+  "portada": "3@164.4"
  },
  {
   "id": "short-9-polvito",
@@ -340,7 +340,7 @@
    "ESO BLANCO",
    "NO ES MUGRE"
   ],
-  "portada": "5@72"
+  "portada": "5@70.9"
  },
  {
   "id": "short-10-casa-usada",
@@ -351,7 +351,7 @@
    "ANTES DE",
    "COMPRARLA"
   ],
-  "portada": "0@2.5"
+  "portada": "0@2.8"
  },
  {
   "id": "short-11-secado",
