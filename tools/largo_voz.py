@@ -1,4 +1,5 @@
 """Voz de un video largo (corre en la nube). Un audio por capítulo + tiempos por palabra (los da edge-tts, sin Whisper).
+Con SOLO="0 1 8" graba solo esos capítulos y conserva los demás que ya estén en voz/. Aplica largos/<id>/cortes.json (voz_ajustes.py).
 Uso: python tools/largo_voz.py largos/<id>   ->  largos/<id>/voz/capNN.wav, capNN.json, completa.mp3, subtitulos.srt, capitulos.txt"""
 import asyncio, json, os, re, subprocess, sys
 import edge_tts
@@ -41,8 +42,9 @@ def srt_t(s):
 
 
 async def main():
-    t_abs, caps, srt, piezas = 0.0, [], [], []
+    solo = os.environ.get("SOLO", "").split()
     for c in N["capitulos"]:
+        if solo and str(c["n"]) not in solo: continue
         t, lista, info = 0.8 if c["n"] == 0 else 1.2, [], []
         P = [x if isinstance(x, dict) else {"t": x, "pausa": None} for x in c["parrafos"]]
         sem = asyncio.Semaphore(5)
@@ -58,6 +60,21 @@ async def main():
             pausa = x["pausa"] if x["pausa"] is not None else N["pausa"] + (0.5 if p.rstrip().endswith("?") and len(p) < 120 else 0)
             ff("-i", f, "-af", f"atrim={q0:.3f}:{q0+fin:.3f},asetpts=PTS-STARTPTS,apad=pad_dur={pausa:.3f}", "-ar", str(SR), "-ac", "1", w)
             info.append({"i": i, "t0": round(t, 3), "fin": round(t + fin, 3), "texto": p, "palabras": [[a, round(t + b, 3), round(t + e, 3)] for a, b, e in pal]})
+            lista.append(w); t += dur(w)
+        lst = os.path.join(T, f"{c['n']:02d}.txt")
+        open(lst, "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in lista))
+        out = os.path.join(V, f"cap{c['n']:02d}.wav"); ini = 0.8 if c["n"] == 0 else 1.2
+        ff("-f", "concat", "-safe", "0", "-i", lst, "-af", f"adelay={int(ini*1000)}:all=1,apad=pad_dur=0.8", "-ar", str(SR), "-ac", "1", out)
+        D = dur(out)
+        json.dump({"n": c["n"], "titulo": c["titulo"], "duracion": round(D, 3), "parrafos": info},
+                  open(os.path.join(V, f"cap{c['n']:02d}.json"), "w", encoding="utf-8"), ensure_ascii=False)
+        print(f"cap {c['n']:02d}  {D:6.1f} s  {c['titulo']}", flush=True)
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "voz_ajustes.py"), d], check=True)
+    t_abs, caps, srt, piezas = 0.0, [], [], []
+    for c in N["capitulos"]:
+        out = os.path.join(V, f"cap{c['n']:02d}.wav"); J = json.load(open(out[:-3] + "json", encoding="utf-8"))
+        for y in J["parrafos"]:
+            p, t = y["texto"], y["t0"]; fin = y["fin"] - t; pal = [[a, b - t, e - t] for a, b, e in y["palabras"]]
             # subtítulos: por trozos del texto original (con puntuación), repartidos por número de letras
             toks, grupos, g = p.split(), [], []
             for k in toks:
@@ -76,16 +93,7 @@ async def main():
             for x in grupos:
                 a, ac = en(ac / tot), ac + len(x)
                 srt.append((t_abs + t + a, t_abs + t + (en(ac / tot) if ac < tot else fin), x))
-            lista.append(w); t += dur(w)
-        lst = os.path.join(T, f"{c['n']:02d}.txt")
-        open(lst, "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in lista))
-        out = os.path.join(V, f"cap{c['n']:02d}.wav"); ini = 0.8 if c["n"] == 0 else 1.2
-        ff("-f", "concat", "-safe", "0", "-i", lst, "-af", f"adelay={int(ini*1000)}:all=1,apad=pad_dur=0.8", "-ar", str(SR), "-ac", "1", out)
-        D = dur(out)
-        json.dump({"n": c["n"], "titulo": c["titulo"], "duracion": round(D, 3), "parrafos": info},
-                  open(os.path.join(V, f"cap{c['n']:02d}.json"), "w", encoding="utf-8"), ensure_ascii=False)
-        caps.append((t_abs, c["titulo"])); piezas.append(out); t_abs += D
-        print(f"cap {c['n']:02d}  {D:6.1f} s  {c['titulo']}", flush=True)
+        caps.append((t_abs, c["titulo"])); piezas.append(out); t_abs += J["duracion"]
     lst = os.path.join(T, "todo.txt"); open(lst, "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in piezas))
     ff("-f", "concat", "-safe", "0", "-i", lst, "-af", "loudnorm=I=-16:TP=-1.5:LRA=9", "-ar", "44100", "-b:a", "128k", os.path.join(V, "completa.mp3"))
     open(os.path.join(V, "subtitulos.srt"), "w", encoding="utf-8").write("".join(f"{i+1}\n{srt_t(a)} --> {srt_t(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))

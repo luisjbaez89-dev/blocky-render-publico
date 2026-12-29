@@ -5,7 +5,7 @@ on:
       id: { description: "Carpeta en largos/", required: true }
       grupos: { description: "Grupos de capítulos separados por espacio; «solo-union» rehace la mezcla con lo de previo", required: true, default: "0,1 2 3 4 5 6 7 8 9 10" }
       voz_run: { description: "Corrida de largo-voz", required: true }
-      previo: { description: "Corrida anterior de donde tomar los capítulos que no se rehacen (opcional)", required: false, default: "" }
+      previo: { description: "Corridas anteriores (separadas por espacio; gana la última) de donde tomar los capítulos que no se rehacen (opcional)", required: false, default: "" }
       musica: { description: "Pista de apertura y cierre", required: false, default: "silent-descent" }
       vertical: { description: "9:16 (sin subtítulos; se ponen en vertical-piezas)", type: boolean, default: false }
 permissions:
@@ -49,6 +49,7 @@ jobs:
           done
           ffmpeg -version | head -1; pip install -q pillow numpy
       - run: gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
+      - run: python tools/voz_ajustes.py "largos/$ID"
       - run: python tools/largo_build.py "largos/$ID" "$CAPS"
       - run: |
           mkdir -p out; P=$(ls -d "largos/$ID"/*proyecto-*/ | head -1); K=$(basename "$P" | sed 's/v*proyecto-//')
@@ -79,7 +80,8 @@ jobs:
           ffmpeg -version | head -1; pip install -q numpy
       - run: |
           gh run download "$VOZ_RUN" -n "voz-$ID" -D "largos/$ID/voz"
-          mkdir -p tramos nuevo out; if [ -n "$PREVIO" ]; then gh run download "$PREVIO" -p 'tramo-*' -D tramos; fi
+          python tools/voz_ajustes.py "largos/$ID"
+          mkdir -p tramos nuevo out; if [ -n "$PREVIO" ]; then for r in $PREVIO; do gh run download "$r" -p 'tramo-*' -D "prev-$r"; cp -r "prev-$r"/. tramos/; done; fi
           if [ "${{ inputs.grupos == 'solo-union' }}" != true ]; then gh run download "$GITHUB_RUN_ID" -p 'tramo-*' -D nuevo; fi; cp -r nuevo/. tramos/; ls -R tramos | head -60
       - run: python tools/mixkit.py biblioteca
       - run: python tools/largo_final.py "largos/$ID" tramos "biblioteca/music/$MUS.mp3" out/completo.mp4

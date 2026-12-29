@@ -38,7 +38,7 @@ jobs:
           done
           ffmpeg -version | head -1; fc-list | grep -ic montserrat; pip install -q numpy
       - run: |
-          gh run download "$BASE" -n largo-completo -D base & gh run download "$VL" -n "voz-$ID" -D "largos/$ID/voz" & gh run download "$VS" -n "voz-$ID-shorts" -D "largos/$ID-shorts/voz" & wait; ls base
+          gh run download "$BASE" -n largo-completo -D base & gh run download "$VL" -n "voz-$ID" -D "largos/$ID/voz" & gh run download "$VS" -n "voz-$ID-shorts" -D "largos/$ID-shorts/voz" & wait; ls base; python tools/voz_ajustes.py "largos/$ID"
           case "$PZ" in short*) python tools/mixkit.py biblioteca;; esac
       - run: python tools/vertical_piezas.py "largos/$ID" base/completo.mp4 "$PZ" out biblioteca/music/silent-descent.mp3
       - uses: actions/upload-artifact@v4

@@ -65,15 +65,11 @@ def cap00(D, en, S):
 
 
 def cap01(D, en, S):
-    e = lambda i, f=None, m=0.0: en(1, i, f, m); fin = en(1, "fin"); T0 = en(1, 0) - 1.2
-    usa(D, "noche", "comida", "pared", "evaristo", "fachada", "recuerdos", "cuaderno")
-    # Blocky, de día, junto a la mancha
-    D.ver("noche", T0, .4); D.js.append(f'tl.set("#negro",{{opacity:1}},{T0:.3f});tl.to("#negro",{{opacity:0,duration:1.1,ease:"sine.out"}},{T0+.15:.3f});')
-    D.pon("#n-luz,#n-fam,#n-nic2,#n-pen", T0, opacity=0); D.pon("#n-blocky,#n-mancha,#n-dia", T0, opacity=1); D.pon("#n-cara", T0, opacity=.35)
-    D.corte(T0, 1010, 720, 1.25); D.cam(T0 + .1, e(2) - T0, 1040, 740, 1.42); D.js.append(f'BL.idle(tl,"bk-",{T0:.2f},{e(4)-T0:.2f});BL.saludar(tl,"bk-",{e(0):.2f},{{n:2}});BL.mirar(tl,"bk-",{e(0,"descubrió"):.2f},{{dx:12,dy:2}});BL.mirar(tl,"bk-",{e(1)+1.6:.2f},{{dx:0,dy:0}});BL.asentir(tl,"bk-",{e(2,"pero sí sabe"):.2f});')
-    tic(D, e(1) - .45, .7); D.cam(e(2), e(4) - e(2) - .1, 1160, 740, 1.3)
-    # la comida
-    toma(D, "comida", e(4), e(5), (960, 560, 1.0), (900, 580, 1.1))
+    e = lambda i, f=None, m=0.0: en(1, i, f, m); fin = en(1, "fin"); T0 = en(1, 4) - 1.2
+    usa(D, "comida", "pared", "evaristo", "fachada", "recuerdos", "cuaderno")
+    # la comida (Blocky ya no se presenta: rompía la inmersión)
+    if D.set: D.js.append(f'tl.set("#negro",{{opacity:1}},{T0:.3f});tl.to("#negro",{{opacity:0,duration:1.1,ease:"sine.out"}},{T0+.15:.3f});')
+    toma(D, "comida", T0 + .55 if D.set else 0, e(5), (960, 560, 1.0), (900, 580, 1.1))
     for k, i in enumerate(("ctob", "cabu", "cton2", "clup2", "csof", "cnic", "cche", "cque")): vida(D, i, e(4), e(15), .2 + k * .47)
     # los intentos
     toma(D, "pared", e(5), e(8), (980, 580, 1.05), (1010, 640, 1.3)); D.pon("#g-pintor", e(5) - 1, opacity=1, x=60); D.pon("#mano-r", e(5) - 1, opacity=0); brazo(D, "pin", "bd", e(5, "la había raspado") - .4, -66, .5)

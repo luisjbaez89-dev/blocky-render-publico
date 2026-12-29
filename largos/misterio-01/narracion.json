@@ -8,7 +8,7 @@
    "titulo": "Volvió",
    "parrafos": [
     {
-     "t": "Por fin tenían su casita.",
+     "t": "Hacía ocho meses que, por fin, tenían su casita.",
      "pausa": 0.3,
      "vel": "+1%"
     },
@@ -18,7 +18,7 @@
      "vel": "+1%"
     },
     {
-     "t": "Lupita y Toño habían pasado años ahorrando para comprarla. Y ahora, por primera vez, podían empezar a construir la vida que tanto habían imaginado.",
+     "t": "Lupita y Toño habían pasado años ahorrando para comprarla. Y poco a poco, conforme juntaban dinero, iban a construir ahí la vida que tanto habían imaginado.",
      "pausa": 0.3,
      "vel": "+1%"
     },
@@ -118,7 +118,7 @@
      "vel": "-9%"
     },
     {
-     "t": "Y lo que todavía no sabían era que aquella mancha llevaba años intentando decirles algo.",
+     "t": "Y lo que todavía no sabían era que aquella mancha llevaba años ahí. Desde mucho antes que ellos.",
      "pausa": 0.3,
      "vel": "+1%"
     }
@@ -154,7 +154,7 @@
      "vel": "+1%"
     },
     {
-     "t": "Toño les contó a sus parientes lo de la mancha. Les explicó que primero la había raspado, después había comprado pintura nueva y finalmente había cubierto la zona con un panel de madera para no volver a verla.",
+     "t": "Toño les contó a sus parientes lo de la mancha. Les explicó que la primera vez la había raspado y le había puesto pintura nueva. La segunda, igual. Y la tercera, además, la había cubierto con un panel de madera para no volver a verla.",
      "pausa": 0.3,
      "vel": "+1%"
     },
@@ -2241,7 +2241,7 @@
      "vel": "+1%"
     },
     {
-     "t": "Se reían porque, después de tantos días imaginando fantasmas, acababan de descubrir algo que estaba frente a ellos desde hacía años.",
+     "t": "Se reían porque, después de tantos días imaginando fantasmas, acababan de descubrir algo que llevaba años escondido en esa pared.",
      "pausa": 0.3,
      "vel": "+1%"
     },
