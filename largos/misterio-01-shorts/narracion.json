@@ -2,7 +2,7 @@
  "voz": "es-MX-JorgeNeural",
  "velocidad": "+3%",
  "pausa": 0.2,
- "silencio_max": 0.5,
+ "silencio_max": 1.0,
  "capitulos": [
   {
    "n": 1,
