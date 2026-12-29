@@ -30,8 +30,18 @@ for f in mudos:
     fx += [(n_, t0 + t, vol) for n_, t, vol in (json.load(open(s)) if os.path.exists(s) else [])]; t0 += D
 V = np.concatenate(voz); N = len(V); X = np.zeros(N, np.float32)
 
+
+def al_silencio(t):
+    """La gota se oye mejor sola: si cae sobre la voz, se mueve al silencio más cercano (hasta 0.6 s)."""
+    n = SR // 50; i = int(t * SR); r = [np.sqrt(np.mean(V[max(0, i + k * n):i + (k + 11) * n + 1] ** 2) + 1e-12) for k in range(-30, 31)]
+    ok = [k for k, x in zip(range(-30, 31), r) if x < 10 ** (-48 / 20)]; k = min(ok, key=abs) if ok else 0
+    if k: print(f"gota {t:.1f} s → {k * n / SR:+.2f} s")
+    return t + k * n / SR
+
+
 for n_, t, vol in fx:
     if n_ == "tension": continue
+    if n_ == "tic": t = al_silencio(t)
     s = son(n_) * vol * .32; i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]
 def guarda(x, f):
     with wave.open(f, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
