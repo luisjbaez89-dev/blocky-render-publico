@@ -9,6 +9,7 @@ import largo_set as S
 import largo_set2 as S2
 import largo_set3 as S3
 import largo_set4 as S4
+import largo_set5 as S5
 
 d, caps = sys.argv[1], [int(x) for x in sys.argv[2].split(",")]
 norm = lambda w: re.sub(r"[^a-z0-9ñ ]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn"))
@@ -118,6 +119,7 @@ raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 shutil.copy(os.path.join(raiz, "pipeline", "marca", "kuxmal-marca.png"), os.path.join(prj, "assets", "marca.png"))
 BL = open(os.path.join(raiz, "pipeline", "lib", "block.js"), encoding="utf-8").read()
 mk = {"casa": lambda: S.casa(S2.casa_mas() + S4.casa_mas4()), "pared": lambda: S.pared(S2.pared_mas() + S4.pared_mas4()), "libreta": S.libreta, **S2.SETS, **S3.SETS3, **S4.SETS4}
+if getattr(m, "NUEVOS", False): mk.update(S5.SETS5); mk["casa"] = lambda: S5.casa5(S2.casa_mas() + S4.casa_mas4())
 sets = {k: f() for k, f in mk.items() if k in D.usa}
 json.dump(D.sfx, open(os.path.join(d, "sonidos-" + "-".join(f"{c:02d}" for c in caps) + ".json"), "w"))
 notas = "".join(f'<div id="{i}" class="nota {l}">{t}</div>' for i, t, l in D.notas)

@@ -25,7 +25,7 @@ for f in mudos:
     print(k, f"video {D:.2f} s · voz {len(v)/SR:.2f} s"); assert n - len(v) > -SR * .12, "el video es más corto que la voz"
     voz.append(np.pad(v, (0, max(0, n - len(v))))[:n]); a = t0
     for c in caps:
-        j = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8")); marcas.append((a, j["titulo"], c)); a += j["duracion"]
+        j = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8")); marcas.append((a, j["titulo"], c)); a += j["duracion"]; fin_cap = a
     s = f.replace("mudo-", "sonidos-").replace(".mp4", ".json")
     fx += [(n_, t0 + t, vol) for n_, t, vol in (json.load(open(s)) if os.path.exists(s) else [])]; t0 += D
 V = np.concatenate(voz); N = len(V); X = np.zeros(N, np.float32)
@@ -53,8 +53,10 @@ if os.path.exists(mus):
         n = int((z - a) * SR); x = np.tile(m, n // len(m) + 1)[:n].copy(); g = np.ones(n); e, s_ = int(ent * SR), int(sal * SR); g[:e] = np.linspace(0, 1, e); g[-s_:] *= np.linspace(1, 0, s_); i = int(a * SR); M[i:i + n] += (x * g)[:N - i]
     ini = {c: a for a, _, c in marcas}; T = N / SR
     pon(0, ini.get(1, 60), 2.5, 7); g = np.ones(N, np.float32)
-    if 10 in ini:                                                             # cierre del video completo; una muestra no lo lleva
-        pon(ini[10], T, 5, 5); fin_voz = T - 16; i = int(fin_voz * SR); r = int(3 * SR); g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6
+    ULT = max(c["n"] for c in json.load(open(os.path.join(d, "narracion.json"), encoding="utf-8"))["capitulos"])
+    if ULT in ini:                                                            # cierre del video completo; una muestra no lo lleva
+        pon(ini[ULT], T, 5, 5); i = int(fin_cap * SR); r = int(3 * SR)
+        if i + r < N: g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6     # solo si queda pantalla final después de la voz
     M *= g                                                                    # sube apenas cuando ya no se habla
 else: print("sin música")
 Y = V + X + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)
