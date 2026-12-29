@@ -23,7 +23,7 @@ print(f"base {dur(base):.2f} s, capítulos {t:.2f} s"); assert abs(dur(base) - t
 INI.append(t)
 
 
-def frases(v, tope=44):
+def frases(v, tope=40):
     """Subtítulos: trozos del texto original con el tiempo real de cada palabra."""
     out = []
     for p in v["parrafos"]:
@@ -36,7 +36,7 @@ def frases(v, tope=44):
         g, a = [], 0
         for i, k in enumerate(toks):
             g.append(k); s = " ".join(g); resto = " ".join(toks[i + 1:])
-            if i == len(toks) - 1 or re.search(r"[.?!:…]$", k) or (len(s) > 24 and k.endswith(",")) or len(s + " " + toks[i + 1]) > tope or (len(s) > 26 and len(resto) > 16 and len(s) + len(resto) <= tope + 18 and len(s) >= len(resto)):
+            if i == len(toks) - 1 or re.search(r"[.?!:…]$", k) or (len(s) > 24 and k.endswith(",")) or (len(s + " " + toks[i + 1]) > tope and len(re.split(r"(?<=[.?!:…]) ", resto)[0]) > 9) or (len(s) > 26 and len(resto) > 16 and len(s) + len(resto) <= tope + 18 and len(s) >= len(resto)):
                 out.append([en(a)[1], en(i)[2], s]); g, a = [], i + 1
     for x, y in zip(out, out[1:]): x[1] = min(y[0], x[1] + .45)
     out[-1][1] += .4
@@ -59,7 +59,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Montserrat ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00120B0B,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,60,60,0,1
+Style: Sub,Montserrat ExtraBold,57,&H00FFFFFF,&H00FFFFFF,&H00120B0B,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,60,60,0,1
 Style: Gan,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H001C0D0B,&H00000000,0,0,0,0,100,100,0,0,1,13,0,5,40,40,0,1
 Style: Fin,Montserrat ExtraBold,50,&H00FFFFFF,&H00FFFFFF,&H00221C0C,&H00221C0C,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
 
@@ -70,7 +70,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def talla(l, tope, ancho=960): return min(tope, int(ancho / (.74 * max(len(x) for x in l))))
 AM = r"{\c&H3DC8FF&}"
-def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)}" + dos(s)) for a, b, s in fr]
+def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)" + (r"\fs50" if max(map(len, dos(s).split(r"\N"))) > 25 else "") + "}" + dos(s)) for a, b, s in fr]
 def gancho(l, a=0.0, b=3.2): f = talla(l, 122); return [(a, b, "Gan", rf"{{\pos(540,{310+k*int(f*1.12)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
 def cierre(D, l, n=3.6): return [(D - n, D, "Fin", r"{\pos(540,330)\fad(250,0)}" + r"\N".join(l))]
 HIST = ["La historia completa:", "LA MANCHA QUE SIEMPRE VOLVÍA"]
