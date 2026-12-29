@@ -1,0 +1,45 @@
+name: vertical-piezas (completo, partes, clips y shorts)
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Carpeta en largos/", required: true }
+      base_run: { description: "Corrida de largo-completo en vertical", required: true }
+      voz_run: { description: "Voz del largo", required: true }
+      voz_shorts: { description: "Voz de los shorts", required: true }
+      piezas: { description: "Ids separados por espacio, o «todas»", required: true, default: "todas" }
+permissions: { contents: read, actions: read }
+env: { ID: "${{ inputs.id }}", GH_TOKEN: "${{ github.token }}", PYTHONUTF8: "1" }
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { g: "${{ steps.l.outputs.g }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env: { P: "${{ inputs.piezas }}" }
+        run: |
+          if [ "$P" = todas ]; then G=$(jq -c '[.[].id]' "largos/$ID/piezas.json"); else G=$(printf '%s\n' $P | jq -R . | jq -sc .); fi; echo "g=$G" >> "$GITHUB_OUTPUT"
+  pieza:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { p: "${{ fromJson(needs.lista.outputs.g) }}" } }
+    env: { PZ: "${{ matrix.p }}", BASE: "${{ inputs.base_run }}", VL: "${{ inputs.voz_run }}", VS: "${{ inputs.voz_shorts }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Paquetes (con límite de tiempo y reintento)
+        timeout-minutes: 12
+        run: |
+          for i in 1 2 3; do
+            sudo timeout -k 10 200 sh -c 'apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg fonts-montserrat' && break
+            echo "reintento $i"; sleep 5; sudo dpkg --configure -a || true
+          done
+          ffmpeg -version | head -1; fc-list | grep -ic montserrat; pip install -q numpy
+      - run: |
+          gh run download "$BASE" -n largo-completo -D base & gh run download "$VL" -n "voz-$ID" -D "largos/$ID/voz" & gh run download "$VS" -n "voz-$ID-shorts" -D "largos/$ID-shorts/voz" & wait; ls base
+          case "$PZ" in short*) python tools/mixkit.py biblioteca;; esac
+      - run: python tools/vertical_piezas.py "largos/$ID" base/completo.mp4 "$PZ" out biblioteca/music/silent-descent.mp3
+      - uses: actions/upload-artifact@v4
+        with: { name: "pieza-${{ matrix.p }}", path: out, retention-days: 14 }
