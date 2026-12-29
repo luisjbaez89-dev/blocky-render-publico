@@ -9,7 +9,7 @@
    "parrafos": [
     {
      "t": "Tu puerta se atora, pero solo de abajo. Esa es la pista.",
-     "v": "3@107.6",
+     "v": "3@106.6",
      "pausa": 0.25,
      "vel": "-4%"
     },
@@ -505,13 +505,13 @@
     },
     {
      "t": "Pero si son varias juntas, y hay una mancha cerca, sospecha del agua.",
-     "v": "6@114.2",
+     "v": "8@193.4",
      "pausa": 0.35,
      "vel": "-4%"
     },
     {
      "t": "No las pegues todavía. Si no encuentras de dónde viene la humedad, se pueden volver a soltar.",
-     "v": "6@117.5",
+     "v": "6@124",
      "pausa": 0.35,
      "vel": "-4%"
     },
