@@ -66,7 +66,7 @@
     },
     {
      "t": "Entonces la pregunta cambia. ¿De dónde viene esa agua?",
-     "v": "3@125.1",
+     "v": "3@124.46",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -108,7 +108,7 @@
     },
     {
      "t": "Si toca de arriba, o ves grietas nuevas en las esquinas, pide que la revise un estructurista.",
-     "v": "3@63.6",
+     "v": "3@63.1",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -126,7 +126,7 @@
    "parrafos": [
     {
      "t": "Nadie abrió una llave en toda la noche. Y aun así, el agua del tinaco amaneció más abajo.",
-     "v": "7@166.4",
+     "v": "7@167.34",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -150,19 +150,20 @@
     },
     {
      "t": "Dos. Marca el nivel con una cinta.",
-     "v": "7@71.2",
+     "v": "7@71.62",
      "pausa": 0.25,
-     "vel": "-4%"
+     "vel": "-4%",
+     "estira": 1.3
     },
     {
      "t": "Tómale una foto, y apunta la hora.",
-     "v": "7@75.4",
+     "v": "7@75.86",
      "pausa": 0.25,
      "vel": "-4%"
     },
     {
      "t": "Tres. No uses ninguna llave, y fíjate que el sanitario no esté tirando agua solito.",
-     "v": "7@86.2",
+     "v": "7@86.83",
      "pausa": 0.25,
      "vel": "-4%"
     },
@@ -180,19 +181,19 @@
     },
     {
      "t": "Si no bajó, también sirve: ya descartaste un sospechoso.",
-     "v": "7@179.3",
+     "v": "7@179.89",
      "pausa": 0.35,
      "vel": "-4%"
     },
     {
      "t": "Y no esperes ver un charco. Una fuga chiquita se la va bebiendo el muro, poco a poco.",
-     "v": "7@19",
+     "v": "7@19.35",
      "pausa": 0.35,
      "vel": "-4%"
     },
     {
      "t": "Ojo: esta prueba no te dice dónde está la fuga. Solo te dice que existe.",
-     "v": "7@192.2",
+     "v": "7@192.67",
      "pausa": 0.18,
      "vel": "-4%"
     },
@@ -288,7 +289,7 @@
     },
     {
      "t": "Si lo sospechas, no te quedes a revisar nada. Saca a todos al aire libre y, desde afuera, llama al nueve once.",
-     "v": "4@92.7",
+     "v": "4@93.55",
      "pausa": 0.25,
      "vel": "-4%"
     },
@@ -300,7 +301,7 @@
     },
     {
      "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases.",
-     "v": "4@104.8",
+     "v": "4@105.48",
      "pausa": 0.18,
      "vel": "-4%"
     },
@@ -312,7 +313,7 @@
     },
     {
      "t": "Y pon en tu casa un detector de monóxido de carbono.",
-     "v": "4@115.7",
+     "v": "4@115.64",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -348,7 +349,7 @@
     },
     {
      "t": "Y la mancha siempre volvía. Porque la pintura no tenía la culpa.",
-     "v": "1@21.1",
+     "v": "1@20.98",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -360,9 +361,10 @@
     },
     {
      "t": "Antes de comprar otra cubeta, averigua de dónde viene el agua. Hay cuatro sospechosos.",
-     "v": "10@126.9",
+     "v": "10@127.42",
      "pausa": 0.3,
-     "vel": "-4%"
+     "vel": "-4%",
+     "estira": 1.03
     },
     {
      "t": "Uno: el agua entra por arriba, desde la azotea. Pista: crece cuando llueve.",
@@ -372,13 +374,13 @@
     },
     {
      "t": "Dos: la humedad sube desde el suelo. Pista: está pegada al piso.",
-     "v": "10@122.3",
+     "v": "10@120.39",
      "pausa": 0.3,
      "vel": "-4%"
     },
     {
      "t": "Tres: el agua entra desde afuera, por el patio o la calle. Pista: cambia cuando ese lado se moja.",
-     "v": "4@149.7",
+     "v": "4@150.31",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -402,13 +404,13 @@
     },
     {
      "t": "Si la mancha se pasa de la raya, sigue llegando agua.",
-     "v": "4@180.4",
+     "v": "4@180.3",
      "pausa": 0.35,
      "vel": "-4%"
     },
     {
      "t": "Y mientras tanto, la pintura se infla, la madera se hincha y el piso se despega.",
-     "v": "8@178.4",
+     "v": "8@179.01",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -462,7 +464,7 @@
     },
     {
      "t": "A Toño se le cayó una moneda, rodó hasta la pared, y así se dio cuenta.",
-     "v": "6@66",
+     "v": "6@66.66",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -474,7 +476,7 @@
     },
     {
      "t": "No hay un túnel debajo de la casa. Lo que pasa es que la loseta se despegó de su base.",
-     "v": "6@99.3",
+     "v": "6@99.34",
      "pausa": 0.25,
      "vel": "-4%"
     },
@@ -498,7 +500,7 @@
     },
     {
      "t": "Al terminar, mira el mapa que hicieron las cintas. Te dice hacia dónde buscar.",
-     "v": "6@93.4",
+     "v": "6@92.95",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -516,7 +518,7 @@
     },
     {
      "t": "Pero si son varias juntas, y hay una mancha cerca, sospecha del agua.",
-     "v": "8@192.1",
+     "v": "8@192.62",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -534,9 +536,10 @@
     },
     {
      "t": "Cuéntame cuántas te sonaron huecas a ti. La historia de esta casa está en el canal: La mancha que siempre volvía.",
-     "v": "10@126.9",
+     "v": "10@127.42",
      "pausa": 0.6,
-     "vel": "-4%"
+     "vel": "-4%",
+     "estira": 1.12
     }
    ]
   },
@@ -552,7 +555,7 @@
     },
     {
      "t": "Pero el peligro era de verdad, y estaba en la pared.",
-     "v": "5@92.9",
+     "v": "5@93.51",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -564,13 +567,13 @@
     },
     {
      "t": "Una extensión no te da más electricidad. Solo reparte la misma entre más aparatos.",
-     "v": "5@103.5",
+     "v": "5@100.99",
      "pausa": 0.35,
      "vel": "-4%"
     },
     {
      "t": "Y para que la pastilla no se botara, alguien puso una más grande.",
-     "v": "5@108.4",
+     "v": "5@109.02",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -588,7 +591,7 @@
     },
     {
      "t": "Si es demasiado grande para ese cable, el cable se calienta, y la pastilla ni se entera.",
-     "v": "5@118.2",
+     "v": "5@118",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -606,7 +609,7 @@
     },
     {
      "t": "Si tienes una de esas, deja de usar ese contacto. No lo abras y no toques los cables.",
-     "v": "5@125.5",
+     "v": "5@125.94",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -618,7 +621,7 @@
     },
     {
      "t": "Porque la que se bota no está fallando. Te está avisando.",
-     "v": "5@108.4",
+     "v": "5@109.02",
      "pausa": 0.35,
      "vel": "-4%"
     },
