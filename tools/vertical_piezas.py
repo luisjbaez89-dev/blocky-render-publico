@@ -23,7 +23,27 @@ print(f"base {dur(base):.2f} s, capítulos {t:.2f} s"); assert abs(dur(base) - t
 INI.append(t)
 
 
-def frases(v, tope=40):
+DEB = set("a al ante con de del desde el en entre es esa ese esta este fue ha hasta la las le les lo los me mi muy más ni no o para pero pon por porque que qué se si sin sobre su sus te tu tus un una unas unos y ya era había hay está como cuando donde esa esos estas cada dos tres".split())
+def cortes(toks, tope=42):
+    """Mejor manera de partir un párrafo en subtítulos: cierra con la frase, no deja palabras colgadas ni restos chiquitos."""
+    n = len(toks); C = [0.0] + [1e9] * n; A = [0] * (n + 1)
+    for j in range(1, n + 1):
+        u = toks[j - 1]; fuerte = j == n or bool(re.search(r"[.?!:…][»\"”]?$", u)); coma = u.endswith((",", ";"))
+        for i in range(j - 1, -1, -1):
+            L = len(" ".join(toks[i:j]))
+            if L > tope and i < j - 1: break
+            c = 1.0 + ((30 - L) / 18) ** 2 * (.25 if fuerte else 1)
+            if not fuerte: c += (.2 if coma else 1.2) + (3 if norm(u) in DEB_ and not coma else 0) + (2.5 if L < 12 else 0)
+            if i and not re.search(r"[.?!:…,;][»\"”]?$", toks[i - 1]) and L < 12: c += 3      # resto chiquito de una frase
+            c += 4 * sum(1 for k in toks[i:j - 1] if re.search(r"[.?!…][»\"”]?$", k)) + .8 * sum(1 for k in toks[i:j - 1] if k.endswith(":"))
+            if C[i] + c < C[j]: C[j] = C[i] + c; A[j] = i
+    r, j = [], n
+    while j: r.append((A[j], j)); j = A[j]
+    return r[::-1]
+
+
+DEB_ = {norm(x) for x in DEB}
+def frases(v):
     """Subtítulos: trozos del texto original con el tiempo real de cada palabra."""
     out = []
     for p in v["parrafos"]:
@@ -33,11 +53,7 @@ def frases(v, tope=40):
             j = sum(1 for r in real if r < i)
             if len(real) != len(w): j = round(j * len(w) / max(1, len(real)))
             return w[min(j, len(w) - 1)]
-        g, a = [], 0
-        for i, k in enumerate(toks):
-            g.append(k); s = " ".join(g); resto = " ".join(toks[i + 1:])
-            if i == len(toks) - 1 or re.search(r"[.?!:…]$", k) or (len(s) > 24 and k.endswith(",")) or (len(s + " " + toks[i + 1]) > tope and len(re.split(r"(?<=[.?!:…]) ", resto)[0]) > 9) or (len(s) > 26 and len(resto) > 16 and len(s) + len(resto) <= tope + 18 and len(s) >= len(resto)):
-                out.append([en(a)[1], en(i)[2], s]); g, a = [], i + 1
+        for a, b in cortes(toks): out.append([en(a)[1], en(b - 1)[2], " ".join(toks[a:b])])
     for x, y in zip(out, out[1:]): x[1] = min(y[0], x[1] + .45)
     out[-1][1] += .4
     return out
@@ -61,7 +77,7 @@ WrapStyle: 2
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,Montserrat ExtraBold,90,&H00FFFFFF,&H00FFFFFF,&H00120B0B,&H00000000,0,0,0,0,100,100,0,0,1,6,0,5,60,60,0,1
 Style: Gan,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H001C0D0B,&H00000000,0,0,0,0,100,100,0,0,1,13,0,5,40,40,0,1
-Style: Fin,Montserrat ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00221C0C,&H00221C0C,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+Style: Fin,Montserrat ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00221C0C,&H00221C0C,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -72,7 +88,10 @@ def talla(l, tope, ancho=960): return min(tope, int(ancho / (.49 * max(len(x) fo
 AM = r"{\c&H3DC8FF&}"
 def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)" + (r"\fs80" if max(map(len, dos(s).split(r"\N"))) > 25 else "") + "}" + dos(s)) for a, b, s in fr]
 def gancho(l, a=0.0, b=3.2): f = talla(l, 205); return [(a, b, "Gan", rf"{{\pos(540,{330+k*int(f*.84)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
-def cierre(D, l, n=3.6): return [(D - n, D, "Fin", r"{\pos(540,330)\fad(250,0)}" + r"\N".join(l))]
+def cierre(D, l, n=3.6):
+    h = 70 + 88 * len(l); w = 1000 if len(l) > 1 else 820; q = 28                 # un solo recuadro redondeado detrás del texto
+    caja = f"m {q} 0 l {w-q} 0 b {w} 0 {w} 0 {w} {q} l {w} {h-q} b {w} {h} {w} {h} {w-q} {h} l {q} {h} b 0 {h} 0 {h} 0 {h-q} l 0 {q} b 0 0 0 0 {q} 0"
+    return [(D - n, D, "Fin", rf"{{\an7\pos({540-w//2},{330-h//2})\1c&H221C0C&\1a&H18&\bord0\fad(250,0)\p1}}{caja}"), (D - n, D, "Fin", r"{\pos(540,330)\fad(250,0)}" + r"\N".join(l))]
 HIST = ["La historia completa:", "LA MANCHA QUE SIEMPRE VOLVÍA"]
 
 
