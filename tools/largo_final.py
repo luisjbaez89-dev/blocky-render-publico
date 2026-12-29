@@ -32,7 +32,6 @@ V = np.concatenate(voz); N = len(V); X = np.zeros(N, np.float32)
 
 for n_, t, vol in fx:
     if n_ == "tension": continue
-        s = tension(vol) * 10 ** (-27 / 20); i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]; continue
     s = son(n_) * vol * .32; i = int(t * SR); X[i:i + len(s)] += s[:max(0, N - i)]
 def guarda(x, f):
     with wave.open(f, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
