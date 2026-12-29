@@ -1,0 +1,50 @@
+name: voz-qwen (voz «misterio»)
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Carpeta en largos/", required: true }
+      caps: { description: "Capítulos separados por espacio", required: true }
+      previo: { description: "Corrida anterior de donde tomar los demás", required: false, default: "" }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { c: "${{ steps.l.outputs.c }}" }
+    steps:
+      - id: l
+        env: { C: "${{ inputs.caps }}" }
+        run: echo "c=$(printf '%s\n' $C | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  graba:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { c: "${{ fromJson(needs.lista.outputs.c) }}" } }
+    env: { ID: "${{ inputs.id }}", C: "${{ matrix.c }}", PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # Qwen3-TTS auditado el 2026-12-28: commit y pesos fijos (solo safetensors), sin gradio y sin claves en el entorno
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "faster-whisper==1.2.1" "transformers==4.57.3" "accelerate==1.12.0" librosa soundfile sox onnxruntime einops
+          pip install -q --no-deps "git+https://github.com/QwenLM/Qwen3-TTS@022e286b98fbec7e1e916cb940cdf532cd9f488e"
+          python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base', revision='fd4b254389122332181a7c3db7f27e918eec64e3', local_dir='modelo')"
+      - run: python tools/voz_qwen.py "largos/$ID" "$C"
+      - uses: actions/upload-artifact@v4
+        with: { name: "cap-${{ matrix.c }}", path: "largos/${{ inputs.id }}/voz", retention-days: 14 }
+  junta:
+    needs: graba
+    runs-on: ubuntu-latest
+    env: { ID: "${{ inputs.id }}", PREVIO: "${{ inputs.previo }}", GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - run: mkdir voz; if [ -n "$PREVIO" ]; then gh run download "$PREVIO" -n "voz-$ID" -D voz; fi
+      - uses: actions/download-artifact@v4
+        with: { pattern: "cap-*", path: nuevos, merge-multiple: true }
+      - run: cp -f nuevos/* voz/; ls -la voz
+      - uses: actions/upload-artifact@v4
+        with: { name: "voz-${{ inputs.id }}", path: voz, retention-days: 14 }
