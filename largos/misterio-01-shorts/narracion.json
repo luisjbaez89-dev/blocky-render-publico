@@ -3,6 +3,7 @@
  "velocidad": "+3%",
  "pausa": 0.2,
  "silencio_max": 1.0,
+ "dur_objetivo": 85, "caps_voz_nueva": [7, 8, 9, 10, 11],
  "capitulos": [
   {
    "n": 1,
