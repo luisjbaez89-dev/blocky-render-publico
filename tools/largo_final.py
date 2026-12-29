@@ -54,7 +54,7 @@ if os.path.exists(mus):
     ini = {c: a for a, _, c in marcas}; T = N / SR
     _p = importlib.util.spec_from_file_location("direccion", os.path.join(d, "direccion.py")); _m = importlib.util.module_from_spec(_p); _p.loader.exec_module(_m); g = np.ones(N, np.float32)
     if hasattr(_m, "MUSICA"):                                                 # tramos propios: [(cap, párrafo), (cap, párrafo o "fin"), entrada, salida]
-        def seg(c, q): j = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8")); return ini[c] + (j["duracion"] if q == "fin" else j["parrafos"][q]["t0"])
+        def seg(c, q): j = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8")); return ini[c] + (j["duracion"] + getattr(_m, "COLA", {}).get(c, 0) if q == "fin" else j["parrafos"][q]["t0"])
         for (c1, q1), (c2, q2), e_, s_ in _m.MUSICA:
             if c1 in ini and c2 in ini: a, z = (0 if (c1, q1) == (0, 0) else seg(c1, q1)), seg(c2, q2); pon(a, z, e_, s_); print(f"música {a:.1f}-{z:.1f} s")
     else:
