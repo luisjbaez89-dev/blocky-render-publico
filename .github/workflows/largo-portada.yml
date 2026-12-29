@@ -2,7 +2,7 @@ name: largo-portada
 on:
   workflow_dispatch:
     inputs:
-      guion: { description: "Script de la portada en tools/", type: choice, options: [largo_portada2, largo_portada], default: largo_portada2 }
+      guion: { description: "Script de la portada en tools/", type: choice, options: [largo_portada3, largo_portada2, largo_portada], default: largo_portada3 }
 permissions: { contents: read }
 jobs:
   portada:

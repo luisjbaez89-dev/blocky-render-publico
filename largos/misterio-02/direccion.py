@@ -53,7 +53,7 @@ def cap00(D, en, S):
     # los sueños
     b, c = e(2, "Sofi de diez"), e(2, "Y Nico"); mat(D, "#su-sofi,#su-nico"); vidas(D, e(2), e(3), "slup", "ston", "ssof", "snic")
     toma(D, "suenos", e(2), b, (960, 560, 1.0), (960, 560, 1.03)); D.sale("#su-piso", e(2, "color arena") - .4, 1.5); D.sale("#su-cocina", e(2, "abrir la cocina") - .2, 1.5)
-    D.sale("#su-sofi", b - .3, .8); D.sale("#su-mural", e(2, "una pared") - .1, 1.6); toma(D, "suenos", b, c, (950, 560, 1.3), (945, 545, 1.36))
+    D.va("#slup,#ston", b - .5, .5); D.sale("#su-sofi", b - .3, .8); D.sale("#su-mural", e(2, "una pared") - .1, 1.6); toma(D, "suenos", b, c, (950, 560, 1.3), (945, 545, 1.36))
     D.sale("#su-nico", c - .2, .8); D.sale("#su-tienda", e(2, "La casa de campaña") - .3, 1.3); toma(D, "suenos", c, e(3), (955, 650, 1.31), (950, 670, 1.36))
     # sombras
     q = e(3, "Nico encendió"); toma(D, "tienda", e(3), q + 1.2, (760, 700, 1.2), (740, 720, 1.3)); D.a("#ti-osc", e(3) + .5, .7, opacity=.66); D.son("clic", e(3) + .5, .3); D.sale("#ti-halo", q + .2, .5); D.son("clic", q + .2, .25)
