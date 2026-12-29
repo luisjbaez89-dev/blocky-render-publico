@@ -93,27 +93,27 @@
      "vel": "-9%"
     },
     {
-     "t": "Los cuatro se quedaron mirando la pared.",
+     "t": "Es tu lámpara, hijo. Se te mueve la mano.",
      "pausa": 0.48,
      "vel": "-9%"
     },
     {
-     "t": "Y entonces, desde el otro lado de la pintura, escucharon algo.",
-     "pausa": 0.85,
+     "t": "Pero Nico se quedó muy quieto. Detrás de la pintura había sonado algo. Muy bajito.",
+     "pausa": 0.7,
      "vel": "-9%"
     },
     {
      "t": "Tic.",
-     "pausa": 1.0,
+     "pausa": 0.7,
      "vel": "-9%"
     },
     {
-     "t": "Tic.",
-     "pausa": 0.35,
+     "t": "¿Oyeron?, preguntó Nico. Nadie más había oído nada. Las casas viejas truenan, le dijo Lupita.",
+     "pausa": 0.45,
      "vel": "-9%"
     },
     {
-     "t": "Esa noche nadie durmió en la sala.",
+     "t": "Pero esa noche Nico ya no quiso dormir en la sala. Y los demás se fueron con él.",
      "pausa": 0.48,
      "vel": "-9%"
     },
@@ -304,7 +304,7 @@
      "vel": "+1%"
     },
     {
-     "t": "Y uno más, sin cara, para el que hacía tic detrás de la pared.",
+     "t": "Y uno más, sin cara, para el tic que solo Nico había oído.",
      "pausa": 0.3,
      "vel": "+1%"
     },
@@ -540,7 +540,7 @@
      "vel": "+1%"
     },
     {
-     "t": "Y el tic todavía no tenía explicación.",
+     "t": "Y Nico seguía hablando de su tic. Nadie le hacía mucho caso.",
      "pausa": 0.3,
      "vel": "+1%"
     }
@@ -1514,8 +1514,8 @@
      "vel": "-9%"
     },
     {
-     "t": "Y entonces escucharon otra vez:",
-     "pausa": 0.85,
+     "t": "Y entonces, muy bajito, sonó otra vez.",
+     "pausa": 0.7,
      "vel": "-9%"
     },
     {
@@ -1524,7 +1524,7 @@
      "vel": "-9%"
     },
     {
-     "t": "Por primera vez, la familia tenía un sospechoso.",
+     "t": "Nico levantó la mano. Ha de ser el refrigerador, le dijo Toño. Y siguió mirando el cuaderno. Pero, por primera vez, la familia tenía un sospechoso.",
      "pausa": 0.3,
      "vel": "+1%"
     },
@@ -1695,32 +1695,32 @@
      "vel": "-9%"
     },
     {
-     "t": "Y entonces lo escucharon.",
-     "pausa": 0.85,
+     "t": "Y entonces sonó. Muy bajito.",
+     "pausa": 0.7,
      "vel": "-9%"
     },
     {
      "t": "Tic.",
-     "pausa": 1.2,
+     "pausa": 0.8,
      "vel": "-9%"
     },
     {
-     "t": "Tic.",
-     "pausa": 1.2,
+     "t": "Una sola vez.",
+     "pausa": 0.4,
      "vel": "-9%"
     },
     {
-     "t": "Tic.",
+     "t": "Nico se sentó de golpe.",
      "pausa": 0.35,
      "vel": "-9%"
     },
     {
-     "t": "Lupita abrió los ojos.",
+     "t": "Lupita no había oído nada.",
      "pausa": 0.35,
      "vel": "-9%"
     },
     {
-     "t": "Toño dejó de respirar por un instante.",
+     "t": "Ha de ser el refrigerador, murmuró Toño. Pero el refrigerador estaba en silencio.",
      "pausa": 0.48,
      "vel": "-9%"
     },

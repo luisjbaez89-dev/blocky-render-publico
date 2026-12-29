@@ -57,11 +57,11 @@ def cap00(D, en, S):
     r = e(16) - .4                                                     # «respira»: apenas se nota
     while r < e(21) - 3: D.js.append(f'tl.to("#n-respira",{{scale:1.035,transformOrigin:"50% 100%",duration:1.6,ease:"sine.inOut"}},{r:.3f}).to("#n-respira",{{scale:1,duration:1.6,ease:"sine.inOut"}},{r+1.6:.3f});'); r += 3.2
     toma(D, "noche", e(18), e(21), (1390, 715, 2.2), (1420, 722, 3.0), 2.0)
-    tic(D, e(19) - .55); tic(D, e(20) - .55)
+    tic(D, e(19) - .5, .4)      # una sola gota, y solo Nico la oye
     tension(D, e(6) - .6, fin - .5)
-    serio(D, e(6), "nnic"); serio(D, e(7), "nton", "nlup", "nsof"); serio(D, 0, "nnib"); susto(D, e(19) - .5, None, "nnib", "nton", "nlup", "nsof")
+    serio(D, e(6), "nnic"); serio(D, e(7), "nton", "nlup", "nsof"); serio(D, 0, "nnib"); susto(D, e(19) - .3, None, "nnib")
     # nadie durmió ahí: cobijas solas, la lámpara se apaga despacio
-    t = e(21); D.va("#n-fam,#n-nic2", t - .3, 1.2); toma(D, "noche", t, fin, (1100, 690, 1.12), (1180, 700, 1.3)); luz(D, t, 1350, 690, 2.5); D.a("#n-luz", e(22, "llevaba años"), 2.4, scale=.62, transformOrigin="50% 50%"); tic(D, fin - 1.5, .5); D.cierra(fin)
+    t = e(21); D.va("#n-fam,#n-nic2", t - .3, 1.2); toma(D, "noche", t, fin, (1100, 690, 1.12), (1180, 700, 1.3)); luz(D, t, 1350, 690, 2.5); D.a("#n-luz", e(22, "llevaba años"), 2.4, scale=.62, transformOrigin="50% 50%"); D.cierra(fin)
 
 
 def cap01(D, en, S):
@@ -118,13 +118,13 @@ def cap01(D, en, S):
     for q in range(7):
         a = e(29 + q); f = e(30 + q); x, y = pos[q]; D.sale(f"#fz{q}", a - .1, .9)
         D.cam(a - .3, f - a, x * .55 + 760 * .45, y * .55 + 540 * .45, 1.42)
-        if q == 6: tic(D, e(35, "tic") - .15, .5)
+        if q == 6: tic(D, e(35, "tic") - .15, .3)
     v = e(36); D.a("#cd-osc", v - .2, 2.0, opacity=0); D.cam(v, 3.2, 880, 585, .84)
     # la decisión
     D.pon("#cu-osc,#cu-par1,#cu-par2,#cu-par3,#cu-cuchara", e(37) - 1, opacity=0); toma(D, "comida", e(37), e(38), (1100, 600, 1.6), (1120, 600, 1.7)); toma(D, "comida", e(38), e(40), (700, 590, 1.7), (720, 590, 1.78), 1.3); toma(D, "comida", e(40), e(42), (1120, 600, 1.7), (1125, 600, 1.85), 1.3)
     for k, i in enumerate(("cton2", "clup2", "csof", "cnic")): vida(D, i, e(37), e(42), .2 + k * .6)
     brazo(D, "csof", "bd", e(40), -140, .6)
-    toma(D, "cuaderno", e(42), fin, (880, 585, .86), (730, 580, 1.5), 1.2); tic(D, fin - 1.6, .6); D.cierra(fin)
+    toma(D, "cuaderno", e(42), fin, (880, 585, .86), (730, 580, 1.5), 1.2); D.cierra(fin)
 
 
 # ================================================================== capítulos 2 a 10: ayudas
@@ -180,9 +180,10 @@ def flap(D, k, t, vol=.55):
 
 
 def goteo(D, t, t2, paso=1.5, vol=.4):
+    t0 = t
     while t < t2 - paso:
         D.js.append(f'tl.fromTo("#gota1",{{opacity:0,scale:.3,y:-18,transformOrigin:"50% 0%"}},{{opacity:1,scale:1,y:0,duration:{paso*.5:.2f},ease:"sine.out",immediateRender:false}},{t:.3f}).to("#gota1",{{y:400,duration:.42,ease:"power2.in"}},{t+paso*.55:.3f}).set("#gota1",{{opacity:0}},{t+paso*.55+.43:.3f});')
-        D.son("tic", t + paso * .55 + .4, vol); t += paso
+        D.son("tic", t + paso * .55 + .4, vol) if t == t0 else None; t += paso      # se ven caer todas, suena solo la primera
 
 
 def toca(D, t, x, y, hueco, vol=1):
@@ -375,7 +376,7 @@ def cap06(D, en, S):
     toma(D, "casa", e(41), e(42), (900, 760, 1.2), (860, 780, 1.4)); D.sale("#muro-luz", e(41) - .1, .5); D.sale("#r-bano,#r-sala", e(41), .5)
     toma(D, "sala", e(42), e(44), (500, 600, 1.5), (500, 600, 1.65)); toma(D, "sala", e(44), e(46), (860, 610, 1.6), (870, 600, 1.85), 1); alegre(D, e(45), "ssof4"); brazo(D, "ssof4", "bd", e(45) - .1, -120, .3)
     D.sale("#ruta-casa", e(45) + .2, .6)
-    quien(D, "sala", e(46) - .3, "sof ton lup nic"); D.a("#sa-osc", e(46), 2, opacity=.42); D.a("#sa-sof", e(46) - .3, .5, x=-10); brazo(D, "ssof4", "bd", e(46) - .3, 0, .4); D.a("#sa-nic", e(46) - 1, .05, x=0); toma(D, "sala", e(46), e(49), (1000, 650, 1.25), (1180, 690, 1.9)); D.son("tic", e(48) - .55, 1.0); susto(D, e(48), None, "snic4", "slup4", "ston4", "ssof4"); tension(D, e(46), fin - .3)
+    quien(D, "sala", e(46) - .3, "sof ton lup nic"); D.a("#sa-osc", e(46), 2, opacity=.42); D.a("#sa-sof", e(46) - .3, .5, x=-10); brazo(D, "ssof4", "bd", e(46) - .3, 0, .4); D.a("#sa-nic", e(46) - 1, .05, x=0); toma(D, "sala", e(46), e(49), (1000, 650, 1.25), (1180, 690, 1.9)); D.son("tic", e(48) - .5, .4); susto(D, e(48), None, "snic4"); tension(D, e(46), fin - .3)
     toma(D, "casa", e(49), fin, (1300, 640, .8), (1000, 760, 1.2), 2); corre(D, "ruta-casa", e(49) - .5, fin); D.cierra(fin)
 
 
@@ -406,11 +407,11 @@ def cap07(D, en, S):
     D.pon("#az-noche", 0, opacity=1); D.pon("#az-osc", 0, opacity=.42); toma(D, "azotea", e(23), e(26), (900, 700, 1.15), (880, 760, 1.35)); flap(D, 0, e(24) - .25, .5); flap(D, 2, e(25) - .25, .5)
     toma(D, "noche", e(26), e(28), (700, 700, 1.4), (720, 710, 1.6)); D.a("#nnic", e(27), 1.2, x="-=50"); alegre(D, e(27) + 1, "nlup"); serio(D, e(26), "nnic")
     toma(D, "noche", e(28), e(29), (960, 330, 2.0), (960, 330, 2.1), .7); hora(e(28) - .3, 13); D.son("clic", e(28), .2); toma(D, "noche", e(29), e(32), (1000, 640, 1.0), (1180, 680, 1.35), 1.5)
-    toma(D, "noche", e(32), e(35), (1400, 715, 2.0), (1420, 722, 2.6), 1.6); [D.son("tic", e(i) - .5, 1.0) for i in (32, 33, 34)]
-    toma(D, "noche", e(35), e(37), (470, 700, 1.7), (450, 690, 1.9), 1.2); susto(D, e(35), e(44), "nlup", "nton", "nsof")
+    toma(D, "noche", e(32), e(35), (1400, 715, 2.0), (1420, 722, 2.6), 1.6); D.son("tic", e(32) - .5, .45)
+    toma(D, "noche", e(35), e(37), (470, 700, 1.7), (450, 690, 1.9), 1.2); susto(D, e(33), e(38), "nnic")
     n = e(37); D.a("#n-luz", n + .3, .2, opacity=1); D.a("#n-pen", n + .3, .2, opacity=0); D.son("clic", n + .3, .3); brazo(D, "nnic", "bd", n - .3, -70, .5); toma(D, "noche", n, e(38), (900, 680, 1.15), (920, 680, 1.2), 1)
     n = e(38); D.a("#n-nic1", n - .1, .5, opacity=0); D.a("#n-nic2", n + .1, .6, opacity=1); D.a("#n-nic2", n + .2, 3.4, x=80); luz(D, n, 1370, 720, 3); serio(D, 0, "nnib"); toma(D, "noche", n, e(40), (1220, 710, 1.45), (1290, 720, 1.9), 2.6); vida(D, "nnib", n, e(48)); brazo(D, "nnib", "bd", n + .4, -30, .8)
-    D.son("tic", e(39) + 1.0, .7); D.son("tic", e(39) + 2.4, .7); toma(D, "noche", e(40), e(42), (1160, 700, 1.7), (1140, 700, 1.8), 1.2); toma(D, "noche", e(42), e(43), (760, 690, 1.6), (770, 690, 1.65), .8); toma(D, "noche", e(43), e(45), (1240, 710, 1.9), (1260, 715, 2.15), 1); alegre(D, e(44), "nnib"); D.son("tic", e(44, "goteando") + .9, .7)
+    D.son("tic", e(39) + 1.6, .3); toma(D, "noche", e(40), e(42), (1160, 700, 1.7), (1140, 700, 1.8), 1.2); toma(D, "noche", e(42), e(43), (760, 690, 1.6), (770, 690, 1.65), .8); toma(D, "noche", e(43), e(45), (1240, 710, 1.9), (1260, 715, 2.15), 1); alegre(D, e(44), "nnib")
     toma(D, "noche", e(45), e(48), (980, 660, 1.0), (1000, 660, 1.08), 1.6)
     # amanece
     D.pon("#tq-dia", e(11), opacity=1); D.pon("#tq-agua", e(48) - 1, y=38); toma(D, "tanque", e(48), e(50), (960, 500, 1.1), (860, 440, 1.8)); D.sale("#tq-dedo", e(49), .6); toma(D, "tanque", e(50), e(51), (960, 460, 1.4), (960, 460, 1.55))
@@ -448,7 +449,7 @@ def cap08(D, en, S):
     # el ojo
     D.pon("#oj-ojo", 0, opacity=0); toma(D, "ojo", e(41), e(46), (960, 540, 1.0), (960, 540, 1.8), 2); D.sale("#oj-ojo", e(41, "algo brilló"), .8)
     g1 = e(46); D.a("#oj-ojo", g1, 1.6, scale=1.5, transformOrigin="50% 50%"); D.js.append(f'tl.fromTo("#oj-gota",{{opacity:0,scale:.35,transformOrigin:"50% 40%"}},{{opacity:1,scale:.8,duration:1.8,ease:"sine.inOut",immediateRender:false}},{g1+.5:.3f});'); D.va("#oj-ojo", g1 + 1.2, .6)
-    [D.a("#oj-gota", e(47) + z * .12, .1, x=(6 if z % 2 else -6)) for z in range(9)]; c = e(49) - .6; D.a("#oj-gota", c, .5, "power2.in", y=900); D.son("tic", c + .45, 1.0)
+    [D.a("#oj-gota", e(47) + z * .12, .1, x=(6 if z % 2 else -6)) for z in range(9)]; c = e(49) - .6; D.a("#oj-gota", c, .5, "power2.in", y=900); D.son("tic", c + .45, .7)
     toma(D, "ojo", e(46), e(50), (960, 540, 1.6), (960, 540, 1.7), 1)
     # era una gota
     toma(D, "dentro", e(50), e(54), (1000, 580, 1.7), (980, 570, 1.35)); goteo(D, e(50) + .6, e(53, "El agua ya"), 2.0, .5); goteo(D, e(53, "El agua ya") + .4, e(57), 3.2, .35)
