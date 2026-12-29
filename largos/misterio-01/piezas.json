@@ -1,0 +1,312 @@
+[
+ {
+  "id": "completo",
+  "tipo": "completo",
+  "titulo": "La mancha que siempre volvía",
+  "portada": "0@79",
+  "gancho": [
+   "ESTÁ",
+   "RESPIRANDO"
+  ],
+  "tramos": [
+   [
+    0,
+    0,
+    null
+   ],
+   [
+    10,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-1",
+  "tipo": "parte",
+  "titulo": "PARTE 1 DE 5",
+  "sigue": 2,
+  "portada": "0@79",
+  "gancho": [
+   "PARTE",
+   "1"
+  ],
+  "tramos": [
+   [
+    0,
+    0,
+    null
+   ],
+   [
+    2,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-2",
+  "tipo": "parte",
+  "titulo": "PARTE 2 DE 5",
+  "sigue": 3,
+  "portada": "3@22",
+  "gancho": [
+   "PARTE",
+   "2"
+  ],
+  "tramos": [
+   [
+    3,
+    0,
+    null
+   ],
+   [
+    5,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-3",
+  "tipo": "parte",
+  "titulo": "PARTE 3 DE 5",
+  "sigue": 4,
+  "portada": "7@145",
+  "gancho": [
+   "PARTE",
+   "3"
+  ],
+  "tramos": [
+   [
+    6,
+    0,
+    null
+   ],
+   [
+    7,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-4",
+  "tipo": "parte",
+  "titulo": "PARTE 4 DE 5",
+  "sigue": 5,
+  "portada": "8@119.5",
+  "gancho": [
+   "PARTE",
+   "4"
+  ],
+  "tramos": [
+   [
+    8,
+    0,
+    null
+   ],
+   [
+    9,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-5",
+  "tipo": "parte",
+  "titulo": "PARTE 5 DE 5",
+  "sigue": 0,
+  "portada": "10@86",
+  "gancho": [
+   "PARTE",
+   "5"
+  ],
+  "tramos": [
+   [
+    10,
+    0,
+    null
+   ],
+   [
+    10,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "clip-1-la-mancha",
+  "tipo": "clip",
+  "titulo": "Una cara en la pared",
+  "gancho": [
+   "LA PARED",
+   "LOS MIRABA"
+  ],
+  "portada": "0@80",
+  "tramos": [
+   [
+    0,
+    49.2,
+    117.7
+   ]
+  ]
+ },
+ {
+  "id": "clip-2-embrujada",
+  "tipo": "clip",
+  "titulo": "Esta casa está embrujada",
+  "gancho": [
+   "ALGUIEN DIJO",
+   "EMBRUJADA"
+  ],
+  "portada": "1@64.5",
+  "tramos": [
+   [
+    1,
+    25.2,
+    97.4
+   ]
+  ]
+ },
+ {
+  "id": "clip-3-pasos",
+  "tipo": "clip",
+  "titulo": "Pasos en la azotea",
+  "gancho": [
+   "PASOS EN",
+   "EL TECHO"
+  ],
+  "portada": "2@15",
+  "tramos": [
+   [
+    2,
+    1.0,
+    72.0
+   ]
+  ]
+ },
+ {
+  "id": "clip-4-puerta",
+  "tipo": "clip",
+  "titulo": "La puerta que no abría",
+  "gancho": [
+   "¿QUIÉN LA",
+   "DETENÍA?"
+  ],
+  "portada": "3@22",
+  "tramos": [
+   [
+    3,
+    1.0,
+    37.5
+   ],
+   [
+    3,
+    90.6,
+    125.3
+   ]
+  ]
+ },
+ {
+  "id": "clip-5-trampa",
+  "tipo": "clip",
+  "titulo": "La noche de la trampa",
+  "gancho": [
+   "LA UNA DE LA",
+   "MADRUGADA"
+  ],
+  "portada": "7@145",
+  "tramos": [
+   [
+    7,
+    98.8,
+    163.1
+   ]
+  ]
+ },
+ {
+  "id": "clip-6-ojo",
+  "tipo": "clip",
+  "titulo": "El ojo en el muro",
+  "gancho": [
+   "HABÍA UN",
+   "OJO"
+  ],
+  "portada": "8@119.5",
+  "tramos": [
+   [
+    8,
+    61.0,
+    123.4
+   ]
+  ]
+ },
+ {
+  "id": "short-1-puerta",
+  "tipo": "short",
+  "n": 1,
+  "titulo": "La puerta que se atora",
+  "gancho": [
+   "NO ES EL",
+   "MARCO"
+  ],
+  "portada": "3@126"
+ },
+ {
+  "id": "short-2-tinaco",
+  "tipo": "short",
+  "n": 2,
+  "titulo": "La prueba del tinaco",
+  "gancho": [
+   "EL AGUA BAJÓ",
+   "SOLA"
+  ],
+  "portada": "7@172"
+ },
+ {
+  "id": "short-3-monoxido",
+  "tipo": "short",
+  "n": 3,
+  "titulo": "Dolor de cabeza en el baño",
+  "gancho": [
+   "SI TE PASA",
+   "AL BAÑARTE"
+  ],
+  "portada": "4@89.5"
+ },
+ {
+  "id": "short-4-culpables",
+  "tipo": "short",
+  "n": 4,
+  "titulo": "Cuatro culpables de una mancha",
+  "gancho": [
+   "NO LA PINTES",
+   "TODAVÍA"
+  ],
+  "portada": "6@21"
+ },
+ {
+  "id": "short-5-piso",
+  "tipo": "short",
+  "n": 5,
+  "titulo": "El piso que suena hueco",
+  "gancho": [
+   "TU PISO",
+   "TE AVISA"
+  ],
+  "portada": "6@88.8"
+ },
+ {
+  "id": "short-6-pastilla",
+  "tipo": "short",
+  "n": 6,
+  "titulo": "La pastilla más grande",
+  "gancho": [
+   "NO LA CAMBIES",
+   "POR OTRA"
+  ],
+  "portada": "5@112.5"
+ }
+]

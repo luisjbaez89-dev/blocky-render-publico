@@ -1,0 +1,521 @@
+{
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "+3%",
+ "pausa": 0.2,
+ "capitulos": [
+  {
+   "n": 1,
+   "titulo": "La puerta que se atora",
+   "parrafos": [
+    {
+     "t": "Tu puerta se atora, pero solo de abajo. Esa es la pista.",
+     "v": "3@107.6",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "En esta casa, el niño juraba que alguien la detenía desde el otro lado.",
+     "v": "3@19.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Su hermana no la empujó. Se puso a mirarla de cerca.",
+     "v": "3@96",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Arriba, la puerta pasaba libre.",
+     "v": "3@105",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Abajo, rozaba contra el piso.",
+     "v": "3@107.8",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "La madera absorbe agua, se hincha y cambia de forma. Por eso una puerta que siempre cerró bien, un día ya no cierra.",
+     "v": "3@111.8",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si solo la lijas, vuelve a cerrar. Pero la humedad sigue llegando.",
+     "v": "3@121.3",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Entonces la pregunta cambia. ¿De dónde viene esa agua?",
+     "v": "3@125.8",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Dieron la vuelta, al otro lado de la pared del baño.",
+     "v": "3@131",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y ahí estaba: la mancha de la sala. Una misma pared y dos avisos.",
+     "v": "3@138.1",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Haz la prueba hoy. Abre tu puerta despacio y fíjate dónde toca. Si es abajo, y la madera está inflada, busca de dónde viene la humedad.",
+     "v": "3@111.8",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si toca de arriba, o ves grietas nuevas en las esquinas, pide que la revise un estructurista.",
+     "v": "3@64.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "¿Y quién mojaba esa pared? Esa historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@76",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "La prueba del tinaco",
+   "parrafos": [
+    {
+     "t": "Nadie abrió una llave en toda la noche. Y aun así, el agua del tinaco amaneció más abajo.",
+     "v": "7@166.2",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Así descubrió esta familia que su casa estaba perdiendo agua.",
+     "v": "7@173.4",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Tú también puedes hacer la prueba, un día que nadie vaya a usar agua.",
+     "v": "7@81.3",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Uno. Que el tinaco esté lleno, y cierra la entrada de agua.",
+     "v": "7@42.7",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Dos. Marca el nivel con una cinta.",
+     "v": "7@72",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Tres. No uses ninguna llave, y fíjate que el sanitario no esté tirando agua solito.",
+     "v": "7@87.5",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Espera varias horas.",
+     "v": "7@105.3",
+     "pausa": 0.5,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y vuelve a mirar la marca. Si el agua bajó, algo la está perdiendo.",
+     "v": "7@170.1",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Ojo: esta prueba no te dice dónde está la fuga. Solo te dice que existe.",
+     "v": "7@191.6",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Puede ser una conexión, una válvula o un tubo dentro de la pared. Por eso no se rompe el muro a lo loco.",
+     "v": "7@194.2",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Repite la prueba. Si vuelve a bajar, llama a un plomero y enséñale tus dos marcas.",
+     "v": "8@1.2",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y si subir a tu tinaco es peligroso, no te subas. Pide ayuda.",
+     "v": "3@83.5",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "En esta casa, mientras tanto, la pared hacía esto.",
+     "v": "7@127.8",
+     "pausa": 1.5,
+     "vel": "+3%",
+     "fx": [
+      [
+       "tic",
+       0.25
+      ],
+      [
+       "tic",
+       0.95
+      ]
+     ]
+    },
+    {
+     "t": "La historia completa está en el canal: La mancha que siempre volvía.",
+     "v": "0@76",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "Dolor de cabeza en el baño",
+   "parrafos": [
+    {
+     "t": "Si cada vez que te bañas te duele la cabeza y te da mucho sueño, no le eches la culpa al vapor. Puede ser el calentador.",
+     "v": "4@5",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "A Sofi le pasaba. Y a su mamá también.",
+     "v": "4@13.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Habían techado el patio, y cerraron la ventilación para que no entrara el frío.",
+     "v": "4@33.4",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Ahí mismo estaba el calentador de gas.",
+     "v": "4@44.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Un calentador en un lugar mal ventilado puede soltar monóxido de carbono.",
+     "v": "4@61",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "No tiene color. No tiene olor. Tu nariz no lo puede descubrir.",
+     "v": "4@74.8",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Da dolor de cabeza, mareo, náusea, confusión y sueño. En concentraciones altas, mata.",
+     "v": "4@86.2",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si lo sospechas, no te quedes a revisar nada. Saca a todos al aire libre y, desde afuera, llama al nueve once.",
+     "v": "4@95.7",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "No regreses hasta que te digan que es seguro.",
+     "v": "4@103.8",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases.",
+     "v": "4@108.5",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y pon en tu casa un detector de monóxido de carbono.",
+     "v": "4@119.1",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Hoy solo haz esto: ve dónde está tu calentador, y fíjate si alguien le tapó la ventilación.",
+     "v": "4@47.7",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Mándale este video a quien tenga el calentador en un patio techado.",
+     "v": "4@57.5",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "Cuatro culpables de una mancha",
+   "parrafos": [
+    {
+     "t": "Cinco colores de pintura. Cinco intentos de tapar la misma mancha.",
+     "v": "6@16.5",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y la mancha siempre volvía. Porque la pintura no tenía la culpa.",
+     "v": "1@43.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Antes de comprar otra cubeta, averigua de dónde viene el agua. Hay cuatro sospechosos.",
+     "v": "10@125.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Uno: el agua entra por arriba, desde la azotea. Pista: crece cuando llueve.",
+     "v": "2@52.2",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Dos: la humedad sube desde el suelo. Pista: está pegada al piso.",
+     "v": "10@120.9",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Tres: el agua entra desde afuera, por el patio o la calle. Pista: cambia cuando ese lado se moja.",
+     "v": "4@154.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y cuatro: un tubo que gotea escondido. Pista: crece aunque no llueva y nadie moje nada.",
+     "v": "8@156.2",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Para saber cuál es, marca la orilla con lápiz y escribe la fecha.",
+     "v": "4@164.5",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Revísala varios días. Con lluvia, sin lluvia, con el patio seco.",
+     "v": "4@176.4",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si la mancha se pasa de la raya, sigue llegando agua.",
+     "v": "4@185.3",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y entonces no necesitas un pintor. Necesitas a quien arregle el origen.",
+     "v": "8@1.2",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "¿Cuál de los cuatro crees que era el culpable en esta casa? La historia completa está en el canal.",
+     "v": "0@76",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "El piso que suena hueco",
+   "parrafos": [
+    {
+     "t": "Escucha. Esta loseta suena firme.",
+     "v": "6@75.5",
+     "pausa": 0.85,
+     "vel": "+3%",
+     "fx": [
+      [
+       "seco",
+       0.25
+      ]
+     ]
+    },
+    {
+     "t": "Y esta, ya no.",
+     "v": "6@82.4",
+     "pausa": 1.0,
+     "vel": "+3%",
+     "fx": [
+      [
+       "hueco",
+       0.25
+      ]
+     ]
+    },
+    {
+     "t": "A Toño se le cayó una moneda, rodó hasta la pared, y así se dio cuenta.",
+     "v": "6@65.9",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Cinco losetas seguidas sonaban huecas. Justo al pie de una mancha.",
+     "v": "6@89.4",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "No hay un túnel debajo de la casa. Lo que pasa es que la loseta se despegó de su base.",
+     "v": "6@97",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y la humedad, con el tiempo, puede debilitar lo que la mantiene pegada.",
+     "v": "6@105",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Haz la prueba en tu casa. Empieza en el centro del cuarto y camina hacia la pared, golpeando suavecito.",
+     "v": "6@70",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Donde cambie el sonido, pon un pedacito de cinta.",
+     "v": "6@87.8",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Una sola loseta hueca puede ser un detalle de cómo la pusieron.",
+     "v": "6@79.6",
+     "pausa": 0.25,
+     "vel": "+3%"
+    },
+    {
+     "t": "Pero si son varias juntas, y hay una mancha cerca, sospecha del agua.",
+     "v": "6@114.2",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "No las pegues todavía. Si no encuentras de dónde viene la humedad, se pueden volver a soltar.",
+     "v": "6@117.5",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Cuéntame cuántas te sonaron huecas a ti. La historia de esta casa está en el canal: La mancha que siempre volvía.",
+     "v": "10@125.6",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "La pastilla más grande",
+   "parrafos": [
+    {
+     "t": "La luz parpadeó dos veces y se apagó. En esta casa pensaron que era un fantasma.",
+     "v": "5@1.6",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Pero el peligro era de verdad, y estaba en la pared.",
+     "v": "5@93.6",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "En un solo circuito había un multicontacto, una extensión y un calefactor.",
+     "v": "5@103",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Y para que la pastilla no se botara, alguien puso una más grande.",
+     "v": "5@108.6",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Eso es como quitarle la alarma a la casa porque hace ruido.",
+     "v": "5@111.6",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "La pastilla está para cortar la corriente antes de que el cable se caliente de más.",
+     "v": "5@116.5",
+     "pausa": 0.18,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si es demasiado grande para ese cable, el cable se calienta, y la pastilla ni se entera.",
+     "v": "5@118.4",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Las señales: luces que parpadean, una clavija caliente, o un contacto que huele a quemado.",
+     "v": "5@95",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Si tienes una de esas, deja de usar ese contacto. No lo abras y no toques los cables.",
+     "v": "5@125.2",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Llama a un electricista, y pídele que revise tres cosas: el circuito, los cables y las pastillas.",
+     "v": "5@130.5",
+     "pausa": 0.3,
+     "vel": "+3%"
+    },
+    {
+     "t": "Porque la que se bota no está fallando. Te está avisando.",
+     "v": "5@108.6",
+     "pausa": 0.35,
+     "vel": "+3%"
+    },
+    {
+     "t": "Fíjate hoy en tus clavijas. Si alguna está caliente, no lo dejes para después.",
+     "v": "5@96",
+     "pausa": 0.6,
+     "vel": "+3%"
+    }
+   ]
+  }
+ ]
+}
