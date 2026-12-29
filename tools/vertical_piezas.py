@@ -101,8 +101,8 @@ print(pid, f"{D:.2f} s · {len(seg)} tramos")
 
 # ------------------------------------------------------------------ audio
 if z["tipo"] != "short":
-    fc = "".join(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=.05,afade=t=out:st={b-a-.08:.3f}:d=.08[a{k}];" for k, (a, b) in enumerate(seg))
-    fc = fc if len(seg) == 1 else f"[0:a]asplit={len(seg)}" + "".join(f"[e{k}]" for k in range(len(seg))) + ";" + "".join(f"[e{k}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=.05,afade=t=out:st={b-a-.08:.3f}:d=.08[a{k}];" for k, (a, b) in enumerate(seg))
+    fc = "".join(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={b-a-.08:.3f}:d=0.08[a{k}];" for k, (a, b) in enumerate(seg))
+    fc = fc if len(seg) == 1 else f"[0:a]asplit={len(seg)}" + "".join(f"[e{k}]" for k in range(len(seg))) + ";" + "".join(f"[e{k}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={b-a-.08:.3f}:d=0.08[a{k}];" for k, (a, b) in enumerate(seg))
     ff("-i", base, "-filter_complex", fc + "".join(f"[a{k}]" for k in range(len(seg))) + f"concat=n={len(seg)}:v=0:a=1,loudnorm=I=-15.5:TP=-1.5:LRA=9[a]", "-map", "[a]", "-ar", str(SR), "-ac", "1", f"{tmp}/a.wav")
 else:
     def lee(f, *fl):
@@ -125,7 +125,7 @@ else:
         ac += b - a; c = round(ac * 30) - hechos; hechos += c                      # sin acumular redondeos
         ent += ["-ss", f"{a:.3f}", "-t", f"{b-a+.2:.3f}", "-i", base]; fc += f"[{k}:v]fps=30,trim=end_frame={c},setpts=PTS-STARTPTS,setsar=1[v{k}];"
     fc += "".join(f"[v{k}]" for k in range(len(seg))) + f"concat=n={len(seg)}:v=1:a=0[vv];"; pre = "[vv]"
-fc += f"{pre}ass={tmp}/s.ass" + (f",fade=t=out:st={D-.35:.3f}:d=.35" if z["tipo"] in ("clip", "short") else "") + "[v]"
+fc += f"{pre}ass={tmp}/s.ass" + (f",fade=t=out:st={D-.35:.3f}:d=0.35" if z["tipo"] in ("clip", "short") else "") + "[v]"
 crf, tope = ("21", "3500k") if z["tipo"] == "completo" else ("20", "5000k")
 ff(*ent, "-i", f"{tmp}/a.wav", "-filter_complex", fc, "-map", "[v]", "-map", f"{len(seg)}:a", "-c:v", "libx264", "-preset", "fast" if D > 200 else "medium", "-crf", crf, "-maxrate", tope, "-bufsize", "10000k", "-r", "30", "-g", "60", "-pix_fmt", "yuv420p",
    "-c:a", "aac", "-b:a", "160k", "-t", f"{D:.3f}", "-movflags", "+faststart", f"{sal}/{pid}.mp4")
