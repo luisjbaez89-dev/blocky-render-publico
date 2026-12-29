@@ -59,19 +59,19 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Montserrat ExtraBold,57,&H00FFFFFF,&H00FFFFFF,&H00120B0B,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,60,60,0,1
+Style: Sub,Montserrat ExtraBold,90,&H00FFFFFF,&H00FFFFFF,&H00120B0B,&H00000000,0,0,0,0,100,100,0,0,1,6,0,5,60,60,0,1
 Style: Gan,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H001C0D0B,&H00000000,0,0,0,0,100,100,0,0,1,13,0,5,40,40,0,1
-Style: Fin,Montserrat ExtraBold,50,&H00FFFFFF,&H00FFFFFF,&H00221C0C,&H00221C0C,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
+Style: Fin,Montserrat ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00221C0C,&H00221C0C,0,0,0,0,100,100,0,0,3,22,0,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "".join(f"Dialogue: 0,{T(max(0,a))},{T(b)},{e},,0,0,0,,{x}\n" for a, b, e, x in ev))
 
 
-def talla(l, tope, ancho=960): return min(tope, int(ancho / (.74 * max(len(x) for x in l))))
+def talla(l, tope, ancho=960): return min(tope, int(ancho / (.49 * max(len(x) for x in l))))
 AM = r"{\c&H3DC8FF&}"
-def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)" + (r"\fs50" if max(map(len, dos(s).split(r"\N"))) > 25 else "") + "}" + dos(s)) for a, b, s in fr]
-def gancho(l, a=0.0, b=3.2): f = talla(l, 122); return [(a, b, "Gan", rf"{{\pos(540,{310+k*int(f*1.12)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
+def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)" + (r"\fs80" if max(map(len, dos(s).split(r"\N"))) > 25 else "") + "}" + dos(s)) for a, b, s in fr]
+def gancho(l, a=0.0, b=3.2): f = talla(l, 205); return [(a, b, "Gan", rf"{{\pos(540,{330+k*int(f*.84)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
 def cierre(D, l, n=3.6): return [(D - n, D, "Fin", r"{\pos(540,330)\fad(250,0)}" + r"\N".join(l))]
 HIST = ["La historia completa:", "LA MANCHA QUE SIEMPRE VOLVÍA"]
 
@@ -131,8 +131,8 @@ ff(*ent, "-i", f"{tmp}/a.wav", "-filter_complex", fc, "-map", "[v]", "-map", f"{
    "-c:a", "aac", "-b:a", "160k", "-t", f"{D:.3f}", "-movflags", "+faststart", f"{sal}/{pid}.mp4")
 
 # ------------------------------------------------------------------ portada 1080×1920
-c, s = z["portada"].split("@"); l = z["gancho"]; f = talla(l, 185, 970)
-pv = [(0, 5, "Gan", rf"{{\pos(540,{1240+k*int(f*1.08)})\fs{f}}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)] + [(0, 5, "Sub", r"{\pos(540," + str(1240 + int(f * 1.08 * len(l)) + 10) + r")\fs46}La mancha que siempre volvía")]
+c, s = z["portada"].split("@"); l = z["gancho"]; f = talla(l, 290, 980)
+pv = [(0, 5, "Gan", rf"{{\pos(540,{1220+k*int(f*.84)})\fs{f}}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)] + [(0, 5, "Sub", r"{\pos(540," + str(1220 + int(f * .84 * len(l)) + 5) + r")\fs72}La mancha que siempre volvía")]
 ass(pv, f"{tmp}/p.ass"); ff("-ss", f"{INI[int(c)]+float(s):.3f}", "-i", base, "-frames:v", "1", "-vf", f"setpts=PTS-STARTPTS,ass={tmp}/p.ass", "-q:v", "2", f"{sal}/{pid}.jpg")
 
 # ------------------------------------------------------------------ revisión
