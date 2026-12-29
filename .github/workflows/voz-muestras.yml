@@ -1,0 +1,37 @@
+name: voz-muestras (comparar voces)
+on:
+  workflow_dispatch:
+    inputs:
+      voces: { description: "Separadas por espacio", required: true, default: "q-calido q-cercano q-misterio e-jorge e-andrew e-brian" }
+permissions:
+  contents: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { v: "${{ steps.l.outputs.v }}" }
+    steps:
+      - id: l
+        env: { V: "${{ inputs.voces }}" }
+        run: echo "v=$(printf '%s\n' $V | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  muestra:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: { fail-fast: false, matrix: { v: "${{ fromJson(needs.lista.outputs.v) }}" } }
+    env: { V: "${{ matrix.v }}", PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox && pip install -q "faster-whisper==1.2.1" edge-tts
+      # Qwen3-TTS auditado el 2026-12-28: commit y revisión de pesos fijos (solo safetensors), sin gradio y sin claves en el entorno
+      - if: startsWith(matrix.v, 'q-')
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers==4.57.3" "accelerate==1.12.0" librosa soundfile sox onnxruntime einops
+          pip install -q --no-deps "git+https://github.com/QwenLM/Qwen3-TTS@022e286b98fbec7e1e916cb940cdf532cd9f488e"
+          python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', revision='5ecdb67327fd37bb2e042aab12ff7391903235d3', local_dir='modelo')"
+      - run: python tools/voz_muestra.py "$V" out
+      - uses: actions/upload-artifact@v4
+        with: { name: "muestra-${{ matrix.v }}", path: out, retention-days: 14 }
