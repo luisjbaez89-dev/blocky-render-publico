@@ -19,5 +19,7 @@ else:
     import edge_tts
     asyncio.run(edge_tts.Communicate(TXT, E[v][0], rate=E[v][1]).save("/tmp/m.mp3")); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/m.mp3", T], check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", T, "-af", "highpass=f=60,loudnorm=I=-17:TP=-2:LRA=11", "-ar", "48000", "-b:a", "192k", f"{sal}/{v}.mp3"], check=True)
+import numpy as np
+x = np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-i", f"{sal}/{v}.mp3", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"]), np.int16).astype(np.float32) / 32768      # sin pasar por PyAV
 from faster_whisper import WhisperModel
-s, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(f"{sal}/{v}.mp3", language="es"); print(v, "SE ENTIENDE:", " ".join(x.text.strip() for x in s))
+s, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(x, language="es"); print(v, "SE ENTIENDE:", " ".join(x.text.strip() for x in s))

@@ -34,4 +34,5 @@ jobs:
           python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', revision='5ecdb67327fd37bb2e042aab12ff7391903235d3', local_dir='modelo')"
       - run: python tools/voz_muestra.py "$V" out
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: "muestra-${{ matrix.v }}", path: out, retention-days: 14 }
