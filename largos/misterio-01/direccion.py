@@ -231,7 +231,7 @@ def cap02(D, en, S):
     toma(D, "azotea", e(31), e(32), (1000, 700, 1.05), (960, 740, 1.2)); 
     fz(D, 0, e(32), e(33), 1.6, e(32, "tachó")); toma(D, "cuaderno", e(33), e(35), (880, 900, 1.45), (860, 910, 1.6), 1.4); D.sale("#cd-n1", e(34) - .1, 1.0)
     toma(D, "azotea", e(35), e(36), (900, 800, 1.2), (880, 780, 1.35)); D.a("#az-nueva", e(35, "Por eso Toño"), 3, opacity=.0); quien(D, "azotea", e(35, "Por eso Toño"), "ton")
-    quien(D, "sala", e(36) - 1, ""); D.a("#sa-osc", e(36) - .8, .1, opacity=.35); toma(D, "sala", e(36), fin, (1100, 660, 1.35), (1180, 700, 1.9)); D.sale("#sa-cara", e(36), 2.5); D.son("tic", e(37, "tic") - .1, .8); tension(D, e(36) - .5, fin - .3); D.cierra(fin)
+    quien(D, "sala", e(36) - 1, ""); D.a("#sa-osc", e(36) - .8, .1, opacity=.35); toma(D, "sala", e(36), fin, (1100, 660, 1.35), (1180, 700, 1.9)); D.sale("#sa-cara", e(36), 2.5); D.son("tic", e(37, "tic") + .6, .25); tension(D, e(36) - .5, fin - .3); D.cierra(fin)
 
 
 # ================================================================== 3 · La puerta
@@ -419,7 +419,7 @@ def cap07(D, en, S):
     D.pon("#sa-osc", e(51) - 1, opacity=0); toma(D, "sala", e(51), e(52), (760, 610, 1.15), (760, 610, 1.25)); toma(D, "tanque", e(52), e(53), (880, 460, 1.6), (860, 450, 1.8), 1); D.a("#tq-agua", e(52), 1.0, y=62); serio(D, e(52), "ston4", "slup4")
     toma(D, "sala", e(53), e(55), (620, 620, 1.4), (620, 620, 1.55), 1); D.pon("#cielo-tarde", e(55) - 1, opacity=0); D.pon("#cielo-dia", e(55) - 1, opacity=1); D.pon("#ruta-casa", e(55) - 1, opacity=1); toma(D, "casa", e(55), e(58), (1700, 600, .75), (1500, 640, .86)); corre(D, "ruta-casa", e(55), e(58))
     for i, f in (("f-tin", "del tinaco"), ("f-azo", "de distribución"), ("f-san", "una válvula"), ("f-coc", "alguna otra")): rodea(D, i, e(56, f), 3)
-    quien(D, "sala", e(58) - 1, ""); D.pon("#sa-osc", e(58) - 1, opacity=.4); D.pon("#sa-cara", e(58) - 1, opacity=.9); toma(D, "sala", e(58), fin, (1180, 690, 1.6), (1180, 700, 2.1)); D.son("tic", fin - 1.4, .7); D.cierra(fin)
+    quien(D, "sala", e(58) - 1, ""); D.pon("#sa-osc", e(58) - 1, opacity=.4); D.pon("#sa-cara", e(58) - 1, opacity=.9); toma(D, "sala", e(58), fin, (1180, 690, 1.6), (1180, 700, 2.1)); D.cierra(fin)
 
 
 # ================================================================== 8 · Adentro de la pared
@@ -429,9 +429,9 @@ def cap08(D, en, S):
     quien(D, "sala", 0, "ton chu"); D.pon("#sa-apar", 0, opacity=0); vidas(D, 0, e(12), "schu", "ston4"); toma(D, "sala", 0, e(1), (960, 600, 1.0), (1000, 600, 1.08)); D.sale("#sa-apar", e(1, "un equipo"), .5); toma(D, "sala", e(1), e(2), (1420, 620, 1.35), (1500, 640, 1.6)); brazo(D, "schu", "bd", e(1) + 1, -50)
     D.sale("#ban-plo", e(2) - .8, .4); vida(D, "bplo", e(2), e(4)); toma(D, "casa", e(2), e(4), (760, 760, 1.5), (740, 770, 1.7)); toma(D, "casa", e(4), e(7), (900, 760, 1.25), (1000, 760, 1.35)); D.va("#ban-plo", e(5), .6); D.pon("#coc-ton", 0, opacity=0)
     # la pared
-    D.a("#sa-chu", e(7) - 1, .05, x=-180); brazo(D, "schu", "bi", e(7) - .8, 62, .1); brazo(D, "schu", "bd", e(7) - .9, 0, .1); quien(D, "sala", e(7) - 1, "chu"); toma(D, "sala", e(7), e(12), (1250, 630, 1.35), (1260, 630, 1.7)); serio(D, e(8), "schu"); D.son("tic", e(9) + .5, .5); D.a("#sa-chu", e(10), 1.2, x=-215); D.son("tic", e(11) + .6, .6)
+    D.a("#sa-chu", e(7) - 1, .05, x=-180); brazo(D, "schu", "bi", e(7) - .8, 62, .1); brazo(D, "schu", "bd", e(7) - .9, 0, .1); quien(D, "sala", e(7) - 1, "chu"); toma(D, "sala", e(7), e(12), (1250, 630, 1.35), (1260, 630, 1.7)); serio(D, e(8), "schu"); D.a("#sa-chu", e(10), 1.2, x=-215); pass
     quien(D, "sala", e(12) - .4, "chu nic"); D.a("#sa-nic", e(12) - 1, .05, x=-60); vida(D, "snic4", e(12), e(26)); toma(D, "sala", e(12), e(14), (1080, 630, 1.25), (1080, 630, 1.4), 1.2); brazo(D, "snic4", "bd", e(12, "señaló"), -104, .4)
-    toma(D, "sala", e(14), e(17), (1140, 620, 1.55), (1130, 620, 1.65), 1); alegre(D, e(16), "snic4"); toma(D, "sala", e(17), e(20), (1200, 630, 1.7), (1200, 610, 1.95)); D.son("tic", e(18) + .5, .8); alegre(D, e(19), "schu")
+    toma(D, "sala", e(14), e(17), (1140, 620, 1.55), (1130, 620, 1.65), 1); alegre(D, e(16), "snic4"); toma(D, "sala", e(17), e(20), (1200, 630, 1.7), (1200, 610, 1.95)); D.son("tic", e(18) + .5, .4); alegre(D, e(19), "schu")
     D.sale("#sa-cruz", e(20) + .4, .6); toma(D, "sala", e(20), e(22), (1180, 600, 2.1), (1180, 600, 2.3), 1)
     toma(D, "llave", e(22), e(23), (960, 560, 1.0), (960, 560, 1.12)); corre(D, "ll-corre", e(22) - .5, e(22, "cerró") + 1.0); D.js.append(f'tl.to("#ll-mango",{{rotation:90,svgOrigin:"960 387",scaleX:.6,duration:1.2,ease:"power1.inOut"}},{e(22,"cerró"):.3f});'); D.va("#ll-corre", e(22, "cerró") + .8, .5); D.sale("#ll-r", e(22, "cerró") + 1.4, .6)
     quien(D, "sala", e(23) - 1, "ton lup sof nic chu"); D.a("#sa-chu", e(23) - 1, .05, x=0); brazo(D, "schu", "bi", e(23) - 1, 0, .1); brazo(D, "snic4", "bd", e(23) - 1, 0, .1); toma(D, "sala", e(23), e(25), (900, 600, 1.0), (880, 600, 1.06), 1.2); D.a("#sa-ton,#sa-sof,#sa-nic,#sa-lup", e(24), 1.6, x=-110)
@@ -534,4 +534,4 @@ def cap10(D, en, S):
     D.pon("#cielo-dia", e(47) - 1, opacity=0); D.pon("#cielo-tarde", e(47) - 1, opacity=1); toma(D, "casa", e(47), e(49), (1500, 640, .72), (1300, 680, .85)); D.pon("#sa-osc", e(49) - 1, opacity=0); toma(D, "sala", e(49), e(51), (1180, 680, 1.4), (1180, 690, 1.8))
     toma(D, "dentro", e(51), e(54), (970, 560, 1.1), (970, 560, 1.45)); goteo(D, e(51) + .4, e(54), 2.2, .35)
     # despedida
-    D.a("#m-peso", 0, .05, opacity=0); toma(D, "muro", e(54), fin, (1110, 640, 1.35), (1100, 640, 1.6), 1.5); D.js.append(f'BL.idle(tl,"bm-",{e(54)-.5:.2f},{fin-e(54)-.5:.2f});BL.senalar(tl,"bm-",{e(54,"Cuéntame"):.2f},{{dir:"derecha"}});BL.saludar(tl,"bm-",{e(57):.2f},{{n:2}});BL.asentir(tl,"bm-",{e(59):.2f});'); D.son("tic", e(58, "un tic") + .9, .8); D.cierra(fin)
+    D.a("#m-peso", 0, .05, opacity=0); toma(D, "muro", e(54), fin, (1110, 640, 1.35), (1100, 640, 1.6), 1.5); D.js.append(f'BL.idle(tl,"bm-",{e(54)-.5:.2f},{fin-e(54)-.5:.2f});BL.senalar(tl,"bm-",{e(54,"Cuéntame"):.2f},{{dir:"derecha"}});BL.saludar(tl,"bm-",{e(57):.2f},{{n:2}});BL.asentir(tl,"bm-",{e(59):.2f});'); D.son("tic", e(58, "un tic") + .9, .4); D.cierra(fin)
