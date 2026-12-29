@@ -1,0 +1,1221 @@
+{
+ "voz": "misterio (tools/voz_qwen.py)",
+ "silencio_max": 1.1,
+ "pausa": 0.7,
+ "capitulos": [
+  {
+   "n": 0,
+   "titulo": "La primera noche",
+   "parrafos": [
+    {
+     "t": "La primera noche en su casita durmieron en el suelo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Todavía no tenían camas. Tenían cuatro cobijas, una casa de campaña y nueve años de ahorros convertidos en una llave.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita ya había elegido el piso: color arena. Toño quería abrir la cocina. Sofi, de diez años, apartó una pared para pintar un mural. Y Nico, de seis, ya tenía lo que quería. La casa de campaña en la sala, y los cuatro adentro.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Apagaron las luces. Nico encendió su lámpara y se puso a hacer sombras en la pared. Un perro. Un pájaro. Un conejo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y bajó las manos.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Quedó una sombra.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Chiquita. Del tamaño de una moneda. Junto al piso.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Papá, esa no es mía.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Toño se acercó y le pasó el dedo. Es una mancha, hijo. Las casas usadas tienen manchas. Mañana la pinto.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se durmió Lupita. Se durmió Sofi. Se durmió Toño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y cuando toda la casa se quedó callada, Nico la oyó.",
+     "pausa": 1.5
+    },
+    {
+     "t": "Tic.",
+     "pausa": 2.0
+    },
+    {
+     "t": "Una sola vez. Adentro de la pared.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Mamá? ¿Oíste?",
+     "pausa": 0.9
+    },
+    {
+     "t": "Duérmete, mi amor. Las casas viejas truenan.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico se tapó hasta la nariz.",
+     "pausa": 0.9
+    },
+    {
+     "t": "A él no le había sonado a trueno.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "titulo": "Volvió",
+   "parrafos": [
+    {
+     "t": "Toño la pintó al día siguiente. Quedó perfecta.",
+     "pausa": 0.7
+    },
+    {
+     "t": "A las dos semanas, volvió.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Ya no era del tamaño de una moneda. Era del tamaño de un plato.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Es humedad, dijo. Raspó, selló, pintó otra vez. Aunque llevaba meses sin llover. Aunque la pared, de la mitad para arriba, estaba completamente seca.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Volvió.",
+     "pausa": 0.9
+    },
+    {
+     "t": "La tercera vez compró el sellador más caro de la tienda. Y para no volver a verla, empujó contra la pared el ropero de la abuela, que pesaba como un caballo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Listo. Se acabó.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Pasó un mes. Lupita compró una muestra del piso color arena y la puso junto a la ventana. Sofi empezó a dibujar su mural en una hoja.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Entonces llegó el olor.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Olía a tierra. A tierra recién abierta. Llegaba de noche, se quedaba un rato junto al ropero, y en la mañana ya casi no estaba.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita metió la mano para sacar una cobija. Estaba helada. Tocó el fondo de madera.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y los dedos se le hundieron.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Toño, ven.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Entre los dos movieron el mueble. Por atrás estaba negro y blando, como fruta pasada. Y en la pared, la mancha había crecido.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Pero no fue el tamaño lo que los hizo callarse.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La pintura se había caído en tres lugares. Dos arriba. Uno abajo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Ahora tenía cara.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "El frío",
+   "parrafos": [
+    {
+     "t": "Sofi le dibujó una línea de lápiz alrededor, por toda la orilla. Y escribió la fecha. Doce de febrero.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Para qué haces eso?, le preguntó Toño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Para saber si se mueve.",
+     "pausa": 0.9
+    },
+    {
+     "t": "A la mañana siguiente, la línea seguía en su lugar.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La mancha, no.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Desde ese día, la sala cambió. Junto a la pared hacía frío. Un frío que empezaba en un punto exacto, como si hubiera una puerta abierta. Lupita acercó la mano a la cara. A un dedo de distancia sintió la palma helada, y la quitó.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Es una corriente de aire, dijo Toño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y se puso a buscar por dónde entraba. Tapó rendijas. Puso cinta en las ventanas. Salió al patio, el chiquito, el del lavadero, y lo cerró completo con plástico grueso. Que no entrara ni un soplo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El frío no se fue.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Esa noche se levantó por agua. Eran las dos de la mañana. No prendió la luz, para no despertar a nadie. Cruzó la sala descalzo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Un paso. Otro paso. Otro.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Y se detuvo.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Le pareció que había sonado uno de más.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Esperó. Nada. El reloj de la cocina. Su propia respiración.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Dio otro paso.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Tum.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Y detrás de él, muy bajito:",
+     "pausa": 0.9
+    },
+    {
+     "t": "Tum.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Toño volteó. La sala estaba vacía. La cara lo miraba desde la pared.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Dio dos pasos rápidos. Y dos pasos rápidos le contestaron.",
+     "pausa": 0.7
+    },
+    {
+     "t": "En el desayuno no dijo nada.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Pero Nico sí.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Papá. ¿Quién caminaba contigo anoche?",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "Lo que Lupita no dijo",
+   "parrafos": [
+    {
+     "t": "A la semana, Sofi empezó a quejarse.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Primero fue la cabeza. Salió de bañarse, se sentó en la orilla de la cama y se apretó la frente con las dos manos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Me duele, mamá.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Has de tener hambre.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Al día siguiente, otra vez. Y además tenía sueño. Un sueño pesado, a las siete de la tarde. Se quedó dormida con el cabello mojado y el lápiz en la mano.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Dejó de dibujar el mural.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Es la escuela, dijo Toño. Es que está creciendo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita dijo que sí con la cabeza.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Pero esa noche, cuando todos se acostaron, ella se metió a bañar. Cerró la puerta. Abrió el agua caliente. El espejo se fue borrando poco a poco.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y a los diez minutos, el piso se le movió.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se detuvo del lavabo. Le zumbaban los oídos. Sentía la cabeza llena de algodón. Y sintió otra cosa, más difícil de decir. Que tenía que salir de ahí. Ya.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Abrió la puerta y se quedó en el pasillo, respirando.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño la vio desde la cama. ¿Todo bien?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita pensó en Sofi. Pensó en los nueve años de ahorros. Pensó en la cara de Nico cada vez que pasaba por la sala.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Sí, dijo. Todo bien.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Y apagó la luz.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "La puerta",
+   "parrafos": [
+    {
+     "t": "El jueves, Nico fue al baño antes de dormir.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se lavó las manos. Se secó. Jaló la puerta.",
+     "pausa": 0.7
+    },
+    {
+     "t": "No abrió.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Jaló otra vez. La puerta se movió un poquito, y regresó. Como cuando alguien la detiene del otro lado. Alguien con más fuerza que tú.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Sofi? No es chistoso.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Nadie contestó.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Entonces parpadeó la luz. Una vez. Dos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico pegó la espalda a la pared. Estaba fría. Y al voltear, detrás del bote de la ropa, vio dos huecos y una boca.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¡Mamá!",
+     "pausa": 0.9
+    },
+    {
+     "t": "Lupita empujó con el hombro. No cedió. Empujaron los dos. La madera crujió, se soltó de golpe, y Nico salió corriendo hasta la calle.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita se quedó en la entrada del baño, sin aire. Mirando la segunda cara.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Luego hizo algo extraño. Puso la mano en esa pared. Y sin despegarla, fue caminando. Salió del baño. Dio la vuelta por el pasillo. Entró a la sala.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y su mano llegó hasta la mancha.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño, dijo. Es la misma pared.",
+     "pausa": 0.9
+    },
+    {
+     "t": "De un lado, la cara. Del otro, el baño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El baño donde Nico se quedó encerrado. El baño donde a Sofi le dolía la cabeza.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El baño donde a ella se le movía el piso.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita abrió la boca para decirlo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y vio a Nico temblando en la banqueta. Y otra vez se quedó callada.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "Aquí espantan",
+   "parrafos": [
+    {
+     "t": "El domingo vino la familia a comer. Nadie se quiso sentar de espaldas a la pared.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La tía Queta la estuvo viendo desde la sopa hasta el postre. Al final dejó la cuchara.",
+     "pausa": 0.7
+    },
+    {
+     "t": "En esta casa espantan.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Toño se rio. Se rio él solo.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Doña Chela, la vecina de enfrente, había traído gelatina. Llevaba cuarenta años en esa calle. Y se puso muy seria.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿A ustedes también les salió?",
+     "pausa": 0.9
+    },
+    {
+     "t": "La mesa se quedó en silencio.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Les contó de don Evaristo, el dueño anterior. Un hombre amable, de los que barren la banqueta de todos. Hasta que un día empezó a pintar esa pared. Solo esa. Un año, de amarillo. Otro, de azul. Luego verde. Compraba la pintura de noche, como si le diera pena.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Dejó de invitar gente. Dejó de abrir las cortinas. Yo pasaba, y lo veía por la rendija, sentado en una silla. Frente a la pared. Nada más viéndola.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Y qué le pasó?, preguntó Sofi.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Sacó sus cosas y se fue. Le pregunté por qué vendía. Y me dijo una cosa que nunca entendí.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Doña Chela bajó la voz.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Me dijo: \"Entre más la tapo, más crece\".",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nadie se terminó la gelatina.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Esa noche, Sofi se acercó a su mamá.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Y si es eso? ¿Y si lo que me marea es lo que está en la pared?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita le acarició el cabello. Quiso decirle que no.",
+     "pausa": 0.7
+    },
+    {
+     "t": "No pudo.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "Debajo de la pintura",
+   "parrafos": [
+    {
+     "t": "El lunes, Toño agarró la espátula. No para tapar. Para saber.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se hincó en la sala, metió el filo en la orilla de la mancha y levantó.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Salió su pintura. Debajo, verde. Debajo, azul. Debajo, amarillo. Todos los años de don Evaristo, uno encima de otro.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y en el fondo, sobre el muro pelón, había una raya de lápiz.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Papá, dijo Sofi. Eso no lo hice yo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Era una línea curva, alrededor de la boca. Junto a ella, una fecha. De hacía once años.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño siguió raspando. Más arriba apareció otra línea. Otra fecha. Y luego otra. Y otra. Cada una más grande que la anterior. Como esas marcas que se hacen en la puerta para ver cuánto creció un niño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita se tapó la boca.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Don Evaristo la estaba midiendo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La última raya le llegaba a Nico al pecho. Y debajo, con una letra temblorosa, había tres palabras.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño las leyó en silencio. Luego dejó la espátula en el piso.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Qué dice, papá?",
+     "pausa": 0.9
+    },
+    {
+     "t": "Nada, hijo.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Pero Sofi ya las había leído.",
+     "pausa": 0.9
+    },
+    {
+     "t": "\"Sigue ahí adentro\".",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "titulo": "Amparo",
+   "parrafos": [
+    {
+     "t": "Lupita tenía una amiga de toda la vida. Se llamaba Amparo. Leía las cartas, curaba de espanto, y nunca le había cobrado un peso a nadie.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño no creía en esas cosas. Pero esa vez fue él quien dijo: háblale.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Amparo llegó al anochecer. No quiso café. No preguntó nada. Cruzó la sala despacio, y el piso le contestó cada paso.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se detuvo frente a la cara. Le puso la palma encima. Y cerró los ojos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Está helada, dijo.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Después siguió la pared, igual que Lupita. Por el pasillo. Hasta el baño. Sofi acababa de bañarse, y el espejo seguía empañado.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Amparo entró. Estuvo ahí un minuto. Dos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Cuando salió, estaba pálida. Se recargó en el marco de la puerta.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Aquí no se puede respirar.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Lupita sintió que se le helaba la espalda. Porque ella sabía exactamente de qué estaba hablando.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se sentaron en la cocina. Amparo tardó mucho en hablar.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Hay un mal en esta casa. Un mal viejo. Ya estaba aquí antes de que ustedes llegaran.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Dónde?, preguntó Toño.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Adentro de las paredes.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Nico se acercó y le jaló la manga. ¿Y qué quiere?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Amparo lo miró con una ternura rara.",
+     "pausa": 0.7
+    },
+    {
+     "t": "No quiere nada, mi niño. Está enfermo. Lleva años enfermo, y nada más lo han tapado. Ocupa que alguien lo ayude a sanar.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Y si nadie lo ayuda?, dijo Sofi.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Amparo miró la puerta del baño.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Entonces los va a enfermar a ustedes.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "La peor noche",
+   "parrafos": [
+    {
+     "t": "Amparo les dejó un ramo de hierbas. Romero, ruda, albahaca. Para que la niña descanse, dijo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Esa noche hizo mucho frío. Lupita revisó que todo estuviera bien cerrado. Las ventanas. La puerta. El plástico del patio.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Luego puso las hierbas en una tina, abrió el agua caliente y dejó que el vapor llenara el baño. Sofi entró en piyama y se sentó a esperar. Cerraron la puerta, para que no se escapara el calor.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita se quedó afuera, en el pasillo. Del otro lado, Sofi cantaba bajito.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Las diez.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Las diez y cuarto.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Lupita levantó la cabeza.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Sofi había dejado de cantar.",
+     "pausa": 0.9
+    },
+    {
+     "t": "¿Sofi?",
+     "pausa": 1.2
+    },
+    {
+     "t": "El agua seguía corriendo.",
+     "pausa": 0.9
+    },
+    {
+     "t": "¡Sofi!",
+     "pausa": 0.9
+    },
+    {
+     "t": "Agarró la manija. Jaló. La puerta se movió un poquito, y regresó.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¡Toño!",
+     "pausa": 0.9
+    },
+    {
+     "t": "Parpadeó la luz del pasillo. Una vez. Dos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y se apagó.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Toda la casa se apagó. En lo oscuro, Toño se lanzó contra la puerta. Una vez. Otra. A la tercera, la madera tronó.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Sofi estaba sentada en el piso, con la espalda contra la pared. Los ojos medio cerrados. A un lado de ella, la cara.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Tengo sueño, mamá.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Lupita la cargó. No supo cómo. Cruzó el pasillo, cruzó la sala, y el piso retumbó detrás de ella, tum, tum, tum, como si alguien los viniera siguiendo. Y no paró hasta la calle.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El aire de afuera estaba helado. Sofi respiró. Volvió a respirar. Poco a poco, le regresó el color.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita se sentó en la banqueta con ella en brazos. Y por fin lo dijo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "A mí también me pasa.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Toño la miró.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Desde hace semanas. Me mareo. Se me mueve el piso. Yo también lo siento, Toño. No les dije para no asustarlos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nadie contestó.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Entonces se dieron cuenta de que faltaba uno.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La puerta de la casa estaba abierta. Y adentro, en la sala, a oscuras, estaba Nico. De pie. Con la oreja pegada a la cara.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico, dijo Toño desde la entrada. Ven para acá. Despacito.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Shh, papá. La van a asustar.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Despegó la oreja. No tenía miedo. Eso fue lo que más miedo les dio. Tenía cara de tristeza.",
+     "pausa": 0.7
+    },
+    {
+     "t": "No está enojada.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Está llorando.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "El plomero",
+   "parrafos": [
+    {
+     "t": "Durmieron en casa de doña Chela. Los que pudieron.",
+     "pausa": 0.7
+    },
+    {
+     "t": "A las siete de la mañana, Toño dijo lo que ninguno se atrevía a decir.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Vamos a venderla.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Lupita asintió. Nueve años de ahorros. Y asintió.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Antes de irse había que dejar cerrada el agua. La llave estaba pegada, dura de tan vieja. Así que Toño llamó a un plomero.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy llegó en bicicleta, con su caja de herramientas y un pan en la mano. Nadie le contó nada. ¿Qué le iban a contar?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nada más es cerrar una llave, le dijo Toño. Está en el patio.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy entró silbando.",
+     "pausa": 0.9
+    },
+    {
+     "t": "La familia se quedó en la banqueta.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lo oyeron cruzar la sala. Tum. Tum. Tum.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lo oyeron abrir la puerta del patio.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y dejaron de oír el silbido.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Pasó un segundo. Dos. Se oyó un plástico rompiéndose. Un jalón. Otro. Otro.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Don Chuy salió caminando rápido. Ya no traía el pan. Los contó con el dedo, uno por uno.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Hay alguien más adentro?",
+     "pausa": 0.9
+    },
+    {
+     "t": "No.",
+     "pausa": 0.9
+    },
+    {
+     "t": "¿Quién se baña en ese baño?",
+     "pausa": 0.9
+    },
+    {
+     "t": "Lupita apretó la mano de Sofi. Todos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy se quitó la gorra.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Que nadie vuelva a entrar.",
+     "pausa": 0.9
+    },
+    {
+     "t": "¿Qué vio?, preguntó Toño. ¿Qué hay ahí?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Pero don Chuy ya tenía el teléfono en la oreja. Estaba marcando el nueve once.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "titulo": "Adentro",
+   "parrafos": [
+    {
+     "t": "Llegaron los bomberos. Entraron con máscaras. Uno llevaba en la mano un aparato chiquito, y desde la calle se oyó cómo pitaba al acercarse al baño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Una paramédica revisó a los cuatro. Le puso una mascarilla a Sofi. Se los llevaron a la clínica, y no los dejaron ir hasta la tarde.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Cuando volvieron, la casa tenía todas las ventanas abiertas. Don Chuy los esperaba en la banqueta.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Ya se puede entrar. Lo del baño ya no les va a hacer daño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño sintió que le volvía el alma al cuerpo. Entonces, ¿ya se fue?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy se rascó la cabeza.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Ese, sí. Pero hay otro.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Se los llevó a la sala. La casa seguía sin luz. Afuera, el sol ya se estaba metiendo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se hincó frente a la cara. Pasó la mano despacio por la frente, por los ojos. Acercó el oído.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Aquí adentro hay algo, dijo. ¿Desde cuándo lo oyen?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nadie lo oye, dijo Toño.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Yo sí, dijo Nico.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Don Chuy volteó a verlo. ¿Dónde, chamaco?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico levantó el dedo. No señaló la boca. Señaló arriba. Entre los ojos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy puso el cincel.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Un golpe.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Cayó el verde. El azul.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Otro golpe.",
+     "pausa": 1.2
+    },
+    {
+     "t": "El amarillo. La letra de don Evaristo se partió a la mitad.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Otro.",
+     "pausa": 1.2
+    },
+    {
+     "t": "El cincel se fue de lado, hasta el fondo. Ya no había nada que lo detuviera.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Estaba hueco.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Del agujero salió un aire helado. Y el olor a tierra, tan fuerte que Sofi se tapó la nariz.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy se hizo a un lado. Nadie quería asomarse.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Se asomó Nico.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Levantó la lámpara. Metió la luz. Y se quedó quieto.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Qué hay?, susurró Lupita. Nico, ¿qué hay?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Un ojo.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Toño lo jaló hacia atrás y miró él.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Al fondo, en lo negro, algo brillaba. Redondo. Pequeño. Y los estaba mirando.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nadie se movió.",
+     "pausa": 1.2
+    },
+    {
+     "t": "El ojo tembló.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Se hizo más grande.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Y cayó.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Tic.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "titulo": "Un mal viejo",
+   "parrafos": [
+    {
+     "t": "Era una gota.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Una sola gota de agua, colgada de un tubo viejo. Y en el mismo lugar, despacito, empezó a formarse otra.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy metió dos dedos, tocó la unión del tubo y los sacó mojados.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Aquí está. Se le acabó el sello a esta unión. Gotea tan poquito que nunca hizo un charco. Pero lleva más de once años.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Sofi miró la pared. Miró el piso. Y una por una, todas las noches se le fueron acomodando en la cabeza.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La cara.",
+     "pausa": 0.9
+    },
+    {
+     "t": "El agua empujaba la pintura desde adentro, hasta que se caía. Dos pedazos arriba, uno abajo. Lo demás lo habían puesto ellos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El frío.",
+     "pausa": 0.9
+    },
+    {
+     "t": "El agua, al secarse, se lleva el calor. Es el mismo frío que sientes al salir de la alberca. Esa pared llevaba once años saliendo de la alberca.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Los pasos.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Don Chuy pisó una loseta. Tum. Levantó el pie. Tum. La humedad las había despegado. Bajaban con el pie, y volvían a subir cuando el pie se iba.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño cerró los ojos. Nadie había caminado detrás de él. Eran sus propios pasos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La puerta.",
+     "pausa": 0.9
+    },
+    {
+     "t": "La madera se hinchó y se atoró contra el piso. Nadie la detenía.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La luz.",
+     "pausa": 0.9
+    },
+    {
+     "t": "El agua llegó a un contacto, junto a la mancha. Por eso se botó la pastilla. No quería asustarlos. Los estaba cuidando.",
+     "pausa": 0.7
+    },
+    {
+     "t": "¿Y lo mío?, dijo Sofi. ¿Lo que me mareaba?",
+     "pausa": 0.7
+    },
+    {
+     "t": "Don Chuy se puso serio. Y se sentó en el suelo, para quedar a su altura.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Eso no era la gota. Eso era lo peligroso.",
+     "pausa": 0.7
+    },
+    {
+     "t": "En el patio está el calentador de gas. El aparato quema gas, y ese humo tiene que salir. Pero alguien cerró el patio con plástico.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Toño dejó de respirar.",
+     "pausa": 0.9
+    },
+    {
+     "t": "El humo ya no tuvo por dónde irse. Se metía por la ventana del baño. Se llama monóxido de carbono. No se ve. No huele. Primero duele la cabeza. Luego da sueño. Y si te duermes, ya no despiertas.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lo tapé yo, dijo Toño. Por el frío.",
+     "pausa": 0.7
+    },
+    {
+     "t": "El frío que hacía la gota.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Una cosa había llevado a la otra. Todo empezaba en el mismo tubo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Lupita abrazó a Sofi muy fuerte. Si hubiera hablado la primera noche, pensó. Si hubiera dicho: a mí también.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Amparo llegó cuando ya estaba oscuro. Miró el agujero. Miró el tubo. Y sonrió poquito.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Un mal viejo, dijo. De antes de que ustedes llegaran.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Adentro de las paredes, dijo Sofi.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y ocupaba ayuda para sanar, dijo Lupita.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Los tres voltearon a ver a don Chuy, que estaba buscando su pan.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico tenía la mano debajo del tubo. La última gota le cayó en la palma.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Yo les dije que estaba llorando.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y esta vez, nadie le contestó que era la casa.",
+     "pausa": 1.6
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "titulo": "La última noche",
+   "parrafos": [
+    {
+     "t": "Don Chuy cambió el tubo, y lo probó antes de irse. Un técnico de gas sacó el calentador a donde sí corría el aire, y puso un detector que avisa si vuelve el humo. Un electricista cambió los cables mojados.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y la pared se quedó abierta varias semanas, secándose, aunque se viera fea. Esta vez nadie quiso taparla antes de tiempo.",
+     "pausa": 0.7
+    },
+    {
+     "t": "A Sofi se le quitó el dolor de cabeza. Volvió a dibujar.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Cuando la pared estuvo seca, la pintaron. Una sola vez. La línea de lápiz del doce de febrero la dejaron. Sofi la convirtió en una montaña. Encima pintó una casita, y en la ventana, un fantasma que saluda.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Y una noche volvieron a poner la casa de campaña.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Apagaron las luces. Nico hizo un perro, un pájaro, un conejo. Bajó las manos.",
+     "pausa": 0.7
+    },
+    {
+     "t": "La pared se quedó vacía.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Se durmió Lupita. Se durmió Sofi. Se durmió Toño.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nico se levantó, puso la oreja en la montaña, y esperó.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Nada.",
+     "pausa": 1.2
+    },
+    {
+     "t": "Sonrió, y se fue a dormir.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Enfrente, doña Chela dejó su taza en la mesa. En la pared de la cocina, junto al piso, había una manchita que no estaba ayer.",
+     "pausa": 0.7
+    },
+    {
+     "t": "Fue por un bote de pintura.",
+     "pausa": 0.9
+    },
+    {
+     "t": "Y detrás de la pared, muy bajito:",
+     "pausa": 1.5
+    },
+    {
+     "t": "Tic.",
+     "pausa": 3.5
+    },
+    {
+     "t": "Si tu mancha siempre vuelve, no la tapes: llama a un plomero. Y si el baño te marea, sal al aire libre y llama al nueve once. No te lo calles.",
+     "pausa": 1.6
+    }
+   ]
+  }
+ ]
+}
