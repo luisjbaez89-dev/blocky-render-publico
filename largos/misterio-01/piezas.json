@@ -3,7 +3,7 @@
   "id": "completo",
   "tipo": "completo",
   "titulo": "La mancha que siempre volvía",
-  "portada": "0@79",
+  "portada": "0@81.4",
   "gancho": [
    "ESTÁ",
    "RESPIRANDO"
@@ -26,7 +26,7 @@
   "tipo": "parte",
   "titulo": "PARTE 1 DE 5",
   "sigue": 2,
-  "portada": "0@79",
+  "portada": "0@81.4",
   "gancho": [
    "PARTE",
    "1"
@@ -72,7 +72,7 @@
   "tipo": "parte",
   "titulo": "PARTE 3 DE 5",
   "sigue": 4,
-  "portada": "7@145",
+  "portada": "7@150.5",
   "gancho": [
    "PARTE",
    "3"
@@ -144,12 +144,12 @@
    "LA PARED",
    "LOS MIRABA"
   ],
-  "portada": "0@80",
+  "portada": "0@82.4",
   "tramos": [
    [
     0,
-    49.2,
-    117.7
+    51.6,
+    136.6
    ]
   ]
  },
@@ -161,12 +161,12 @@
    "ALGUIEN DIJO",
    "EMBRUJADA"
   ],
-  "portada": "1@40.2",
+  "portada": "1@43.9",
   "tramos": [
    [
     1,
     0.8,
-    73.1
+    76.8
    ]
   ]
  },
@@ -217,12 +217,12 @@
    "LA UNA DE LA",
    "MADRUGADA"
   ],
-  "portada": "7@145",
+  "portada": "7@150.5",
   "tramos": [
    [
     7,
     98.8,
-    163.1
+    168.6
    ]
   ]
  },
@@ -263,7 +263,7 @@
    "EL AGUA BAJÓ",
    "SOLA"
   ],
-  "portada": "7@172"
+  "portada": "7@177.5"
  },
  {
   "id": "short-3-monoxido",

@@ -99,7 +99,7 @@
     },
     {
      "t": "¿Y quién mojaba esa pared? Esa historia completa está en el canal: La mancha que siempre volvía.",
-     "v": "0@76",
+     "v": "0@78.4",
      "pausa": 0.6,
      "vel": "-4%"
     }
@@ -111,13 +111,13 @@
    "parrafos": [
     {
      "t": "Nadie abrió una llave en toda la noche. Y aun así, el agua del tinaco amaneció más abajo.",
-     "v": "7@166.2",
+     "v": "7@171.7",
      "pausa": 0.3,
      "vel": "-4%"
     },
     {
      "t": "Así descubrió esta familia que su casa estaba perdiendo agua.",
-     "v": "7@173.4",
+     "v": "7@178.9",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -159,13 +159,13 @@
     },
     {
      "t": "Y vuelve a mirar la marca. Si el agua bajó, algo la está perdiendo.",
-     "v": "7@170.1",
+     "v": "7@175.6",
      "pausa": 0.3,
      "vel": "-4%"
     },
     {
      "t": "Si no bajó, también sirve: ya descartaste un sospechoso.",
-     "v": "7@179.2",
+     "v": "7@184.7",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -177,13 +177,13 @@
     },
     {
      "t": "Ojo: esta prueba no te dice dónde está la fuga. Solo te dice que existe.",
-     "v": "7@191.6",
+     "v": "7@197.1",
      "pausa": 0.18,
      "vel": "-4%"
     },
     {
      "t": "Puede ser una conexión, una válvula o un tubo dentro de la pared. Por eso no se rompe el muro a lo loco.",
-     "v": "7@194.2",
+     "v": "7@199.7",
      "pausa": 0.3,
      "vel": "-4%"
     },
@@ -201,7 +201,7 @@
     },
     {
      "t": "En esta casa, mientras tanto, la pared hacía esto.",
-     "v": "7@127.8",
+     "v": "7@128.2",
      "pausa": 1.5,
      "vel": "-4%",
      "fx": [
@@ -213,7 +213,7 @@
     },
     {
      "t": "La historia completa está en el canal: La mancha que siempre volvía.",
-     "v": "0@76",
+     "v": "0@78.4",
      "pausa": 0.6,
      "vel": "-4%"
     }
@@ -333,13 +333,13 @@
     },
     {
      "t": "Y la mancha siempre volvía. Porque la pintura no tenía la culpa.",
-     "v": "1@19.3",
+     "v": "1@23",
      "pausa": 0.3,
      "vel": "-4%"
     },
     {
      "t": "Si la tapas con pintura o con un panel, solo dejas de verla. El agua sigue ahí.",
-     "v": "1@12.5",
+     "v": "1@14.8",
      "pausa": 0.35,
      "vel": "-4%"
     },
@@ -405,7 +405,7 @@
     },
     {
      "t": "¿Cuál de los cuatro crees que era el culpable en esta casa? La historia completa está en el canal.",
-     "v": "0@76",
+     "v": "0@78.4",
      "pausa": 0.6,
      "vel": "-4%"
     }

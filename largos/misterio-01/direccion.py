@@ -53,10 +53,10 @@ def cap00(D, en, S):
     # Nico se acerca
     n = e(12); D.a("#n-nic1", n - .1, .6, opacity=0); D.a("#n-nic2", n + .3, .7, opacity=1); D.a("#n-nic2", n + .4, 2.6, x=-30); brazo(D, "nnib", "bd", n + .8, -78, .8)
     toma(D, "noche", n, e(14), (1240, 720, 1.4), (1260, 720, 1.55)); vida(D, "nnib", n, fin, .7)
-    toma(D, "noche", e(14), e(16), (900, 720, 1.22), (920, 720, 1.27), 1.6); toma(D, "noche", e(16), e(18), (1330, 710, 1.7), (1390, 715, 2.1), 1.5)
+    toma(D, "noche", e(14), e(16), (900, 720, 1.22), (920, 720, 1.27), 1.6); toma(D, "noche", e(16), e(17), (1330, 710, 1.7), (1390, 715, 1.95), 1.0); toma(D, "noche", e(17), e(18), (560, 700, 1.45), (570, 700, 1.52), 1.0); alegre(D, e(17), "nton"); luz(D, e(17) - .5, 640, 640, .9); luz(D, e(18) - .3, 1390, 700, 1.0); luz(D, e(20, "Nadie más") - .5, 660, 640, 1.0)
     r = e(16) - .4                                                     # «respira»: apenas se nota
     while r < e(21) - 3: D.js.append(f'tl.to("#n-respira",{{scale:1.035,transformOrigin:"50% 100%",duration:1.6,ease:"sine.inOut"}},{r:.3f}).to("#n-respira",{{scale:1,duration:1.6,ease:"sine.inOut"}},{r+1.6:.3f});'); r += 3.2
-    toma(D, "noche", e(18), e(21), (1390, 715, 2.2), (1420, 722, 3.0), 2.0)
+    toma(D, "noche", e(18), e(20) - .15, (1330, 710, 1.7), (1370, 715, 2.0), 1.4); toma(D, "noche", e(20) - .15, e(21), (900, 720, 1.22), (860, 720, 1.3), 1.0); brazo(D, "nton", "bd", e(20, "Las casas"), -35, .5); brazo(D, "nton", "bd", e(21) - .4, 0, .3)
     tic(D, e(19) - .5, .4)      # una sola gota, y solo Nico la oye
     tension(D, e(6) - .6, fin - .5)
     serio(D, e(6), "nnic"); serio(D, e(7), "nton", "nlup", "nsof"); serio(D, 0, "nnib"); susto(D, e(19) - .3, None, "nnib")
@@ -376,8 +376,8 @@ def cap06(D, en, S):
     toma(D, "casa", e(41), e(42), (900, 760, 1.2), (860, 780, 1.4)); D.sale("#muro-luz", e(41) - .1, .5); D.sale("#r-bano,#r-sala", e(41), .5)
     toma(D, "sala", e(42), e(44), (500, 600, 1.5), (500, 600, 1.65)); toma(D, "sala", e(44), e(46), (860, 610, 1.6), (870, 600, 1.85), 1); alegre(D, e(45), "ssof4"); brazo(D, "ssof4", "bd", e(45) - .1, -120, .3)
     D.sale("#ruta-casa", e(45) + .2, .6)
-    quien(D, "sala", e(46) - .3, "sof ton lup nic"); D.a("#sa-osc", e(46), 2, opacity=.42); D.a("#sa-sof", e(46) - .3, .5, x=-10); brazo(D, "ssof4", "bd", e(46) - .3, 0, .4); D.a("#sa-nic", e(46) - 1, .05, x=0); toma(D, "sala", e(46), e(49), (1000, 650, 1.25), (1180, 690, 1.9)); D.son("tic", e(48) - .5, .4); susto(D, e(48), None, "snic4"); tension(D, e(46), fin - .3)
-    toma(D, "casa", e(49), fin, (1300, 640, .8), (1000, 760, 1.2), 2); corre(D, "ruta-casa", e(49) - .5, fin); D.cierra(fin)
+    quien(D, "sala", e(46) - .3, "sof ton lup nic"); D.a("#sa-osc", e(46), 2, opacity=.42); D.a("#sa-sof", e(46) - .3, .5, x=-10); brazo(D, "ssof4", "bd", e(46) - .3, 0, .4); D.a("#sa-nic", e(46) - 1, .05, x=0); so = e(49, "Pero por primera") - .15; toma(D, "sala", e(46), so, (1000, 650, 1.25), (1100, 660, 1.6)); brazo(D, "snic4", "bd", e(49), -140, .4); brazo(D, "snic4", "bd", e(49, "Y siguió"), 0, .6); D.son("tic", e(48) - .5, .4); susto(D, e(48), None, "snic4"); tension(D, e(46), fin - .3)
+    toma(D, "casa", so, fin, (1300, 640, .8), (1000, 760, 1.2), 2); corre(D, "ruta-casa", so - .5, fin); D.cierra(fin)
 
 
 # ================================================================== 7 · La noche de la trampa
