@@ -1,7 +1,7 @@
 """Une los capítulos mudos y mezcla: voz + sonidos puntuales + música al abrir y al cerrar.
 Sin ruido de cuarto ni colchón grave bajo la voz: el usuario los oyó como ruido y vibración (2026-12-28).
 Uso: python tools/largo_final.py largos/<id> <carpeta con mudo-XX.mp4 y sonidos-XX.json> musica.mp3 salida.mp4"""
-import glob, json, os, re, subprocess, sys, wave
+import glob, importlib.util, json, os, re, subprocess, sys, wave
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 d, tr, mus, out = sys.argv[1:5]; SR = 48000
@@ -52,11 +52,17 @@ if os.path.exists(mus):
     def pon(a, z, ent, sal):
         n = int((z - a) * SR); x = np.tile(m, n // len(m) + 1)[:n].copy(); g = np.ones(n); e, s_ = int(ent * SR), int(sal * SR); g[:e] = np.linspace(0, 1, e); g[-s_:] *= np.linspace(1, 0, s_); i = int(a * SR); M[i:i + n] += (x * g)[:N - i]
     ini = {c: a for a, _, c in marcas}; T = N / SR
-    pon(0, ini.get(1, 60), 2.5, 7); g = np.ones(N, np.float32)
-    ULT = max(c["n"] for c in json.load(open(os.path.join(d, "narracion.json"), encoding="utf-8"))["capitulos"])
-    if ULT in ini:                                                            # cierre del video completo; una muestra no lo lleva
-        pon(ini[ULT], T, 5, 5); i = int(fin_cap * SR); r = int(3 * SR)
-        if i + r < N: g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6     # solo si queda pantalla final después de la voz
+    _p = importlib.util.spec_from_file_location("direccion", os.path.join(d, "direccion.py")); _m = importlib.util.module_from_spec(_p); _p.loader.exec_module(_m); g = np.ones(N, np.float32)
+    if hasattr(_m, "MUSICA"):                                                 # tramos propios: [(cap, párrafo), (cap, párrafo o "fin"), entrada, salida]
+        def seg(c, q): j = json.load(open(os.path.join(d, "voz", f"cap{c:02d}.json"), encoding="utf-8")); return ini[c] + (j["duracion"] if q == "fin" else j["parrafos"][q]["t0"])
+        for (c1, q1), (c2, q2), e_, s_ in _m.MUSICA:
+            if c1 in ini and c2 in ini: a, z = (0 if (c1, q1) == (0, 0) else seg(c1, q1)), seg(c2, q2); pon(a, z, e_, s_); print(f"música {a:.1f}-{z:.1f} s")
+    else:
+        pon(0, ini.get(1, 60), 2.5, 7)
+        ULT = max(c["n"] for c in json.load(open(os.path.join(d, "narracion.json"), encoding="utf-8"))["capitulos"])
+        if ULT in ini:                                                            # cierre del video completo; una muestra no lo lleva
+            pon(ini[ULT], T, 5, 5); i = int(fin_cap * SR); r = int(3 * SR)
+            if i + r < N: g[i:i + r] = np.linspace(1, 2.6, r); g[i + r:] = 2.6     # solo si queda pantalla final después de la voz
     M *= g                                                                    # sube apenas cuando ya no se habla
 else: print("sin música")
 Y = V + X + M; p = np.abs(Y).max(); lim = 10 ** (-1.5 / 20); print("pico antes de limitar", round(20 * np.log10(p), 2)); Y = np.where(np.abs(Y) > lim, np.sign(Y) * lim, Y)

@@ -4,6 +4,7 @@ _o = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "misterio-01
 _s = importlib.util.spec_from_file_location("dir_m1", _o); m1 = importlib.util.module_from_spec(_s); _s.loader.exec_module(m1)
 vida, vidas, brazo, _toma, susto, serio, alegre, quien, usa, preparar, base, corre, rodea, tic, goteo = m1.vida, m1.vidas, m1.brazo, m1.toma, m1.susto, m1.serio, m1.alegre, m1.quien, m1.usa, m1.preparar, m1.base, m1.corre, m1.rodea, m1.tic, m1.goteo
 NUEVOS, COLA = True, {}
+MUSICA = [((0, 0), (0, 4), 2.5, 5), ((12, 0), (12, 8), 4, 5), ((12, 15), (12, "fin"), 1.5, 2)]     # nada de música mientras hay miedo, ni antes del último «Tic»
 LIM = dict(sala=(-300, 2220), bano=(-280, 2180), calle=(-400, 2320), patio=(-300, 2220), cuarto=(-300, 2220), pasillo=(-300, 2220), chela=(-300, 2220))
 
 
