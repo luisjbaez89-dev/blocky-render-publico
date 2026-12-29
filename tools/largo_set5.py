@@ -6,7 +6,8 @@ import largo_set as B1, largo_set2 as B2, largo_set3 as B3, largo_set4 as B4
 AMPARO = dict(piel="#b98561", pelo="#57494b", ropa="#2f6f73", pant="#3a3550", mujer=True)
 BOMB = dict(piel="#b67c56", pelo="#2a211c", ropa="#c9a24a", pant="#b08c3c", mujer=False)
 PARA = dict(piel="#c48a63", pelo="#2b1f1a", ropa="#e9eef0", pant="#33506b", mujer=True)
-GORRA = P("M-42,-298 Q-44,-344 0,-346 Q44,-344 42,-298 Z", "#2f4a66") + P("M-46,-300 h92 q10,2 8,10 h-104 q-4,-8 4,-10 Z", "#263c54")
+_G = P("M-42,-298 Q-44,-344 0,-346 Q44,-344 42,-298 Z", "#2f4a66") + P("M-46,-300 h92 q10,2 8,10 h-104 q-4,-8 4,-10 Z", "#263c54")
+GORRA = f'<g transform="translate(0 -18)">{_G}</g>'
 REBOZO = P("M-58,-206 Q0,-262 58,-206 L64,-150 Q0,-196 -64,-150 Z", "#8a4f6b") + L("M-34,-190 L-24,-96 M34,-190 L26,-96", "#8a4f6b", 17)
 MASC = P("M-34,-290 Q0,-304 34,-290 V-262 Q20,-238 0,-236 Q-20,-238 -34,-262 Z", "#2a3036") + R(-26, -290, 52, 20, "#9ed3e6", 'rx="8"') + C(0, -248, 9, "#5d666c")
 DETEC = R(40, -124, 34, 46, "#e8c33a", 'rx="6"') + R(46, -118, 22, 14, "#22262b") + f'<circle id="det-luz" cx="57" cy="-90" r="6" fill="#e5533d"/>'
@@ -51,6 +52,10 @@ def sala5():
               + g("sa-muestra", '<g transform="translate(610 790) rotate(-6)">' + R(-60, -60, 120, 120, "#e6d3ad", 'rx="6" stroke="#c9b083" stroke-width="6"') + "</g>") + g("sa-cama", ""))
     s = antes(s, '<g id="sa-chu"', g("sa-amp", amparo("samp", 1500, 1000, 1.7)))
     s = s.replace(f'<g id="schu-ojos">', g("schu-gorra", GORRA, 1) + '<g id="schu-ojos">')
+    neg = g("sa-negro", P(HUECO, "#0b0908"))
+    k = s.index('<g id="sa-hueco"'); f = s.index("</g>", k) + 4; s = s[:f] + neg + s[f:]
+    so = f'<g transform="translate(430 770) rotate(80)">{nino("scso", 0, 0, 1.75, **SOFI)}</g>'
+    s = antes(s, '<g id="sa-fis"', g("sa-carga", persona("scar", 640, 1000, 1.75, **LUPITA) + so + L("M566,640 Q520,740 600,800", LUPITA["ropa"], 42) + L("M716,640 Q780,730 716,800", LUPITA["ropa"], 42) + C(612, 804, 22, LUPITA["piel"]) + C(704, 804, 22, LUPITA["piel"])))
     tapa = "".join(R(x, y, w, h, "#d9d3bf", 'opacity=".9"') for x, y, w, h in ((180, 184, 350, 18), (180, 470, 350, 18), (180, 184, 18, 300), (512, 184, 18, 300)))
     return antes(s, '<g id="sa-fis"', g("sa-cinta", tapa))
 
@@ -63,8 +68,8 @@ def bano5():
     s = antes(s, '<g id="bn-nic"', g("bn-cara", cara2) + g("bn-bote", bote, 1) + g("bn-tina", f'<g transform="translate(330 930)">{tina}</g>' + L("M330,240 V850", "#cfe9f2", 12, 'opacity=".8" stroke-dasharray="40 14" class="corre"')))
     s = antes(s, '<g id="bn-mareo"', g("bn-sent", sentadito("bsen", 1540, 900, 2.1, SOFI)) + g("bn-lu3", persona("blu3", 780, 1010, 1.75, **LUPITA)) + g("bn-amp", amparo("bamp", 900, 1010, 1.72))
               + g("bn-bom", con(persona("bbom", 1000, 1010, 1.8, extra=DETEC, **BOMB), "bbom", MASC + CASCO.replace("#f0c02e", "#b2443c").replace("#d9a51c", "#8f3029"))) + g("bn-ton", persona("bton", 860, 1010, 1.75, **TONO)))
-    # espejo que se empaña
-    return antes(s, '<g id="bn-vapor"', g("bn-empa", R(662, 232, 196, 236, "#eef4f5", 'rx="10" opacity=".93"')))
+    # el espejo se empaña detrás de la gente
+    return antes(s, '<g id="bn-nic"', g("bn-empa", R(662, 232, 196, 236, "#eef4f5", 'rx="10" opacity=".93"')))
 
 
 def casa5(mas=""):
@@ -210,10 +215,23 @@ def cuarto5():
     s = [R(-300, -300, 2520, 1160, "#dfd6e0"), P("M-300,860 H2220 V1500 H-300 Z", "#a88a6c"), R(-300, 836, 2520, 26, "#f5eff5"), R(1330, 170, 330, 270, "#f7f3ea") + R(1346, 186, 298, 238, "#e79a6b") + g("cr-vnoc", R(1346, 186, 298, 238, "#1b2746")) + L("M1495,186 V424", "#f7f3ea", 9)]
     s.append(R(240, 470, 60, 480, "#7d5231", 'rx="14"') + R(280, 700, 1130, 200, "#8a6a86", 'rx="34"') + R(280, 820, 1130, 130, "#6f5470") + R(300, 640, 270, 110, "#f4f0ea", 'rx="40"') + R(1380, 620, 44, 330, "#7d5231", 'rx="12"'))
     s.append(g("cr-hoja", '<g transform="translate(1110 700) rotate(-7)">' + R(-130, -80, 260, 160, "#fff", 'stroke="#c9c0ad" stroke-width="4"') + P("M-110,60 V20 L-40,-40 L20,10 L70,-20 L110,30 V60 Z", "none", 'stroke="#3f8a74" stroke-width="6"') + C(70, -48, 12, "none", 'stroke="#e8a93b" stroke-width="5"') + "</g>"))
-    s.append(g("cr-sof", sentadito("crso", 760, 790, 2.0, SOFI)) + g("cr-lup", persona("crlu", 1120, 1010, 1.72, **LUPITA)) + g("cr-ton", persona("crto", 1640, 1010, 1.75, **TONO)))
+    sien = g("crso-sien", L("M-34,-212 L-74,-250 L-37,-300", SOFI["ropa"], 19) + L("M34,-212 L74,-250 L37,-300", SOFI["ropa"], 19) + C(-33, -304, 11, SOFI["piel"]) + C(33, -304, 11, SOFI["piel"]))
+    s.append(g("cr-sof", con(sentadito("crso", 760, 790, 2.0, SOFI), "crso", sien)) + g("cr-lup", persona("crlu", 1120, 1010, 1.72, **LUPITA)) + g("cr-ton", persona("crto", 1640, 1010, 1.75, **TONO)))
     s.append(g("cr-duer", '<g transform="translate(470 800) rotate(-82)">' + nino("crdu", 0, 246, 1.75, sentado=True, **SOFI) + "</g>" + P("M640,720 Q900,680 1390,730 V900 H640 Z", "#6f86a8")))
     s.append(g("cr-tcama", persona("crtc", 560, 960, 1.6, sentado=True, **TONO) + P("M300,850 Q700,760 1400,820 V950 H300 Z", "#6f86a8")))
     s.append(R(-300, -300, 2520, 1800, "#0a1026", 'id="cr-osc" opacity="0"'))
+    return "".join(s)
+
+
+# ------------------------------------------------------------------ el pasillo, del otro lado de la puerta del baño
+def pasillo():
+    s = [R(-300, -300, 2520, 1160, "#d9c7a2"), P("M-300,860 H2220 V1500 H-300 Z", "#8a6549"), R(-300, 832, 2520, 30, "#f3ead8"), "".join(L(f"M{x},862 L{960+(x-960)*2.2:.0f},1500", "#76553d", 4) for x in range(-300, 2300, 200))]
+    s.append(R(330, 250, 230, 280, "#7d5231", 'rx="6"') + R(350, 270, 190, 240, "#f0e4cb") + P("M350,510 V440 L420,360 L480,430 L510,400 L540,440 V510 Z", "#7fa08a") + C(490, 320, 18, "#e8b45a"))
+    s.append(L("M1700,-300 V60", "#4d4036", 7) + P("M1630,130 Q1700,20 1770,130 Z", "#b9793a") + g("pa-foco", E(1700, 134, 36, 12, "#fff1cf") + E(1700, 330, 700, 460, "#ffe0a0", 'opacity=".16" filter="url(#dif)"'), 1))
+    s.append(R(1050, 214, 390, 640, "#6f4a2e", 'rx="4"') + R(1080, 244, 330, 610, "#cfe0de") + "".join(L(f"M1080,{y} H1410", "#b5cbc9", 3) for y in range(300, 850, 60)) + "".join(L(f"M{x},244 V854", "#b5cbc9", 3) for x in range(1140, 1410, 60)) + g("pa-vaho", "".join(E(1170 + k * 37, 380 + (k * 97) % 380, 60, 50, "#f4f8f8", 'opacity=".6" filter="url(#dif)"') for k in range(5))))
+    s.append('<g id="pa-hoja">' + R(1080, 244, 330, 600, "#a8754a") + R(1120, 290, 250, 230, "#97663e", 'rx="6"') + R(1120, 570, 250, 220, "#97663e", 'rx="6"') + C(1110, 545, 15, "#e0bb62") + "</g>" + g("pa-raya", R(1084, 845, 322, 9, "#ffe9a8"), 1))
+    s.append(g("pa-ton", persona("pato", 640, 1010, 1.75, **TONO)) + g("pa-lup", persona("palu", 930, 1010, 1.75, **LUPITA)))
+    s.append(R(-300, -300, 2520, 1900, "#0a1026", 'id="pa-osc" opacity="0"'))
     return "".join(s)
 
 
@@ -227,4 +245,4 @@ def chela():
     return "".join(s)
 
 
-SETS5 = dict(sala=sala5, bano=bano5, dentro=dentro5, tienda=tienda5, sombras=sombras, ropero=ropero, patio=patio, calle=calle, mesa=mesa, rayas=rayas, rendija=rendija, pisada=pisada, contacto=contacto, cuarto=cuarto5, chela=chela)
+SETS5 = dict(sala=sala5, bano=bano5, dentro=dentro5, tienda=tienda5, sombras=sombras, ropero=ropero, patio=patio, calle=calle, mesa=mesa, rayas=rayas, rendija=rendija, pisada=pisada, contacto=contacto, cuarto=cuarto5, chela=chela, pasillo=pasillo)
