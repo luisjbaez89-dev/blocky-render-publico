@@ -87,7 +87,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def talla(l, tope, ancho=960): return min(tope, int(ancho / (.49 * max(len(x) for x in l))))
 AM = r"{\c&H3DC8FF&}"
 def subs(fr): return [(a, b, "Sub", r"{\pos(540,1478)" + (r"\fs80" if max(map(len, dos(s).split(r"\N"))) > 25 else "") + "}" + dos(s)) for a, b, s in fr]
-def gancho(l, a=0.0, b=3.2): f = talla(l, 205); return [(a, b, "Gan", rf"{{\pos(540,{330+k*int(f*.84)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
+def gancho(l, a=0.0, b=3.2): f = talla(l, 205); return [(a, b, "Gan", rf"{{\pos(540,{265+k*int(f*.84)})\fs{f}\fad(0,250)}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)]
 def cierre(D, l, n=3.6):
     h = 70 + 88 * len(l); w = 1000 if len(l) > 1 else 820; q = 28                 # un solo recuadro redondeado detrás del texto
     caja = f"m {q} 0 l {w-q} 0 b {w} 0 {w} 0 {w} {q} l {w} {h-q} b {w} {h} {w} {h} {w-q} {h} l {q} {h} b 0 {h} 0 {h} 0 {h-q} l 0 {q} b 0 0 0 0 {q} 0"

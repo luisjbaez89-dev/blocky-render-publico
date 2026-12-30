@@ -46,7 +46,7 @@
      "t": "Entonces la pregunta cambia. ¿De dónde viene esa agua?"
     },
     {
-     "v": "3@1.6",
+     "v": "3@37.2",
      "t": "Puede ser una fuga, una regadera que salpica, o un baño sin ventilación."
     },
     {
@@ -131,11 +131,13 @@
     },
     {
      "v": "12@6.1",
-     "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases."
+     "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases.",
+     "estira": 2.4
     },
     {
-     "v": "12@9.68",
-     "t": "Y pon en tu casa un detector de monóxido de carbono. Es la alarma que tu nariz no tiene."
+     "v": "12@9.7",
+     "t": "Y pon en tu casa un detector de monóxido de carbono. Es la alarma que tu nariz no tiene.",
+     "estira": 2.6
     },
     {
      "v": "11@103",
