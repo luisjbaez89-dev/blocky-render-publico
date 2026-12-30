@@ -83,7 +83,7 @@ class Dir:
         if ruta and isinstance(ruta[0], list):                    # vertical: recorre los puntos, con pausa en cada uno
             n, c = len(TOMAS), str(caps[0]); q = dur / len(ruta)
             for k, pt in enumerate(ruta):
-                ENC[c][str(n)] = pt; v = vertical(c, s.set, t + k * q, q, cx, cy, z); TOMAS[n:] = TOMAS[n:n + 1]; s.a(f"#{s.set}-w", t + k * q, min(q, 1.1) if k else q * .9, ease, **v)
+                ENC[c][str(n)] = pt; del TOMAS[n:]; v = vertical(c, s.set, t + k * q, q, cx, cy, z); TOMAS[n:] = TOMAS[n:n + 1]; s.a(f"#{s.set}-w", t + k * q, min(q, 1.1) if k else q * .9, ease, **v)
             return
         s.a(f"#{s.set}-w", t, dur, ease, **(vertical(caps[0], s.set, t, dur, cx, cy, z) if VERT else dict(x=round(960 - cx * z, 2), y=round(540 - cy * z, 2), scale=z)))
 

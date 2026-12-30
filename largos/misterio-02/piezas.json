@@ -1,0 +1,294 @@
+[
+ {
+  "id": "completo",
+  "tipo": "completo",
+  "titulo": "Un mal viejo",
+  "portada": "10@119",
+  "gancho": [
+   "SIGUE AHÍ",
+   "ADENTRO"
+  ],
+  "tramos": [
+   [
+    0,
+    0,
+    null
+   ],
+   [
+    12,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-1",
+  "tipo": "parte",
+  "titulo": "PARTE 1 DE 3",
+  "sigue": 2,
+  "portada": "1@86.5",
+  "gancho": [
+   "PARTE",
+   "1"
+  ],
+  "tramos": [
+   [
+    0,
+    0,
+    null
+   ],
+   [
+    4,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-2",
+  "tipo": "parte",
+  "titulo": "PARTE 2 DE 3",
+  "sigue": 3,
+  "portada": "8@50",
+  "gancho": [
+   "PARTE",
+   "2"
+  ],
+  "tramos": [
+   [
+    5,
+    0,
+    null
+   ],
+   [
+    8,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "parte-3",
+  "tipo": "parte",
+  "titulo": "PARTE 3 DE 3",
+  "sigue": 0,
+  "portada": "10@133",
+  "gancho": [
+   "PARTE",
+   "3"
+  ],
+  "tramos": [
+   [
+    9,
+    0,
+    null
+   ],
+   [
+    12,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": "clip-1-esa-no-es-mia",
+  "tipo": "clip",
+  "titulo": "Papá, esa no es mía",
+  "gancho": [
+   "ESA SOMBRA",
+   "NO ES MÍA"
+  ],
+  "portada": "0@44",
+  "tramos": [
+   [
+    0,
+    0.6,
+    11.5
+   ],
+   [
+    0,
+    29.6,
+    82.3
+   ]
+  ]
+ },
+ {
+  "id": "clip-2-tenia-cara",
+  "tipo": "clip",
+  "titulo": "Ahora tenía cara",
+  "gancho": [
+   "LA PINTÓ",
+   "TRES VECES"
+  ],
+  "portada": "1@86.3",
+  "tramos": [
+   [
+    1,
+    25.1,
+    87.3
+   ]
+  ]
+ },
+ {
+  "id": "clip-3-un-paso-de-mas",
+  "tipo": "clip",
+  "titulo": "Un paso de más",
+  "gancho": [
+   "SONÓ UNO",
+   "DE MÁS"
+  ],
+  "portada": "2@76",
+  "tramos": [
+   [
+    2,
+    19.1,
+    35.4
+   ],
+   [
+    2,
+    54.0,
+    104.2
+   ]
+  ]
+ },
+ {
+  "id": "clip-4-la-puerta",
+  "tipo": "clip",
+  "titulo": "La puerta que alguien detenía",
+  "gancho": [
+   "ALGUIEN LA",
+   "DETENÍA"
+  ],
+  "portada": "4@18",
+  "tramos": [
+   [
+    4,
+    1.0,
+    69.4
+   ]
+  ]
+ },
+ {
+  "id": "clip-5-la-raya",
+  "tipo": "clip",
+  "titulo": "Alguien ya la había medido",
+  "gancho": [
+   "ALGUIEN YA LA",
+   "HABÍA MEDIDO"
+  ],
+  "portada": "6@43",
+  "tramos": [
+   [
+    6,
+    1.0,
+    79.4
+   ]
+  ]
+ },
+ {
+  "id": "clip-6-la-peor-noche",
+  "tipo": "clip",
+  "titulo": "La peor noche",
+  "gancho": [
+   "DEJÓ DE",
+   "CANTAR"
+  ],
+  "portada": "8@49.5",
+  "tramos": [
+   [
+    8,
+    32.1,
+    110.0
+   ]
+  ]
+ },
+ {
+  "id": "clip-7-nadie-entre",
+  "tipo": "clip",
+  "titulo": "Que nadie vuelva a entrar",
+  "gancho": [
+   "¿QUIÉN SE",
+   "BAÑA AHÍ?"
+  ],
+  "portada": "9@76",
+  "tramos": [
+   [
+    9,
+    24.8,
+    91.9
+   ]
+  ]
+ },
+ {
+  "id": "clip-8-un-ojo",
+  "tipo": "clip",
+  "titulo": "Había un ojo",
+  "gancho": [
+   "HABÍA",
+   "UN OJO"
+  ],
+  "portada": "10@133",
+  "tramos": [
+   [
+    10,
+    75.2,
+    141.0
+   ]
+  ]
+ },
+ {
+  "id": "short-1-puerta",
+  "tipo": "short",
+  "n": 1,
+  "titulo": "La puerta que se atora",
+  "gancho": [
+   "NO ES EL",
+   "MARCO"
+  ],
+  "portada": "11@77.5"
+ },
+ {
+  "id": "short-2-monoxido",
+  "tipo": "short",
+  "n": 2,
+  "titulo": "Dolor de cabeza en el baño",
+  "gancho": [
+   "SI TE PASA",
+   "AL BAÑARTE"
+  ],
+  "portada": "3@50"
+ },
+ {
+  "id": "short-3-piso",
+  "tipo": "short",
+  "n": 3,
+  "titulo": "El piso que suena hueco",
+  "gancho": [
+   "TU PISO",
+   "TE AVISA"
+  ],
+  "portada": "2@76"
+ },
+ {
+  "id": "short-4-lapiz",
+  "tipo": "short",
+  "n": 4,
+  "titulo": "Márcala con un lápiz",
+  "gancho": [
+   "NO LA PINTES",
+   "TODAVÍA"
+  ],
+  "portada": "2@6"
+ },
+ {
+  "id": "short-5-casa-usada",
+  "tipo": "short",
+  "n": 5,
+  "titulo": "Antes de comprar una casa usada",
+  "gancho": [
+   "ANTES DE",
+   "COMPRARLA"
+  ],
+  "portada": "0@2.6"
+ }
+]

@@ -92,7 +92,8 @@ def cierre(D, l, n=3.6):
     h = 70 + 88 * len(l); w = 1000 if len(l) > 1 else 820; q = 28                 # un solo recuadro redondeado detrás del texto
     caja = f"m {q} 0 l {w-q} 0 b {w} 0 {w} 0 {w} {q} l {w} {h-q} b {w} {h} {w} {h} {w-q} {h} l {q} {h} b 0 {h} 0 {h} 0 {h-q} l 0 {q} b 0 0 0 0 {q} 0"
     return [(D - n, D, "Fin", rf"{{\an7\pos({540-w//2},{330-h//2})\1c&H221C0C&\1a&H18&\bord0\fad(250,0)\p1}}{caja}"), (D - n, D, "Fin", r"{\pos(540,330)\fad(250,0)}" + r"\N".join(l))]
-HIST = ["La historia completa:", "LA MANCHA QUE SIEMPRE VOLVÍA"]
+TIT = json.load(open(os.path.join(d, "piezas.json"), encoding="utf-8"))[0]["titulo"]      # la primera pieza es el completo
+HIST = ["La historia completa:", TIT.upper()]
 
 
 # ------------------------------------------------------------------ qué tramos y qué audio
@@ -151,7 +152,7 @@ ff(*ent, "-i", f"{tmp}/a.wav", "-filter_complex", fc, "-map", "[v]", "-map", f"{
 
 # ------------------------------------------------------------------ portada 1080×1920
 c, s = z["portada"].split("@"); l = z["gancho"]; f = talla(l, 290, 980)
-pv = [(0, 5, "Gan", rf"{{\pos(540,{1220+k*int(f*.84)})\fs{f}}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)] + [(0, 5, "Sub", r"{\pos(540," + str(1220 + int(f * .84 * len(l)) + 5) + r")\fs72}La mancha que siempre volvía")]
+pv = [(0, 5, "Gan", rf"{{\pos(540,{1220+k*int(f*.84)})\fs{f}}}" + (AM if k == len(l) - 1 else "") + x) for k, x in enumerate(l)] + [(0, 5, "Sub", r"{\pos(540," + str(1220 + int(f * .84 * len(l)) + 5) + r")\fs72}" + TIT)]
 ass(pv, f"{tmp}/p.ass"); ff("-ss", f"{INI[int(c)]+float(s):.3f}", "-i", base, "-frames:v", "1", "-vf", f"setpts=PTS-STARTPTS,ass={tmp}/p.ass", "-q:v", "2", f"{sal}/{pid}.jpg")
 
 # ------------------------------------------------------------------ revisión
