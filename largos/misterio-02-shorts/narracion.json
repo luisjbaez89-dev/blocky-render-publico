@@ -1,0 +1,350 @@
+{
+ "titulo": "Un mal viejo · cortos",
+ "voz": "misterio",
+ "pausa": 0.2,
+ "silencio_max": 1.0,
+ "dur_objetivo": 85,
+ "caps_voz_nueva": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "capitulos": [
+  {
+   "n": 1,
+   "titulo": "La puerta que se atora",
+   "parrafos": [
+    {
+     "v": "4@5.2",
+     "t": "Tu puerta se atora, pero solo de abajo. Esa es la pista."
+    },
+    {
+     "v": "4@11",
+     "t": "En esta casa, el niño juraba que alguien la detenía desde el otro lado."
+    },
+    {
+     "v": "4@38.5",
+     "t": "Tuvieron que empujarla entre dos personas."
+    },
+    {
+     "v": "11@74.3",
+     "t": "Y el problema estaba abajo, donde rozaba contra el piso."
+    },
+    {
+     "v": "11@75.5",
+     "t": "La madera absorbe agua, se hincha y cambia de forma. Por eso una puerta que siempre cerró bien, un día ya no cierra."
+    },
+    {
+     "v": "4@2",
+     "t": "Si solo la lijas, vuelve a cerrar. Pero la humedad sigue llegando."
+    },
+    {
+     "v": "4@48.5",
+     "t": "Entonces la pregunta cambia. ¿De dónde viene esa agua?"
+    },
+    {
+     "v": "3@1.6",
+     "t": "Puede ser una fuga, una regadera que salpica, o un baño sin ventilación."
+    },
+    {
+     "v": "4@54",
+     "t": "En esta casa siguieron la pared con la mano, del baño hasta la sala."
+    },
+    {
+     "v": "4@63.5",
+     "t": "Y ahí estaba la mancha. Una misma pared, y dos avisos."
+    },
+    {
+     "v": "4@5.2",
+     "t": "Haz la prueba hoy. Abre tu puerta despacio y fíjate dónde toca. Si es abajo, y la madera está inflada, busca de dónde viene la humedad."
+    },
+    {
+     "v": "11@74.5",
+     "t": "Mira también el piso junto al marco. Si siempre está mojado, ahí tienes otra pista."
+    },
+    {
+     "v": "4@2",
+     "t": "Y arréglalo en orden: primero el agua, después la puerta. Al revés, pagas dos veces."
+    },
+    {
+     "v": "3@64",
+     "t": "Si toca de arriba, o ves grietas nuevas en las esquinas, pide que la revise un ingeniero estructurista."
+    },
+    {
+     "v": "2@24",
+     "t": "¿Y quién mojaba esa pared? La historia completa está en el canal: Un mal viejo."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "Dolor de cabeza en el baño",
+   "parrafos": [
+    {
+     "v": "3@7",
+     "t": "Si cada vez que te bañas te duele la cabeza y te da mucho sueño, no le eches la culpa al vapor. Puede ser el calentador."
+    },
+    {
+     "v": "3@13",
+     "t": "A Sofi le pasaba."
+    },
+    {
+     "v": "3@46.7",
+     "t": "A su mamá también. Y las dos se quedaron calladas."
+    },
+    {
+     "v": "8@102.5",
+     "t": "Si el malestar se te quita al salir de la casa, más razón para sospechar."
+    },
+    {
+     "v": "2@43",
+     "t": "Habían cerrado el patio con plástico, para que no entrara el frío."
+    },
+    {
+     "v": "11@102",
+     "t": "Ahí mismo estaba el calentador de gas."
+    },
+    {
+     "v": "11@113.5",
+     "t": "Un calentador en un lugar mal ventilado puede soltar monóxido de carbono."
+    },
+    {
+     "v": "11@120",
+     "t": "No tiene color. No tiene olor. Tu nariz no lo puede descubrir."
+    },
+    {
+     "v": "3@51",
+     "t": "Da dolor de cabeza, mareo, náusea, confusión y sueño. En concentraciones altas, mata."
+    },
+    {
+     "v": "8@104",
+     "t": "Si lo sospechas, no te quedes a revisar nada. Saca a todos al aire libre y, desde afuera, llama al nueve once."
+    },
+    {
+     "v": "10@2",
+     "t": "No regreses hasta que te digan que es seguro."
+    },
+    {
+     "v": "12@5.5",
+     "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases."
+    },
+    {
+     "v": "12@9.5",
+     "t": "Y pon en tu casa un detector de monóxido de carbono. Es la alarma que tu nariz no tiene."
+    },
+    {
+     "v": "11@103",
+     "t": "Hoy solo haz esto: ve dónde está tu calentador, y fíjate si alguien le tapó la ventilación."
+    },
+    {
+     "v": "2@45",
+     "t": "Mándale este video a quien tenga el calentador en un patio techado."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "El piso que suena hueco",
+   "parrafos": [
+    {
+     "v": "2@79",
+     "t": "Pisas una loseta y suena. Levantas el pie, y vuelve a sonar.",
+     "fx": [
+      [
+       "hueco",
+       0.25
+      ]
+     ]
+    },
+    {
+     "v": "2@87",
+     "t": "A Toño le pasó en la madrugada. Creyó que alguien caminaba detrás de él."
+    },
+    {
+     "v": "11@54.5",
+     "t": "Pero era el piso. La loseta estaba despegada: bajaba con el pie, y volvía a subir."
+    },
+    {
+     "v": "11@58",
+     "t": "Abajo quedó un espacio con aire. Por eso suena como un tambor chiquito."
+    },
+    {
+     "v": "11@24.5",
+     "t": "Y la humedad, con el tiempo, puede debilitar lo que la mantiene pegada."
+    },
+    {
+     "v": "2@56",
+     "t": "Haz la prueba en tu casa. Empieza en el centro del cuarto y camina hacia la pared, golpeando suavecito."
+    },
+    {
+     "v": "11@55",
+     "t": "Donde cambie el sonido, pon un pedacito de cinta."
+    },
+    {
+     "v": "1@10",
+     "t": "Al terminar, mira el mapa que hicieron las cintas. Te dice hacia dónde buscar."
+    },
+    {
+     "v": "11@60",
+     "t": "Una sola loseta hueca puede ser un detalle de cómo la pusieron.",
+     "fx": [
+      [
+       "hueco",
+       0.25
+      ]
+     ]
+    },
+    {
+     "v": "2@24",
+     "t": "Pero si son varias juntas, y hay una mancha cerca, sospecha del agua."
+    },
+    {
+     "v": "11@62",
+     "t": "No las pegues todavía. Si no encuentras de dónde viene la humedad, se pueden volver a soltar."
+    },
+    {
+     "v": "11@56",
+     "t": "Y si una ya se levantó, no la pises: se puede quebrar."
+    },
+    {
+     "v": "2@72",
+     "t": "Cuéntame cuántas te sonaron huecas a ti."
+    },
+    {
+     "v": "2@90",
+     "t": "La historia de esta casa está en el canal: Un mal viejo."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "Márcala con un lápiz",
+   "parrafos": [
+    {
+     "v": "2@1.6",
+     "t": "Una niña de diez años hizo lo que nadie había hecho con esa mancha: le dibujó la orilla con un lápiz."
+    },
+    {
+     "v": "2@6",
+     "t": "Y escribió la fecha."
+    },
+    {
+     "v": "2@14",
+     "t": "Porque una mancha que se mueve te está diciendo algo."
+    },
+    {
+     "v": "1@12",
+     "t": "Si la tapas con pintura, solo dejas de verla. El agua sigue ahí."
+    },
+    {
+     "v": "6@12.5",
+     "t": "En esa pared había años de pintura. Capa sobre capa, tapando lo mismo."
+    },
+    {
+     "v": "2@2.5",
+     "t": "Hazlo tú. Marca toda la orilla, apunta la fecha y tómale una foto."
+    },
+    {
+     "v": "6@40",
+     "t": "Revísala varios días. Con lluvia, y sin lluvia. Si se pasa de la raya, sigue llegando agua."
+    },
+    {
+     "v": "1@15",
+     "t": "Y fíjate cuándo crece, porque eso apunta al culpable."
+    },
+    {
+     "v": "0@1",
+     "t": "Si crece cuando llueve, busca arriba, en la azotea, o afuera, en ese muro."
+    },
+    {
+     "v": "1@8",
+     "t": "Si está pegada al piso y casi no cambia, puede ser humedad que sube del suelo."
+    },
+    {
+     "v": "2@24",
+     "t": "Y si crece aunque no llueva y nadie moje nada, sospecha de un tubo escondido en la pared."
+    },
+    {
+     "v": "6@2",
+     "t": "No es una prueba definitiva. Pero ya sabes a quién llamar primero."
+    },
+    {
+     "v": "6@45",
+     "t": "Con tus fechas y tus fotos, el plomero no empieza a ciegas."
+    },
+    {
+     "v": "6@57",
+     "t": "En esta casa, alguien ya había medido la mancha antes que ellos. Y dejó tres palabras escritas."
+    },
+    {
+     "v": "2@30",
+     "t": "La historia completa está en el canal: Un mal viejo."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "Antes de comprar una casa usada",
+   "parrafos": [
+    {
+     "v": "0@.9",
+     "t": "Antes de comprar una casa usada, acércate a las paredes."
+    },
+    {
+     "v": "0@7",
+     "t": "Esta familia gastó nueve años de ahorros, y la mancha ya vivía ahí."
+    },
+    {
+     "v": "5@38",
+     "t": "El dueño anterior la tapó con pintura, un año tras otro. Después vendió."
+    },
+    {
+     "v": "0@16",
+     "t": "Cuando visites una casa, fíjate en esto."
+    },
+    {
+     "v": "6@3",
+     "t": "Las paredes, de ladito, con la luz del celular. Si ves un parche, pregunta qué hay debajo."
+    },
+    {
+     "v": "11@55",
+     "t": "El piso junto al baño. Golpea las losetas, y oye si alguna suena hueca."
+    },
+    {
+     "v": "4@5.2",
+     "t": "Las puertas. Si una roza de abajo, mira si la madera está inflada."
+    },
+    {
+     "v": "1@33",
+     "t": "Los muebles pegados a la pared. Pide que los muevan. A veces no están ahí por gusto."
+    },
+    {
+     "v": "11@102",
+     "t": "El calentador. Que esté en un lugar abierto, y que nadie le haya tapado la salida del humo."
+    },
+    {
+     "v": "1@50",
+     "t": "Y usa la nariz. El olor a tierra mojada no sale en las fotos del anuncio."
+    },
+    {
+     "v": "5@31.5",
+     "t": "Pregunta directo: ¿esta pared ha tenido humedad? Pide que te contesten por escrito."
+    },
+    {
+     "v": "9@6",
+     "t": "Antes de firmar, paga la visita de alguien que sepa. Suele salir más barata que la sorpresa."
+    },
+    {
+     "v": "1@12",
+     "t": "Una mancha no siempre es razón para no comprar. Pero siempre es razón para preguntar."
+    },
+    {
+     "v": "2@30",
+     "t": "¿Y qué había detrás de esta? La historia completa está en el canal: Un mal viejo."
+    }
+   ]
+  }
+ ]
+}
