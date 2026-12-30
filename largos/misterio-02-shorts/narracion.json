@@ -29,19 +29,20 @@
      "t": "Tuvieron que empujarla entre dos personas."
     },
     {
-     "v": "11@74.3",
+     "v": "4@15.2",
      "t": "Y el problema estaba abajo, donde rozaba contra el piso."
     },
     {
-     "v": "11@75.5",
-     "t": "La madera absorbe agua, se hincha y cambia de forma. Por eso una puerta que siempre cerró bien, un día ya no cierra."
+     "v": "11@73.5",
+     "t": "La madera absorbe agua, se hincha y cambia de forma. Por eso una puerta que siempre cerró bien, un día ya no cierra.",
+     "estira": 1.94
     },
     {
      "v": "4@2",
      "t": "Si solo la lijas, vuelve a cerrar. Pero la humedad sigue llegando."
     },
     {
-     "v": "4@48.5",
+     "v": "4@47.42",
      "t": "Entonces la pregunta cambia. ¿De dónde viene esa agua?"
     },
     {
@@ -53,7 +54,7 @@
      "t": "En esta casa siguieron la pared con la mano, del baño hasta la sala."
     },
     {
-     "v": "4@63.5",
+     "v": "4@63.84",
      "t": "Y ahí estaba la mancha. Una misma pared, y dos avisos."
     },
     {
@@ -61,15 +62,16 @@
      "t": "Haz la prueba hoy. Abre tu puerta despacio y fíjate dónde toca. Si es abajo, y la madera está inflada, busca de dónde viene la humedad."
     },
     {
-     "v": "11@74.5",
-     "t": "Mira también el piso junto al marco. Si siempre está mojado, ahí tienes otra pista."
+     "v": "11@73.49",
+     "t": "Mira también el piso junto al marco. Si siempre está mojado, ahí tienes otra pista.",
+     "estira": 1.35
     },
     {
      "v": "4@2",
      "t": "Y arréglalo en orden: primero el agua, después la puerta. Al revés, pagas dos veces."
     },
     {
-     "v": "3@64",
+     "v": "4@9.5",
      "t": "Si toca de arriba, o ves grietas nuevas en las esquinas, pide que la revise un ingeniero estructurista."
     },
     {
@@ -107,8 +109,9 @@
      "t": "Ahí mismo estaba el calentador de gas."
     },
     {
-     "v": "11@113.5",
-     "t": "Un calentador en un lugar mal ventilado puede soltar monóxido de carbono."
+     "v": "11@113.9",
+     "t": "Un calentador en un lugar mal ventilado puede soltar monóxido de carbono.",
+     "estira": 1.39
     },
     {
      "v": "11@120",
@@ -123,15 +126,15 @@
      "t": "Si lo sospechas, no te quedes a revisar nada. Saca a todos al aire libre y, desde afuera, llama al nueve once."
     },
     {
-     "v": "10@2",
+     "v": "10@0.93",
      "t": "No regreses hasta que te digan que es seguro."
     },
     {
-     "v": "12@5.5",
+     "v": "12@6.1",
      "t": "Después, un técnico de gas tiene que revisar el calentador, la ventilación y la salida de gases."
     },
     {
-     "v": "12@9.5",
+     "v": "12@9.68",
      "t": "Y pon en tu casa un detector de monóxido de carbono. Es la alarma que tu nariz no tiene."
     },
     {
@@ -139,7 +142,7 @@
      "t": "Hoy solo haz esto: ve dónde está tu calentador, y fíjate si alguien le tapó la ventilación."
     },
     {
-     "v": "2@45",
+     "v": "2@45.11",
      "t": "Mándale este video a quien tenga el calentador en un patio techado."
     }
    ]
@@ -159,7 +162,7 @@
      ]
     },
     {
-     "v": "2@87",
+     "v": "2@87.1",
      "t": "A Toño le pasó en la madrugada. Creyó que alguien caminaba detrás de él."
     },
     {
@@ -255,8 +258,9 @@
      "t": "Y fíjate cuándo crece, porque eso apunta al culpable."
     },
     {
-     "v": "0@1",
-     "t": "Si crece cuando llueve, busca arriba, en la azotea, o afuera, en ese muro."
+     "v": "5@31.2",
+     "t": "Si crece cuando llueve, busca arriba, en la azotea, o afuera, en ese muro.",
+     "estira": 1.32
     },
     {
      "v": "1@8",
@@ -275,7 +279,7 @@
      "t": "Con tus fechas y tus fotos, el plomero no empieza a ciegas."
     },
     {
-     "v": "6@57",
+     "v": "6@57.54",
      "t": "En esta casa, alguien ya había medido la mancha antes que ellos. Y dejó tres palabras escritas."
     },
     {
@@ -289,11 +293,12 @@
    "titulo": "Antes de comprar una casa usada",
    "parrafos": [
     {
-     "v": "0@.9",
-     "t": "Antes de comprar una casa usada, acércate a las paredes."
+     "v": "5@31.2",
+     "t": "Antes de comprar una casa usada, acércate a las paredes.",
+     "estira": 1.08
     },
     {
-     "v": "0@7",
+     "v": "0@5.91",
      "t": "Esta familia gastó nueve años de ahorros, y la mancha ya vivía ahí."
     },
     {
@@ -329,11 +334,11 @@
      "t": "Y usa la nariz. El olor a tierra mojada no sale en las fotos del anuncio."
     },
     {
-     "v": "5@31.5",
+     "v": "5@16.4",
      "t": "Pregunta directo: ¿esta pared ha tenido humedad? Pide que te contesten por escrito."
     },
     {
-     "v": "9@6",
+     "v": "9@6.14",
      "t": "Antes de firmar, paga la visita de alguien que sepa. Suele salir más barata que la sorpresa."
     },
     {
